@@ -1,0 +1,1219 @@
+# DriveScene Project Log
+
+## 2026-06-07
+
+Created initial DriveScene project folder structure.
+
+Tesla footage collection is temporarily blocked because the car / USB footage is not currently available.
+
+Created the initial `clips.csv` manifest header at:
+
+```text
+data/manifests/clips.csv
+```
+
+Added a placeholder folder for the public dataset path:
+
+```text
+data/bdd100k_sample/
+```
+
+Current project priority:
+
+1. Build the public-dataset side of the data pipeline.
+2. Add a small BDD100K sample/subset.
+3. Build manifest and frame-extraction scripts.
+4. Add Tesla clips later when the car / USB footage is available.
+
+Important rule:
+
+Do not start model work yet. No YOLO, ByteTrack, MiDaS, or segmentation models until the data pipeline exists.
+
+## 2026-06-07 Late Session
+
+Completed BDD100K public dataset foundation.
+
+Downloaded and extracted BDD100K 100K image validation split:
+- 10,000 validation images extracted
+- 10,000 validation label JSON files extracted
+- 10,000 image/label pairs matched successfully
+
+Created a 200-sample working subset:
+- `data/bdd100k_sample/images/val`
+- `data/bdd100k_sample/labels/detection`
+- `data/manifests/bdd100k_sample_manifest.csv`
+
+Fixed the label parser after discovering that BDD100K labels store objects under:
+
+```text
+frames[0].objects
+
+
+## Tomorrow’s first step
+
+Run:
+
+```bash
+open results/label_sanity_check
+
+## 2026-06-16
+
+Manually inspected the 12 generated BDD100K label sanity-check images in:
+
+```text
+results/label_sanity_check/
+
+
+## Next real step
+
+Now we **do not jump straight into YOLO** until we fix the Python environment.
+
+Your earlier OpenCV install upgraded NumPy globally and may have broken TensorFlow compatibility. So the next step is:
+
+> Create a clean virtual environment just for DriveScene.
+
+That keeps this project separate from your homework / TensorFlow setup.
+
+## 2026-06-16 YOLO Baseline Inference
+
+Completed the first YOLO baseline inference pass on the 200-image BDD100K working sample.
+
+### What was completed
+
+Created and ran:
+
+```text
+src/run_yolo_baseline.py
+```
+
+This script loads the BDD100K sample manifest, runs a pretrained YOLOv8n object detector on each raw image, saves the predicted bounding boxes to a CSV file, and writes annotated example images for visual inspection.
+
+Input:
+
+```text
+data/manifests/bdd100k_sample_manifest.csv
+data/bdd100k_sample/images/val/
+```
+
+Output:
+
+```text
+results/yolo_baseline/yolo_predictions.csv
+results/yolo_baseline/annotated/
+```
+
+Run summary:
+
+```text
+Images processed: 200
+Predictions saved: 1307
+Images with at least one prediction: 190 / 200
+Images with zero predictions: 10
+Average predictions per image: 6.54
+```
+
+Top predicted classes:
+
+```text
+car: 979
+person: 138
+traffic light: 90
+truck: 62
+bus: 21
+motorcycle: 5
+```
+
+The model also predicted a few strange/non-driving classes such as handbag, fire hydrant, bird, clock, kite, and backpack. These will need to be filtered or handled during evaluation.
+
+### Important interpretation
+
+This step proves that YOLO inference works on the BDD100K working sample.
+
+It does not prove that YOLO is accurate.
+
+At this stage, the system has only produced predictions. We have not yet compared those predictions against the BDD100K ground-truth labels.
+
+### Visual observations
+
+The annotated YOLO outputs show that the model generally detects obvious cars, trucks, buses, people, and some traffic lights.
+
+However, the outputs also show realistic failure conditions:
+
+* low-light scenes
+* blurry frames
+* small distant objects
+* partially occluded vehicles
+* weak traffic-light/sign detection
+* occasional strange false-positive classes
+
+These issues are useful because the project is focused on robustness and failure analysis, not just creating a polished demo.
+
+### Key issue discovered
+
+YOLO and BDD100K do not use identical class names.
+
+Example mapping needed:
+
+```text
+BDD car             -> YOLO car
+BDD truck           -> YOLO truck
+BDD bus             -> YOLO bus
+BDD person          -> YOLO person
+BDD bike            -> YOLO bicycle
+BDD motor           -> YOLO motorcycle
+BDD traffic light   -> YOLO traffic light
+```
+
+Classes such as BDD traffic sign, lane markings, and drivable-area labels should not be blindly compared against YOLO predictions yet, because the pretrained YOLO model does not have a matching generic class for every BDD category.
+
+### Next steps
+
+1. Define a clean class-mapping layer between BDD100K ground-truth labels and YOLO prediction classes.
+2. Write an evaluation script that compares YOLO predictions against BDD ground truth.
+3. Compute first baseline metrics:
+
+   * IoU
+   * true positives
+   * false positives
+   * false negatives
+   * precision
+   * recall
+   * missed-object counts
+4. Break results down by scenario:
+
+   * daytime
+   * night
+   * dawn/dusk
+   * clear
+   * rainy
+   * city street
+   * highway
+5. Start a failure log for examples where YOLO misses obvious objects or hallucinated wrong classes.
+
+### Engineering note
+
+Using YOLO through a library is acceptable, but the project cannot become a black-box library demo. We need to understand what YOLO is doing at a high level, why it fails, and how its predictions are evaluated against ground truth.
+
+
+## 2026-06-16 YOLO Baseline Evaluation
+
+Completed the first YOLO-vs-BDD100K ground-truth evaluation.
+
+Ran:
+
+```bash
+python src/evaluate_yolo_baseline.py
+
+Model: YOLOv8n pretrained
+Dataset: 200-image BDD100K validation sample
+IoU threshold: 0.5
+Prediction confidence threshold: 0.25
+Evaluated classes: bicycle, bus, car, motorcycle, person, traffic light, truck
+
+True positives: 933
+False positives: 364
+False negatives: 2170
+Precision: 0.719
+Recall: 0.301
+F1: 0.424
+
+car precision: 0.774
+car recall: 0.379
+
+person precision: 0.696
+person recall: 0.270
+
+traffic light precision: 0.456
+traffic light recall: 0.070
+
+truck precision: 0.371
+truck recall: 0.247
+
+
+## Next step
+
+Do **not** train yet.
+
+Next we inspect:
+
+```bash
+head -10 results/yolo_baseline/evaluation/failure_candidates.csv
+cat results/yolo_baseline/evaluation/scenario_metrics.csv
+cat results/yolo_baseline/evaluation/class_metrics.csv
+
+## 2026-06-16 YOLO Baseline, Confidence Ablation, and Model-Size Ablation
+
+Completed the first full object-detection evaluation loop for the DriveScene project.
+
+This included:
+
+* Running YOLOv8n on the 200-image BDD100K validation sample
+* Evaluating predictions against BDD100K ground-truth labels
+* Computing IoU-based true positives, false positives, and false negatives
+* Computing precision, recall, and F1 score
+* Running a confidence-threshold ablation
+* Running a model-size ablation from YOLOv8n to YOLOv8s
+* Breaking down performance by time of day, weather, and scene type
+* Generating failure-candidate images for later manual review
+
+### Evaluation setup
+
+Dataset:
+
+```text
+BDD100K validation sample
+Number of images: 200
+Ground truth: BDD100K detection labels
+```
+
+Evaluated classes:
+
+```text
+bicycle, bus, car, motorcycle, person, traffic light, truck
+```
+
+Ignored for now:
+
+```text
+lane markings
+drivable-area labels
+traffic signs
+unmapped YOLO/COCO classes
+```
+
+Evaluation rule:
+
+```text
+A prediction counts as correct only if:
+1. The predicted class matches the mapped BDD100K class
+2. The predicted box has IoU >= 0.5 with a ground-truth box
+```
+
+### Baseline result: YOLOv8n, confidence 0.25
+
+Command:
+
+```bash
+python src/run_yolo_baseline.py --device cpu --conf 0.25 --out-dir results/yolo_baseline
+
+python src/evaluate_yolo_baseline.py \
+  --predictions results/yolo_baseline/yolo_predictions.csv \
+  --out-dir results/yolo_baseline/evaluation
+```
+
+Result:
+
+```text
+Model: YOLOv8n
+Confidence threshold: 0.25
+IoU threshold: 0.5
+
+True positives: 933
+False positives: 364
+False negatives: 2170
+
+Precision: 0.719
+Recall: 0.301
+F1: 0.424
+```
+
+Initial interpretation:
+
+YOLOv8n had decent precision but poor recall. When it predicted an object, it was often correct, but it missed many labeled objects.
+
+The weakest class was traffic light detection:
+
+```text
+traffic light precision: 0.456
+traffic light recall: 0.070
+```
+
+This means the baseline found only about 7% of the labeled traffic lights.
+
+### Confidence-threshold ablation
+
+The first controlled experiment changed only the YOLO confidence threshold while keeping the model fixed as YOLOv8n.
+
+| Model   | Confidence | Predictions | Precision | Recall |    F1 |
+| ------- | ---------: | ----------: | --------: | -----: | ----: |
+| YOLOv8n |       0.25 |        1307 |     0.719 |  0.301 | 0.424 |
+| YOLOv8n |       0.15 |        2084 |     0.540 |  0.359 | 0.431 |
+| YOLOv8n |       0.10 |        2905 |     0.431 |  0.398 | 0.414 |
+
+Conclusion:
+
+Lowering the confidence threshold increased recall, but it also created many more false positives. The best YOLOv8n F1 score happened at confidence 0.15, but the improvement over the original baseline was small.
+
+```text
+YOLOv8n conf 0.25 F1: 0.424
+YOLOv8n conf 0.15 F1: 0.431
+YOLOv8n conf 0.10 F1: 0.414
+```
+
+Engineering interpretation:
+
+The low recall problem is not only a confidence-threshold issue. Lowering confidence helps slightly, but the nano model still misses too many objects.
+
+### Model-size ablation: YOLOv8n vs YOLOv8s
+
+The next experiment changed the model size from YOLOv8n to YOLOv8s.
+
+| Model   | Confidence | Predictions | Precision | Recall |    F1 |
+| ------- | ---------: | ----------: | --------: | -----: | ----: |
+| YOLOv8n |       0.25 |        1307 |     0.719 |  0.301 | 0.424 |
+| YOLOv8n |       0.15 |        2084 |     0.540 |  0.359 | 0.431 |
+| YOLOv8s |       0.25 |        1680 |     0.725 |  0.388 | 0.506 |
+| YOLOv8s |       0.15 |        2411 |     0.591 |  0.452 | 0.512 |
+
+Best current run:
+
+```text
+Model: YOLOv8s
+Confidence threshold: 0.15
+IoU threshold: 0.5
+
+True positives: 1402
+False positives: 970
+False negatives: 1701
+
+Precision: 0.591
+Recall: 0.452
+F1: 0.512
+```
+
+Important conclusion:
+
+Increasing model size helped much more than only lowering confidence.
+
+YOLOv8s at confidence 0.25 improved recall while keeping precision high:
+
+```text
+YOLOv8n conf 0.25:
+Precision: 0.719
+Recall: 0.301
+F1: 0.424
+
+YOLOv8s conf 0.25:
+Precision: 0.725
+Recall: 0.388
+F1: 0.506
+```
+
+This means the larger model was genuinely finding more correct objects, not just producing more noisy boxes.
+
+### Best current class-level result: YOLOv8s, confidence 0.15
+
+```text
+class_name       TP     FP     FN     precision     recall     F1
+
+bicycle           6      8     11       0.429        0.353    0.387
+bus              17     32     23       0.347        0.425    0.382
+car            1060    543    941       0.661        0.530    0.588
+motorcycle        4      3      3       0.571        0.571    0.571
+person          149    119    207       0.556        0.419    0.478
+traffic light   118    198    471       0.373        0.200    0.261
+truck            48     67     45       0.417        0.516    0.462
+```
+
+Key class-level observations:
+
+* Cars are the strongest major class so far.
+* Trucks improved substantially with YOLOv8s.
+* People improved but still have many misses.
+* Traffic lights remain the weakest important class.
+* Traffic-light recall improved from 0.070 to 0.200, but this is still poor.
+
+### Scenario breakdown: YOLOv8s, confidence 0.15
+
+Time-of-day results:
+
+| Time of day | Images | Precision | Recall |    F1 |
+| ----------- | -----: | --------: | -----: | ----: |
+| Dawn/dusk   |     16 |     0.633 |  0.463 | 0.535 |
+| Daytime     |    111 |     0.618 |  0.500 | 0.553 |
+| Night       |     73 |     0.521 |  0.358 | 0.424 |
+
+Important finding:
+
+Night scenes are clearly worse than daytime scenes.
+
+```text
+Daytime F1: 0.553
+Night F1:   0.424
+```
+
+This supports a real autonomy-style failure mode:
+
+```text
+The detector performs worse in low-light conditions.
+```
+
+Weather results:
+
+| Weather       | Images | Precision | Recall |    F1 |
+| ------------- | -----: | --------: | -----: | ----: |
+| Clear         |    106 |     0.582 |  0.414 | 0.484 |
+| Overcast      |     28 |     0.646 |  0.469 | 0.544 |
+| Partly cloudy |      9 |     0.560 |  0.457 | 0.503 |
+| Rainy         |      8 |     0.532 |  0.404 | 0.459 |
+| Snowy         |     22 |     0.632 |  0.470 | 0.539 |
+| Undefined     |     27 |     0.564 |  0.560 | 0.562 |
+
+Weather conclusions are preliminary because some categories have very small sample counts.
+
+Scene results:
+
+| Scene       | Images | Precision | Recall |    F1 |
+| ----------- | -----: | --------: | -----: | ----: |
+| City street |    134 |     0.586 |  0.445 | 0.506 |
+| Highway     |     39 |     0.592 |  0.428 | 0.497 |
+| Parking lot |      2 |     0.718 |  0.500 | 0.589 |
+| Residential |     25 |     0.599 |  0.511 | 0.552 |
+
+Scene conclusions are also preliminary. Parking lot has only 2 images, so that result should not be treated as reliable yet.
+
+### Worst failure candidates
+
+The current failure-candidate ranking comes from:
+
+```bash
+head -20 results/yolov8s_conf_015/evaluation/failure_candidates.csv
+```
+
+The top failure image was:
+
+```text
+sample_id: bcf55067-920ad457
+weather: clear
+scene: residential
+time_of_day: daytime
+
+ground-truth objects: 45
+predicted objects: 19
+true positives: 11
+false positives: 8
+false negatives: 34
+precision: 0.579
+recall: 0.244
+failure_score: 76
+```
+
+Several of the worst failures are dense scenes with many labeled objects. This suggests that missed objects, especially small or distant objects, are a major source of poor recall.
+
+### Current engineering conclusion
+
+The project now has a real baseline evaluation pipeline:
+
+```text
+BDD100K images
+→ BDD100K ground-truth labels
+→ YOLO predictions
+→ IoU matching
+→ precision / recall / F1
+→ scenario breakdown
+→ failure-candidate list
+```
+
+The main conclusions so far are:
+
+1. YOLOv8n is a useful but weak baseline.
+2. Lowering the confidence threshold increases recall but also increases false positives.
+3. YOLOv8s improves performance much more than confidence tuning alone.
+4. YOLOv8s at confidence 0.15 has the best current F1 score.
+5. Night scenes perform worse than daytime scenes.
+6. Traffic lights remain the weakest important driving class.
+7. The next step is visual failure analysis, not training.
+
+### Current best model setting
+
+For best F1:
+
+```text
+YOLOv8s, confidence threshold 0.15
+```
+
+For cleaner visual predictions:
+
+```text
+YOLOv8s, confidence threshold 0.25
+```
+
+### Next step
+
+Do not train yet.
+
+Next step is manual failure review.
+
+Open the best run’s annotated images:
+
+```bash
+open results/yolov8s_conf_015/annotated
+```
+
+Inspect the worst failure candidates:
+
+```bash
+head -20 results/yolov8s_conf_015/evaluation/failure_candidates.csv
+```
+
+Then manually classify the failure types:
+
+```text
+small object
+far object
+night / low light
+occlusion
+dense scene
+missed traffic light
+false positive
+class confusion
+ground-truth labeling issue
+```
+
+The goal is to build a failure database before deciding whether to tune image size, try larger models, try different detectors, or fine-tune.
+
+## 2026-06-17 Failure Case Rendering and Ground-Truth Comparison
+
+Continued failure analysis for the best current YOLO run:
+
+```text
+Model: YOLOv8s
+Confidence threshold: 0.15
+Dataset: 200-image BDD100K validation sample
+```
+
+### Goal
+
+The previous evaluation showed that YOLOv8s at confidence 0.15 had the best current overall F1 score, but the CSV metrics alone did not visually explain *why* certain images failed.
+
+The goal of this step was to create visual failure-review artifacts showing:
+
+```text
+ground truth labels vs YOLO predictions
+```
+
+### Worst failure cases selected
+
+Used the top-ranked images from:
+
+```text
+results/yolov8s_conf_015/evaluation/failure_candidates.csv
+```
+
+Initial failure-review batch:
+
+```text
+bcf55067-920ad457
+c1557ff7-0103f652
+bdd0049d-8c592c39
+b7e98aaf-df117cd8
+```
+
+These were not the only failed images. They were the top 4 worst cases from the 200-image sample.
+
+### Raw worst-case images copied
+
+Created a small working folder:
+
+```text
+results/yolov8s_conf_015/worst_failures/
+```
+
+Copied the four raw image files into that folder for easier inspection.
+
+### Ground-truth rendering
+
+Generated a ground-truth visualization for the first failure case using the BDD100K label JSON.
+
+Ground truth boxes were drawn in green.
+
+Example output:
+
+```text
+results/yolov8s_conf_015/worst_failures_gt/bcf55067-920ad457_ground_truth.jpg
+```
+
+This showed that the image had many labeled objects, including small/far pedestrians, cars, and traffic lights.
+
+### YOLO prediction rendering
+
+Generated a YOLO prediction visualization from the saved prediction CSV.
+
+Important: YOLO was not re-run for this image. The visualization was created from the already-saved predictions in:
+
+```text
+results/yolov8s_conf_015/yolo_predictions.csv
+```
+
+YOLO boxes were drawn in red.
+
+### Reusable script created
+
+Created a reusable rendering script:
+
+```text
+src/render_failure_case.py
+```
+
+This script takes a sample ID and generates:
+
+```text
+ground-truth image
+YOLO prediction image
+side-by-side comparison image
+```
+
+Example command:
+
+```bash
+python src/render_failure_case.py --sample-id bcf55067-920ad457
+```
+
+Output folder:
+
+```text
+results/yolov8s_conf_015/failure_rendered/
+```
+
+Example generated outputs:
+
+```text
+bcf55067-920ad457_ground_truth.jpg
+bcf55067-920ad457_yolo_predictions.jpg
+bcf55067-920ad457_comparison.jpg
+```
+
+The same script was then run for the other three selected worst cases.
+
+### Failure summary card
+
+Created a text summary for the first failure case to make the comparison easier to understand without manually counting boxes.
+
+Example output:
+
+```text
+results/yolov8s_conf_015/failure_rendered/bcf55067-920ad457_summary.txt
+```
+
+For sample `bcf55067-920ad457`, the summary showed:
+
+```text
+GT objects:        45
+YOLO predictions:  19
+True positives:    11
+False positives:   8
+False negatives:   34
+Precision:         0.579
+Recall:            0.244
+```
+
+Missed objects included:
+
+```text
+person: 17
+traffic light: 10
+car: 7
+```
+
+### Key insight
+
+The raw image looked reasonable at first glance, but the ground-truth overlay showed many small and difficult labeled objects.
+
+This explains why the image was ranked as a major failure case:
+
+```text
+The detector missed many small, distant, or visually difficult objects,
+especially pedestrians and traffic lights.
+```
+
+### Engineering takeaway
+
+This step turned the evaluation from only numerical metrics into visual failure analysis.
+
+The project now supports this workflow:
+
+```text
+failure_candidates.csv
+→ select worst sample ID
+→ render ground truth
+→ render YOLO predictions
+→ compare side by side
+→ write failure summary
+```
+
+This makes the failure analysis more interpretable and useful for a future report or portfolio presentation.
+
+### Next step
+
+Improve `src/render_failure_case.py` so it also automatically writes the failure summary text file for each rendered sample.
+
+Then use the script to review the top 10–20 failure cases and classify common failure types:
+
+```text
+small object
+far object
+night / low light
+occlusion
+dense scene
+missed traffic light
+false positive
+class confusion
+possible ground-truth metadata issue
+```
+
+## b803d91d-17b149ce
+
+Failure tags:
+
+- snowy scene
+- dense city street
+- missed traffic lights
+- missed small/far cars
+- missed pedestrians
+- false positives
+
+Observed failure:
+
+- YOLO detected some major cars and pedestrians.
+- It missed many small traffic lights and several vehicles.
+- False positives appeared across cars, people, traffic lights, bus, and truck.
+
+Main takeaway:
+
+Even in daytime, dense snowy city scenes produce many misses. Traffic lights remain a repeated weak point.
+
+## b2b70230-bad4ff6e
+
+Failure tags:
+
+* parking lot
+* small/far objects
+* missed traffic lights
+* missed cars
+* false positives
+
+Observed failure:
+
+* YOLO detected some cars but missed many labeled cars.
+* Many traffic lights were labeled in ground truth but not detected by YOLO.
+* Some predictions appear to confuse nearby vehicles or partial vehicles.
+
+Main takeaway:
+
+This case shows that even in daytime, distant traffic lights and parked/partial cars are difficult for the detector.
+
+---
+
+## b803d91d-17b149ce
+
+Failure tags:
+
+* snowy scene
+* dense city street
+* missed traffic lights
+* missed cars
+* missed pedestrians
+* false positives
+
+Observed failure:
+
+* YOLO detected some major cars and pedestrians.
+* It missed many traffic lights and several smaller vehicles.
+* Snow, clutter, and dense objects make the scene harder.
+* False positives appeared across multiple classes.
+
+Main takeaway:
+
+Even in daytime, dense snowy city scenes create many misses. Traffic lights remain a repeated weak point.
+
+---
+
+## bb97c366-2adf3cdc
+
+Failure tags:
+
+* overcast city street
+* dense scene
+* missed cars
+* missed pedestrians
+* missed bicycles
+* missed traffic lights
+
+Observed failure:
+
+* YOLO detected some pedestrians and cars but missed many others.
+* Bicycles were especially weak.
+* The scene contains many small objects spread across the frame.
+* The model struggles with mixed object types in dense urban traffic.
+
+Main takeaway:
+
+This is a dense urban mixed-object failure. The issue is not just night conditions; object density and small object scale also hurt performance.
+# Pattern Summary After Initial Failure Review
+
+Repeated failure modes observed:
+
+- Traffic lights are repeatedly missed, especially when small, far away, or visually cluttered.
+- Small/far cars are often missed, even in daytime.
+- Dense urban scenes create many false negatives because there are many labeled objects.
+- Night scenes reduce recall, especially for traffic lights and distant vehicles.
+- Snow/overcast/lighting clutter can make daytime scenes difficult too.
+- Some false positives appear around the hood, reflections, partial vehicles, and edge regions.
+
+Current conclusion:
+
+YOLOv8m improves overall performance compared with YOLOv8s and YOLOv8n, but the hardest cases remain difficult. The remaining failures are not random; they are concentrated around small objects, dense scenes, traffic lights, low-light conditions, and partial/occluded vehicles.
+
+Next experiment direction:
+
+Compare YOLOv8m against the previous YOLOv8s results and decide whether the next improvement should target model size, image resolution, or domain-specific fine-tuning.
+
+## 2026-06-18 YOLOv8m Comparison and Failure Pattern Review
+
+Tested YOLOv8m on the same 200-image BDD100K validation sample.
+
+Best balanced result so far:
+
+- Model: YOLOv8m
+- Confidence threshold: 0.25
+- Precision: 0.757
+- Recall: 0.435
+- F1: 0.552
+
+Best raw F1 result so far:
+
+- Model: YOLOv8m
+- Confidence threshold: 0.15
+- Precision: 0.623
+- Recall: 0.498
+- F1: 0.553
+
+Main conclusion:
+
+YOLOv8m outperformed YOLOv8n and YOLOv8s, but the hardest failure cases did not disappear. Several top failure images were shared between YOLOv8s and YOLOv8m, which suggests these scenes are genuinely difficult rather than just weak-model artifacts.
+
+Repeated failure patterns:
+
+- missed traffic lights
+- missed small/far cars
+- missed pedestrians in dense scenes
+- night/low-light recall loss
+- dense urban scenes producing many false negatives
+- false positives around reflections, partial vehicles, and edge regions
+
+Current interpretation:
+
+Model size helps, but remaining failures are concentrated around small-object detection, traffic lights, dense scenes, and low-light conditions.
+
+Next project direction:
+
+Move beyond object detection and begin lane/drivable-area visualization using BDD100K labels.
+
+## Road and Lane Mask Generation
+
+We have **not run a segmentation model yet**.
+
+What we did was convert BDD100K’s ground-truth labels into masks that a future segmentation model can train on.
+
+Each image has a matching JSON label file containing the correct road information. The JSON already provides points in image coordinates:
+
+* `x` = horizontal position
+* `y` = vertical position
+* `(0, 0)` = top-left of the image
+* Drivable-area points form polygons
+* Lane points form lines or polylines
+
+The script creates a blank mask with the same width and height as the original image. Initially, every pixel is `0`.
+
+It then:
+
+1. Connects the drivable-area points and fills the polygon with `1`.
+2. Fills alternative drivable areas with `2`.
+3. Connects lane points and draws them with `3`.
+4. Leaves everything else as `0`.
+
+Mask classes:
+
+* `0` = background
+* `1` = main drivable area
+* `2` = alternative or adjacent drivable area
+* `3` = lane marking or road boundary
+
+A mask is simply an image-sized grid where every pixel stores a class number instead of a normal RGB color.
+
+The preview colors are only used so humans can understand the mask:
+
+* Blue = main drivable area
+* Purple = alternative drivable area
+* Yellow = lanes
+* No overlay = background
+
+This process is standard for semantic segmentation. Polygon labels are commonly converted into pixel masks before training.
+
+This differs from the earlier YOLO work:
+
+* Object detection predicts boxes around cars, people, traffic lights, and other objects.
+* Semantic segmentation assigns a class to individual pixels.
+
+The current road masks do not label cars. Cars are part of the object-detection pipeline.
+
+All 200 masks were generated and saved under:
+
+`data/bdd100k_sample/masks/road/`
+
+## Road Segmentation Training and Tiny Overfit Test
+
+### Objective
+
+The goal of this section is to train a U-Net that converts a normal driving image into a pixel-level road mask:
+
+* `0` = background
+* `1` = main drivable area
+* `2` = alternative or adjacent drivable area
+* `3` = lane marking or boundary
+
+### Initial Baseline
+
+A small U-Net was trained on 160 training images and evaluated on 40 validation images.
+
+The initial model reached approximately 83.8% pixel accuracy, but visual inspection showed that it predicted background for every pixel. This happened because approximately 82.7% of the training pixels were background, allowing an all-background model to achieve misleadingly high accuracy.
+
+### Weighted-Loss Attempt
+
+Class weights were added to cross-entropy loss so mistakes on drivable areas, alternative areas, and lanes received larger penalties.
+
+The model still predicted only background on validation images. This showed that weighted cross-entropy alone was not enough.
+
+### Tiny Overfit Test
+
+To verify that the model and training pipeline were functioning, the U-Net was trained repeatedly on only four images containing all four classes.
+
+The tiny test used:
+
+* Weighted cross-entropy loss
+* Foreground Dice loss
+* Adam optimizer
+* Learning rate of `0.0005`
+* 500 training updates
+
+The model reached its strongest result at approximately epoch 430:
+
+* Pixel accuracy: about `97.3%`
+* Mean IoU: about `82.2%`
+* Background IoU: `0.973`
+* Main drivable IoU: `0.932`
+* Alternative-area IoU: `0.935`
+* Lane IoU: `0.450`
+
+Training became unstable after this point, but the script saved the checkpoint with the lowest loss before the collapse.
+
+### Conclusion
+
+The tiny overfit test was successful. The model learned the approximate shapes and locations of the road regions and lane boundaries instead of predicting only background.
+
+This confirms that the following components work:
+
+* Image-mask pairing
+* Dataset and DataLoader
+* U-Net forward pass
+* Loss calculation
+* Backpropagation
+* Optimizer weight updates
+* Checkpoint saving and reloading
+* Prediction visualization
+
+The predictions are still imperfect, especially for thin lane markings, but the underlying pipeline is functional.
+
+The next step is to apply the improved training strategy to all 160 training images using combined weighted cross-entropy and Dice loss, a lower learning rate, gradient clipping, early stopping, and per-class IoU evaluation.
+
+
+## Full-Dataset Road Segmentation Baseline
+
+The improved U-Net was trained on 160 images and evaluated on 40 unseen validation images.
+
+Training used:
+
+* Weighted cross-entropy loss
+* Foreground Dice loss
+* Adam optimizer
+* Learning rate of `0.0005`
+* Gradient clipping
+* Per-class IoU evaluation
+* Best-checkpoint saving
+
+The model initially predicted mostly background, but gradually began learning the foreground classes.
+
+Best result after 20 epochs:
+
+* Background IoU: `0.866`
+* Main drivable IoU: `0.363`
+* Alternative-area IoU: `0.053`
+* Lane IoU: `0.135`
+* Overall mean IoU: `0.354`
+* Foreground mean IoU: `0.183`
+
+Validation visualizations showed that the model can identify the general road corridor and some lane structure on unseen images. However, predictions remain noisy and fragmented. The model frequently confuses main and alternative drivable areas, produces overly thick lane predictions, and performs poorly on nighttime scenes.
+
+This is a legitimate working baseline because it produces meaningful predictions on unseen validation images, but the segmentation system is not complete yet.
+
+The best checkpoint was saved at:
+
+`models/road_segmentation_unet_full_best.pt`
+
+The next step is to continue training from this checkpoint with a lower learning rate rather than restarting from random weights.
+
+## Small U-Net Road Segmentation Baseline — Final Result
+
+### Objective
+
+Train a segmentation model that predicts four pixel classes from a driving image:
+
+* `0` = background
+* `1` = main drivable area
+* `2` = alternative or adjacent drivable area
+* `3` = lane marking or boundary
+
+### Initial Failure
+
+The first U-Net model predicted background for almost every pixel. This produced approximately `83.8%` pixel accuracy only because about `82.7%` of the dataset pixels were background.
+
+This showed that pixel accuracy alone was misleading.
+
+### Improvements Tried
+
+The training process was improved by adding:
+
+* Class-weighted cross-entropy loss
+* Foreground Dice loss
+* Lower learning rates
+* Gradient clipping
+* Per-class IoU metrics
+* Learning-rate reduction
+* Early stopping
+* Best-checkpoint saving
+
+A four-image overfit test confirmed that the Dataset, DataLoader, U-Net, loss calculation, backpropagation, optimizer, and checkpoint pipeline were functioning correctly.
+
+### Full-Dataset Training
+
+The model was trained using:
+
+* 160 training images
+* 40 unseen validation images
+* A small U-Net trained from scratch
+
+Best validation results:
+
+* Background IoU: approximately `0.874`
+* Main drivable IoU: approximately `0.431`
+* Alternative-area IoU: approximately `0.156`
+* Lane IoU: approximately `0.160`
+* Foreground mean IoU: approximately `0.249`
+
+### Visual Result
+
+The final model learned meaningful road structure and no longer predicted only background. It identified some road corridors and lane boundaries on unseen images.
+
+However, the predictions remained noisy:
+
+* Main and alternative drivable areas were often confused.
+* Lane predictions were too thick and fragmented.
+* False foreground regions appeared on buildings, vehicles, sky, and other objects.
+* Nighttime performance was especially poor.
+* Additional training improved foreground IoU but also increased false-positive regions.
+
+### Conclusion
+
+The road-segmentation pipeline is working, but the small U-Net has likely reached the limit of what it can learn from only 160 training images while being trained from random initialization.
+
+This model is preserved as the small U-Net baseline:
+
+`models/road_segmentation_unet_small_baseline_final.pt`
+
+The next experiment will use a stronger segmentation architecture with a pretrained encoder and compare it fairly against this baseline.
+
+## Transition to a Pretrained DeepLabV3 Segmentation Model
+
+### Why Change Models?
+
+The small U-Net baseline confirmed that the complete road-segmentation pipeline was functioning correctly. It successfully loaded the BDD100K images and masks, completed backpropagation, learned meaningful road structure, and produced predictions on unseen validation images.
+
+However, the final model remained limited by several problems:
+
+* The model was trained from random initialization.
+* Only 160 images were available for training.
+* Main and alternative drivable areas were frequently confused.
+* Lane predictions were thick and fragmented.
+* False foreground regions appeared outside the road.
+* Additional training improved foreground IoU only slightly while increasing visual noise.
+* Nighttime scenes remained particularly difficult.
+
+The small U-Net reached a best foreground mean IoU of approximately `0.249`. Its predictions demonstrated that the pipeline worked, but continuing to train the same architecture was unlikely to produce a major improvement.
+
+### New Architecture
+
+The next model is DeepLabV3 with a MobileNetV3-Large backbone.
+
+This is a different CNN-based semantic-segmentation architecture from the small U-Net.
+
+The model contains three main conceptual components:
+
+1. **MobileNetV3-Large backbone**
+
+   The backbone extracts useful visual features from the input image, including edges, textures, shapes, object structure, and scene context.
+
+2. **DeepLabV3 segmentation system**
+
+   DeepLabV3 uses dilated or atrous convolutions to examine a larger region of the image without excessively reducing spatial resolution.
+
+3. **Atrous Spatial Pyramid Pooling**
+
+   The model examines features at multiple effective scales. This may help recognize both large nearby road regions and smaller distant roadway or lane features.
+
+### Pretrained Weights
+
+The model begins with approximately 42.3 MB of pretrained weights instead of random parameters.
+
+These weights are millions of numerical values learned during previous semantic-segmentation training. They encode useful general visual knowledge, but they do not directly represent the four DriveScene classes.
+
+The original model predicts 21 classes. Its final classifier is therefore replaced with a new four-class output layer:
+
+* `0` = background
+* `1` = main drivable area
+* `2` = alternative or adjacent drivable area
+* `3` = lane marking or boundary
+
+The new output layer must learn the DriveScene classes, while the rest of the model begins with previously learned visual features.
+
+This process is known as transfer learning.
+
+### Experimental Comparison
+
+The comparison will preserve the following conditions:
+
+* The same 160 training images
+* The same 40 validation images
+* The same segmentation masks
+* The same four output classes
+* The same image resolution
+* The same class-weighted cross-entropy and Dice-loss approach
+* The same per-class IoU and foreground mean-IoU metrics
+* The same validation examples for visual comparison
+
+The major changes are the network architecture and the use of pretrained weights.
+
+Because both architecture and initialization are changing, this experiment does not isolate architecture alone. Instead, it evaluates whether a practical pretrained segmentation system can outperform the small U-Net baseline under the limited-data conditions of this project.
+
+### Hypothesis
+
+The pretrained DeepLabV3 model is expected to:
+
+* Generalize better to unseen validation images
+* Produce more coherent drivable-area predictions
+* Reduce random foreground fragmentation
+* Learn useful results with fewer project-specific examples
+* Outperform the small U-Net foreground mean IoU of approximately `0.249`
+
+Thin lane markings may remain challenging because the lane class represents only a small fraction of the total pixels.
+
+The small U-Net will remain preserved as the from-scratch baseline for all future comparisons.

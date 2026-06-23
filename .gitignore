@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large datasets and local footage
+data/*
+!data/manifests/
+!data/manifests/*.csv
+
+# Model checkpoints and downloaded weights
+models/
+*.pt
+*.pth
+
+# Generated result images
+results/**/*.jpg
+results/**/*.jpeg
+results/**/*.png
+
+# Archives and temporary files
+*.zip
+project_tree.txt
