@@ -1217,3 +1217,67 @@ The pretrained DeepLabV3 model is expected to:
 Thin lane markings may remain challenging because the lane class represents only a small fraction of the total pixels.
 
 The small U-Net will remain preserved as the from-scratch baseline for all future comparisons.
+
+
+## DeepLabV3-MobileNetV3 Road Segmentation Result
+
+### Experimental Setup
+
+The small U-Net baseline was replaced with a pretrained DeepLabV3 model using a MobileNetV3-Large backbone.
+
+The comparison preserved:
+
+* The same 160 training images
+* The same 40 validation images
+* The same four segmentation classes
+* The same image resolution
+* The same weighted cross-entropy and foreground Dice loss
+* The same validation split and evaluation metrics
+
+Training occurred in two stages:
+
+1. Train the DeepLabV3 segmentation head while freezing the pretrained backbone.
+2. Unfreeze the complete model and fine-tune it using a lower learning rate.
+
+The full 28-epoch experiment completed in under 30 minutes using Apple MPS.
+
+### Quantitative Results
+
+| Metric              | Small U-Net | DeepLabV3 |
+| ------------------- | ----------: | --------: |
+| Background IoU      |       0.874 |     0.909 |
+| Drivable IoU        |       0.431 |     0.562 |
+| Alternative IoU     |       0.156 |     0.216 |
+| Lane IoU            |       0.160 |     0.138 |
+| Foreground mean IoU |       0.249 |     0.305 |
+
+DeepLabV3 improved foreground mean IoU from approximately `0.249` to `0.305`, representing an improvement of about 22% relative to the U-Net baseline.
+
+The best checkpoint occurred at global epoch 24.
+
+### Visual Evaluation
+
+The DeepLabV3 predictions were visibly more coherent than the small U-Net predictions.
+
+Observed improvements included:
+
+* More continuous drivable-area regions
+* Better alignment with the overall roadway
+* Fewer false predictions on buildings and sky
+* Better generalization across residential, urban, highway, and dusk scenes
+* Reduced fragmentation compared with the small U-Net
+
+Remaining weaknesses included:
+
+* Lane predictions were too thick
+* Main and alternative drivable regions were sometimes confused
+* Thin lane markings remained difficult
+* Dark nighttime scenes still produced fragmented or incorrect predictions
+
+### Conclusion
+
+DeepLabV3-MobileNetV3 is the new primary road-area segmentation model for DriveScene.
+
+The pretrained architecture produced both a measurable metric improvement and a clear visual improvement over the small U-Net trained from scratch.
+
+The small U-Net remains preserved as the baseline. A heavier segmentation backbone may be evaluated later as an optional architecture ablation, but the project will now proceed to additional autonomous-driving perception components rather than continuing indefinite segmentation-model tuning.
