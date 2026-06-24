@@ -1281,3 +1281,328 @@ DeepLabV3-MobileNetV3 is the new primary road-area segmentation model for DriveS
 The pretrained architecture produced both a measurable metric improvement and a clear visual improvement over the small U-Net trained from scratch.
 
 The small U-Net remains preserved as the baseline. A heavier segmentation backbone may be evaluated later as an optional architecture ablation, but the project will now proceed to additional autonomous-driving perception components rather than continuing indefinite segmentation-model tuning.
+
+
+## BDD100K MOT Ground-Truth Availability Limitation
+
+### Data Downloaded
+
+The project downloaded the BDD100K MOT validation image archive:
+
+`images20-track-val-1.zip`
+
+Inspection of the archive confirmed that it contains ordered tracking-frame sequences under:
+
+`bdd100k/images/track/val/<sequence_id>/`
+
+Each sequence contains numbered image frames that can be processed sequentially by an object detector and tracker.
+
+### Missing Ground Truth
+
+The project does not currently have the corresponding BDD100K MOT ground-truth annotations.
+
+The missing annotation package is normally referred to as:
+
+`MOT 2020 Labels`
+
+The expected annotations would be stored under a structure similar to:
+
+`bdd100k/labels/box_track_20/val/`
+
+These annotations provide:
+
+* Ground-truth bounding boxes for each frame
+* Object classes
+* Persistent object identities across frames
+* Occlusion and truncation information
+* The information required to measure identity switches and tracking accuracy
+
+The downloaded `Detection 2020 Labels` archive is not a substitute. Those labels primarily describe objects in individual BDD100K keyframes and do not provide persistent identities throughout the MOT frame sequences.
+
+### Current Availability Problem
+
+At the time of this project, the official BDD100K download portal provides the MOT image sequences but does not expose a working download for the MOT 2020 ground-truth labels.
+
+An older direct archive location was also unavailable.
+
+This is an external dataset-availability limitation rather than a DriveScene pipeline failure.
+
+### Consequences
+
+Without ground-truth tracking labels, DriveScene can still:
+
+* Run YOLO detections on every frame
+* Associate detections using ByteTrack
+* Assign persistent predicted track IDs
+* Produce annotated videos
+* Export predicted tracks to CSV
+* Inspect lost tracks, fragmented tracks, and apparent ID changes visually
+* Test performance across daytime, nighttime, highway, and urban sequences
+
+However, the project cannot yet make rigorous BDD100K benchmark claims involving:
+
+* Ground-truth identity switches
+* ID precision or recall
+* IDF1
+* MOTA
+* HOTA
+* Mostly-tracked or mostly-lost objects
+* Official comparison against published BDD100K tracking results
+
+Any BDD100K tracking results produced without annotations must therefore be described as qualitative tracking demonstrations rather than fully benchmarked tracking evaluation.
+
+### Mitigation Plan
+
+The project will not conceal or ignore this limitation.
+
+The planned approach is:
+
+1. Use the available BDD100K MOT sequences to develop and visually analyze the YOLO plus ByteTrack pipeline.
+2. Continue searching for a verified copy of the official BDD100K MOT labels.
+3. If the official labels remain unavailable, obtain tracking ground truth through one of the following:
+
+   * Manually annotate a smaller DriveScene tracking subset with persistent IDs.
+   * Use another autonomous-driving tracking benchmark with available official labels, such as the KITTI tracking training set.
+4. Clearly separate qualitative BDD100K demonstrations from quantitative ground-truth evaluation in all reports and portfolio material.
+
+### Current Status
+
+BDD100K MOT images: available
+
+BDD100K MOT ground-truth labels: unavailable
+
+ByteTrack development: possible
+
+Official BDD100K tracking evaluation: currently blocked
+
+## BDD100K MOT Ground Truth — Resolution
+
+The earlier BDD100K MOT ground-truth availability problem was resolved through a research mirror.
+
+The original Berkeley download portal did not expose a working MOT 2020 Labels download, and an older mirror could not be reached. A converted COCO-format version of the BDD100K MOT validation annotations was subsequently obtained from the MASA research project.
+
+Downloaded annotation file:
+
+`data/bdd100k_source/downloads/bdd_box_track_val_cocofmt.json`
+
+The file is approximately 112 MB and contains:
+
+* 200 validation videos
+* 39,973 ordered frame records
+* 465,512 ground-truth annotations
+* 8 tracked object categories
+
+The included categories are:
+
+* Pedestrian
+* Rider
+* Car
+* Truck
+* Bus
+* Train
+* Motorcycle
+* Bicycle
+
+Each image record contains:
+
+* `video_id`
+* `frame_id`
+* `file_name`
+* Image width and height
+* A unique image identifier
+
+Each annotation contains:
+
+* `image_id`
+* `category_id`
+* `instance_id`
+* Original Scalabel identifier
+* Ground-truth bounding box
+* Bounding-box area
+* Crowd and ignore flags
+
+The `instance_id` field provides the persistent object identity required to associate the same ground-truth object across multiple frames.
+
+### Provenance
+
+This file is not the original Berkeley MOT-label archive. It is a COCO-format conversion distributed by the MASA research project for BDD100K tracking evaluation.
+
+Its organization is consistent with the official BDD100K conversion process, which converts the per-video `box_track_20` annotations into one COCO-style JSON file.
+
+The converted annotations will be retained locally and will not be uploaded to GitHub.
+
+### Updated Project Status
+
+BDD100K MOT frame sequences: available
+
+BDD100K MOT validation ground truth: available in converted COCO format
+
+Persistent ground-truth identities: available
+
+Qualitative ByteTrack evaluation: possible
+
+Quantitative tracking evaluation: possible
+
+Potential metrics include:
+
+* False positives
+* False negatives
+* Identity switches
+* IDF1
+* MOTA
+* HOTA
+* Track fragmentation
+
+Before calculating benchmark metrics, DriveScene will verify that the sequence names and frame filenames in the annotation JSON exactly match the downloaded MOT image archive.
+
+
+## YOLO and ByteTrack Tracking Pipeline
+
+### Purpose
+
+The tracking stage extends the earlier still-image object-detection work to ordered frame sequences.
+
+The goal is no longer only to detect objects in one image. The system must also determine whether an object seen in a new frame is the same physical object that appeared in previous frames.
+
+### YOLO Responsibility
+
+YOLOv8m processes each frame and produces object detections.
+
+For each detected object, YOLO provides:
+
+* Object class
+* Detection confidence
+* Bounding-box coordinates
+
+Example:
+
+`car | confidence 0.87 | bounding box [x1, y1, x2, y2]`
+
+The object class and confidence displayed in the annotated tracking video come from YOLO.
+
+YOLO is a convolutional neural-network object detector. It identifies what the object is and where it appears in the current frame.
+
+### ByteTrack Responsibility
+
+ByteTrack receives YOLO detections from consecutive frames and attempts to associate them over time.
+
+For example:
+
+* Frame 1: YOLO detects a car and ByteTrack assigns `Track ID 12`.
+* Frame 2: YOLO detects a nearby car box and ByteTrack determines that it is probably the same object.
+* Frame 3: the car moves again, but ByteTrack continues using `Track ID 12`.
+
+ByteTrack is responsible for the persistent track ID.
+
+For a displayed label such as:
+
+`car 0.87 ID 12`
+
+the components come from:
+
+* `car` — YOLO
+* `0.87` — YOLO confidence
+* `ID 12` — ByteTrack
+
+ByteTrack does not determine whether an object is a car, truck, pedestrian, or bicycle. YOLO performs that classification.
+
+### How ByteTrack Works Conceptually
+
+ByteTrack maintains a set of active tracks and compares new detections against them.
+
+It approximately performs the following steps:
+
+1. Predict where an existing tracked object is likely to appear in the next frame.
+2. Compare new YOLO bounding boxes against existing tracks.
+3. Match detections to tracks using location, motion, and bounding-box overlap.
+4. Retain lower-confidence detections when they help preserve a partially hidden or difficult track.
+5. Assign a new track ID when a detection cannot be matched to an existing object.
+6. Remove a track after the object has been missing for too many frames.
+
+ByteTrack is primarily a tracking and association algorithm rather than another image-classification neural network.
+
+### Library Implementation
+
+DriveScene does not implement the full ByteTrack algorithm from scratch.
+
+The project uses the ByteTrack implementation included with the Ultralytics library.
+
+The tracking call is made through:
+
+```python
+results = model.track(
+    source=frame,
+    persist=True,
+    tracker="bytetrack.yaml",
+)
+```
+
+Important arguments include:
+
+* `tracker="bytetrack.yaml"` — selects ByteTrack
+* `persist=True` — preserves tracking state between consecutive frames
+* `boxes.id` — returns the predicted persistent track IDs
+
+Ultralytics also required the `lap` package for assignment and matching calculations. This dependency was installed automatically during the first smoke test.
+
+### DriveScene Code Responsibility
+
+Although the underlying YOLO and ByteTrack algorithms come from Ultralytics, DriveScene code manages the complete pipeline.
+
+The project code:
+
+* Reads BDD100K frames in chronological order
+* Sends each frame to YOLO and ByteTrack
+* Preserves tracker state across frames
+* Extracts object classes, confidence values, boxes, and IDs
+* Writes predicted tracks to CSV
+* Draws detections and track IDs onto each frame
+* Combines the annotated frames into an MP4
+* Prepares predictions for comparison with BDD100K ground truth
+
+### Ground Truth Versus Prediction
+
+The BDD100K ground truth stores human-created values such as:
+
+* Ground-truth object class
+* Ground-truth bounding box
+* Persistent `instance_id`
+* Frame and video identifiers
+
+The raw JPG frames do not contain visible boxes. The boxes exist as numerical coordinates in the annotation JSON and must be rendered onto the images by DriveScene.
+
+The annotated ByteTrack MP4 contains model predictions, not ground truth.
+
+The comparison is therefore:
+
+* Human ground-truth boxes and persistent IDs
+* YOLO-predicted boxes and classes
+* ByteTrack-predicted persistent IDs
+
+A predicted track ID does not need to have the same number as the ground-truth `instance_id`.
+
+For example:
+
+`Predicted Track ID 5` may correspond to `Ground-Truth Instance ID 17`.
+
+The evaluation process determines the best correspondence between predicted and ground-truth tracks. The important requirement is that ByteTrack keeps its chosen predicted ID consistent for the same physical object across frames.
+
+### Initial Smoke-Test Result
+
+The first ByteTrack smoke test processed:
+
+* 30 frames
+* 1280 × 720 resolution
+* 5 frames per second
+* YOLOv8m detections
+* ByteTrack association
+* Confidence threshold of 0.15
+
+The run produced:
+
+* 350 tracked detection rows
+* 31 unique predicted track IDs
+* An annotated MP4
+* A CSV containing frame positions, track IDs, classes, confidence values, and bounding boxes
+
+This confirmed that the YOLO plus ByteTrack prediction pipeline is functioning.
