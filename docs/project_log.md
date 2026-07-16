@@ -1606,3 +1606,58 @@ The run produced:
 * A CSV containing frame positions, track IDs, classes, confidence values, and bounding boxes
 
 This confirmed that the YOLO plus ByteTrack prediction pipeline is functioning.
+
+
+cat >> docs/project_log.md <<'MD'
+
+## Full MOT Tracking Evaluation — YOLOv8m + ByteTrack
+
+A full 202-frame BDD100K tracking sequence was evaluated using YOLOv8m for object detection and ByteTrack for persistent object IDs.
+
+Sequence:
+
+`b251064f-8d92db81`
+
+Baseline settings:
+
+- YOLOv8m
+- ByteTrack
+- Confidence threshold: 0.15
+- IoU match threshold: 0.50
+- Rider ground-truth class ignored because YOLO COCO does not directly predict rider
+
+Full-sequence results:
+
+- True positives: 1781
+- False positives: 215
+- False negatives: 2440
+- Precision: 0.8923
+- Recall: 0.4219
+- F1: 0.5729
+- Mean matched IoU: 0.7609
+- Ground-truth tracks: 144
+- Matched ground-truth tracks: 100
+- Total ID switches: 227
+- Mean track coverage: 0.3459
+- Mean track consistency: 0.7502
+
+Interpretation:
+
+The detector is precise when it predicts an object, and matched boxes overlap the human annotations well. However, recall is low, meaning many labeled objects are missed. Tracking quality is limited by missed detections, since objects that are not detected cannot be tracked consistently.
+
+A confidence-threshold ablation was also run:
+
+- conf = 0.15
+- conf = 0.10
+- conf = 0.05
+
+All three produced identical ByteTrack prediction CSVs. A `diff` check confirmed that the baseline and `conf=0.05` prediction files were identical.
+
+Conclusion:
+
+Lowering the YOLO confidence threshold did not improve recall on this sequence. The main limitation is likely YOLOv8m missing small, distant, partially occluded, or domain-specific BDD100K objects rather than the confidence threshold being too strict.
+
+Next planned step:
+
+Perform failure analysis by identifying frames with the most false negatives and rendering missed-object examples.
+MD
