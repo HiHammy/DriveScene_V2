@@ -1607,3 +1607,172 @@ The run produced:
 
 This confirmed that the YOLO plus ByteTrack prediction pipeline is functioning.
 
+## Full MOT Tracking Evaluation — YOLOv8m + ByteTrack
+
+### Purpose
+
+This experiment extended the DriveScene tracking pipeline from a 30-frame smoke test to the full 202-frame BDD100K MOT sequence.
+
+The goal was to evaluate how well YOLOv8m plus ByteTrack performed against human-labeled BDD100K tracking ground truth.
+
+Sequence evaluated:
+
+`b251064f-8d92db81`
+
+### Pipeline Tested
+
+The tracking pipeline consisted of three stages:
+
+1. **YOLOv8m object detection**
+
+   YOLOv8m processed each video frame and predicted object class, confidence, and bounding-box coordinates.
+
+2. **ByteTrack association**
+
+   ByteTrack used YOLO detections across consecutive frames to assign persistent predicted track IDs.
+
+3. **Ground-truth comparison**
+
+   The predicted tracks were compared against BDD100K MOT ground-truth boxes and persistent `instance_id` values from the converted COCO-format annotation JSON.
+
+The raw BDD100K frames do not contain visible boxes. Ground-truth boxes exist as numerical coordinates in:
+
+`data/bdd100k_source/downloads/bdd_box_track_val_cocofmt.json`
+
+DriveScene rendered those annotations into a ground-truth video and also exported them to CSV for evaluation.
+
+### Files Produced
+
+Baseline prediction output:
+
+`results/tracking/b251064f-8d92db81_full/bytetrack_annotated.mp4`
+
+`results/tracking/b251064f-8d92db81_full/bytetrack_predictions.csv`
+
+Rendered ground-truth output:
+
+`results/tracking/b251064f-8d92db81_full/ground_truth_annotated.mp4`
+
+`results/tracking/b251064f-8d92db81_full/ground_truth_tracks.csv`
+
+Visual comparison output:
+
+`results/tracking/b251064f-8d92db81_full/ground_truth_vs_predictions.mp4`
+
+Evaluation outputs:
+
+`results/tracking/b251064f-8d92db81_full/tracking_eval_summary.csv`
+
+`results/tracking/b251064f-8d92db81_full/tracking_eval_frame_summary.csv`
+
+`results/tracking/b251064f-8d92db81_full/tracking_eval_matches.csv`
+
+`results/tracking/b251064f-8d92db81_full/tracking_eval_track_summary.csv`
+
+### Evaluation Method
+
+The evaluator compared prediction boxes against ground-truth boxes frame by frame.
+
+A predicted detection counted as a true positive only if:
+
+1. The predicted class matched the mapped BDD100K class.
+2. The predicted box had IoU greater than or equal to `0.50` with a ground-truth box.
+3. The ground-truth object was not in an ignored class.
+
+The `rider` ground-truth class was ignored because pretrained YOLO COCO models do not directly predict a separate `rider` class.
+
+Predicted track IDs did not need to numerically match BDD100K `instance_id` values. The evaluator matched boxes first, then analyzed whether the same ground-truth object was consistently associated with the same predicted ByteTrack ID over time.
+
+### Baseline Settings
+
+* Model: YOLOv8m
+* Tracker: ByteTrack
+* Sequence length: 202 frames
+* Frame resolution: 1280 × 720
+* Prediction confidence threshold: 0.15
+* IoU match threshold: 0.50
+* Ignored ground-truth class: rider
+
+### Baseline Results
+
+The baseline full-sequence run produced:
+
+* Predicted detection rows: 1996
+* Unique predicted ByteTrack IDs: 151
+* Ground-truth object rows: 4221
+* Unique ground-truth track IDs: 144
+
+Evaluation results:
+
+* True positives: 1781
+* False positives: 215
+* False negatives: 2440
+* Precision: 0.8923
+* Recall: 0.4219
+* F1: 0.5729
+* Mean matched IoU: 0.7609
+* Ground-truth tracks: 144
+* Matched ground-truth tracks: 100
+* Total ID switches: 227
+* Mean track coverage: 0.3459
+* Mean track consistency: 0.7502
+
+### Interpretation
+
+The detector was precise when it predicted an object. Precision was approximately `89%`, meaning most predicted boxes corresponded to real ground-truth objects.
+
+However, recall was low at approximately `42%`. This means the system missed many human-labeled objects.
+
+The matched box quality was good. Mean matched IoU was approximately `0.76`, meaning that when YOLO found an object, its box usually overlapped the human annotation well.
+
+Tracking quality was limited by missed detections. ByteTrack can only maintain an object identity when YOLO detects the object consistently. Missed detections caused low track coverage and contributed to ID switches.
+
+### Confidence-Threshold Ablation
+
+A confidence-threshold ablation was run to test whether low recall was caused by the YOLO confidence threshold being too strict.
+
+The following thresholds were tested:
+
+* `conf = 0.15`
+* `conf = 0.10`
+* `conf = 0.05`
+
+Each run produced the same number of prediction rows:
+
+* 1996 predicted detection rows
+* 151 unique predicted track IDs
+
+The evaluation metrics were also identical across all three runs.
+
+A `diff` check confirmed that the baseline prediction CSV and the `conf = 0.05` prediction CSV were identical.
+
+### Confidence-Ablation Conclusion
+
+Lowering the YOLO confidence threshold did not improve recall on this sequence.
+
+This suggests that the main recall limitation is not the confidence threshold. The more likely issue is that YOLOv8m is not detecting many BDD100K-labeled objects at all, especially objects that are small, distant, partially occluded, or domain-specific.
+
+### Current Engineering Conclusion
+
+The YOLOv8m plus ByteTrack pipeline is functioning end to end:
+
+`BDD100K frames → YOLO detections → ByteTrack IDs → prediction CSV/video → ground-truth rendering → numerical evaluation`
+
+The current model produces high-precision detections and good box overlap when objects are found, but it misses many ground-truth objects. Tracking performance is therefore constrained more by detection recall than by ByteTrack alone.
+
+### Next Planned Step
+
+The next step is failure analysis.
+
+DriveScene should identify frames with the most false negatives, render the missed ground-truth objects, and classify the failure modes.
+
+Expected failure categories include:
+
+* small objects
+* distant objects
+* partial occlusion
+* dense traffic scenes
+* missed pedestrians
+* missed trucks or buses
+* night or low-light frames
+* possible label/model class mismatch
