@@ -1776,3 +1776,97 @@ Expected failure categories include:
 * missed trucks or buses
 * night or low-light frames
 * possible label/model class mismatch
+
+
+### Difference From Previous Session
+
+The previous session produced qualitative tracking artifacts: YOLO plus ByteTrack prediction videos, rendered ground-truth videos, and side-by-side visual comparisons. Those outputs showed what the tracking system looked like, but they did not yet quantify performance.
+
+This session converted the visual comparison into a numerical tracking evaluation. DriveScene compared the prediction CSV against the ground-truth CSV frame by frame, calculated detection metrics, measured track-level behavior, and ran a confidence-threshold ablation.
+
+In short:
+
+- Previous session: proved the tracking visualization pipeline worked.
+- Current session: measured how well the tracking pipeline matched human ground truth.
+
+## MOT Failure Analysis — Worst False-Negative Frames
+
+After completing the full 202-frame YOLOv8m + ByteTrack evaluation, DriveScene generated visual failure-analysis artifacts for the worst false-negative frames.
+
+The script used existing evaluation outputs and did not rerun YOLO:
+
+- `ground_truth_tracks.csv`
+- `bytetrack_predictions.csv`
+- `tracking_eval_matches.csv`
+- `tracking_eval_frame_summary.csv`
+
+Created script:
+
+`src/render_mot_failure_cases.py`
+
+Output folder:
+
+`results/tracking/b251064f-8d92db81_full/failure_analysis/`
+
+The script selected the 12 frames with the highest false-negative counts and rendered:
+
+- Ground truth vs prediction comparison images
+- Missed-ground-truth-only images
+- `failure_summary.csv`
+- `missed_objects.csv`
+
+Worst rendered frames included:
+
+- Frame 51: 22 false negatives
+- Frame 52: 22 false negatives
+- Frame 47: 21 false negatives
+- Frame 55: 20 false negatives
+- Frame 38: 20 false negatives
+- Frame 53: 20 false negatives
+
+Missed objects across the rendered failure set:
+
+- Cars: 138
+- Pedestrians: 74
+- Buses: 16
+- Trucks: 11
+
+### Interpretation
+
+The false negatives are not random. The worst failures occur in dense urban scenes with many small, distant, partially occluded, or visually cluttered objects.
+
+YOLOv8m detects some major nearby objects, but it misses many BDD100K-labeled objects spread across the road, sidewalks, and distant traffic areas.
+
+The dominant failure categories are:
+
+- Small or distant cars
+- Pedestrians
+- Dense urban traffic
+- Partially occluded vehicles
+- Buses and trucks in cluttered scenes
+
+### Engineering Conclusion
+
+The low recall observed in the full tracking evaluation is mainly caused by missed detections, not ByteTrack alone.
+
+ByteTrack can only maintain object identities for detections that YOLO provides. When YOLO misses objects, those objects cannot be tracked, which reduces track coverage and contributes to identity fragmentation.
+
+This failure analysis supports the current project conclusion:
+
+`Detection recall is the main bottleneck in the YOLOv8m + ByteTrack tracking pipeline.`
+
+### Next Planned Step
+
+Review the rendered failure images manually and classify the missed-object patterns into a small failure database.
+
+Potential next experiments include:
+
+- Larger YOLO model comparison
+- Higher input-resolution detection
+- Domain-specific fine-tuning
+- Per-class failure analysis
+- Filtering or separating very small BDD100K labels from main-object evaluation
+MD
+
+
+
