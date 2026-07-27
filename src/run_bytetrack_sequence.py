@@ -73,6 +73,13 @@ def parse_args():
         default=0,
         help="0 means process every frame.",
     )
+    
+    parser.add_argument(
+    "--imgsz",
+    type=int,
+    default=1280,
+    help="YOLO inference image size",
+)
 
     return parser.parse_args()
 
@@ -164,6 +171,7 @@ def main():
     print("Frames:", len(frame_paths))
     print("Resolution:", f"{frame_width}x{frame_height}")
     print("Confidence threshold:", args.confidence)
+    print("Inference image size:", args.imgsz)
     print("Output video:", video_path)
     print("Output CSV:", csv_path)
 
@@ -202,8 +210,9 @@ def main():
                     iou=args.iou,
                     classes=TRACK_CLASS_IDS,
                     device=device,
+                    imgsz=args.imgsz,
                     verbose=False,
-                )
+)
 
                 result = results[0]
                 boxes = result.boxes
