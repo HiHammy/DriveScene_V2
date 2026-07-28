@@ -2658,3 +2658,108 @@ YOLOv8m currently provides strong precision but inconsistent recall. Its perform
 The 12-sequence benchmark should be treated as a preliminary study. Expanding to 24 or more clips will reduce the influence of individual outlier sequences and provide stronger scenario-level conclusions.
 MD
 
+cat >> docs/project_log.md <<'MD'
+
+## 2026-07-27 Raw YOLO vs ByteTrack Recall Isolation
+
+### Question
+
+The 12-sequence YOLOv8m + ByteTrack benchmark produced:
+
+- Precision: 0.8854
+- Recall: 0.4980
+- F1: 0.6374
+
+The main diagnostic question was:
+
+> Is recall low because YOLO fails to detect objects, or because ByteTrack rejects detections that YOLO originally produced?
+
+### Important Pipeline Discovery
+
+The existing tracking runner uses:
+
+```python
+model.track(...)
+
+cat >> docs/project_log.md <<'MD'
+
+## 2026-07-27 Detection vs Tracking Isolation Complete
+
+### Purpose
+
+The benchmark originally evaluated YOLOv8m detections after ByteTrack processing. This mixed two separate questions:
+
+1. Can YOLO detect the object?
+2. Can ByteTrack maintain a reliable identity for the object?
+
+Raw YOLO inference was therefore evaluated separately across the same 12 BDD100K sequences.
+
+### Twelve-Sequence Results
+
+| Pipeline | Precision | Recall | F1 | Mean IoU |
+|---|---:|---:|---:|---:|
+| Raw YOLOv8m | 0.7493 | 0.7363 | 0.7427 | 0.8237 |
+| YOLOv8m + ByteTrack | 0.8854 | 0.4980 | 0.6374 | 0.7846 |
+
+Across all 12 sequences:
+
+- Raw YOLO true positives: 20,560
+- Raw YOLO false positives: 6,880
+- Raw YOLO false negatives: 7,362
+- ByteTrack true positives: 13,904
+- ByteTrack false positives: 1,800
+- ByteTrack false negatives: 14,018
+- Correct detections removed by ByteTrack: 6,656
+- False detections removed by ByteTrack: 5,080
+- Raw true-positive survival rate after ByteTrack: 67.63%
+
+### Main Finding
+
+Default ByteTrack substantially increased precision by filtering detections, but it also removed too many valid YOLO detections. This reduced overall recall by approximately 23.8 percentage points and reduced F1 by approximately 10.5 percentage points.
+
+The effect was especially severe on the rainy-night sequence:
+
+- Raw YOLO recall: 0.5127
+- Default ByteTrack recall: 0.1649
+- Immediate-activation diagnostic recall: 0.4034
+
+Source-code inspection confirmed that newly created tracks are normally unconfirmed and hidden from output until successfully matched again. Difficult scenes produce weaker and less temporally consistent detections, causing many valid detections to fail track confirmation.
+
+Immediate activation recovered substantial recall but caused:
+
+- many false positives
+- severe track fragmentation
+- 392 ID switches
+- poor track consistency
+
+It is therefore useful as a diagnostic but not as the final configuration.
+
+### Engineering Decision
+
+Freeze the ByteTrack investigation for DriveScene V1.
+
+For final evaluation:
+
+- Raw detector outputs will be used for detection precision, recall, F1, and IoU.
+- ByteTrack outputs will be used for identity stability, ID switches, track coverage, and consistency.
+- Further tracker redesign is deferred to DriveScene V2.
+
+### Next Phase
+
+Run the same raw-detection benchmark using:
+
+1. YOLO11m
+2. RT-DETR-L
+
+Then compare all three detectors across identical sequences, settings, ground truth, and evaluation logic.
+
+Final DriveScene V1 work will include:
+
+- detector comparison
+- scenario-level analysis
+- class and object-size analysis
+- failure examples
+- plots and summary tables
+- final README/report
+- demo material
+MD
