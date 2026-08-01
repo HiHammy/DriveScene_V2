@@ -2763,3 +2763,341 @@ Final DriveScene V1 work will include:
 - final README/report
 - demo material
 MD
+
+
+cat >> docs/project_log.md <<'MD'
+
+## 2026-07-28 Three-Detector Benchmark and Confidence Sweep
+
+### Objective
+
+After separating raw object detection from ByteTrack tracking, three detectors were evaluated on the same 12 BDD100K driving sequences:
+
+1. YOLOv8m
+2. YOLO11m
+3. RT-DETR-L
+
+All models used:
+
+- the same 12 sequences
+- 2,316 total frames
+- image size 1280
+- IoU evaluation threshold 0.50
+- identical class mapping
+- identical ground truth
+- ignored BDD100K `rider` labels
+- the same evaluation implementation
+
+Raw detector outputs were used for detection precision, recall, F1, and matched IoU.
+
+### Results at a Shared Confidence Threshold of 0.15
+
+| Detector | Precision | Recall | F1 | Mean IoU | Predictions |
+|---|---:|---:|---:|---:|---:|
+| YOLOv8m | 0.7493 | 0.7363 | 0.7427 | 0.8237 | 27,440 |
+| YOLO11m | 0.7652 | 0.7239 | 0.7440 | 0.8260 | 26,415 |
+| RT-DETR-L | 0.3288 | 0.8076 | 0.4673 | 0.8173 | 68,579 |
+
+Per-sequence F1 wins:
+
+- YOLOv8m: 6
+- YOLO11m: 6
+- RT-DETR-L: 0
+
+### Interpretation at Confidence 0.15
+
+YOLOv8m and YOLO11m were effectively tied.
+
+YOLO11m produced:
+
+- slightly higher precision
+- slightly higher matched IoU
+- fewer predictions
+- slightly lower recall
+
+YOLOv8m produced:
+
+- slightly higher recall
+- nearly identical overall F1
+- six of the twelve sequence wins
+
+The aggregate F1 difference between YOLO11m and YOLOv8m was only 0.0013.
+
+RT-DETR-L produced the highest recall, but confidence 0.15 was too permissive for its confidence-score distribution. It generated more than twice as many predictions as either YOLO model, causing a severe false-positive problem.
+
+This showed that applying one shared confidence threshold does not necessarily place different detector architectures at comparable operating points.
+
+### RT-DETR Frame-Read Correction
+
+During the original RT-DETR-L benchmark, frames 23 through 25 of sequence:
+
+cat >> docs/project_log.md <<'MD'
+
+## Multi-scenario detector analysis
+
+### Purpose
+
+After separating raw object detection from ByteTrack, three detectors were evaluated across the same curated 12-sequence BDD100K benchmark:
+
+- YOLOv8m
+- YOLO11m
+- RT-DETR-L
+
+Raw detector outputs were used for detection precision, recall, F1, and matched-box IoU. ByteTrack results remain reserved for tracking-specific measurements such as ID switches and track consistency.
+
+Each detector was evaluated at its best aggregate-F1 confidence threshold measured on this benchmark:
+
+| Detector | Confidence threshold |
+|---|---:|
+| YOLOv8m | 0.20 |
+| YOLO11m | 0.20 |
+| RT-DETR-L | 0.40 |
+
+Because these thresholds were selected and evaluated using the same 12 sequences, they should be described as benchmark-tuned operating points rather than independently validated thresholds.
+
+### Overall tuned detector comparison
+
+| Detector | Precision | Recall | F1 | Mean matched IoU |
+|---|---:|---:|---:|---:|
+| YOLOv8m | 0.7964 | 0.7092 | **0.7503** | 0.8282 |
+| YOLO11m | **0.8073** | 0.6954 | 0.7471 | 0.8309 |
+| RT-DETR-L | 0.8193 | 0.5796 | 0.6789 | **0.8403** |
+
+YOLOv8m produced the strongest aggregate F1 score and recall. YOLO11m was extremely close and produced slightly higher precision. RT-DETR-L often produced accurate bounding boxes when it detected an object, but its lower recall reduced its overall F1 score.
+
+---
+
+### Scenario-level findings
+
+The detectors were compared by weather, scene type, and time of day using pooled true positives, false positives, and false negatives.
+
+#### Weather
+
+- YOLOv8m had the highest F1 for clear and overcast conditions.
+- YOLO11m had the highest F1 for partly cloudy, rainy, and snowy conditions.
+- Several differences between YOLOv8m and YOLO11m were extremely small:
+  - Rainy: 0.6899 versus 0.6900
+  - Snowy: 0.7178 versus 0.7198
+  - Partly cloudy: 0.8610 versus 0.8627
+- RT-DETR-L did not achieve the highest F1 in any weather category.
+
+#### Scene type
+
+| Scene | Best detector | Best F1 |
+|---|---|---:|
+| City street | YOLOv8m | 0.7037 |
+| Highway | YOLOv8m | 0.7268 |
+| Residential | YOLO11m | 0.7990 |
+
+YOLOv8m and YOLO11m were again very close on highways and residential scenes.
+
+#### Time of day
+
+| Time of day | YOLOv8m F1 | YOLO11m F1 | RT-DETR-L F1 |
+|---|---:|---:|---:|
+| Dawn/dusk | 0.7876 | **0.8109** | 0.7511 |
+| Daytime | **0.7720** | 0.7690 | 0.7040 |
+| Night | **0.6201** | 0.5983 | 0.4931 |
+
+Nighttime was the most difficult condition for all three detectors. YOLOv8m produced the strongest nighttime performance, but its F1 still dropped substantially compared with daytime.
+
+This supports the earlier failure analysis: difficult nighttime scenes weaken detector recall before tracking begins.
+
+#### Scenario limitations
+
+The benchmark contains only 12 curated sequences. Some categories have limited representation:
+
+- Dawn/dusk: 1 sequence
+- Partly cloudy: 1 sequence
+- Rainy: 2 sequences
+- Snowy: 2 sequences
+- Night: 3 sequences
+
+These results demonstrate useful trends within the selected benchmark but should not be presented as universal statistical conclusions.
+
+Scenario outputs:
+
+- `results/benchmark/detector_scenario_inputs.csv`
+- `results/benchmark/detector_scenario_analysis.csv`
+
+---
+
+### Class-level findings
+
+Class performance was recomputed independently using IoU-based matching at each detector's tuned threshold.
+
+| Class | Ground-truth objects | Best detector | Best F1 |
+|---|---:|---|---:|
+| Car | 23,230 | YOLO11m | 0.7908 |
+| Pedestrian | 2,542 | YOLOv8m | 0.6920 |
+| Truck | 1,330 | YOLOv8m | 0.3976 |
+| Bus | 692 | RT-DETR-L | 0.5593 |
+| Bicycle | 48 | RT-DETR-L | 0.3077 |
+| Motorcycle | 80 | YOLO11m | 0.8252 |
+
+#### Important observations
+
+- YOLOv8m and YOLO11m were effectively tied on cars:
+  - YOLO11m F1: 0.7908
+  - YOLOv8m F1: 0.7902
+- YOLOv8m had the strongest pedestrian performance with an F1 of 0.6920.
+- Truck detection was weak for all three detectors. YOLOv8m was best, but its F1 was only 0.3976.
+- RT-DETR-L narrowly won the bus category and produced the highest bicycle F1.
+- YOLO11m performed best on motorcycles.
+- Bicycle and motorcycle results must be interpreted cautiously because they contain only 48 and 80 ground-truth objects.
+- RT-DETR-L frequently achieved the highest matched-box IoU, reinforcing that its localization was strong when it successfully detected an object.
+
+Cars represent approximately 83% of all evaluated ground-truth objects. Therefore, aggregate detector scores are heavily influenced by car performance. The class analysis exposes weaknesses that the overall F1 score alone would hide.
+
+The detector prediction class `person` was mapped to the BDD100K ground-truth class `pedestrian`. Ground-truth `rider` objects were excluded because the tested detectors do not provide a directly equivalent output class.
+
+Class outputs:
+
+- `results/benchmark/detector_class_analysis_by_sequence.csv`
+- `results/benchmark/detector_class_analysis_overall.csv`
+- `results/benchmark/detector_only_class_predictions.csv`
+
+---
+
+### Object-size findings
+
+Ground-truth objects were separated using COCO-style pixel-area thresholds:
+
+- Small: area below 32 × 32 pixels
+- Medium: area from 32 × 32 to below 96 × 96 pixels
+- Large: area of at least 96 × 96 pixels
+
+Recall was used as the primary size metric because false-positive detections do not have a true ground-truth object size.
+
+| Size | Ground-truth objects | YOLOv8m recall | YOLO11m recall | RT-DETR-L recall |
+|---|---:|---:|---:|---:|
+| Small | 9,740 | **0.5388** | 0.5272 | 0.4276 |
+| Medium | 13,069 | **0.7680** | 0.7522 | 0.6287 |
+| Large | 5,113 | **0.8832** | 0.8705 | 0.7438 |
+
+YOLOv8m achieved the highest recall in all three size groups.
+
+Detection performance improved sharply with object size. For YOLOv8m, recall increased from 53.9% for small objects to 88.3% for large objects.
+
+This quantitatively confirms the earlier manual failure review: small and distant vehicles and pedestrians are a major remaining weakness.
+
+RT-DETR-L again produced slightly higher matched-box IoU in each size category, but it missed substantially more objects.
+
+Size outputs:
+
+- `results/benchmark/detector_size_analysis_by_sequence.csv`
+- `results/benchmark/detector_size_analysis_overall.csv`
+
+---
+
+### Current detector conclusion
+
+YOLOv8m is the selected detector for DriveScene V1 because it produced the strongest aggregate F1 score, the strongest recall across every object-size category, the best pedestrian and truck results, and the best nighttime performance.
+
+YOLO11m remains extremely competitive and produced slightly cleaner detections in several categories. RT-DETR-L generally localized detected objects accurately but missed too many objects at its tuned operating threshold.
+
+The largest remaining detection weaknesses are:
+
+1. Small and distant objects
+2. Nighttime scenes
+3. Truck detection
+4. Less-common road-user classes with limited benchmark representation
+
+MD
+
+cat >> docs/project_log.md <<'MD'
+
+---
+
+## DriveScene V1 Completion Checklist
+
+### 1. Create final plots
+
+- [ ] Overall tuned detector comparison
+- [ ] Precision, recall, and F1 comparison
+- [ ] Daytime versus nighttime performance
+- [ ] Class-level F1 comparison
+- [ ] Small, medium, and large object recall
+- [ ] Tracking identity metrics summary
+
+### 2. Create curated failure and success visuals
+
+- [ ] Strong daytime detection example
+- [ ] Nighttime detection failure
+- [ ] Small or distant-object failure
+- [ ] Pedestrian failure example
+- [ ] Truck or class-confusion failure
+- [ ] ByteTrack identity or track-loss example
+- [ ] Side-by-side ground truth and prediction images
+
+### 3. Audit benchmark completeness
+
+- [ ] Confirm all 12 benchmark sequences were evaluated
+- [ ] Confirm expected frame counts for every detector
+- [ ] Check for skipped or unreadable frames
+- [ ] Verify aggregate totals against per-sequence totals
+- [ ] Confirm confidence thresholds used in final results
+- [ ] Confirm class mappings and ignored classes
+- [ ] Confirm all final CSV files are reproducible
+
+### 4. Write the final project report
+
+- [ ] Problem statement and project motivation
+- [ ] Dataset and 12-sequence benchmark design
+- [ ] Evaluation metrics and matching method
+- [ ] Raw detector versus ByteTrack investigation
+- [ ] Three-detector comparison
+- [ ] Confidence-threshold analysis
+- [ ] Scenario analysis
+- [ ] Class analysis
+- [ ] Object-size analysis
+- [ ] Failure analysis
+- [ ] Limitations
+- [ ] Final detector decision
+- [ ] V2 recommendations
+
+### 5. Finish the README
+
+- [ ] Clear project overview
+- [ ] Repository structure
+- [ ] Installation instructions
+- [ ] Commands for running the main pipeline
+- [ ] Commands for reproducing the benchmark
+- [ ] Key results table
+- [ ] Selected plots and visuals
+- [ ] Known limitations
+- [ ] Link to the final report and demo
+
+### 6. Create the final demo
+
+- [ ] Select a short representative sequence
+- [ ] Show ground truth and predictions
+- [ ] Show ByteTrack output
+- [ ] Include at least one difficult failure case
+- [ ] Add captions or narration explaining the results
+- [ ] Export a portfolio-ready demo video
+
+### 7. Clean the repository
+
+- [ ] Review `.gitignore`
+- [ ] Exclude datasets and downloaded archives
+- [ ] Exclude model weights
+- [ ] Exclude large raw prediction directories
+- [ ] Exclude temporary evaluation outputs
+- [ ] Keep source code, configs, documentation, summary CSVs, and curated visuals
+- [ ] Remove obsolete diagnostic scripts only when no longer useful
+- [ ] Confirm a fresh setup can follow the README
+
+### 8. Finalize version control
+
+- [ ] Review all modified and untracked files
+- [ ] Stage only intended project files
+- [ ] Make the final DriveScene V1 commit
+- [ ] Push the completed repository
+- [ ] Verify the repository displays correctly online
+
+### V1 completion definition
+
+DriveScene V1 is complete when the benchmark has been audited, final plots and failure visuals have been generated, the report and README are complete, a short demonstration is available, and the cleaned repository has been committed and pushed.
+
+MD

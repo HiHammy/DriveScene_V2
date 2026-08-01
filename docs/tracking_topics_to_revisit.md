@@ -171,3 +171,8 @@ Current Decision
 Continue DriveScene V1 now.
 
 Return to these topics after the current system is complete, or earlier if tracker modification requires deeper understanding.
+
+Another seprate topic make sure you understand the terminal commands and how we're appling it
+CAT, GREP, MKDIR
+
+Also make sure you study ultralidics
