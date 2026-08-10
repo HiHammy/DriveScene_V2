@@ -69,3 +69,10 @@ results/tracking/**/*.mp4
 results/tracking/**/bytetrack_predictions.csv
 results/tracking/**/ground_truth_tracks.csv
 results/tracking/**/tracking_eval_matches.csv
+
+# Additional local V1 diagnostics
+results/benchmark/detector_only_class_predictions.csv
+results/benchmark/sequence_inventory.json
+
+# Preserve existing committed tracking summaries, but ignore new/generated V1 tracking outputs
+results/tracking/**
