@@ -39,3 +39,5 @@ ultralytics==8.4.69
 ultralytics-thop==2.0.20
 urllib3==2.6.3
 zipp==3.23.1
+transformers==4.49.0
+scikit-learn==1.6.1

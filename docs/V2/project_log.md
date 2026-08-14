@@ -28,3 +28,594 @@ The existing 200-image sample contains:
 ### Next Step
 
 Inventory the full BDD100K data available locally before selecting the V2 lane model or dataset size.
+
+## 2026-08-11 — Full BDD100K Lane Inventory
+
+Verified the full locally available BDD100K validation source.
+
+```text
+Images: 10000
+Labels: 10000
+Matched image/label pairs: 10000
+Images without labels: 0
+Labels without images: 0
+
+Images containing lanes: 9526
+Total lane objects: 75730
+
+35452  lane/single white
+15821  lane/road curb
+15342  lane/crosswalk
+5426   lane/double yellow
+2817   lane/single yellow
+831    lane/double white
+40     lane/single other
+1      lane/double other
+
+Direction:
+56462 parallel
+19268 vertical
+
+Style:
+42801 solid
+32929 dashed
+
+## 2026-08-11 — Frozen V1 Baseline on New V2 Development Set
+
+Evaluated the unchanged V1 DeepLabV3-MobileNetV3 checkpoint on the new 1,000-image V2 development split.
+
+The development set contains no images from the original 200-image V1 segmentation sample.
+
+Results:
+
+```text
+Pixel accuracy:       0.8935
+Mean IoU:             0.4770
+Foreground mean IoU:  0.3298
+
+Background IoU:       0.9186
+Drivable IoU:         0.5493
+Alternative IoU:      0.3014
+Lane IoU:             0.1387
+
+cat >> docs/V2/project_log.md <<'MD'
+
+## 2026-08-11 — DeepLabV3 Data-Scale Experiment Complete
+
+### Objective
+
+Test whether the weak V1 lane-segmentation result was primarily caused by the very small V1 training set.
+
+The experiment intentionally preserved the V1 segmentation formulation while substantially increasing training data.
+
+### Controlled Setup
+
+Model:
+- DeepLabV3 with pretrained MobileNetV3-Large backbone
+
+Target classes:
+- background
+- main drivable area
+- alternative drivable area
+- lane / road boundary
+
+Configuration:
+- Image size: 288 x 512
+- Batch size: 8
+- Loss: class-weighted cross entropy + foreground Dice
+- Training strategy: 8 frozen-backbone classifier-head epochs followed by 20 full-network fine-tuning epochs
+- Training set: 8,000 BDD100K images
+- Development set: 1,000 BDD100K images
+- Holdout set: 1,000 images remains untouched
+- Device: Apple MPS
+
+The main experimental change relative to V1 was dataset scale. The model architecture, four-class semantic target, image resolution, and general training strategy were intentionally kept close to V1.
+
+### Runtime Engineering Finding
+
+Initial development-set evaluation was unexpectedly slow on Apple MPS.
+
+Profiling showed that the metric path using `torch.bincount()` on MPS was dramatically slower than CPU execution for the small confusion-matrix calculation.
+
+Metric computation was therefore moved to CPU while model inference remained on MPS.
+
+After the change:
+- 1,000-image development evaluation: approximately 0.46-0.51 minutes
+- Frozen-backbone training epoch: approximately 3.8 minutes
+- Full fine-tuning epoch: approximately 8.4-8.9 minutes
+
+Total completed training runtime:
+- 213.80 minutes (~3.56 hours)
+
+### Final Development Results
+
+Best saved checkpoint occurred at global epoch 28.
+
+| Metric | Result |
+|---|---:|
+| Pixel accuracy | 0.9309 |
+| Overall mIoU | 0.6041 |
+| Foreground mIoU | 0.4904 |
+| Background IoU | 0.945 |
+| Drivable IoU | 0.709 |
+| Alternative-area IoU | 0.550 |
+| Lane IoU | 0.212 |
+
+Saved model:
+
+`models/v2/deeplabv3_data_scale_best.pt`
+
+Training history:
+
+`results/v2/deeplabv3_data_scale_history.csv`
+
+### Comparison With Controlled V1 Baseline
+
+The frozen V1 DeepLabV3 checkpoint was previously evaluated on the new 1,000-image V2 development set:
+
+- V1 lane IoU: 0.1387
+- 8,000-image retrained DeepLabV3 lane IoU: 0.212
+
+Increasing the training set from approximately 160 images to 8,000 images therefore produced a clear improvement in lane segmentation.
+
+However, lane performance remained substantially weaker than broad-region segmentation:
+
+- Drivable IoU: 0.709
+- Lane IoU: 0.212
+
+### Engineering Interpretation
+
+The experiment demonstrates that V1 was data-limited, but data scarcity was not the only important bottleneck.
+
+DeepLabV3 improved substantially with additional data, particularly for broad road regions, but the lane class plateaued near 0.21 IoU despite:
+- 8,000 training images
+- full-network fine-tuning
+- repeated learning-rate reductions
+- completion of the full 28-epoch schedule
+
+The remaining weakness is consistent with a representation mismatch: thin, sparse, structured lane markings are being reduced to one generic semantic pixel class.
+
+Further attempts to rescue this exact DeepLabV3 lane formulation are not currently justified.
+
+### Decision
+
+Treat this experiment as the completed V2 data-scale baseline.
+
+Do not continue tuning DeepLabV3 solely by adding more epochs.
+
+The next Phase 1 work should investigate dedicated lane-structure models that predict explicit lane geometry rather than only a generic lane-pixel mask.
+
+First candidate for feasibility/adaptation review:
+
+- Ultra-Fast Lane Detection V2 (UFLD V2)
+
+The immediate next step is to understand how BDD100K lane polylines can be mapped into the representation expected by UFLD V2 before writing the training integration.
+
+The 1,000-image V2 holdout set remains sealed and should not be used for model-selection decisions.
+
+
+cat >> docs/V2/project_log.md <<'MD'
+
+## 2026-08-13 — UFLD V2 Feasibility and BDD100K Lane-Representation Audit
+
+### Motivation
+
+The completed DeepLabV3 data-scale experiment improved lane IoU from the controlled V1 baseline of 0.1387 to 0.212, but lane performance remained substantially weaker than broad drivable-area segmentation.
+
+The next Phase 1 investigation therefore moved from generic semantic lane segmentation toward a dedicated structured lane detector.
+
+The first candidate investigated was:
+
+- Ultra-Fast Lane Detection V2 (UFLD V2)
+
+No UFLD model training was performed during this work. This stage focused entirely on understanding the model representation and determining whether BDD100K annotations can be adapted correctly.
+
+### UFLD Repository Inspection
+
+The official UFLD V2 repository was cloned locally under:
+
+`third_party/ultra-fast-lane-detection-v2`
+
+The original implementation contains several NVIDIA-specific dependencies and assumptions, including:
+
+- NVIDIA DALI data loading
+- hard-coded `.cuda()` calls
+- NCCL/distributed CUDA setup
+- a custom CUDA interpolation extension
+- TensorRT/CUDA deployment utilities
+
+The core neural-network architecture itself is PyTorch and should be adaptable to Apple MPS.
+
+Current plan:
+
+- leave the third-party repository largely unchanged
+- reuse/adapt the useful UFLD model components
+- build a DriveScene-native BDD100K dataset/target pipeline
+- use standard PyTorch DataLoader
+- use device-agnostic PyTorch (`mps`, `cuda`, or CPU)
+- avoid depending on NVIDIA DALI or the custom CUDA interpolation extension
+
+A CUDA machine remains an option for later full-scale training if MPS performance becomes limiting.
+
+### UFLD Target Representation
+
+Inspection of the CULane UFLD V2 configuration showed:
+
+- default lane slots: 4
+- row anchors: 72
+- column anchors: 81
+- row-position classification cells: 200
+- column-position classification cells: 100
+- CULane training input: 1600 x 320
+
+UFLD does not learn a dense lane-pixel mask like DeepLabV3.
+
+Instead, each lane is represented by sampled coordinates at predefined anchors.
+
+Conceptually:
+
+- row anchor: given a fixed image y-coordinate, predict the lane x-coordinate
+- column anchor: given a fixed image x-coordinate, predict the lane y-coordinate
+
+This representation preserves explicit lane geometry instead of converting lane annotations into thick semantic masks.
+
+### BDD100K Polyline Format Confirmed
+
+The BDD100K labels used by DriveScene store lane geometry directly as polyline vertices in the form:
+
+`[x, y, point_type]`
+
+Example conceptual structure:
+
+`[[x1, y1, "L"], [x2, y2, "L"], ...]`
+
+This differs from an initially assumed nested `poly2d` dictionary representation and required correction of the inspection parser.
+
+### Ground-Truth Inspection
+
+A visualization tool was created:
+
+`src/v2/inspect_bdd_lane_slots.py`
+
+The script overlays BDD100K ground-truth lane polylines on original images.
+
+Initial lane candidates were defined as:
+
+- category begins with `lane/`
+- direction is `parallel`
+- crosswalk annotations are excluded
+
+The inspection showed:
+
+- simple scenes can contain only two relevant road boundaries
+- highway scenes frequently contain multiple lane markings
+- dense city scenes can contain many lane-related annotations
+- BDD often annotates both sides of a painted marking, producing near-duplicate polylines
+- curbs and other road boundaries are also present
+- some frames legitimately contain no BDD lane annotations
+
+The visualized lines at this stage were ground truth, not model predictions.
+
+### Initial Four-Slot Experiment
+
+A preliminary UFLD-style slot visualizer was created:
+
+`src/v2/visualize_ufld_slots.py`
+
+The first experiment attempted to:
+
+1. keep parallel non-crosswalk lane annotations
+2. merge nearby duplicate boundaries
+3. determine lane position near the lower image
+4. select two boundaries left of image center and two right
+5. assign:
+   - slot 0 = left outer
+   - slot 1 = left inner
+   - slot 2 = right inner
+   - slot 3 = right outer
+
+This worked reasonably well on simple highway scenes but failed in several complex city/intersection scenes.
+
+A second geometric filtering attempt rejected lanes based on orientation and vertical span. This became too aggressive and removed legitimate BDD lane geometry.
+
+Decision:
+
+Do not use arbitrary orientation thresholds as the final lane-selection rule.
+
+### Row/Column Anchor Conversion
+
+A separate visualization tool was created:
+
+`src/v2/visualize_ufld_anchor_targets.py`
+
+Instead of prematurely solving the four-slot problem, this script tested whether raw BDD100K ground-truth polylines could be converted into UFLD-style anchor coordinates.
+
+For the feasibility preview, CULane-style normalized anchor locations were used:
+
+- 72 row anchors spanning approximately 0.42 to 1.0 of image height
+- 81 column anchors spanning 0.0 to 1.0 of image width
+
+For each BDD polyline:
+
+- intersections with row anchors were interpolated as x-coordinates
+- intersections with column anchors were interpolated as y-coordinates
+
+Visual inspection confirmed that the sampled anchor points follow the BDD100K ground-truth lane geometry well.
+
+The hybrid representation was particularly useful for geometry that produced relatively few row-anchor intersections but many column-anchor intersections.
+
+This establishes that BDD100K polylines are technically compatible with the core row/column anchor representation used by UFLD V2.
+
+These anchor settings are currently a feasibility configuration borrowed from CULane and are not yet finalized as the optimal BDD100K configuration.
+
+### Four-Slot Compatibility Audit
+
+Before implementing a full UFLD training pipeline, the number of candidate BDD lane polylines was audited across the 8,000-image training set plus 1,000-image development set.
+
+The 1,000-image holdout set remained untouched.
+
+Raw parallel, non-crosswalk candidate results:
+
+- images audited: 9,000
+- images with more than 4 candidate polylines: 5,178
+- percentage with more than 4: 57.53%
+- maximum raw candidate count in one image: 29
+
+This demonstrated that raw BDD100K annotations do not naturally fit UFLD's default four-lane output assumption.
+
+### Duplicate-Boundary Group Audit
+
+A duplicate-boundary grouping audit was then created:
+
+`src/v2/audit_ufld_boundary_groups.py`
+
+The provisional grouping method compares candidate polylines at several common image rows and groups annotations whose average horizontal separation is less than 45 pixels.
+
+This heuristic is exploratory and is not yet considered final ground-truth preprocessing.
+
+Results after grouping:
+
+- images audited: 9,000
+- raw images with >4 candidates: 5,178 (57.53%)
+- images with >4 grouped boundaries: 3,790 (42.11%)
+- maximum grouped-boundary count: 25
+
+Merged-boundary distribution:
+
+- 0 boundaries: 560 images (6.22%)
+- 1 boundary: 833 (9.26%)
+- 2 boundaries: 1,234 (13.71%)
+- 3 boundaries: 1,262 (14.02%)
+- 4 boundaries: 1,321 (14.68%)
+- 5 boundaries: 1,091 (12.12%)
+- 6 boundaries: 852 (9.47%)
+- 7 boundaries: 616 (6.84%)
+- 8 boundaries: 403 (4.48%)
+- larger counts occur progressively less often, with a maximum of 25
+
+A worst-case raw example containing 29 candidate annotations was also visualized.
+
+Inspection showed that many annotations are near-duplicate representations of painted markings or road boundaries, but the scene still contains considerably more structured road geometry than a fixed four-slot representation can preserve.
+
+### Current Interpretation
+
+The investigation produced two separate conclusions.
+
+First, UFLD's row/column anchor representation is a viable and substantially more appropriate representation of BDD100K lane geometry than the dense semantic lane mask used by DeepLabV3.
+
+Second, UFLD V2's standard fixed four-lane formulation is not a natural match for the full BDD100K lane-annotation problem.
+
+Even after provisional duplicate grouping, 42.11% of train+dev images retain more than four candidate boundary groups.
+
+Therefore, the full BDD lane problem should not simply be forced into four slots without a clearly defined task restriction.
+
+### Current Decision
+
+Do not begin full UFLD training yet.
+
+UFLD remains a useful candidate as a structured baseline, potentially for a deliberately ego-centric task such as predicting the four most relevant nearby lane boundaries.
+
+However, the main V2 lane representation should also investigate a detector capable of handling a variable number of explicit lane instances.
+
+The next architecture feasibility study should inspect CLRNet and/or CLRerNet, specifically:
+
+- how lane instances are represented
+- whether the number of predicted lanes is flexible
+- how ground-truth polylines are assigned to predictions
+- whether BDD100K polylines can be used without discarding substantial geometry
+- compatibility with DriveScene's eventual lane-instance, ego-lane, temporal, and 3D scene-state requirements
+
+No UFLD weights have been trained or modified at this point.
+
+The V2 holdout set remains sealed.
+
+
+cat >> docs/V2/project_log.md <<'MD'
+
+## 2026-08-14 — CLRerNet Feasibility Study and Phase 1 Direction
+
+### CLRerNet Investigation
+
+CLRerNet was investigated as a structured lane-detection alternative after the UFLD V2 study showed that BDD100K does not naturally fit a fixed four-lane-slot representation.
+
+The official CLRerNet implementation was cloned under:
+
+`third_party/CLRerNet`
+
+Source-code inspection showed:
+
+- CLRerNet uses 192 candidate lane priors in its standard configuration.
+- The main detector is not fundamentally restricted to four semantic lane slots.
+- Ground-truth lane instances are stored in a padded tensor and nonexistent rows are removed before matching.
+- The remaining real lane instances are dynamically matched against model priors.
+- Images containing zero lanes are explicitly supported.
+- The CULane-specific auxiliary segmentation branch is optional and can be disabled by setting its segmentation loss weight to zero.
+- CULane-specific settings such as `max_lanes=4` and `nms_topk=4` can therefore be treated separately from the core lane-instance detector.
+
+### CLRerNet Lane Representation
+
+Each lane is represented approximately by:
+
+- lane / non-lane classification
+- starting y
+- starting x
+- angle
+- length
+- x coordinates sampled at 72 fixed image rows
+
+Therefore, CLRerNet assumes a lane can largely be represented as:
+
+`x = f(y)`
+
+This is substantially different from the dense lane masks used by DeepLabV3.
+
+### BDD100K Geometry Compatibility Audit
+
+A DriveScene audit script was created:
+
+`src/v2/audit_clrernet_bdd_geometry.py`
+
+The audit examined the 8,000-image train split plus the 1,000-image development split. The 1,000-image holdout set remained untouched.
+
+Results:
+
+- images audited: 9,000
+- candidate parallel non-crosswalk lane polylines: 50,539
+- directly compatible: 14,306 (28.31%)
+- compatible after reversing point order: 33,454 (66.19%)
+- non-monotonic: 2,100 (4.16%)
+- duplicate-y: 679 (1.34%)
+- total CLRerNet-compatible after optional reversal: 47,760 / 50,539 (94.50%)
+
+At the image level:
+
+- images containing candidate lanes: 8,440
+- all lanes compatible: 6,469 (76.65%)
+- at least one incompatible lane: 1,971 (23.35%)
+
+### Compatibility by BDD Category
+
+The remaining incompatibility was strongly concentrated in road-curb annotations.
+
+Results:
+
+- single white: 1.86% incompatible
+- double yellow: 1.63%
+- single yellow: 1.67%
+- double white: 1.96%
+- road curb: 14.94%
+
+Approximately 98% of painted white/yellow lane-marking polylines are compatible with CLRerNet's row-sampled representation.
+
+Current interpretation:
+
+CLRerNet appears well suited to painted lane markings but is less appropriate as a universal representation for curbs and arbitrary road boundaries.
+
+Road curbs should therefore remain available for the broader road-boundary / scene-geometry portion of V2 rather than being forced into the CLRerNet lane detector.
+
+### CLRerNet Target Preview
+
+A target visualization script was created:
+
+`src/v2/visualize_clrernet_targets.py`
+
+The preview converts BDD painted-lane polylines into a CLRerNet-style 72-row representation and overlays the reconstructed target on the original ground truth.
+
+In the inspected examples:
+
+- painted lanes examined: 28
+- successfully encoded: 25
+- skipped: 3
+
+Most reconstructed targets visually followed their BDD ground-truth polylines well.
+
+However, at least one example (`bb9071ac-9f4af9b1`) produced an obviously poor green reconstructed curve.
+
+This establishes an important distinction:
+
+Successful numerical encoding does not guarantee high-quality geometric reconstruction.
+
+Before full CLRerNet training, this specific failure should be traced to determine whether it comes from the visualization/conversion implementation or from a genuine limitation of CLRerNet's row-sampled representation.
+
+A large reconstruction-error audit should not be performed until that distinction is resolved.
+
+### Phase 1 Direction
+
+The CLRerNet work does not replace the original V2 Phase 1 segmentation objective.
+
+The controlled semantic-segmentation results remain:
+
+- frozen V1 DeepLabV3 lane IoU: approximately 0.139
+- 8k-data DeepLabV3 lane IoU: approximately 0.212
+- 8k-data DeepLabV3 foreground mIoU: approximately 0.490
+
+The larger dataset substantially improved the DeepLab baseline, but lane segmentation remains weak.
+
+Phase 1 will therefore proceed along two complementary tracks:
+
+1. **Stronger semantic segmentation**
+   - keep the same 8k train / 1k dev split
+   - keep the same four-class formulation
+   - keep the same initial resolution for controlled comparison
+   - evaluate a substantially stronger pretrained segmentation architecture
+   - SegFormer-B2 is the next planned major experiment
+   - primary comparison metrics remain lane IoU and foreground mIoU
+
+2. **Structured lane detection**
+   - continue CLRerNet investigation
+   - debug the identified bad target reconstruction
+   - build a BDD-to-CLRerNet adapter if the representation remains viable
+   - evaluate explicit lane-instance geometry separately from semantic IoU
+
+Longer-term V2 road perception is expected to combine:
+
+- semantic drivable-area / road evidence
+- explicit lane-instance geometry
+- ego-lane and adjacent-lane reasoning
+- road boundaries
+- later metric / BEV / 3D scene geometry
+
+The immediate next major implementation step is the controlled SegFormer-B2 semantic-segmentation experiment while preserving CLRerNet as the structured-lane track.
+
+## 2026-08-14 — SegFormer-B2 Setup and MPS Feasibility
+
+A stronger semantic-segmentation architecture was introduced for the next
+controlled Phase 1 experiment:
+
+- SegFormer-B2
+- pretrained checkpoint: nvidia/segformer-b2-finetuned-ade-512-512
+- Transformers version: 4.49.0
+- DriveScene classes: background, drivable, alternative, lane
+- input resolution retained at 288 x 512 for controlled comparison
+- same V2 8k train / 1k dev split
+- same four-class masks
+- same weighted cross-entropy + foreground Dice formulation
+- same IoU evaluation metrics
+
+The pretrained 150-class ADE20K classifier was replaced with a new
+four-class DriveScene segmentation classifier.
+
+SegFormer-B2 inference and training were verified on Apple MPS.
+
+A PyTorch MPS backward limitation was observed:
+
+- physical batch size 1: training succeeds
+- physical batch size 2 or greater: backward fails with a tensor/view
+  stride RuntimeError
+- the failure also occurs with a minimal raw SegFormer loss, indicating
+  that the issue is not caused by DriveScene's cross-entropy, Dice loss,
+  or metric implementation
+
+Full-backbone fine-tuning was successfully smoke-tested at batch size 1,
+including forward pass, loss, backward propagation through all approximately
+27.35M parameters, optimizer update, development evaluation, and checkpoint
+saving.
+
+Smoke-test IoU values are not treated as experimental results because only
+a handful of samples were used.
+
+Current plan:
+
+- use Mac/MPS for development and smoke testing
+- use CUDA hardware for the full SegFormer-B2 experiment if practical,
+  because the MPS batch-size limitation makes sustained training inefficient
