@@ -619,3 +619,636 @@ Current plan:
 - use Mac/MPS for development and smoke testing
 - use CUDA hardware for the full SegFormer-B2 experiment if practical,
   because the MPS batch-size limitation makes sustained training inefficient
+
+
+## 2026-08-15 — SegFormer-B2 Full 8k Semantic-Segmentation Experiment
+
+The V2 semantic-segmentation track was scaled to the complete internal
+BDD100K training split after successful 256-image and 1,000-image
+feasibility experiments.
+
+### Configuration
+
+- Architecture: SegFormer-B2
+- Pretrained checkpoint: `nvidia/segformer-b2-finetuned-ade-512-512`
+- Training images: 8,000
+- Development images: 1,000
+- Input resolution: 288x512
+- Classes:
+  - 0: background
+  - 1: drivable
+  - 2: alternative
+  - 3: lane
+- Lane target width: 6 pixels
+- Physical batch size: 1 due to the observed PyTorch MPS backward limitation
+  at batch sizes >=2
+- Loss: weighted cross entropy + foreground Dice
+- Stage 1: 4 decode-head-only epochs at LR=1e-3
+- Stage 2: 8 full-finetuning epochs at LR=1e-4, later reduced to 5e-5
+- Device: Apple MPS
+
+Training used compact 20/40/60/80/100% progress reporting and saved
+separate checkpoints for the best foreground mean IoU and best lane IoU.
+
+### Best Foreground Checkpoint
+
+The best foreground mean IoU occurred at global epoch 11:
+
+- Pixel accuracy: 0.9508
+- Overall mIoU: 0.6895
+- Foreground mIoU: 0.5995
+- Background IoU: 0.959
+- Drivable IoU: 0.779
+- Alternative IoU: 0.672
+- Lane IoU: 0.348
+- Development loss: 0.8601
+
+Checkpoint:
+
+`models/v2/segformer_b2_8k_best.pt`
+
+### Best Lane Checkpoint
+
+The highest lane IoU occurred at global epoch 12:
+
+- Pixel accuracy: 0.9513
+- Overall mIoU: 0.6887
+- Foreground mIoU: 0.5981
+- Background IoU: 0.9606
+- Drivable IoU: 0.7733
+- Alternative IoU: 0.6686
+- Lane IoU: 0.3524
+
+Checkpoint:
+
+`models/v2/segformer_b2_8k_best_lane.pt`
+
+The best-lane checkpoint was independently re-evaluated over all 1,000
+development images and reproduced the epoch-12 metrics above.
+
+### Data-Scale Progression
+
+SegFormer-B2 showed consistent improvement as training data increased:
+
+- 256-image training experiment:
+  - lane IoU = 0.266
+  - foreground mIoU = 0.4950
+- 1,000-image training experiment:
+  - maximum lane IoU = approximately 0.304
+  - best foreground mIoU = 0.5482
+- 8,000-image training experiment:
+  - maximum lane IoU = 0.3524
+  - best foreground mIoU = 0.5995
+
+For comparison, the earlier 8,000-image DeepLabV3 data-scale experiment
+achieved:
+
+- lane IoU = 0.212
+- foreground mIoU = 0.4904
+
+Therefore, at the same 8,000-image training scale, SegFormer-B2 improved
+lane IoU from 0.212 to 0.3524, an absolute increase of 0.1404 and an
+approximately 66% relative increase.
+
+Foreground mean IoU improved from 0.4904 to 0.5995.
+
+### Runtime
+
+Total SegFormer-B2 8k training time:
+
+- 441.06 minutes
+- approximately 7.35 hours
+
+The full run completed substantially faster than the earlier conservative
+runtime estimate based on smaller experiments.
+
+### Qualitative Evaluation
+
+The best-lane checkpoint was evaluated over the complete 1,000-image
+development set.
+
+The evaluator saved:
+
+- aggregate evaluation metrics
+- per-image lane IoU
+- four worst lane-IoU examples
+- four middle examples
+- four best examples
+- original image / ground truth / prediction / semantic overlay /
+  lane-overlap visualizations
+
+Outputs:
+
+`results/v2/segformer_b2_8k_full_dev/summary.csv`
+
+`results/v2/segformer_b2_8k_full_dev/per_image_lane_iou.csv`
+
+`results/v2/segformer_b2_8k_full_dev/visualizations/`
+
+### Conclusion
+
+The SegFormer-B2 experiment successfully addressed the weak semantic
+lane performance observed in the V1 DeepLabV3 baseline.
+
+Scaling from 256 to 1,000 to 8,000 training images produced continued
+improvement, with the final 8k experiment reaching a lane IoU of 0.3524
+and foreground mIoU of 0.5995.
+
+Performance was beginning to plateau near the end of full fine-tuning:
+foreground mIoU peaked at epoch 11, while lane IoU increased only slightly
+from 0.348 at epoch 11 to 0.352 at epoch 12.
+
+No additional SegFormer training is currently planned. SegFormer-B2 is
+adopted as the stronger V2 semantic road/lane baseline, and Phase 1 work
+moves to structured lane-instance and lane-geometry perception.
+
+### Status and Future Revisit
+
+Status: complete for the current V2 Phase 1 semantic-segmentation milestone.
+
+SegFormer-B2 is the current selected semantic road/lane baseline. No further
+SegFormer training or hyperparameter tuning is planned before moving to the
+structured lane-perception portion of Phase 1.
+
+This experiment may be revisited later if downstream lane geometry, ego-lane
+assignment, BEV construction, or temporal scene modeling reveals that semantic
+segmentation accuracy is a limiting factor.
+
+Potential future investigations include:
+
+- higher input resolution, particularly for thin lane markings
+- lane-specific loss or boundary-aware loss formulations
+- alternative SegFormer model sizes
+- additional semantic-segmentation architectures such as Mask2Former
+- targeted augmentation or hard-example training for night, intersections,
+  occlusion, snow, and other observed failure conditions
+- evaluation using lane-specific tolerant/geometric metrics in addition to
+  exact pixel IoU
+
+The current results should therefore be treated as the frozen V2 semantic
+baseline rather than the final possible performance ceiling.
+
+Authoritative artifacts:
+
+- Training history:
+  `results/v2/segformer_b2_8k_history.csv`
+- Full console log:
+  `results/v2/segformer_b2_8k_console.log`
+- Best foreground checkpoint:
+  `models/v2/segformer_b2_8k_best.pt`
+- Best lane checkpoint:
+  `models/v2/segformer_b2_8k_best_lane.pt`
+- Final full-dev summary:
+  `results/v2/segformer_b2_8k_full_dev/summary.csv`
+- Per-image lane IoU:
+  `results/v2/segformer_b2_8k_full_dev/per_image_lane_iou.csv`
+- Qualitative visualizations:
+  `results/v2/segformer_b2_8k_full_dev/visualizations/`
+
+  ### Reproducibility Locations
+
+Primary V2 lane split manifest:
+
+`data/manifests/v2/bdd100k_lane_split.csv`
+
+BDD100K source images:
+
+`data/bdd100k_source/images/100k/val/`
+
+Dataset / mask implementation:
+
+`src/v2/lane_segmentation_dataset.py`
+
+SegFormer training script:
+
+`src/v2/train_segformer_b2.py`
+
+SegFormer full-development evaluator:
+
+`src/v2/evaluate_segformer_b2.py`
+
+The BDD100K source `val` split is intentionally repurposed internally into
+the V2 train/dev/holdout split defined by the manifest above. The manifest,
+not the original BDD split designation, is authoritative for V2 experiments.
+
+The holdout split remains sealed and was not used for the SegFormer
+development results documented here.
+
+2026-08-15 — CLRerNet BDD Target Adapter and Training Feasibility
+
+Objective
+
+Evaluate whether CLRerNet can serve as DriveScene V2's structured lane detector on BDD100K, and determine whether the existing BDD lane annotations can be converted into CLRerNet-compatible training targets without corrupting lane geometry.
+
+BDD → CLRerNet Target Investigation
+
+CLRerNet represents each lane using fixed row anchors and sampled x-coordinates. Its official preprocessing uses cubic spline interpolation through the source lane points.
+
+During target visualization, one BDD sample (bb9071ac-9f4af9b1) produced an obviously malformed reconstructed lane with a large hook that was not present in the original annotation.
+
+A targeted diagnostic showed:
+
+The malformed white lanes did not contain out-of-image samples in the middle of the sampled lane.
+
+Therefore, the failure was not caused by CLRerNet's outside/inside x-value partition changing row correspondence.
+
+The two problematic white lanes contained four BDD points each and therefore used cubic interpolation.
+
+The two yellow lanes contained only two points and reduced to linear interpolation.
+
+A direct cubic-vs-linear comparison measured:
+
+White lane 1: maximum cubic-vs-linear x deviation = 82.43 px, mean = 18.38 px
+
+White lane 2: maximum deviation = 60.36 px, mean = 13.41 px
+
+Both two-point yellow lanes: 0 px deviation
+
+Visual inspection confirmed that the cubic spline introduced large artificial curvature, while piecewise-linear interpolation remained close to the original BDD polyline.
+
+DriveScene Linear CLRerNet Adapter
+
+DriveScene now uses a project-owned BDD → CLRerNet sampling adapter rather than modifying the third-party CLRerNet repository.
+
+The adapter:
+
+preserves CLRerNet's fixed 72-row target representation;
+
+uses piecewise-linear interpolation inside the annotated BDD lane domain;
+
+retains CLRerNet's original straight-line extrapolation below the bottom annotated point;
+
+excludes crosswalks and road curbs from the painted-lane target set;
+
+requires strictly monotonic lane-point ordering in y;
+
+leaves third_party/CLRerNet unchanged.
+
+This is an intentional dataset adaptation motivated by verified geometric distortion from cubic interpolation on sparse BDD polylines.
+
+Linear Adapter Validation
+
+The adapter was validated on 101 images from the internal BDD training split, including the known failure case.
+
+Results:
+
+Images examined: 101
+
+Images with painted lanes: 80
+
+Painted lanes examined: 437
+
+Successfully encoded: 409
+
+Skipped for non-monotonic y: 15
+
+Skipped for <=1 valid in-image sample: 13
+
+Outside-after-inside row-ordering violations: 0
+
+Representative target previews were visually inspected. The linear targets followed the original BDD annotations without the large spline hooks seen with CLRerNet's cubic interpolation.
+
+Conclusion: the DriveScene linear target adapter is sufficiently validated for training integration. No additional large preprocessing audit is required unless downstream training/evaluation reveals another target-quality issue.
+
+CLRerNet Training Integration
+
+A DriveScene packing transform was created to produce CLRerNet's expected training target tensor while using the validated linear sampler.
+
+A one-image training smoke test was constructed to prove the complete training path:
+
+BDD image → DriveScene linear lane adapter → CLRerNet target tensor → forward loss → backward pass → optimizer step
+
+Smoke-test sample:
+bb9071ac-9f4af9b1
+
+Input/target details:
+
+Raw painted-lane candidates: 4
+
+Non-monotonic lanes skipped: 0
+
+Encoded CLRerNet lanes: 3
+
+Input tensor: (3, 320, 800)
+
+Lane target tensor: (32, 78)
+
+Trainable parameters: 15,826,014
+
+The optional CLRerNet auxiliary segmentation loss was disabled for this smoke test by setting its configured loss weight to zero. The structured lane classification, regression, and LaneIoU losses remained active.
+
+CPU Smoke-Test Result
+
+The complete training step succeeded on CPU.
+
+Losses:
+
+Total loss: 32.854996
+
+Classification loss: 5.534173
+
+Regression loss (loss_reg_xytl): 20.494495
+
+LaneIoU loss: 6.826328
+
+Runtime:
+
+Forward: 0.60 s
+
+Backward + optimizer: 0.52 s
+
+Total model step: 1.12 s
+
+Gradient check:
+
+Parameters with finite gradients: 167
+
+Non-finite gradient failure: none
+
+Result: end-to-end CLRerNet training on DriveScene BDD targets is functionally proven.
+
+Mac / MPS Feasibility
+
+CLRerNet was tested in a separate isolated environment so the existing DriveScene environment remained untouched.
+
+Core CLRerNet/OpenMMLab environment:
+
+Python 3.9.6
+
+PyTorch 2.1.0
+
+torchvision 0.16.0
+
+NumPy 1.26.4
+
+OpenCV 4.10.0
+
+MMEngine 0.10.5
+
+MMCV 2.1.0
+
+MMDetection 3.3.0
+
+MMCV 2.1.0 was successfully built from source on Apple Silicon, including compiled MMCV ops.
+
+CLRerNet's upstream custom NMS extension is CUDA-only (CUDAExtension, nms_kernel.cu). Inspection showed that this NMS is used in test-time prediction/post-processing rather than the training loss path. A DriveScene compatibility shim was therefore used only to allow non-CUDA training imports; it raises an error if the CUDA-only NMS function is actually called.
+
+Native MPS
+
+CLRerNet forward loss computation succeeded on MPS, but backward failed because PyTorch 2.1.0 does not implement:
+
+aten::grid_sampler_2d_backward
+
+for the MPS backend.
+
+MPS with CPU Fallback
+
+With:
+
+PYTORCH_ENABLE_MPS_FALLBACK=1
+
+the full MPS smoke test completed successfully, but unsupported operations fell back to CPU.
+
+Runtime:
+
+Forward: 1.01 s
+
+Backward + optimizer: 6.65 s
+
+Total model step: 7.68 s
+
+This was substantially slower than the 1.12 s CPU-only smoke test.
+
+Decision
+
+The Mac remains suitable for:
+
+BDD target generation and inspection;
+
+preprocessing/debugging;
+
+CLRerNet CPU smoke tests;
+
+development of DriveScene integration code.
+
+However, native MPS is not a practical CLRerNet training backend in the pinned upstream environment, and MPS+CPU fallback is inefficient.
+
+Full CLRerNet training should therefore move to the NVIDIA RTX 2080 Super / CUDA machine.
+
+The next step is to reproduce the validated DriveScene CLRerNet environment and adapter on CUDA hardware, run a small CUDA training experiment, verify loss behavior and throughput, and only then launch the full structured-lane training experiment.
+
+Reproducibility Locations
+
+Project-owned DriveScene files:
+
+src/v2/clrernet_bdd_adapter.py
+
+src/v2/validate_clrernet_bdd_adapter.py
+
+src/v2/compare_clrernet_cubic_linear.py
+
+src/v2/diagnose_clrernet_target.py
+
+src/v2/clrernet_bdd_linear_pack.py
+
+src/v2/smoke_test_clrernet_bdd.py
+
+src/v2/nms.py
+
+Validation outputs:
+
+results/v2/clrernet_linear_adapter_validation/
+
+results/v2/clrernet_target_preview/
+
+Third-party reference:
+
+third_party/CLRerNet/
+
+pinned upstream commit: dae038f67da57e292e5293a68c9c1c2922de13c2
+
+Environment:
+
+.venv-clrernet/ — isolated CLRerNet/OpenMMLab environment; generated locally and not intended as a tracked project artifact.
+
+
+
+
+
+## 2026-08-15 — CLRerNet BDD Target Adapter and Training Feasibility
+
+### Objective
+Evaluate whether CLRerNet can serve as DriveScene V2's structured lane detector on BDD100K, and determine whether the existing BDD lane annotations can be converted into CLRerNet-compatible training targets without corrupting lane geometry.
+
+### BDD → CLRerNet Target Investigation
+CLRerNet represents each lane using fixed row anchors and sampled x-coordinates. Its official preprocessing uses cubic spline interpolation through the source lane points.
+
+During target visualization, one BDD sample (`bb9071ac-9f4af9b1`) produced an obviously malformed reconstructed lane with a large hook that was not present in the original annotation.
+
+A targeted diagnostic showed:
+
+- The malformed white lanes did **not** contain out-of-image samples in the middle of the sampled lane.
+- Therefore, the failure was not caused by CLRerNet's outside/inside x-value partition changing row correspondence.
+- The two problematic white lanes contained four BDD points each and therefore used cubic interpolation.
+- The two yellow lanes contained only two points and reduced to linear interpolation.
+
+A direct cubic-vs-linear comparison measured:
+
+- White lane 1: maximum cubic-vs-linear x deviation = **82.43 px**, mean = **18.38 px**
+- White lane 2: maximum deviation = **60.36 px**, mean = **13.41 px**
+- Both two-point yellow lanes: **0 px** deviation
+
+Visual inspection confirmed that the cubic spline introduced large artificial curvature, while piecewise-linear interpolation remained close to the original BDD polyline.
+
+### DriveScene Linear CLRerNet Adapter
+DriveScene now uses a project-owned BDD → CLRerNet sampling adapter rather than modifying the third-party CLRerNet repository.
+
+The adapter:
+
+- preserves CLRerNet's fixed 72-row target representation;
+- uses **piecewise-linear interpolation** inside the annotated BDD lane domain;
+- retains CLRerNet's original straight-line extrapolation below the bottom annotated point;
+- excludes crosswalks and road curbs from the painted-lane target set;
+- requires strictly monotonic lane-point ordering in y;
+- leaves `third_party/CLRerNet` unchanged.
+
+This is an intentional dataset adaptation motivated by verified geometric distortion from cubic interpolation on sparse BDD polylines.
+
+### Linear Adapter Validation
+The adapter was validated on **101 images** from the internal BDD training split, including the known failure case.
+
+Results:
+
+- Images examined: **101**
+- Images with painted lanes: **80**
+- Painted lanes examined: **437**
+- Successfully encoded: **409**
+- Skipped for non-monotonic y: **15**
+- Skipped for <=1 valid in-image sample: **13**
+- Outside-after-inside row-ordering violations: **0**
+
+Representative target previews were visually inspected. The linear targets followed the original BDD annotations without the large spline hooks seen with CLRerNet's cubic interpolation.
+
+**Conclusion:** the DriveScene linear target adapter is sufficiently validated for training integration. No additional large preprocessing audit is required unless downstream training/evaluation reveals another target-quality issue.
+
+### CLRerNet Training Integration
+A DriveScene packing transform was created to produce CLRerNet's expected training target tensor while using the validated linear sampler.
+
+A one-image training smoke test was constructed to prove the complete training path:
+
+`BDD image → DriveScene linear lane adapter → CLRerNet target tensor → forward loss → backward pass → optimizer step`
+
+Smoke-test sample:
+`bb9071ac-9f4af9b1`
+
+Input/target details:
+
+- Raw painted-lane candidates: **4**
+- Non-monotonic lanes skipped: **0**
+- Encoded CLRerNet lanes: **3**
+- Input tensor: **(3, 320, 800)**
+- Lane target tensor: **(32, 78)**
+- Trainable parameters: **15,826,014**
+
+The optional CLRerNet auxiliary segmentation loss was disabled for this smoke test by setting its configured loss weight to zero. The structured lane classification, regression, and LaneIoU losses remained active.
+
+### CPU Smoke-Test Result
+The complete training step succeeded on CPU.
+
+Losses:
+
+- Total loss: **32.854996**
+- Classification loss: **5.534173**
+- Regression loss (`loss_reg_xytl`): **20.494495**
+- LaneIoU loss: **6.826328**
+
+Runtime:
+
+- Forward: **0.60 s**
+- Backward + optimizer: **0.52 s**
+- Total model step: **1.12 s**
+
+Gradient check:
+
+- Parameters with finite gradients: **167**
+- Non-finite gradient failure: **none**
+
+**Result:** end-to-end CLRerNet training on DriveScene BDD targets is functionally proven.
+
+### Mac / MPS Feasibility
+CLRerNet was tested in a separate isolated environment so the existing DriveScene environment remained untouched.
+
+Core CLRerNet/OpenMMLab environment:
+
+- Python **3.9.6**
+- PyTorch **2.1.0**
+- torchvision **0.16.0**
+- NumPy **1.26.4**
+- OpenCV **4.10.0**
+- MMEngine **0.10.5**
+- MMCV **2.1.0**
+- MMDetection **3.3.0**
+
+MMCV 2.1.0 was successfully built from source on Apple Silicon, including compiled MMCV ops.
+
+CLRerNet's upstream custom NMS extension is CUDA-only (`CUDAExtension`, `nms_kernel.cu`). Inspection showed that this NMS is used in test-time prediction/post-processing rather than the training loss path. A DriveScene compatibility shim was therefore used only to allow non-CUDA training imports; it raises an error if the CUDA-only NMS function is actually called.
+
+#### Native MPS
+CLRerNet forward loss computation succeeded on MPS, but backward failed because PyTorch 2.1.0 does not implement:
+
+`aten::grid_sampler_2d_backward`
+
+for the MPS backend.
+
+#### MPS with CPU Fallback
+With:
+
+`PYTORCH_ENABLE_MPS_FALLBACK=1`
+
+the full MPS smoke test completed successfully, but unsupported operations fell back to CPU.
+
+Runtime:
+
+- Forward: **1.01 s**
+- Backward + optimizer: **6.65 s**
+- Total model step: **7.68 s**
+
+This was substantially slower than the **1.12 s CPU-only** smoke test.
+
+### Decision
+The Mac remains suitable for:
+
+- BDD target generation and inspection;
+- preprocessing/debugging;
+- CLRerNet CPU smoke tests;
+- development of DriveScene integration code.
+
+However, **native MPS is not a practical CLRerNet training backend in the pinned upstream environment**, and MPS+CPU fallback is inefficient.
+
+**Full CLRerNet training should therefore move to the NVIDIA RTX 2080 Super / CUDA machine.**
+
+The next step is to reproduce the validated DriveScene CLRerNet environment and adapter on CUDA hardware, run a small CUDA training experiment, verify loss behavior and throughput, and only then launch the full structured-lane training experiment.
+
+### Reproducibility Locations
+Project-owned DriveScene files:
+
+- `src/v2/clrernet_bdd_adapter.py`
+- `src/v2/validate_clrernet_bdd_adapter.py`
+- `src/v2/compare_clrernet_cubic_linear.py`
+- `src/v2/diagnose_clrernet_target.py`
+- `src/v2/clrernet_bdd_linear_pack.py`
+- `src/v2/smoke_test_clrernet_bdd.py`
+
+Validation outputs:
+
+- `results/v2/clrernet_linear_adapter_validation/`
+- `results/v2/clrernet_target_preview/`
+
+Third-party reference:
+
+- `third_party/CLRerNet/`
+- pinned upstream commit: `dae038f67da57e292e5293a68c9c1c2922de13c2`
+
+Environment:
+
+- `.venv-clrernet/` — isolated CLRerNet/OpenMMLab environment; generated locally and not intended as a tracked project artifact.

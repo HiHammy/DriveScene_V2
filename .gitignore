@@ -83,3 +83,9 @@ third_party/
 # Generated V2 experiment artifacts
 results/v2/*
 !results/v2/deeplabv3_data_scale_history.csv
+
+# Local CLRerNet environment
+.venv-clrernet/
+
+# Temporary source backups
+*.pre_8k_backup

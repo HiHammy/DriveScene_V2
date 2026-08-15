@@ -450,15 +450,18 @@ def train_one_epoch(
 
         total_samples += batch_size
 
-        if (
-            batch_index % 100 == 0
-            or batch_index == len(data_loader)
-        ):
-            print(
-                f"    train: "
-                f"{total_samples}/"
-                f"{len(data_loader.dataset)}"
-            )
+        progress_percent = int(100 * batch_index / len(data_loader))
+        previous_progress_percent = int(
+            100 * (batch_index - 1) / len(data_loader)
+        )
+
+        for milestone in (20, 40, 60, 80, 100):
+            if previous_progress_percent < milestone <= progress_percent:
+                print(
+                    f"    train: {milestone}% "
+                    f"({total_samples}/{len(data_loader.dataset)})",
+                    flush=True,
+                )
 
     return (
         total_loss / total_samples,
@@ -531,15 +534,18 @@ def evaluate(
 
         total_samples += batch_size
 
-        if (
-            batch_index % 50 == 0
-            or batch_index == len(data_loader)
-        ):
-            print(
-                f"    dev: "
-                f"{total_samples}/"
-                f"{len(data_loader.dataset)}"
-            )
+        progress_percent = int(100 * batch_index / len(data_loader))
+        previous_progress_percent = int(
+            100 * (batch_index - 1) / len(data_loader)
+        )
+
+        for milestone in (20, 40, 60, 80, 100):
+            if previous_progress_percent < milestone <= progress_percent:
+                print(
+                    f"    dev: {milestone}% "
+                    f"({total_samples}/{len(data_loader.dataset)})",
+                    flush=True,
+                )
 
     metrics = calculate_metrics(
         confusion_matrix
@@ -690,9 +696,18 @@ def main():
     ]
 
     best_foreground_mean_iou = -1.0
+    best_lane_iou = -1.0
     best_validation_loss = float("inf")
     best_global_epoch = 0
     global_epoch = 0
+
+    lane_model_stem = args.model_out.stem
+    if lane_model_stem.endswith("_best"):
+        lane_model_stem = lane_model_stem[:-5]
+
+    lane_model_out = args.model_out.with_name(
+        f"{lane_model_stem}_best_lane{args.model_out.suffix}"
+    )
 
     print("\n" + "=" * 70)
     print(
@@ -713,7 +728,8 @@ def main():
     print("Image size:", image_size)
     print("Dice weight:", args.dice_weight)
     print("Model:", MODEL_NAME)
-    print("Model output:", args.model_out)
+    print("Best foreground model output:", args.model_out)
+    print("Best lane model output:", lane_model_out)
     print("History output:", args.history_out)
     print("=" * 70)
 
@@ -847,6 +863,8 @@ def main():
                     validation_loss
                 )
 
+                lane_iou = class_iou[3]
+
                 formatted_class_iou = [
                     f"{value:.3f}"
                     for value in class_iou
@@ -939,6 +957,37 @@ def main():
                 )
 
                 history_file.flush()
+
+                if lane_iou > best_lane_iou:
+                    best_lane_iou = lane_iou
+
+                    torch.save(
+                        {
+                            "experiment": "v2_segformer_b2",
+                            "architecture": "segformer_b2",
+                            "pretrained_model": MODEL_NAME,
+                            "model_state_dict": model.state_dict(),
+                            "stage": stage["name"],
+                            "stage_epoch": stage_epoch,
+                            "global_epoch": global_epoch,
+                            "selection_metric": "lane_iou",
+                            "best_lane_iou": best_lane_iou,
+                            "foreground_miou": foreground_mean_iou,
+                            "validation_loss": validation_loss,
+                            "class_iou": class_iou,
+                            "image_size": image_size,
+                            "num_classes": NUM_CLASSES,
+                            "train_samples": len(train_dataset),
+                            "dev_samples": len(development_dataset),
+                            "args": vars(args),
+                        },
+                        lane_model_out,
+                    )
+
+                    print(
+                        "  Saved new best lane model: "
+                        f"{lane_model_out}"
+                    )
 
                 improved = (
                     foreground_mean_iou
