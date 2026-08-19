@@ -72,8 +72,13 @@ def install_nms_import_shim_if_needed():
 install_nms_import_shim_if_needed()
 
 
-from clrernet_bdd_linear_pack import (  # noqa: E402
+from clrernet_bdd_segment_pack import (  # noqa: E402
     DriveScenePackCLRNetInputs,
+)
+from bdd_lane_geometry import (  # noqa: E402
+    densify_bdd_poly2d,
+    scale_xy,
+    y_direction_changes,
 )
 
 
@@ -109,6 +114,7 @@ def parse_args():
         choices=[
             "cpu",
             "mps",
+            "cuda",
         ],
         default="cpu",
         help=(
@@ -316,35 +322,33 @@ def build_packed_sample(row):
         if not is_painted_lane(obj):
             continue
 
-        points = get_points(obj)
+        poly2d = obj.get("poly2d", [])
 
-        if len(points) < 2:
+        if len(poly2d) < 2:
             continue
 
         raw_candidate_count += 1
 
-        scaled = [
-            (
-                x
-                * TARGET_W
-                / original_w,
-                y
-                * TARGET_H
-                / original_h,
+        try:
+            decoded = densify_bdd_poly2d(
+                poly2d
             )
-            for x, y in points
-        ]
+        except (ValueError, RuntimeError):
+            non_monotonic_count += 1
+            continue
 
-        ordered = make_descending_y(
-            scaled
+        decoded = scale_xy(
+            decoded,
+            sx=TARGET_W / original_w,
+            sy=TARGET_H / original_h,
         )
 
-        if ordered is None:
+        if y_direction_changes(decoded) > 0:
             non_monotonic_count += 1
             continue
 
         lanes.append(
-            flatten_points(ordered)
+            decoded.reshape(-1).tolist()
         )
 
     results = dict(
