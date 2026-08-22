@@ -89,3 +89,5 @@ results/v2/*
 
 # Temporary source backups
 *.pre_8k_backup
+.venv-phase2/
+*:Zone.Identifier

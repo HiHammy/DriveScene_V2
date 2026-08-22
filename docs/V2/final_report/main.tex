@@ -1,0 +1,1240 @@
+\documentclass[11pt]{article}
+
+% ============================================================
+% DriveScene V2 final report skeleton
+% Recommended location in repo:
+%   docs/V2/final_report/main.tex
+% If placed there, RepoRoot=../../.. points to the repository root.
+% ============================================================
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{placeins}
+\usepackage{microtype}
+\usepackage{longtable}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{ifthen}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!50!black,
+    citecolor=blue!50!black,
+    urlcolor=blue!60!black,
+    pdftitle={DriveScene V2: Temporal 3D Scene Understanding System},
+    pdfauthor={Michael Arrant}
+}
+
+\sisetup{
+    round-mode=places,
+    round-precision=3,
+    detect-all
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{DriveScene V2}
+\rhead{Michael Arrant}
+\cfoot{\thepage}
+
+\setlist[itemize]{topsep=3pt,itemsep=2pt,parsep=0pt}
+\setlist[enumerate]{topsep=3pt,itemsep=2pt,parsep=0pt}
+
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.75em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.75em}{}
+
+\newcommand{\RepoRoot}{../../..}
+\newcommand{\ReportTODO}[1]{%
+    \par\noindent\fcolorbox{orange!70!black}{orange!8}{%
+        \parbox{0.94\linewidth}{\textbf{REPORT TODO:} #1}%
+    }\par
+}
+
+\newcommand{\StudyNote}[1]{%
+    \par\noindent\fcolorbox{blue!60!black}{blue!5}{%
+        \parbox{0.94\linewidth}{\textbf{STUDY NOTE --- CONSIDER REMOVING FROM FINAL REPORT:} #1}%
+    }\par
+}
+
+\newcommand{\AuthorNote}[1]{%
+    \par\noindent\fcolorbox{violet!65!black}{violet!5}{%
+        \parbox{0.94\linewidth}{\textbf{AUTHOR NOTE --- KEEP UNTIL FINAL EDIT:} #1}%
+    }\par
+}
+
+\newcommand{\ClaimBoundary}[1]{%
+    \par\noindent\fcolorbox{red!70!black}{red!5}{%
+        \parbox{0.94\linewidth}{\textbf{CLAIM BOUNDARY:} #1}%
+    }\par
+}
+
+% Compile-safe figure helper. If a file is missing, the report shows a box
+% instead of failing compilation.
+\newcommand{\MaybeFigure}[4][0.95\linewidth]{%
+    \begin{figure}[htbp]
+        \centering
+        \IfFileExists{#2}{%
+            \includegraphics[width=#1]{#2}%
+        }{%
+            \fbox{\parbox[c][2.0in][c]{0.88\linewidth}{\centering
+                \textbf{Figure file not found at compile time}\\[4pt]
+                \small The intended repository path is preserved in the LaTeX source.}}
+        }%
+        \caption{#3}
+        \label{#4}
+    \end{figure}
+}
+
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    columns=fullflexible,
+    showstringspaces=false,
+    backgroundcolor=\color{gray!4}
+}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+% ============================================================
+% TITLE PAGE
+% ============================================================
+\begin{titlepage}
+    \centering
+    \vspace*{1.2in}
+
+    {\Huge\bfseries DriveScene V2\par}
+    \vspace{0.25in}
+    {\LARGE Temporal 3D Scene Understanding System\par}
+    \vspace{0.20in}
+    {\large From Frame-Level Perception to Persistent Spatial Reasoning and Prediction\par}
+
+    \vfill
+
+    {\Large Michael Arrant\par}
+    \vspace{0.15in}
+    {\large Technical Report --- Work in Progress\par}
+    \vspace{0.08in}
+    {\large Phases 1--2 drafted; later phases scaffolded\par}
+
+    \vfill
+
+    {\large 2026\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+\pagenumbering{arabic}
+
+% ============================================================
+% ABSTRACT
+% ============================================================
+\begin{abstract}
+DriveScene V2 extends a frame-level driving-scene perception benchmark into a camera-centric temporal scene-understanding system intended to estimate road structure, metric scene geometry, persistent actor state, motion, uncertainty, and short-horizon future behavior. The project is organized into sequential engineering phases so that individual assumptions can be validated before they are integrated into a persistent world model. The phases are therefore an engineering decomposition rather than a collection of independent mini-projects.
+
+The work completed so far addresses two foundational subsystems. Phase 1 rebuilds lane and road perception on BDD100K. A frozen V1 DeepLabV3 baseline produced a lane IoU of 0.1387 on the new V2 development split; retraining the same formulation at an 8,000-image scale increased lane IoU to 0.212, while SegFormer-B2 increased it further to 0.3524 with a foreground mean IoU of 0.5995. A structured-lane branch investigated UFLD V2 and CLRerNet. UFLD's fixed four-lane formulation was shown to be a poor fit to the full BDD100K lane inventory, while the CLRerNet investigation exposed a deeper dataset--representation mismatch: after correcting BDD path semantics, removing invented bottom extrapolation, validating fixed-row targets, and passing a 501-image round-trip check, the stock CLRerNet formulation still failed to memorize an eight-image positive-only BDD diagnostic set. This negative result is retained as an engineering finding rather than hidden by scaling training prematurely.
+
+Phase 2 establishes calibrated metric geometry using nuScenes while preserving RGB-only inference. DriveScene's independently implemented global-to-ego-to-camera transformations matched the official nuScenes devkit across 404 CAM\_FRONT keyframes and 5,364 box centers to floating-point precision. Depth Anything V2 produced strong relative-depth ordering, but its zero-shot VKITTI metric model transferred poorly to nuScenes. Simple global and affine calibration failed, while bounded head-only domain adaptation with sparse projected LiDAR supervision substantially improved metric depth. On a previously untouched two-scene final holdout, the frozen range-balanced model reduced MAE from 4.714 m to 2.856 m and improved four of five depth ranges, although long-range accuracy remained limited. Object-level backprojection experiments further showed that current XYZ error is dominated by representative object depth rather than camera projection mathematics.
+
+The remainder of V2 will consume these outputs to construct occupancy/free-space representations, custom temporal tracking, a persistent world model, motion estimates, trajectory prediction, uncertainty, and controlled CARLA validation. Meter-level and safety-related claims remain explicitly bounded by the available calibration and ground truth.
+\end{abstract}
+
+% ============================================================
+% 1. INTRODUCTION
+% ============================================================
+\section{Introduction}
+\label{sec:introduction}
+
+\subsection{Motivation}
+DriveScene V1 established a reproducible perception benchmark for object detection, tracking, road/lane segmentation, and failure analysis on BDD100K. That work demonstrated an important limitation of visually convincing perception demos: apparently clean tracked videos can hide significant recall loss, scenario-specific weaknesses, and representation failures. In particular, V1 found that ByteTrack increased precision while suppressing many correct detections, and that the semantic lane branch was too weak to support lane-level scene reasoning.
+
+DriveScene V2 changes the central question from \emph{what appears in each frame?} to \emph{what physical scene is believed to exist around the vehicle, how does that belief persist through time, and what is likely to happen next?} The intended final system transforms monocular driving video into a persistent, uncertainty-aware representation of road geometry, free space, surrounding actors, and predicted motion.
+
+\subsection{V1 Foundation and V2 Gap}
+The V1 detector benchmark selected YOLOv8m as the strongest aggregate detector on the curated 12-sequence BDD100K benchmark, while the tracking investigation showed that stock ByteTrack could reduce recall substantially by suppressing unconfirmed or intermittent detections. V1 also explicitly lacked calibrated physical distance, lane instances/topology, persistent world state, motion estimation, trajectory prediction, and uncertainty-aware path-conflict reasoning.
+
+These limitations define the V2 transition:
+\begin{itemize}
+    \item from image-space boxes to approximate physical actor position,
+    \item from frame-local masks to road/lane structure,
+    \item from tracker output to persistent actor state,
+    \item from current-state perception to motion and trajectory prediction, and
+    \item from single confident estimates to uncertainty-aware reasoning.
+\end{itemize}
+
+\subsection{What V1 Established and Why V2 Exists}
+\label{sec:v1-v2-bridge}
+
+DriveScene V2 is not a new project that happens to reuse the DriveScene name. Its architecture is a direct response to measured limitations in V1. \Cref{tab:v1-v2-bridge} makes that dependency explicit.
+
+\begin{table}[htbp]
+\centering
+\caption{V1 evidence and the corresponding V2 architectural response. Values are intentionally limited to the claims established by the V1 benchmark.}
+\label{tab:v1-v2-bridge}
+\begin{tabularx}{\linewidth}{@{}p{0.24\linewidth}p{0.31\linewidth}Y@{}}
+\toprule
+\textbf{V1 evidence} & \textbf{Interpretation} & \textbf{V2 response} \\
+\midrule
+YOLOv8m tuned F1 $\approx 0.750$ & Strongest measured aggregate detector on the curated V1 benchmark, but not universally robust. & Preserve detection continuity while moving beyond frame-level boxes. \\
+Raw YOLOv8m recall $\approx 0.736$ versus YOLOv8m+ByteTrack recall $\approx 0.498$ in the detector/tracker isolation experiment & Tracking can suppress correct measurements even when the detector produced them. & Implement substantive custom temporal state/association logic and evaluate persistence explicitly. \\
+V1 DeepLabV3 lane IoU $\approx 0.138$ & Coarse lane pixels were too weak for lane-level spatial reasoning. & Rebuild semantic road/lane perception and investigate explicit structured lane geometry. \\
+No calibrated physical distance & Image-space size is not a trustworthy metric-distance estimate. & Introduce calibrated camera geometry, metric supervision, and ground-truth validation. \\
+No persistent world state, motion model, trajectory prediction, or uncertainty & V1 could describe individual frames but not maintain a physical scene belief through time. & Build occupancy, persistent actor state, motion estimation, prediction, uncertainty, and path-conflict reasoning. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The transition is therefore architectural rather than cosmetic. V2 is designed to turn frame-level measurements into an evolving internal representation whose errors can be traced from perception through geometry and temporal reasoning.
+
+\subsection{Research Questions}
+\label{sec:research-questions}
+The report is organized around the following questions:
+\begin{enumerate}
+    \item How much can the weak V1 road/lane branch be improved under a controlled BDD100K split, and what remains unresolved after the semantic rebuild?
+    \item Can BDD100K structured lane annotations be represented faithfully by a modern lane-instance detector without silently changing their geometry or semantics?
+    \item Can DriveScene reproduce calibrated nuScenes coordinate transforms and camera projection independently of the official devkit?
+    \item How well does a strong monocular model transfer from relative depth to absolute metric depth on a new driving domain?
+    \item Can sparse projected LiDAR supervision improve metric depth while preserving RGB-only inference and avoiding final-holdout leakage?
+    \item What physical quantity does an object-level monocular depth measurement represent: visible surface, approximate object center, or a measurement that must later be converted into a latent actor state?
+    \item How should road geometry, occupancy, persistent identity, motion, trajectory, and uncertainty ultimately combine into one world model rather than remain isolated modules?
+    \item Which errors propagate downstream, and which claims remain unsupported even when a visualization looks plausible?
+\end{enumerate}
+
+\subsection{How to Read This Report}
+Several terms are used with deliberately narrow meanings throughout the report:
+\begin{itemize}
+    \item \textbf{Development data} may be used for implementation decisions and exploratory diagnostics.
+    \item \textbf{Internal validation} is used for bounded model selection after training/calibration data are separated at the scene level.
+    \item \textbf{Final holdout} is not used for tuning. Once opened for the final Phase 2 metric-depth evaluation, it is considered \emph{consumed} and cannot regain independent-test status.
+    \item \textbf{Frozen} means that a component or decision is treated as fixed unless new evidence demonstrates an implementation error or a materially new hypothesis justifies reopening it.
+    \item \textbf{Ground truth} means externally supplied reference information used only where the source actually provides that physical quantity. A 3D cuboid center and a LiDAR-visible surface are both ground-truth quantities, but they are not the same target.
+\end{itemize}
+
+\StudyNote{A useful mental model is ``measurements versus state.'' A camera model can produce a noisy measurement of visible geometry. Later temporal phases may estimate a latent physical actor state from repeated measurements. A measurement should not be renamed as state merely because both can be written as an XYZ vector.}
+
+\subsection{V2 / V3 Boundary}
+DriveScene V2 asks what exists around the vehicle, where it is approximately located, how it persists and moves, what may happen next, and how uncertain those estimates are. Closed-loop route planning, steering, throttle, braking, and learned control are intentionally outside the V2 definition of done and form the natural boundary for a future V3. This separation prevents the current project from claiming control capability that has not been built or validated.
+
+\subsection{Scope and Claim Boundary}
+DriveScene V2 is a research and portfolio-scale scene-understanding system. It does not control steering, throttle, or braking; it does not claim production-grade autonomy; and it does not report metric distance without calibration and ground-truth validation. LiDAR and simulator state may be used as supervision or evaluation truth, but the camera-centric perception components are not permitted to quietly depend on those sensors at inference time.
+
+% ============================================================
+% 2. SYSTEM ARCHITECTURE
+% ============================================================
+\section{V2 System Architecture and Phase Interdependencies}
+\label{sec:architecture}
+
+The V2 phase sequence is an \textbf{engineering decomposition}, not the final conceptual architecture. Early phases are evaluated independently so that representation and implementation errors can be isolated before the outputs are connected. Later phases progressively enrich the same scene representation.
+
+\begin{center}
+\begin{minipage}{0.88\linewidth}
+\begin{lstlisting}
+Driving video
+    -> Phase 1: lane / road perception
+    -> Phase 2: metric geometry / depth
+    -> Phase 3: occupancy / free space
+    -> Phase 4: custom temporal tracking
+    -> Phase 5: persistent world model
+         + lanes / road geometry
+         + free / occupied / unknown space
+         + persistent object IDs
+         + metric object measurements
+         + temporal history
+    -> Phase 6: motion-state estimation
+    -> Phase 7: trajectory prediction
+    -> Phase 8: uncertainty / path conflict
+    -> Phase 9: CARLA controlled validation
+    -> Phase 10: personal-footage generalization
+    -> Phase 11: ablations / failure propagation
+    -> Phase 12: report / demo / defense
+\end{lstlisting}
+\end{minipage}
+\end{center}
+
+Phase 5 is a major integration point. Earlier modules produce measurements or interpretations; the persistent world model begins combining them into actor-centric state. A future actor record may contain class, persistent ID, image region, metric position measurement, estimated physical state, uncertainty, velocity, lane relation, recent history, and predicted trajectory. Consequently, Phase 2 depth is not a standalone ``depth demo'': it provides metric geometric evidence that later state-estimation and prediction stages consume.
+
+\subsection{Module Validation Versus Integrated Operation}
+During development, individual components are intentionally isolated. For example, Phase 2 sometimes uses a nuScenes ground-truth object region so that depth/backprojection error can be measured without mixing in detector error. Likewise, SegFormer is benchmarked independently before its output is consumed by later occupancy logic. These are \emph{module-validation experiments}; they are not the final system interface.
+
+The final architecture instead treats upstream outputs as measurements that progressively update a shared scene representation. A component being evaluated alone should therefore not be interpreted as an architectural claim that it will remain isolated in the finished system.
+
+\subsection{Project-Wide Claim Vocabulary}
+\begin{table}[htbp]
+\centering
+\caption{Claim vocabulary used throughout DriveScene V2.}
+\label{tab:claim-vocabulary}
+\begin{tabularx}{\linewidth}{@{}p{0.22\linewidth}Y@{}}
+\toprule
+\textbf{Term} & \textbf{Meaning in this report} \\
+\midrule
+Measurement & Direct output associated with current sensor evidence, such as a semantic mask, image-space detection, or object-associated metric depth. \\
+Estimated state & A latent physical quantity inferred from one or more measurements, typically with temporal history and uncertainty. \\
+Ground truth & Reference information supplied by annotations, LiDAR, or simulator state for the quantity actually represented by that source. \\
+Camera-only inference & The deployed model receives camera imagery only; LiDAR may still be used during training or evaluation. \\
+Metric result & A quantity in physical units whose coordinate system and ground-truth comparison are explicitly validated. \\
+Qualitative result & A visual/generalization observation without sufficient ground truth for a defensible numerical accuracy claim. \\
+Final holdout & Data withheld from architecture/hyperparameter selection and opened only after the relevant method is frozen. \\
+Consumed holdout & A former final holdout that has been opened; it may be visualized descriptively but may not be reused for tuning while retaining an ``independent'' claim. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\ClaimBoundary{Bird's-eye-view drawings, colored depth maps, and projected boxes are visualizations. They are not by themselves evidence of physical 3D understanding. Metric claims require a calibrated transform chain and an appropriate physical reference target.}
+
+% ============================================================
+% 3. DATASETS AND GOVERNANCE
+% ============================================================
+\section{Datasets, Coordinate Systems, and Experimental Governance}
+\label{sec:data}
+
+\subsection{BDD100K: Continuity Dataset}
+BDD100K remains the primary continuity dataset across V1 and V2. It supports real-world detection, lane/road perception, tracking comparisons, scenario analysis, and failure review. The locally available V2 lane source contains 10,000 matched images and labels. The V2 manifest partitions these into 8,000 training images, 1,000 development images, and a 1,000-image holdout.
+
+The V2 lane split manifest is:
+\begin{lstlisting}
+data/manifests/v2/bdd100k_lane_split.csv
+\end{lstlisting}
+
+Although the local image source resides under BDD100K's public \texttt{val} directory, that original folder name is \emph{not} the V2 experimental split. DriveScene deliberately repurposes those 10,000 matched image/label pairs into its own 8,000/1,000/1,000 train/development/holdout partition. The manifest above is authoritative for V2 and must be used when interpreting every Phase 1 result.
+
+\subsection{nuScenes: Metric Geometry Dataset}
+BDD100K does not provide the calibrated metric 3D supervision needed for Phase 2. nuScenes is therefore added as a \emph{metric-geometry validation dataset}, not as a replacement for BDD100K. nuScenes provides calibrated cameras, ego pose, metric 3D annotations, and LiDAR measurements. The project remains camera-centric: CAM\_FRONT RGB is the model input, while LiDAR is used only as a measuring instrument for training or evaluation where explicitly stated.
+
+
+Phase 2 uses \textbf{nuScenes v1.0-mini} as a deliberately bounded geometry-development benchmark. Mini contains 10 scenes and is small enough to support repeated local experiments while still exposing real calibration, asynchronous sensors, 3D annotations, and scene-level splitting. It is not treated as evidence of broad autonomous-driving generalization. In particular, a two-scene final holdout inside nuScenes-mini is useful for testing whether a frozen method transfers to unseen mini scenes, but it is statistically small and should not be described as a universal test set.
+
+\StudyNote{Why keep BDD100K and add nuScenes instead of switching datasets? BDD100K preserves the real-world V1 continuity tasks. nuScenes supplies the missing ``measuring tape'': calibration, poses, metric 3D boxes, and LiDAR. Their roles are complementary rather than competitive.}
+
+\subsection{Phase 2 Scene Splits}
+A scene-level split prevents frame leakage across temporally adjacent samples. The eight development scenes were later subdivided into six calibration/training scenes and two internal-validation scenes. Two final scenes remained untouched until the metric-depth method was frozen.
+
+\begin{table}[htbp]
+\centering
+\caption{nuScenes-mini Phase 2 scene governance.}
+\label{tab:nuscenes-split}
+\begin{tabularx}{\linewidth}{lY}
+\toprule
+Role & Scenes \\
+\midrule
+Calibration / training & scene-0061, scene-0757, scene-0916, scene-1077, scene-1094, scene-1100 \\
+Internal validation & scene-0655, scene-0796 \\
+Final holdout & scene-0103, scene-0553 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The final holdout was consumed only after the metric-depth architecture, loss, epoch count, and checkpoint were frozen. Those scenes must not be reused for metric-depth model selection.
+
+\subsection{Coordinate Frames and Sign Conventions}
+\label{sec:coordinate-conventions}
+A physically meaningful V2 result must identify the coordinate frame in which it is expressed. \Cref{tab:coordinate-conventions} records the conventions used by the current Phase 2 implementation.
+
+\begin{table}[htbp]
+\centering
+\caption{Coordinate systems used in the current DriveScene geometry work.}
+\label{tab:coordinate-conventions}
+\begin{tabularx}{\linewidth}{@{}p{0.16\linewidth}p{0.25\linewidth}Y@{}}
+\toprule
+\textbf{Frame} & \textbf{Origin / units} & \textbf{Axis convention and use} \\
+\midrule
+Image & Top-left pixel; pixels & $u$ increases right; $v$ increases downward. Used for masks, detections, projected boxes, and image anchors. \\
+Camera & CAM\_FRONT optical frame; meters & $+X$ points image-right, $+Y$ image-down, and $+Z$ forward along the optical axis. Current Phase 2 object XYZ is expressed here. \\
+Ego / vehicle & Vehicle reference frame; meters & nuScenes convention: $+x$ forward, $+y$ left, $+z$ up. This is a natural candidate for later persistent world state. \\
+Global & Dataset map/world frame; meters & Fixed world coordinates used to connect asynchronous ego poses and sensor measurements. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The current camera-frame backprojection is
+\begin{align}
+X &= \frac{(u-c_x)Z}{f_x}, \\
+Y &= \frac{(v-c_y)Z}{f_y}, \\
+Z &= Z,
+\end{align}
+where $Z$ is forward optical-axis depth. A later ego-centric actor-state representation must explicitly transform these camera measurements rather than silently reusing the same variable names under a different axis convention.
+
+\StudyNote{A common source of bugs in 3D perception code is writing every position as \texttt{(x,y,z)} and forgetting that ``x'' can mean image-right in one frame and vehicle-forward in another. The frame is part of the value.}
+
+\subsection{Evaluation Governance}
+The project uses split governance as a scientific control, not merely as file organization. Phase 1 model selection uses the BDD development partition while the 1,000-image BDD holdout remains sealed. Phase 2 first separates eight nuScenes development scenes from two final-evaluation scenes, then divides the eight development scenes into six calibration/training scenes and two internal-validation scenes. The final metric-depth method is frozen before opening the two final scenes.
+
+Once the final Phase 2 holdout was opened, \texttt{scene-0103} and \texttt{scene-0553} became \textbf{consumed}. Their results may support the frozen-method claim and later descriptive visualization, but no architecture, checkpoint, loss, calibration, or hyperparameter may be changed in response to those outcomes while still calling them independent final evidence.
+
+% ============================================================
+% 4. EVALUATION METRICS
+% ============================================================
+\section{Evaluation Metrics and Statistical Conventions}
+\label{sec:metrics}
+
+\subsection{Semantic Segmentation Metrics}
+For class $c$, intersection over union is
+\begin{equation}
+\mathrm{IoU}_c = \frac{TP_c}{TP_c + FP_c + FN_c}.
+\end{equation}
+Overall mean IoU averages across all semantic classes, including background. DriveScene also reports \textbf{foreground mean IoU}, which averages only the three non-background classes: main drivable area, alternative drivable area, and lane. Lane IoU is reported separately because a strong broad-region score can hide weak thin-lane geometry.
+
+\subsection{Relative-Depth Ordering}
+Relative-depth evaluation asks whether the model correctly orders two objects in the same image rather than whether it predicts their distance in meters. If object $i$ is physically nearer than object $j$, the prediction is counted as correct when the relative-depth scores preserve that ordering. Accuracy is reported for pairs separated by at least 2 m, 5 m, and 10 m of true camera-frame forward depth.
+
+\subsection{Metric-Depth Error}
+For predicted depth $\hat z_i$ and ground-truth depth $z_i$:
+\begin{align}
+\mathrm{MAE} &= \frac{1}{N}\sum_i |\hat z_i-z_i|,\\
+\mathrm{RMSE} &= \sqrt{\frac{1}{N}\sum_i(\hat z_i-z_i)^2},\\
+\mathrm{Rel} &= \frac{1}{N}\sum_i\frac{|\hat z_i-z_i|}{z_i}.
+\end{align}
+Median absolute error is also retained because a small number of extreme long-range errors can strongly influence the mean. $\delta_1$ reports the percentage of predictions satisfying
+\begin{equation}
+\max\left(\frac{\hat z_i}{z_i},\frac{z_i}{\hat z_i}\right) < 1.25.
+\end{equation}
+
+\subsection{Range-Specific and Macro-Bin Error}
+Metric depth is broken into five true-depth ranges: 1--10 m, 10--20 m, 20--40 m, 40--60 m, and 60--80 m. A standard aggregate MAE is \textbf{point weighted}: a depth range with many LiDAR returns contributes more strongly. The \textbf{macro-bin MAE} instead computes the MAE inside each of the five bins and averages those five values equally. Macro-bin error is therefore useful for model selection when the physical goal is broad range coverage rather than optimization for the densest near-range supervision.
+
+\StudyNote{Point-weighted MAE asks, roughly, ``How wrong is a random supervised LiDAR point?'' Macro-bin MAE asks, ``How wrong are we across near, medium, and far operating ranges if each range matters equally?'' Neither is universally superior; they answer different questions.}
+
+\subsection{Do Not Mix Surface-Depth and Object-Center Metrics}
+Two Phase 2 experiments report errors in meters but evaluate different physical targets:
+\begin{itemize}
+    \item \textbf{Dense/sparse LiDAR metric-depth evaluation}: the target is the measured visible surface depth at projected LiDAR points.
+    \item \textbf{Object-level XYZ evaluation}: one representative depth is sampled from an object image region and compared against a nuScenes 3D cuboid-center position.
+\end{itemize}
+A 2.856 m final-holdout surface-depth MAE and a roughly 5.083 m object-center Z MAE are therefore not competing estimates of the same quantity.
+
+\ClaimBoundary{Every numerical result in meters must identify the target being measured. ``Depth error'' without saying surface depth, cuboid-center depth, or another physical quantity is too ambiguous for this report.}
+
+% ============================================================
+% 5. PHASE 1
+% ============================================================
+\section{Phase 1 --- Lane and Road Perception Rebuild}
+\label{sec:phase1}
+
+\ClaimBoundary{Phase 1 closes the current \emph{semantic road/lane rebuild} and preserves a structured-lane negative result. It does \textbf{not} demonstrate the complete lane-topology requirement from the V2 assignment. Separate lane instances, ego-lane assignment, adjacency/connectivity, and actor-to-lane relationships remain unresolved and must not be implied by the SegFormer semantic score.}
+
+\subsection{Phase 1 Objective}
+V1 collapsed structured BDD100K lane annotations into a generic semantic lane class. This was sufficient for a coarse segmentation baseline but not for lane-instance geometry, ego-lane assignment, or later world-model reasoning. Phase 1 therefore pursued two complementary tracks:
+\begin{enumerate}
+    \item strengthen semantic road/lane segmentation, and
+    \item investigate explicit structured-lane representations.
+\end{enumerate}
+
+\subsection{Controlled V1 Baseline on the V2 Development Split}
+The frozen V1 DeepLabV3-MobileNetV3 checkpoint was evaluated on the new 1,000-image V2 development set, which excluded the original small V1 segmentation sample. This provides a controlled baseline for later V2 training.
+
+\begin{table}[htbp]
+\centering
+\caption{Frozen V1 DeepLabV3 checkpoint evaluated on the V2 development split.}
+\label{tab:v1-v2-dev}
+\begin{tabular}{lr}
+\toprule
+Metric & Result \\
+\midrule
+Pixel accuracy & 0.8935 \\
+Overall mIoU & 0.4770 \\
+Foreground mIoU & 0.3298 \\
+Drivable IoU & 0.5493 \\
+Alternative-area IoU & 0.3014 \\
+Lane IoU & 0.1387 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Why the V1 numbers appear in two forms.}
+The V1 final report and the V2 controlled baseline do not quote exactly the same foreground mIoU because they are different evaluations. V1 reported approximately 0.305 foreground mIoU on its original segmentation evaluation, whereas the frozen V1 checkpoint produced approximately 0.3298 foreground mIoU when re-evaluated on the new 1,000-image V2 development split. The V2 lane-IoU baseline of 0.1387 refers to this controlled re-evaluation. These values should not be mixed as though they were one experiment.
+
+\subsection{DeepLabV3 Data-Scale Experiment}
+To isolate whether V1 was primarily data-limited, the same four-class semantic formulation was retrained on 8,000 BDD100K images at 288$\times$512 resolution using class-weighted cross entropy plus foreground Dice loss. The model used eight classifier-head epochs followed by twenty full-network fine-tuning epochs.
+
+The 8,000-image experiment improved lane IoU from 0.1387 to 0.212 and foreground mIoU from 0.3298 to 0.4904. This established that V1 was meaningfully data-limited, but the lane class remained substantially weaker than broad drivable-region segmentation. The result motivated an architectural change rather than additional epochs on the same formulation.
+
+\paragraph{Why SegFormer-B2 was selected.}
+After the controlled DeepLabV3 scale experiment showed that more data helped but did not remove the lane bottleneck, the next experiment intentionally changed architecture while preserving the same four-class target and 8k/1k split. SegFormer-B2 was chosen as a substantially stronger pretrained transformer-based semantic segmentation model that remained feasible on local hardware. The goal was not to claim that transformers are intrinsically superior, but to test whether a higher-capacity modern segmentation backbone could improve the same target formulation before abandoning semantic segmentation entirely.
+
+\subsection{SegFormer-B2 Semantic Rebuild}
+SegFormer-B2 was evaluated under the same 8,000-image training / 1,000-image development split and the same four semantic classes: background, drivable, alternative, and lane. The ADE20K-pretrained segmentation head was replaced with a four-class DriveScene classifier. Input resolution remained 288$\times$512 so that the architecture comparison did not also change spatial resolution.
+
+Training used four decode-head-only epochs followed by eight full-network fine-tuning epochs. On Apple MPS, a backward limitation required physical batch size 1; this constraint was treated as an engineering/runtime issue rather than a model-quality result.
+
+\begin{table}[htbp]
+\centering
+\caption{Semantic lane/road progression on the V2 development split.}
+\label{tab:semantic-progression}
+\begin{tabular}{lccc}
+\toprule
+Model / experiment & Foreground mIoU & Lane IoU & Notes \\
+\midrule
+Frozen V1 DeepLabV3 & 0.3298 & 0.1387 & controlled V2-dev baseline \\
+8k DeepLabV3 & 0.4904 & 0.2120 & same formulation, more data \\
+8k SegFormer-B2 & 0.5995 & 0.3524 & selected V2 semantic baseline \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the same 8,000-image scale, SegFormer-B2 increased lane IoU from 0.212 to 0.3524, an absolute gain of 0.1404 and an approximately 66\% relative increase. The best foreground checkpoint reached foreground mIoU 0.5995 at epoch 11; the best lane checkpoint reached lane IoU 0.3524 at epoch 12. The full 8k SegFormer run required approximately 441.06 minutes (7.35 hours).
+
+SegFormer-B2 is therefore frozen as the current semantic road/lane baseline. It is not assumed to be the maximum achievable segmentation performance; it is the validated interface that allows the project to proceed to downstream geometry while preserving a clear quantitative improvement over V1.
+
+\ReportTODO{The project log documents SegFormer qualitative outputs under \texttt{results/v2/segformer\_b2\_8k\_full\_dev/visualizations/}, but the most recent live file listing did not show those artifacts. Locate the live SegFormer result directory before inserting the final strong/middle/worst figure. Do not fabricate a path.}
+
+\subsection{Structured Lane Representation: UFLD V2 Feasibility}
+A structured-lane model is attractive because it preserves explicit lane geometry instead of reducing every lane to thick semantic pixels. UFLD V2 was first investigated as a row/column-anchor representation. The representation itself was compatible with BDD polylines, but the standard four-lane output formulation was not a natural fit to the full BDD lane inventory.
+
+Across the 9,000-image train+development set, 5,178 images (57.53\%) contained more than four raw parallel non-crosswalk lane candidates. After an exploratory duplicate-boundary grouping heuristic, 3,790 images (42.11\%) still contained more than four grouped boundaries. The maximum grouped count was 25. Forcing the full BDD lane task into four slots would therefore discard substantial annotated geometry or require a narrower ego-centric task definition.
+
+UFLD was not trained at scale. The feasibility study served as a representation audit and motivated investigation of a detector with a more flexible number of lane instances.
+
+\subsection{CLRerNet Adaptation Investigation}
+\subsubsection{BDD Path Semantics: Why the Third Coordinate Matters}
+BDD/Scalabel \texttt{poly2d} points are not merely anonymous $(x,y)$ vertices. The point representation also contains a path type. In the path convention used by these annotations, the first point begins a path, an \texttt{L} entry denotes a line-to operation, and \texttt{C} entries participate in cubic B\'ezier curve geometry. Discarding that type information before reconstruction can therefore change the source curve itself.
+
+This became critical because the first DriveScene parser reduced each point to $(x,y)$ immediately. Early diagnostics consequently compared CLRerNet's cubic sampling with a DriveScene piecewise-linear interpretation of geometry that had already lost the original C/L semantics.
+
+\subsubsection{Superseded Early Conclusion}
+An early target visualization showed large artificial hooks when cubic interpolation was applied through sparse BDD points. Replacing that interpolation with piecewise-linear sampling visually removed the hooks, and the linear adapter initially appeared validated. That conclusion was later \textbf{superseded}: the parser had discarded BDD path-type information before either reconstruction was attempted. The correct lesson was not simply ``linear is better than cubic.'' The correct lesson was that the original BDD path must first be decoded according to its source semantics, and only then converted into CLRerNet's fixed-row representation.
+
+\StudyNote{For a cubic B\'ezier segment with endpoints $P_0,P_3$ and control points $P_1,P_2$, the curve is $B(t)=(1-t)^3P_0+3(1-t)^2tP_1+3(1-t)t^2P_2+t^3P_3$. Treating control points as ordinary polyline vertices changes the curve. This formula is useful for defense/study but may be cut from the final paper if space is tight.}
+
+CLRerNet was selected as the next structured-lane candidate because its prior-based detector is not fundamentally limited to four lane slots. The investigation became one of the most important engineering findings in Phase 1 because a functioning training loop and decreasing loss initially gave a misleading impression of progress.
+
+\subsubsection{Initial integration and CUDA validation}
+The official CLRerNet repository was pinned at commit
+\begin{lstlisting}
+dae038f67da57e292e5293a68c9c1c2922de13c2
+\end{lstlisting}
+and reproduced on the RTX 2080 SUPER CUDA workstation. PyTorch, MMCV, MMDetection, the upstream custom CUDA lane-NMS extension, forward loss, backward propagation, finite gradients, optimizer updates, and checkpoint loading were all validated. A one-image DriveScene smoke test completed successfully in 0.74 s of model-step time on CUDA.
+
+This proved that the software and GPU execution path worked. It did \emph{not} prove that the BDD target representation was semantically correct.
+
+\subsubsection{Target-semantics failure and adapter correction}
+The original BDD-to-CLRerNet adapter discarded BDD \texttt{poly2d} point-type information and treated the remaining x/y samples as ordinary polyline vertices. Subsequent investigation also showed that stock-style bottom extrapolation could create valid-looking but invented supervision below the annotated visible segment. Removing extrapolation without preserving fixed-row indices would introduce a different error by shifting genuine segment samples to the wrong target rows.
+
+The target path was therefore rebuilt to:
+\begin{itemize}
+    \item preserve BDD path-type semantics,
+    \item reconstruct only the true visible painted-marking path,
+    \item sample the validated path on CLRerNet's fixed 72 rows,
+    \item preserve actual row indices using a segment-aware packer, and
+    \item remove artificial bottom continuation.
+\end{itemize}
+
+The corrected source-path decoder was audited over 36,361 painted parallel markings with zero decode failures. A 501-image source-to-target-to-image round-trip check produced zero failures, and visual overlays confirmed that corrected targets followed the intended BDD source geometry.
+
+\MaybeFigure[0.82\linewidth]{figures/01_clrernet_target_roundtrip.png}{Representative segment-aware BDD-to-CLRerNet target round trip. The purpose of this diagnostic is to validate target geometry before interpreting training behavior.}{fig:clrernet-roundtrip}
+
+\subsubsection{Corrected tiny-set memorization failure}
+After the target interface had passed numerical and visual validation, a positive-only eight-image memorization test was rerun with ImageNet-pretrained DLA-34, batch size 4, 100 epochs, AdamW, learning rate $6\times10^{-4}$, and no development or final-holdout access. The corrected run encoded 40 lane targets.
+
+At epoch 100, the average total loss was 13.321, with classification loss 0.621, regression loss 9.173, and LaneIoU loss 3.526. Despite the reduction in training loss, predictions on the same eight training images remained geometrically poor: many predictions occupied unrelated regions, crossed sky/buildings/vehicle hoods, retained weak lane-prior-like shapes, and showed low maximum confidence (approximately 0.22--0.34).
+
+\MaybeFigure[0.92\linewidth]{figures/02_clrernet_memorization_failure.jpg}{Representative corrected-target CLRerNet memorization visualization. A working optimizer and decreasing loss were not sufficient to produce valid BDD visible-lane geometry.}{fig:clrernet-failure}
+
+\subsubsection{Phase 1 interpretation}
+The final conclusion is deliberately narrower than ``CLRerNet is bad.'' The evidence supports the following statement:
+
+\begin{quote}
+The current stock CLRerNet training formulation, when supplied with correctly encoded visible BDD painted-marking segments, could not memorize an eight-image positive-only diagnostic set under the tested configuration.
+\end{quote}
+
+The leading interpretation is a deeper mismatch between BDD100K's visible marking-segment semantics and CLRerNet's lane-instance priors, assignment behavior, and training assumptions, which were developed around benchmark lane curves that behave more like long row-sampled instances.
+
+The branch was therefore frozen rather than scaled to 256, 1,000, or 8,000 images. This is an engineering scope decision: more data is useful for generalization only after the model can fit the task on a tiny controlled set.
+
+\begin{table}[htbp]
+\centering
+\caption{Final CLRerNet adaptation checkpoint.}
+\label{tab:clrernet-checkpoint}
+\begin{tabularx}{\linewidth}{Yc}
+\toprule
+Diagnostic / subsystem & Status \\
+\midrule
+CUDA / OpenMMLab execution & PASS \\
+Pretrained backbone loading & PASS \\
+BDD point-type/path decoding & PASS \\
+True visible-path reconstruction & PASS \\
+Stock 72-row coverage audit & PASS \\
+Segment-aware target packing & PASS \\
+501-image numerical/visual round trip & PASS \\
+Corrected 8-image memorization & FAIL \\
+Large CLRerNet scale-up & NOT JUSTIFIED \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{What Phase 1 Still Does Not Provide}
+The semantic branch is strong enough to become the frozen V2 road/lane evidence layer, but the structured-lane branch did not produce a deployable BDD lane-instance model. Consequently the following V2 capabilities are \emph{not yet demonstrated}: explicit lane-instance identity, ego-lane assignment, lane adjacency/connectivity, lane-topology persistence, and actor-to-lane association. Later phases may use semantic lane/road evidence while these structured capabilities remain a documented limitation, or a later targeted lane representation may be reopened under a new hypothesis.
+
+\AuthorNote{Do not let the final report's word ``Phase 1 complete'' be interpreted as ``all lane requirements complete.'' The actual completion claim is narrower: semantic perception baseline frozen; CLRerNet-on-BDD branch frozen as a negative engineering result.}
+
+\subsection{Phase 1 Outcome}
+Phase 1 produced both a successful baseline and a negative structured-lane result. SegFormer-B2 materially improved semantic road/lane perception and is frozen as the downstream semantic interface. The CLRerNet branch demonstrated that architecture transfer requires agreement among source annotation semantics, target geometry, sampling, assignment/loss assumptions, and inference decoding. A healthy loss curve is not evidence of correct learned geometry when the data-model interface is mismatched.
+
+% ============================================================
+% 5. PHASE 2
+% ============================================================
+\section{Phase 2 --- Calibration and Metric Geometry}
+\label{sec:phase2}
+
+\subsection{Phase 2 Objective}
+Phase 2 moves DriveScene from image coordinates into calibrated physical geometry. Its purpose is not simply to display a monocular depth heatmap. The objective is to establish a defensible chain from camera pixels to approximate metric scene measurements that later occupancy, tracking, world-model, motion, and prediction stages can consume.
+
+The central rule is:
+\begin{quote}
+No meter-level claim is valid unless it is supported by calibration and ground-truth validation.
+\end{quote}
+
+\subsection{Coordinate Frames and Camera Projection}
+For a camera-frame point $(X,Y,Z)$ and intrinsic matrix
+\[
+K =
+\begin{bmatrix}
+ f_x & 0 & c_x \\
+ 0 & f_y & c_y \\
+ 0 & 0 & 1
+\end{bmatrix},
+\]
+the image projection is
+\begin{align}
+    u &= f_x \frac{X}{Z} + c_x, \\
+    v &= f_y \frac{Y}{Z} + c_y.
+\end{align}
+Given a pixel $(u,v)$ and a metric forward depth $Z$, backprojection is
+\begin{align}
+    X &= \frac{(u-c_x)Z}{f_x}, \\
+    Y &= \frac{(v-c_y)Z}{f_y}, \\
+    Z &= Z.
+\end{align}
+
+For the first inspected nuScenes CAM\_FRONT sample,
+\[
+ f_x=f_y=1266.4172,\qquad
+ c_x=816.2670,\qquad
+ c_y=491.5071.
+\]
+The calibrated principal point differs from the geometric image center, reinforcing the need to use actual camera metadata rather than width/2 and height/2 assumptions.
+
+\MaybeFigure[0.78\linewidth]{figures/03_nuscenes_principal_point.jpg}{CAM\_FRONT geometric image center compared with the calibrated principal point.}{fig:principal-point}
+
+\subsection{Global-to-Ego-to-Camera Transform Validation}
+DriveScene independently implemented the rigid-transform chain
+\[
+\text{GLOBAL}\rightarrow\text{EGO}\rightarrow\text{CAMERA}\rightarrow\text{IMAGE}.
+\]
+A single-frame comparison first matched 48 object centers against the official devkit. The test was then expanded across all 404 nuScenes-mini CAM\_FRONT keyframes and 5,364 box centers. Mean XYZ disagreement with the official camera-frame coordinates was approximately $2.7\times10^{-14}$ m and maximum disagreement approximately $2.85\times10^{-13}$ m, far below the $10^{-9}$ m test tolerance. These differences are floating-point numerical noise rather than physical localization error.
+
+The transform implementation is therefore frozen infrastructure unless later evidence identifies a bug.
+
+\MaybeFigure[0.82\linewidth]{figures/04_nuscenes_manual_3d_box.jpg}{Manual metric 3D cuboid construction and projection through the independently implemented transform chain.}{fig:manual-box}
+
+\subsection{Why Depth Anything V2 Was Used}
+Depth Anything V2 was selected as the monocular-depth foundation because it provides both a strong pretrained relative-depth model and an official outdoor metric-depth variant, allowing Phase 2 to test the important distinction between ordinal scene geometry and meter-level transfer. The ViT-S/Small variant was chosen as a practical local-compute compromise for the RTX 2080 SUPER. The official Virtual KITTI metric checkpoint provides an outdoor model with an 80 m maximum depth, making it a defensible zero-shot starting hypothesis rather than a DriveScene-trained metric solution.
+
+\ClaimBoundary{Using an official metric checkpoint does not make its outputs trustworthy meters on nuScenes. Metric validity is established only by the subsequent nuScenes calibration and LiDAR-ground-truth comparisons.}
+
+\subsection{Relative-Depth Baseline}
+Depth Anything V2 ViT-S was first evaluated as a relative-depth estimator using CAM\_FRONT RGB only. nuScenes ground truth was used only to score near/far ordering among sufficiently separated vehicles within the same frame. Relative score magnitudes were not compared across unrelated images.
+
+\begin{table}[htbp]
+\centering
+\caption{Development-set relative-depth ordering accuracy.}
+\label{tab:relative-depth}
+\begin{tabular}{lrrr}
+\toprule
+Minimum true separation & Correct & Total & Accuracy \\
+\midrule
+$\geq 2$ m & 2,312 & 2,502 & 92.41\% \\
+$\geq 5$ m & 2,105 & 2,242 & 93.89\% \\
+$\geq 10$ m & 1,738 & 1,817 & 95.65\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+This establishes strong relative ordering but does not support meter-level claims.
+
+\MaybeFigure[0.86\linewidth]{figures/05_relative_depth_single_frame.jpg}{Single-frame qualitative and object-ordering relative-depth diagnostic. Relative-depth values are not interpreted as meters.}{fig:relative-depth}
+
+\subsection{Zero-Shot Metric Depth and LiDAR Ground Truth}
+\subsubsection{How Sparse LiDAR Becomes Camera-Depth Ground Truth}
+nuScenes LiDAR and CAM\_FRONT are not assumed to be captured at exactly the same timestamp. Each LiDAR point is transformed through
+\begin{center}
+\texttt{LIDAR sensor $\rightarrow$ ego@LiDAR $\rightarrow$ global $\rightarrow$ ego@camera $\rightarrow$ camera $\rightarrow$ image}.
+\end{center}
+Only points with valid positive camera-frame depth and projections inside the camera image are retained. When multiple LiDAR returns map to the same integer image pixel in the dense evaluator, the nearest physical surface is retained. The RGB depth network still predicts a dense image; metric error is evaluated only at pixels where projected LiDAR supplies a defensible physical target.
+
+\StudyNote{The supervision density is tiny as a percentage of all image pixels, but that does not mean ``only a few labels.'' Roughly three thousand projected metric surface measurements are available per training frame. The important questions are spatial/range coverage and bias, not just percentage of pixels.}
+
+The official Depth Anything V2 Metric VKITTI ViT-S checkpoint outputs depth in meters with a configured maximum depth of 80 m. Initial box-center comparisons were treated cautiously because dense monocular depth corresponds to visible surfaces while nuScenes 3D annotations describe cuboid centers.
+
+The primary dense metric evaluator uses projected LiDAR surface measurements as the physical reference. Because the sensors are asynchronous, each point follows the time-aware chain
+\[
+\text{LiDAR sensor}\rightarrow
+\text{ego@LiDAR}\rightarrow
+\text{global}\rightarrow
+\text{ego@camera}\rightarrow
+\text{camera}\rightarrow
+\text{image}.
+\]
+The model input remains RGB only; LiDAR is evaluation truth.
+
+\MaybeFigure[0.92\linewidth]{figures/06_lidar_projection_overlay.jpg}{Projected nuScenes LiDAR points over CAM\_FRONT. This diagnostic validates that the metric ground-truth points align plausibly with road and object surfaces.}{fig:lidar-overlay}
+
+Across the eight-scene development split, the zero-shot metric model was evaluated on 1,005,804 projected LiDAR/image comparisons.
+
+\begin{table}[htbp]
+\centering
+\caption{Zero-shot VKITTI metric-depth performance on the nuScenes development split.}
+\label{tab:zero-shot-depth}
+\begin{tabular}{lr}
+\toprule
+Metric & Result \\
+\midrule
+MAE & 6.526 m \\
+Median absolute error & 3.300 m \\
+RMSE & 10.394 m \\
+Mean relative error & 36.45\% \\
+$\delta_1$ & 29.61\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Range-specific MAE increased strongly with distance: 2.472 m at 1--10 m, 4.989 m at 10--20 m, 9.991 m at 20--40 m, 18.154 m at 40--60 m, and 28.976 m at 60--80 m. The central Phase 2 distinction was therefore established: strong relative-depth ordering does not imply reliable absolute metric depth.
+
+\subsection{Calibration Hypotheses}
+Before modifying neural-network weights, Phase 2 tested whether simple calibration could remove the domain mismatch.
+
+\subsubsection{Global scale and affine mapping}
+A six-scene calibration split was used to fit a global scale and a global affine map, with evaluation on the two internal-validation scenes. The fitted scale-only coefficient was 1.0323; the affine mapping used scale 0.8637 and offset 3.9684 m. Both worsened internal-validation MAE relative to the raw model.
+
+\begin{table}[htbp]
+\centering
+\caption{Internal-validation metric-depth calibration results.}
+\label{tab:calibration-results}
+\begin{tabular}{lrrrr}
+\toprule
+Method & MAE (m) & Median AE (m) & Rel. error & $\delta_1$ \\
+\midrule
+Raw & 6.015 & 3.768 & 42.38\% & 19.87\% \\
+Global scale & 6.518 & 4.266 & 46.46\% & 16.04\% \\
+Global affine & 7.287 & 5.662 & 62.68\% & 16.71\% \\
+Monotonic, clamped tails & 4.583 & 2.061 & 26.73\% & 63.29\% \\
+Monotonic, tail-safe & 4.614 & 2.065 & 27.12\% & 63.57\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Signed-residual analysis showed both systematic range compression and meaningful scene dependence. A monotonic calibration improved aggregate near/mid-range performance, but naive endpoint clamping catastrophically collapsed long-range predictions. A slope-one tail extrapolation corrected that artifact, yet the resulting mapping remained worse than raw depth in the 40--80 m range. The calibration path was therefore frozen rather than expanded into progressively more complex post-processing.
+
+\subsection{Sparse LiDAR Supervision Audit}
+The six calibration/training scenes contain 242 CAM\_FRONT frames and 761,165 projected LiDAR metric labels, with a mean of 3,145.3 labels per frame. Direct supervision covers only approximately 0.2184\% of image pixels, but the occupied road/object region is spatially broad: a 4$\times$8 grid contained a mean of 26.07 occupied cells per frame.
+
+The supervision is strongly range-imbalanced:
+\begin{table}[htbp]
+\centering
+\caption{Sparse metric-depth training supervision by true range.}
+\label{tab:sparse-depth}
+\begin{tabular}{lrr}
+\toprule
+Range & Points & Share \\
+\midrule
+1--10 m & 312,939 & 41.11\% \\
+10--20 m & 187,913 & 24.69\% \\
+20--40 m & 194,153 & 25.51\% \\
+40--60 m & 51,589 & 6.78\% \\
+60--80 m & 14,571 & 1.91\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The audit justified a bounded domain-adaptation experiment while making range-specific evaluation mandatory.
+
+\subsection{Head-Only Metric-Depth Adaptation}
+\begin{table}[htbp]
+\centering
+\caption{Controlled configuration shared by the two bounded head-only metric-depth adaptation runs.}
+\label{tab:metric-training-config}
+\begin{tabularx}{\linewidth}{@{}p{0.30\linewidth}Y@{}}
+\toprule
+\textbf{Item} & \textbf{Configuration} \\
+\midrule
+Initialization & Official Depth Anything V2 Metric ViT-S VKITTI checkpoint \\
+Model input & CAM\_FRONT RGB only \\
+Training supervision & Sparse projected LIDAR\_TOP camera-frame surface depth \\
+Encoder & DINOv2 encoder frozen \\
+Trainable component & DPT metric-depth head only \\
+Trainable parameters & 2,728,513 \\
+Frozen parameters & 22,056,576 \\
+Training data & 6 nuScenes-mini scenes, 242 CAM\_FRONT frames \\
+Internal validation & 2 scenes, 81 CAM\_FRONT frames \\
+Optimizer & AdamW, weight decay 0.01 \\
+Initial learning rate & $5\times10^{-5}$ \\
+Schedule & 3 epochs, polynomial learning-rate decay \\
+Depth bins & 1--10, 10--20, 20--40, 40--60, 60--80 m \\
+Bin participation & A frame/bin contributes to balanced SiLog when it contains at least 10 projected LiDAR points \\
+Run 1 loss & 50\% global SiLog + 50\% equal-depth-bin SiLog \\
+Run 2 loss & 100\% equal-depth-bin SiLog \\
+Final holdout access during training & None \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The 60--80 m bin was not simply absent from training: at least 10 projected points were present in 217 of 242 training frames. The far-range failure therefore cannot be dismissed as a trivial ``the far bin never participated'' artifact. Instead, Run 1 showed that an aggregate objective could improve dramatically while still compressing distant geometry, motivating the more strongly range-balanced Run 2.
+
+\paragraph{Why model selection did not use only the lowest aggregate MAE.}
+Later Run 2 epochs slightly improved point-weighted aggregate MAE but regressed at long range. Because LiDAR supervision is heavily concentrated near the camera, the project compared range-specific errors and macro-bin MAE rather than allowing the densest near-range points to determine the checkpoint automatically. The frozen one-epoch Run 2 candidate is therefore a deliberate broad-range compromise, not the numerically lowest point-weighted checkpoint.
+
+The official VKITTI ViT-S checkpoint was used as initialization. The DINOv2 encoder was frozen and only the DPT metric-depth head was trained, leaving 2.73 million trainable parameters and approximately 22.06 million frozen parameters. LiDAR remained supervision only; inference continued to use CAM\_FRONT RGB.
+
+The official scale-invariant logarithmic loss motivates the basic error term
+\[
+\mathcal{L}_{\mathrm{SiLog}} =
+\sqrt{\mathbb{E}[d^2]-\lambda\,\mathbb{E}[d]^2},
+\qquad
+ d=\log z_{\mathrm{true}}-\log z_{\mathrm{pred}},
+\]
+with $\lambda=0.5$ in the inspected implementation.
+
+\subsubsection{Run 1: mixed global and range-balanced loss}
+Run 1 used
+\[
+0.5\,\mathcal{L}_{\mathrm{global}} +
+0.5\,\mathcal{L}_{\mathrm{equal-bin}},
+\]
+for three epochs. Epoch 2 produced the best point-weighted internal-validation MAE of 3.312 m, but long-range accuracy degraded badly: the 60--80 m MAE increased to 19.192 m. Signed residuals confirmed that aggregate near-zero bias concealed severe long-range compression.
+
+\subsubsection{Run 2: fully range-balanced loss}
+Run 2 changed one major variable: the global point-weighted term was removed, leaving 100\% equal-depth-bin SiLog. The first epoch was the first adapted checkpoint to improve all five internal-validation depth ranges relative to the raw VKITTI baseline. Later epochs slightly reduced aggregate MAE but again sacrificed far-range performance.
+
+The first epoch was reproduced independently and saved as the selected candidate. Reproduction produced overall MAE 3.702 m and macro depth-bin MAE 6.953 m. The small numerical difference from the original first-epoch result (3.739 m) was treated as GPU/CUDA nondeterminism; the qualitative conclusion reproduced.
+
+\begin{table}[htbp]
+\centering
+\caption{Internal-validation model-selection comparison.}
+\label{tab:model-selection}
+\begin{tabular}{lrrr}
+\toprule
+Candidate & Overall MAE (m) & Macro-bin MAE (m) & 60--80 m MAE (m) \\
+\midrule
+Raw VKITTI & 6.015 & 8.717 & 14.710 \\
+Tail-safe monotonic & 4.614 & 8.488 & 17.858 \\
+Run 1, epoch 2 & 3.312 & 7.771 & 19.192 \\
+Run 2, epoch 1 reproduced & 3.702 & 6.953 & 14.004 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+This comparison illustrates why lowest point-weighted aggregate MAE was not used blindly as the final criterion. The selected checkpoint sacrificed some aggregate error relative to Run 1 epoch 2 in exchange for much more balanced behavior across physical range.
+
+\subsection{Final Untouched Metric-Depth Holdout}
+After the architecture, loss, epoch count, and checkpoint were frozen, scene-0103 and scene-0553 were opened exactly once for final metric-depth evaluation. The holdout contained 81 CAM\_FRONT frames and 212,778 projected LiDAR/image comparisons.
+
+\begin{table}[htbp]
+\centering
+\caption{Final untouched metric-depth holdout.}
+\label{tab:final-holdout}
+\begin{tabular}{lrr}
+\toprule
+Metric & Raw VKITTI & Frozen DriveScene \\
+\midrule
+MAE & 4.714 m & \textbf{2.856 m} \\
+Median AE & 3.261 m & \textbf{0.674 m} \\
+RMSE & 6.359 m & \textbf{5.746 m} \\
+Mean relative error & 37.57\% & \textbf{15.34\%} \\
+$\delta_1$ & 23.41\% & \textbf{83.82\%} \\
+Macro-bin MAE & 8.121 m & \textbf{6.940 m} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Overall MAE decreased by 1.858 m, a 39.41\% relative reduction, while macro-bin MAE decreased by 14.55\%. The adapted model improved four of five evaluated ranges. The explicit failure was the 40--60 m interval, where MAE increased from 9.926 m to 10.950 m. The final holdout is now consumed and cannot be reused for further tuning.
+
+\subsection{Object-Level Metric XYZ Baseline}
+\subsubsection{Why Ground-Truth Object Regions Are Used Here}
+The initial object-geometry experiment intentionally uses nuScenes ground-truth 3D boxes to define an image region. This is \textbf{evaluation scaffolding}: it removes detector and tracker mistakes so that Phase 2 can isolate the metric-geometry question. The depth model itself still receives RGB only. In the integrated system, an image region supplied by detection/tracking would replace this scaffold.
+
+The resulting claim is therefore narrower than ``complete monocular object localization.'' At this stage DriveScene measures \emph{camera-frame metric object position given an externally supplied object image region}. This is a controlled module-validation experiment.
+
+The dense depth model produces a metric surface map, but later world-model stages require object-associated spatial measurements. A first object-level diagnostic therefore used nuScenes GT 3D boxes only as \emph{image-region scaffolding} so that detector/tracker errors did not contaminate the geometry experiment.
+
+Eligibility criteria were fixed before observing the XYZ result:
+\begin{itemize}
+    \item category begins with \texttt{vehicle.},
+    \item \texttt{visibility\_token $\geq 3$},
+    \item true object-center depth satisfies $1\leq Z<80$ m,
+    \item all projected cuboid corners satisfy camera $Z>1$ m,
+    \item projected box width and height are at least 12 pixels.
+\end{itemize}
+
+For each accepted box, the image anchor is the center of the clipped projected 2D rectangle,
+\[
+ u=\frac{x_1+x_2}{2},\qquad
+ v=\frac{y_1+y_2}{2}.
+\]
+A square central patch is sampled with radius
+\[
+ r=\mathrm{clip}\!\left(0.10\min(w,h),\,3,\,12\right),
+\]
+and the median valid predicted metric depth becomes $Z$. The calibrated camera intrinsics then backproject $(u,v,Z)$ to camera-frame XYZ.
+
+The predeclared baseline produced 336 usable vehicle observations.
+
+\begin{table}[htbp]
+\centering
+\caption{Object-level camera-frame XYZ baseline on internal validation.}
+\label{tab:object-xyz}
+\begin{tabular}{lr}
+\toprule
+Metric & Result \\
+\midrule
+Lateral X MAE & 1.170 m \\
+Vertical Y MAE & 0.099 m \\
+Forward Z MAE & 5.083 m \\
+Forward Z median AE & 3.692 m \\
+Forward Z mean signed error & +1.340 m \\
+Mean XYZ error & 5.326 m \\
+Median XYZ error & 3.805 m \\
+Mean ground-plane XZ error & 5.323 m \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Object-region eligibility and anchor definition.}
+The baseline includes \texttt{vehicle.*} annotations with nuScenes visibility token $\ge 3$, physical cuboid-center camera depth $1\le Z<80$ m, all projected cuboid corners in front of the camera with $Z>1$ m, and a clipped projected rectangle at least 12 pixels wide and high. The image anchor is the center of that clipped projected rectangle,
+\begin{equation}
+(u,v)=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right).
+\end{equation}
+A square central patch uses radius
+\begin{equation}
+r=\mathrm{clip}\left(0.10\min(w,h),3,12\right),
+\end{equation}
+and the median valid frozen-model metric depth inside that patch becomes the representative $Z$. The resulting 336-object policy was specified before the first object-XYZ result was observed.
+
+\StudyNote{This baseline samples a robust central visible-surface estimate and then compares it with a physical cuboid center. That target mismatch is intentional at first: the purpose is to discover whether the mismatch is negligible or whether the interface itself needs different semantics.}
+
+\subsection{XYZ Error Decomposition}
+The object-level result raised an important question: was the approximately 5 m error caused by camera backprojection, by the choice of image anchor, or by the representative object depth?
+
+The saved 336-object predictions were decomposed into two oracle experiments:
+\begin{enumerate}
+    \item current image anchor with perfect true object-center $Z$, and
+    \item perfect projected object-center ray with predicted $Z$.
+\end{enumerate}
+
+The mean 2D rectangle-center to true projected 3D-center offset was 34.65 px, but the median was only 4.25 px. With perfect $Z$, the current anchor produced only 0.371 m mean XYZ error. With a perfect center ray but predicted $Z$, mean XYZ error remained 5.361 m. The current combined method produced 5.326 m.
+
+Therefore the dominant object-localization error is representative depth, not the camera projection mathematics.
+
+\subsection{Object-Depth Sampling Ablation}
+\paragraph{Chronology and selection-bias control.}
+The \texttt{central\_median} sampler was defined in the original object-XYZ baseline \emph{before} the six sampling alternatives were compared. The later sampler comparison is therefore an ablation of a pre-existing baseline rather than a retrospective search followed by relabeling the winner as the baseline. Although \texttt{lower\_center\_median} reduced MAE modestly, the gain was only about 0.223 m (4.4\%) and did not remove the several-meter object-center error, so the project did not continue tuning pixel-sampling heuristics indefinitely.
+
+The original central-median baseline was defined before the later sampling comparison. Six defensible sampling rules were evaluated without retraining the model.
+
+\begin{table}[htbp]
+\centering
+\caption{Object-depth sampling comparison on the same 336-object set.}
+\label{tab:depth-sampling}
+\begin{tabular}{lrrr}
+\toprule
+Method & MAE (m) & Median AE (m) & Mean signed (m) \\
+\midrule
+Center pixel & 5.099 & 3.740 & +1.345 \\
+Central median & 5.083 & 3.692 & +1.340 \\
+Central 25th percentile & 5.030 & 3.904 & +0.706 \\
+Central 75th percentile & 5.215 & 3.441 & +2.048 \\
+Inner-box median & 5.013 & 3.549 & +1.753 \\
+Lower-center median & \textbf{4.860} & 3.925 & -0.444 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The lowest MAE, from the lower-center median, improved the original central-median baseline by only 0.223 m (approximately 4.4\%) and worsened median absolute error. The conclusion was therefore not to redefine the baseline around the best-looking sampler. Pixel selection was not the dominant cause of the approximately 5 m object-center error.
+
+\subsection{Visual Validation}
+A deterministic six-frame packet was created from internal validation rather than the consumed final holdout. Five frames were selected to span approximately near, near-mid, mid, mid-far, and far object ranges, plus one highest-error frame. Each composite contains RGB input, raw VKITTI metric depth, adapted DriveScene metric depth, projected LiDAR truth, object geometry overlays, and a camera-frame top-down X/Z view.
+
+\MaybeFigure[0.98\linewidth]{figures/07_phase2_midrange_visual.jpg}{Representative mid-range Phase 2 visual validation example. The top-down view makes metric forward-depth error visible even when predicted and ground-truth points project to similar image pixels.}{fig:phase2-visual-good}
+
+\MaybeFigure[0.98\linewidth]{figures/08_phase2_failure_visual.jpg}{Deliberately selected difficult Phase 2 example. The frame-level mean object Z error is approximately 15.7 m, demonstrating that scene-dependent depth-scale failures remain even when lateral geometry is plausible.}{fig:phase2-visual-failure}
+
+The visual packet reinforces the numerical error decomposition: in many cases the predicted and true points lie near the same image ray, while the top-down view reveals substantial forward-depth displacement. A camera overlay alone can therefore make metric localization appear much better than it is.
+
+\subsection{Surface-versus-Centroid Diagnostic and Final Object Semantics}
+\label{subsec:surface-centroid}
+
+The object-level baseline compares a representative monocular depth sampled from an image region against the physical center of a nuScenes 3D cuboid. Because monocular dense depth most naturally corresponds to visible surfaces rather than latent object centers, a dedicated diagnostic was performed to determine how much of the observed object-position error could be attributed to this target mismatch.
+
+LiDAR association was performed in physical 3D rather than using the projected 2D bounding rectangle. For each eligible vehicle observation, only LiDAR returns satisfying \texttt{points\_in\_box()} for that object's nuScenes 3D cuboid were retained. These object-gated returns were transformed through the time-aware LiDAR$\rightarrow$ego@LiDAR$\rightarrow$global$\rightarrow$ego@camera$\rightarrow$camera chain. Three reference depths were then compared against the frozen monocular prediction:
+
+\begin{enumerate}
+    \item the nuScenes physical cuboid-center depth,
+    \item the median camera-frame depth of all valid object-gated LiDAR returns, and
+    \item the object-gated LiDAR surface return whose image projection lay nearest the object image anchor.
+\end{enumerate}
+
+Of the original 336 object-level observations, 275 contained usable object-associated LiDAR returns and entered this diagnostic. The consumed final holdout was not reused.
+
+\begin{table}[htbp]
+\centering
+\caption{Surface-versus-centroid diagnostic on 275 internal-validation vehicle observations.}
+\label{tab:surface-centroid}
+\begin{tabular}{lrrr}
+\toprule
+Reference target & MAE (m) & Median AE (m) & Mean signed error (m) \\
+\midrule
+nuScenes cuboid center & 4.958 & 3.469 & +1.079 \\
+Median object-gated LiDAR surface & 5.047 & 3.228 & +2.643 \\
+Nearest projected object-gated surface & \textbf{4.740} & \textbf{2.818} & +2.556 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The nearest visible surface and physical cuboid center were themselves meaningfully different. Their absolute forward-depth separation had a mean absolute magnitude of 1.780~m and a median absolute difference of 1.853~m. The mean signed surface-minus-center offset was $-1.478$~m, indicating that the visible LiDAR surface was generally closer to the camera than the object's annotated physical center.
+
+However, changing the reference from the cuboid center to the local object-gated surface reduced prediction MAE only from 4.958~m to 4.740~m. The surface-versus-centroid distinction is therefore physically important but does not explain most of the remaining several-meter object-position error. This agrees with the previous XYZ error decomposition: representative monocular metric depth remains the dominant error source.
+
+The ``local surface'' reference should also not be interpreted as exact pixel-level ground truth at the image anchor. The nearest valid object-gated LiDAR return projected a median of 14.40 pixels from the anchor and a mean of 17.55 pixels away. The diagnostic therefore provides physically object-associated surface evidence, not perfectly colocated dense surface truth.
+
+\ClaimBoundary{The Phase 2 object output is defined as an \emph{object-associated visible-surface metric measurement}, expressed in the calibrated camera frame. It must not be silently renamed as the physical object centroid. A later temporal/world-model stage may use repeated measurements, persistent identity, motion, and uncertainty to estimate a latent physical actor state such as object-center position, velocity, and covariance.}
+
+\begin{center}
+\begin{minipage}{0.88\linewidth}
+\begin{lstlisting}
+Phase 2 measurement
+    object-associated visible-surface metric XYZ
+              |
+              v
+Phase 4/5 temporal estimator
+    repeated measurements + identity + motion + uncertainty
+              |
+              v
+Persistent actor state
+    estimated physical center / velocity / covariance
+\end{lstlisting}
+\end{minipage}
+\end{center}
+
+\StudyNote{The sensor/state distinction is now supported by the diagnostic rather than being only a design hypothesis. Phase 2 measures object-associated visible geometry; later temporal estimation may infer a physical actor center/state from repeated measurements. This study note can be compressed or removed in the final submission once the distinction is established elsewhere in the report.}
+
+For evaluation, both targets remain useful but answer different questions. Surface-target error measures fidelity to visible object geometry, while cuboid-center error measures the consequence of treating the raw measurement as an approximation of physical actor position. They must therefore remain explicitly labeled rather than collapsed into a single generic ``object XYZ error.''
+
+\subsection{Phase 2 Claim Boundary}
+At the current draft cutoff, Phase 2 supports the following claims:
+\begin{itemize}
+    \item the custom global/ego/camera transform chain reproduces the official nuScenes camera-frame geometry to floating-point precision;
+    \item monocular relative-depth ordering is strong on development data;
+    \item the zero-shot VKITTI metric model does not transfer cleanly to nuScenes;
+    \item simple global calibration is insufficient;
+    \item sparse LiDAR-supervised head-only adaptation materially improves RGB-only metric depth and generalizes to the previously untouched final scenes;
+    \item the object XYZ backprojection implementation is not the dominant source of object-position error; representative depth is;
+    \item current object XYZ evaluation uses GT object image regions as scaffolding and therefore does not yet constitute a detector-independent object-localization pipeline.
+    \item the Phase 2 object-level output is explicitly defined as an object-associated visible-surface metric measurement rather than a directly measured physical object centroid; later temporal/world-model stages are responsible for estimating latent actor state.
+\end{itemize}
+
+Phase 2 does \emph{not} support claims of uniformly precise 1--80 m metric depth, production-grade long-range localization, or safety-certified object position.
+
+% ============================================================
+% 6. PHASES 3-12 SCAFFOLD
+% ============================================================
+\section{Phase 3 --- Occupancy and Free Space}
+\label{sec:phase3}
+\ReportTODO{Populate after Phase 3. Describe ground-plane representation, free/occupied/unknown semantics, fusion of road/lane evidence with depth and object geometry, temporal stability, evaluation protocol, failure cases, and interface consumed by Phase 5.}
+
+\section{Phase 4 --- Custom Temporal Tracking}
+\label{sec:phase4}
+\ReportTODO{Compare against V1 ByteTrack. Document explicit state prediction, covariance/uncertainty, association gating, Hungarian assignment or equivalent, track lifecycle, and occlusion handling. Preserve detector-vs-tracker separation.}
+
+\section{Phase 5 --- Persistent World Model}
+\label{sec:phase5}
+\ReportTODO{This is a major integration chapter. Define the persistent actor state, distinguish measurements from estimated physical state, combine lane/road geometry, occupancy, persistent IDs, metric position, uncertainty, and temporal history.}
+
+\section{Phase 6 --- Motion-State Estimation}
+\label{sec:phase6}
+\ReportTODO{Document ego-motion handling, world-coordinate velocity, approach rate, uncertainty, and quantitative error.}
+
+\section{Phase 7 --- Trajectory Prediction}
+\label{sec:phase7}
+\ReportTODO{Compare constant-velocity/acceleration baseline against a learned temporal predictor. Evaluate ADE/FDE at approximately 1, 2, and 3 s with maneuver/scenario breakdowns.}
+
+\section{Phase 8 --- Uncertainty and Path Conflict}
+\label{sec:phase8}
+\ReportTODO{Describe uncertainty propagation/calibration, occlusion growth, TTC assumptions, ego-corridor/path-conflict logic, false alerts, missed conflicts, and explicit non-safety-certified claim boundary.}
+
+\section{Phase 9 --- CARLA Controlled Validation}
+\label{sec:phase9}
+\ReportTODO{Use CARLA as an integrated ground-truth test bench, not only a demo. Include at least five scenario types with repeated variants and exact pose/velocity/trajectory truth.}
+
+\section{Phase 10 --- Personal-Footage Generalization}
+\label{sec:phase10}
+\ReportTODO{Summarize 20+ clips and 100+ manually reviewed frames. Keep claims qualitative unless calibration and labels support quantitative metrics.}
+
+\section{Phase 11 --- Ablations and Failure Propagation}
+\label{sec:phase11}
+\ReportTODO{Complete at least six controlled ablations spanning multiple modules. Include cross-module questions such as depth-to-motion sensitivity, tracking-to-velocity sensitivity, and localization-to-trajectory sensitivity. Consolidate failure taxonomy and downstream consequences.}
+
+\section{Phase 12 --- Final Integrated System, Demo, and Defense}
+\label{sec:phase12}
+\ReportTODO{Present the synchronized camera/world-model visualization, runtime/memory profile, final integrated results, representative failures, reproducibility workflow, and technical-defense discussion.}
+
+% ============================================================
+% INTEGRATION / LIMITATIONS / CONCLUSION
+% ============================================================
+\section{System Integration and Phase Interdependencies}
+\label{sec:integration}
+The final DriveScene V2 system should not be read as twelve isolated experiments. Early phases deliberately isolate components for validation; later phases test the dependencies among them. Phase 1 road/lane evidence and Phase 2 metric geometry become inputs to Phase 3 occupancy and Phase 5 persistent actor state. Phase 4 supplies temporal identity. Phase 6 enriches actors with motion; Phase 7 adds future trajectories; Phase 8 attaches uncertainty and path-conflict reasoning. CARLA then provides a controlled environment in which several of these outputs can be compared simultaneously against exact simulator truth.
+
+This architecture also creates explicit failure-propagation questions. Poor metric depth may degrade motion-state estimation; fragmented tracking may corrupt velocity; localization error may amplify trajectory displacement; incorrect lane geometry may change actor-lane relation and path-conflict interpretation. These dependencies will be tested later rather than assuming that strong isolated module metrics automatically produce a strong integrated system.
+
+\section{Engineering Decisions, Limitations, and Unsafe Claims}
+\label{sec:limitations}
+The report intentionally preserves negative results and scope-control decisions:
+\begin{itemize}
+    \item DeepLabV3 improved with more data, but the lane class remained weak enough to justify an architecture change.
+    \item UFLD's standard four-lane formulation was not forced onto a dataset where a large fraction of scenes contain more than four relevant lane boundaries.
+    \item CLRerNet was not scaled after a corrected tiny-set memorization failure merely because the CUDA pipeline worked or training loss decreased.
+    \item zero-shot metric depth was not relabeled as accurate because its relative-depth structure looked plausible;
+    \item global/affine calibration was rejected when it worsened internal validation;
+    \item nonlinear calibration was not expanded indefinitely after range-specific limitations remained;
+    \item the final metric-depth holdout is consumed and cannot become a new tuning set;
+    \item object XYZ experiments using GT object regions are described as geometry-isolation diagnostics, not a fully deployed detector-independent object-localization system.
+\end{itemize}
+
+\section{Conclusion}
+\AuthorNote{Current drafting policy: preserve explanatory context now and cut later. Some material is intentionally redundant so that assumptions made during development are not lost before Phases 3--12 are written.}
+
+\label{sec:conclusion}
+\ReportTODO{Rewrite after Phase 12. For now, summarize that Phases 1--2 establish two foundations: improved road/lane perception with an explicit documented structured-lane adaptation failure, and calibrated RGB-only metric geometry with held-out validation and bounded claims. Later phases must prove that these measurements improve a persistent temporal world model rather than remaining standalone demos.}
+
+% ============================================================
+% APPENDICES
+% ============================================================
+\appendix
+
+\section{Reproducibility and Key Project Files}
+\label{app:repro}
+
+\subsection{Phase 1}
+\begin{lstlisting}
+data/manifests/v2/bdd100k_lane_split.csv
+src/v2/lane_segmentation_dataset.py
+src/v2/train_segformer_b2.py
+src/v2/evaluate_segformer_b2.py
+results/v2/deeplabv3_data_scale_history.csv
+results/v2/clrernet_segment_roundtrip/
+results/v2/clrernet_segment_overfit8/
+third_party/CLRerNet/
+\end{lstlisting}
+
+\subsection{Phase 2}
+\begin{lstlisting}
+results/v2/phase2_splits/nuscenes_mini_scene_split.json
+results/v2/phase2_splits/nuscenes_metric_calibration_split.json
+results/v2/phase2_metric_depth_dev_lidar/development_summary.json
+results/v2/phase2_metric_depth_calibration/metric_calibration_results.json
+results/v2/phase2_metric_depth_head_finetune/training_history.json
+results/v2/phase2_metric_depth_head_finetune_run2/training_history.json
+results/v2/phase2_metric_depth_final_holdout/final_holdout_results.json
+results/v2/phase2_object_metric_xyz/object_metric_xyz_samples.csv
+results/v2/phase2_object_metric_xyz/object_metric_xyz_summary.json
+results/v2/phase2_object_metric_xyz/object_xyz_error_decomposition_summary.json
+results/v2/phase2_object_metric_xyz/object_depth_sampling_comparison.json
+results/v2/phase2_object_metric_xyz/object_surface_anchor_summary.json
+results/v2/phase2_visual_validation/
+\end{lstlisting}
+
+\subsection{Third-Party Repositories}
+\begin{lstlisting}
+third_party/CLRerNet/
+  pinned commit: dae038f67da57e292e5293a68c9c1c2922de13c2
+
+third_party/Depth-Anything-V2/
+  pinned commit: a561b849ebae10a6f5ef49e26c83cbbcd36c71bf
+\end{lstlisting}
+
+\section{Current Compute Environments}
+\begin{itemize}
+    \item Phase 1 semantic development/training: Apple MPS environment; SegFormer physical batch size 1 due to the observed MPS backward limitation.
+    \item CLRerNet structured-lane training/debugging: WSL2 Ubuntu 22.04, RTX 2080 SUPER, dedicated \texttt{.venv-clrernet}.
+    \item Phase 2 metric geometry/depth: WSL2 Ubuntu 22.04, RTX 2080 SUPER, \texttt{.venv-phase2}, PyTorch 2.5.0+cu121.
+    \item nuScenes mini dataset: \texttt{/home/michael/datasets/nuscenes} (outside Git repository).
+\end{itemize}
+
+\section{Draft-Only Final-Cut Checklist}
+\label{sec:final-cut-checklist}
+\AuthorNote{This appendix exists so important development context is not forgotten. It should be removed or converted into final prose before submission.}
+
+Before declaring the report final:
+\begin{enumerate}
+    \item Search the source for \texttt{REPORT TODO}, \texttt{STUDY NOTE}, and \texttt{AUTHOR NOTE}; resolve every occurrence.
+    \item Verify every figure and artifact path against the live repository rather than the handoff or chat history.
+    \item Confirm that Phase 1 wording distinguishes the completed semantic baseline from unresolved structured lane topology.
+    \item Confirm that BDD's source folder name is not mistaken for the internal V2 split; cite the manifest as authoritative.
+    \item Recheck camera, ego, and global axis conventions anywhere XYZ appears.
+    \item Keep dense LiDAR surface-depth metrics separate from object-center/actor-state metrics.
+    \item State that GT object boxes in Phase 2 are evaluation scaffolding used to isolate geometry, not detector-independent deployment evidence.
+    \item Confirm that the frozen Phase 2 object interface remains labeled as an object-associated visible-surface metric measurement and is not later rewritten as a directly measured physical centroid.
+    \item Do not reuse the consumed Phase 2 holdout for model/loss/checkpoint/calibration tuning.
+    \item Add literature citations at first technical use of BDD100K, ByteTrack, SegFormer, UFLD V2, CLRerNet, nuScenes, Depth Anything V2, DINOv2, and SiLog.
+    \item When later phases are added, explicitly connect their inputs to outputs of earlier phases rather than presenting twelve isolated benchmark chapters.
+    \item Verify that every safety-related phrase remains within the V2 claim boundary: scene understanding and prediction, not closed-loop driving or certified collision avoidance.
+\end{enumerate}
+
+\section{AI-Assisted Development Disclosure}
+AI tools were used to assist with code drafting, debugging, experiment planning, documentation, and report preparation. The project owner executed experiments, inspected outputs, maintained the repository, and is responsible for verifying implementation details and all technical claims. AI-generated code or prose is not treated as evidence; experimental results, saved artifacts, source inspection, and reproducible evaluations are the evidence.
+
+% ============================================================
+% REFERENCES
+% Keep this lightweight until the final bibliography is frozen.
+% ============================================================
+\begin{thebibliography}{9}
+
+\bibitem{bdd100k}
+F. Yu et al.,
+``BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning,''
+CVPR, 2020.
+
+\bibitem{nuscenes}
+H. Caesar et al.,
+``nuScenes: A Multimodal Dataset for Autonomous Driving,''
+CVPR, 2020.
+
+\bibitem{segformer}
+E. Xie et al.,
+``SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers,''
+NeurIPS, 2021.
+
+\bibitem{depthanythingv2}
+L. Yang et al.,
+``Depth Anything V2,''
+2024.
+
+\bibitem{bytetrack}
+Y. Zhang et al.,
+``ByteTrack: Multi-Object Tracking by Associating Every Detection Box,''
+ECCV, 2022.
+
+\bibitem{carla}
+A. Dosovitskiy et al.,
+``CARLA: An Open Urban Driving Simulator,''
+CoRL, 2017.
+
+\end{thebibliography}
+
+\end{document}

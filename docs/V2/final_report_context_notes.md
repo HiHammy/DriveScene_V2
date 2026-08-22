@@ -1,0 +1,316 @@
+# Things That Must Be Explicit in the Final LaTeX Report
+
+This document is a scratchpad for important project context that may feel obvious during development but MUST be stated explicitly in the final DriveScene V2 report.
+
+The purpose is to prevent the final report from assuming that the reader already understands how the individual phases relate to one another.
+
+---
+
+## 1. DriveScene V2 Is One Integrated System, Not Twelve Independent Mini-Projects
+
+The V2 phases are organized sequentially for engineering and experimental clarity, but they are not intended to remain isolated modules.
+
+Each phase contributes information that is consumed by later phases.
+
+A useful high-level representation is:
+
+    Driving video
+        |
+        v
+    Phase 1
+    Lane / road perception
+        |
+        v
+    Phase 2
+    Metric geometry / depth
+        |
+        v
+    Phase 3
+    Occupancy / free space
+        |
+        v
+    Phase 4
+    Temporal object tracking
+        |
+        v
+    Phase 5
+    Persistent world model
+        |
+        +-----------------------------+
+        |                             |
+        | lanes / road geometry       |
+        | free space / occupancy      |
+        | persistent object IDs       |
+        | metric object positions     |
+        | temporal history            |
+        +-----------------------------+
+        |
+        v
+    Phase 6
+    Motion-state estimation
+        |
+        v
+    Phase 7
+    Trajectory prediction
+        |
+        v
+    Phase 8
+    Uncertainty / path conflict
+        |
+        v
+    Integrated scene understanding
+
+The final system should answer increasingly sophisticated questions:
+
+    What is around the vehicle?
+
+    Where is it in the scene?
+
+    Which observations correspond to the same physical object over time?
+
+    How is each object moving?
+
+    Where is each object likely to move next?
+
+    How uncertain are those predictions?
+
+    Could another object's future motion conflict with the ego vehicle?
+
+---
+
+## 2. Phase 5 Is a Major Integration Point
+
+The persistent world model is one of the major architectural "glue" stages of V2.
+
+Earlier phases produce measurements or interpretations.
+
+Phase 5 begins combining those outputs into persistent scene entities.
+
+For example:
+
+    Phase 4:
+        Track 17 is the same vehicle across multiple frames.
+
+    Phase 2:
+        Track 17 is approximately 23 m ahead and 2 m left.
+
+    Phase 6:
+        Track 17 is moving at approximately 8 m/s.
+
+    Phase 7:
+        Track 17 has a predicted future trajectory.
+
+    Phase 8:
+        The predicted trajectory has some probability of conflicting
+        with the ego vehicle's path.
+
+The reader should therefore understand that metric depth, tracking, motion estimation, trajectory prediction, and uncertainty are not separate demonstrations.
+
+They progressively enrich the same representation of the physical scene.
+
+---
+
+## 3. Early Phases Can Look More Independent Than They Really Are
+
+During development, early phases may appear to be standalone experiments.
+
+Examples include:
+
+    lane-segmentation benchmarks
+
+    coordinate-transform validation
+
+    monocular-depth experiments
+
+    LiDAR-based depth evaluation
+
+These experiments are intentionally isolated while individual components are being validated.
+
+They later become inputs to the integrated temporal system.
+
+The report should distinguish:
+
+    MODULE VALIDATION
+
+from:
+
+    END-TO-END SYSTEM OPERATION
+
+A component being evaluated independently during development does not imply that the final architecture consists of unrelated pipelines.
+
+---
+
+## 4. Phase 2 Depth Is an Example of a Future Dependency
+
+The Phase 2 monocular-depth work should not be presented merely as:
+
+    "Depth Anything V2 was tested on nuScenes."
+
+Its architectural purpose is to provide metric geometric information for later stages.
+
+Eventually an object track may contain information such as:
+
+    Track ID
+    semantic class
+    image bounding box
+    metric XYZ position
+    confidence / uncertainty
+    velocity
+    motion history
+    future trajectory
+
+Phase 2 provides part of the metric spatial foundation required for this representation.
+
+nuScenes LiDAR is used as training/evaluation ground truth where appropriate.
+
+LiDAR is NOT intended to become a required inference sensor for the camera-only DriveScene depth module.
+
+This distinction must be explicit.
+
+---
+
+## 5. BDD100K and nuScenes Have Different Roles
+
+The report must explicitly explain why multiple datasets are used.
+
+BDD100K preserves continuity with DriveScene V1 and remains important for:
+
+    object detection
+    lane / road perception
+    tracking
+    failure analysis
+    qualitative scene understanding
+
+nuScenes provides information BDD100K does not provide sufficiently for Phase 2:
+
+    calibrated cameras
+    known sensor poses
+    metric 3D annotations
+    LiDAR measurements
+    physically meaningful coordinate frames
+
+Therefore nuScenes is an additional metric-geometry validation dataset.
+
+It does NOT replace BDD100K as the overall DriveScene dataset.
+
+This should be made explicit because otherwise a reader may incorrectly conclude that the project switched from BDD100K to nuScenes.
+
+---
+
+## 6. Later Phases Test Interdependencies Between Earlier Components
+
+Phase 11 ablations should not only evaluate isolated components.
+
+Where feasible, they should test cross-module dependencies.
+
+Examples:
+
+    Does poorer metric depth degrade motion-state estimation?
+
+    Does improved tracking reduce velocity-estimation error?
+
+    How sensitive is trajectory prediction to localization error?
+
+    How does uncertainty change when an object is heavily occluded?
+
+    Does occupancy quality affect path-conflict estimation?
+
+These experiments help demonstrate that V2 is a system rather than a collection of unrelated benchmarks.
+
+---
+
+## 7. CARLA Is an End-to-End Validation Opportunity
+
+CARLA should be presented not merely as another dataset.
+
+It provides controlled scenes with known ground truth where multiple components can be evaluated together.
+
+Potential integrated quantities include:
+
+    camera observations
+    true object positions
+    true ego motion
+    object velocities
+    trajectories
+    occlusions
+    interaction scenarios
+
+This makes CARLA particularly useful for validating the behavior of the combined world-model / prediction stack.
+
+---
+
+## 8. Personal Footage Tests Generalization of the Integrated System
+
+Personal driving footage serves a different purpose.
+
+It does not generally provide the same metric ground truth as nuScenes or CARLA.
+
+Instead, it tests whether the completed system behaves sensibly outside the benchmark environments used during development.
+
+This should be described as qualitative/generalization validation unless appropriate calibration and ground truth are available.
+
+---
+
+## 9. The Final Demo Should Visually Communicate Integration
+
+The final V2 demonstration should make the phase relationships visible.
+
+An ideal visualization may progressively show:
+
+    raw camera frame
+        +
+    lanes / road structure
+        +
+    drivable or occupied regions
+        +
+    persistent object IDs
+        +
+    metric distances / XYZ positions
+        +
+    motion vectors
+        +
+    predicted trajectories
+        +
+    uncertainty
+        +
+    path-conflict indication
+
+The visual goal should be for a reader or viewer to immediately understand:
+
+    "These modules are contributing to one evolving representation
+     of the driving scene."
+
+---
+
+## 10. Final Report Framing
+
+The final report should explicitly state that the V2 phase structure is an ENGINEERING DECOMPOSITION.
+
+It is not the final conceptual architecture.
+
+The phases exist so that individual assumptions, representations, and models can be validated before being connected.
+
+The final architecture is the integrated temporal scene-understanding system produced by combining those components.
+
+A possible final-report section title is:
+
+    System Integration and Phase Interdependencies
+
+Alternative:
+
+    From Modular Perception to Persistent Scene Understanding
+
+This section should appear before the final integrated results so the reader understands why the preceding chapters/modules belong to the same project.
+
+---
+
+## Rule for Future Report Writing
+
+If something seems obvious because it has been discussed repeatedly during development, ask:
+
+    "Would a technically competent reader who has never seen DriveScene
+     before know this?"
+
+If the answer is no, state it explicitly in the report.
+
+Do not rely on project history, prior conversations, or implicit AI context to connect important architectural ideas for the reader.
