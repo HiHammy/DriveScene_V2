@@ -237,3 +237,131 @@ final Phase 3 representation.** It provides a useful near-range corridor but
 fails on object-contact regions and at longer range. The next integrated
 experiment should add road/drivable semantic gating and then replace exact
 actor occupancy scaffolding with detector-driven actor measurements.
+
+
+## 2026-12-14 — Phase 1 Semantic-Checkpoint Recovery for Gate 2C
+
+### Why recovery was necessary
+
+Gate 2C requires the frozen Phase 1 SegFormer-B2 semantic road/lane model to
+test whether semantic road evidence reduces the false-FREE errors observed in
+the depth-only Phase 3 baseline.
+
+The historical Phase 1 project log, training script, split manifest, and
+evaluation recipe were available, but the original local checkpoint bytes
+`models/v2/segformer_b2_8k_best.pt` and
+`models/v2/segformer_b2_8k_best_lane.pt` were not present on the connected
+Windows/WSL machine and were never committed to Git.
+
+This is therefore treated as **artifact recovery/reproduction**, not Phase 1
+hyperparameter tuning.
+
+### Recovered authoritative protocol
+
+From the frozen Phase 1 log and code:
+
+- architecture: SegFormer-B2,
+- pretrained source: `nvidia/segformer-b2-finetuned-ade-512-512`,
+- Transformers version: 4.49.0,
+- 8,000 train / 1,000 development images from the frozen V2 manifest,
+- image size: 288 x 512,
+- classes: background / main drivable / alternative drivable / lane,
+- lane target width: 6 pixels,
+- loss: class-weighted cross entropy + foreground Dice,
+- stage 1: 4 decode-head-only epochs at LR 1e-3,
+- stage 2: 8 full-finetuning epochs at LR 1e-4 with the existing
+  ReduceLROnPlateau scheduler,
+- batch size: 1,
+- seed: 42,
+- no holdout access.
+
+Historical target metrics:
+
+- best foreground checkpoint:
+  - foreground mIoU 0.5995,
+  - drivable IoU 0.779,
+  - alternative IoU 0.672,
+  - lane IoU 0.348,
+- best lane checkpoint:
+  - foreground mIoU 0.5981,
+  - lane IoU 0.3524.
+
+### Windows recovery environment
+
+The frozen Phase 2 Python environment was left unchanged. Missing Hugging Face
+packages were installed into a separate local dependency directory:
+
+`/home/michael/.cache/drivescene-segformer-py`
+
+Observed runtime stack:
+
+- Python 3.10.12,
+- PyTorch 2.5.0+cu121,
+- CUDA available,
+- GPU: NVIDIA GeForce RTX 2080 SUPER,
+- Transformers 4.49.0.
+
+The ignored BDD100K source-data directory is symlinked from the main DriveScene
+working tree into the Phase 3 worktree so only one dataset copy is used.
+
+### Recovery preflight
+
+A 16-train / 8-dev smoke test completed end to end:
+
+- pretrained model load,
+- mask construction,
+- forward/backward pass,
+- development evaluation,
+- best-foreground and best-lane checkpoint writes.
+
+A 256-train / 100-dev benchmark with one decode-head epoch and one
+full-finetuning epoch completed in 49.64 s total:
+
+- decode-head train time: 0.24 min,
+- decode-head dev time: 0.07 min,
+- full-finetune train time: 0.37 min,
+- full-finetune dev time: 0.07 min.
+
+Based on measured CUDA scaling, the exact 8k recovery run was launched under
+dated filenames rather than overwriting historical checkpoint names:
+
+`models/v2/segformer_b2_8k_recovered_20261214_best.pt`
+
+`models/v2/segformer_b2_8k_recovered_20261214_best_lane.pt`
+
+Recovery history and console log:
+
+`results/v2/segformer_b2_8k_recovery_20261214_history.csv`
+
+`results/v2/segformer_b2_8k_recovery_20261214_console.log`
+
+Recovery launcher:
+
+`scripts/recover_phase1_segformer_checkpoint.sh`
+
+### Acceptance rule
+
+The recovered model is **not automatically accepted as the frozen Phase 1
+semantic baseline merely because training completes**. It must first be
+re-evaluated on the full 1,000-image Phase 1 development set and compared
+against the historical metrics above.
+
+If recovery materially diverges, Gate 2C will report that divergence explicitly
+rather than pretending the new checkpoint is identical to the lost original.
+
+### Gate 2C semantic-gating plan
+
+The predeclared Phase 3 ablation is:
+
+1. depth-only FREE baseline,
+2. strict semantic gate = main drivable (class 1) OR lane (class 3),
+3. broad semantic gate = main drivable (1) OR alternative drivable (2) OR
+   lane (3).
+
+Lane pixels are included because the Phase 1 target draws lane markings on top
+of drivable polygons; they remain road-surface evidence even though their class
+ID is 3.
+
+The strict gate is primary. The broad gate is an ablation, not an assumption
+that all alternative-drivable pixels should automatically be considered safe
+FREE space.
