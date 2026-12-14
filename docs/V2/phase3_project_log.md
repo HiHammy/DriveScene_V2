@@ -90,3 +90,150 @@ Gate 1 passed on the two Phase 2 internal-validation scenes (`scene-0655`, `scen
 **Claim boundary:** this validates coordinate/grid bookkeeping using exact nuScenes geometry. It is not an occupancy-accuracy result and does not use monocular predictions.
 
 Gate 1 is frozen unless a downstream bug exposes a geometry-contract error.
+
+
+## 2026-12-14 — Gate 2A: Sparse Development Reference
+
+A conservative FREE/OCCUPIED/UNKNOWN reference was constructed on the same two
+Phase 2 internal-validation scenes. The consumed Phase 2 final holdout was not
+reused.
+
+Reference semantics:
+
+- **FREE:** at least one CAM_FRONT-visible LiDAR return falls within
+  `|z_ego| <= 0.25 m` in the cell,
+- **OCCUPIED:** a CAM_FRONT-visible nuScenes 3D annotation footprint covers the
+  cell,
+- **UNKNOWN:** neither condition is supported.
+
+Across 81 CAM_FRONT frames on the 160 x 100 grid:
+
+- mean known fraction: **0.04790**,
+- mean FREE cells/frame: **299.05**,
+- mean OCCUPIED cells/frame: **467.28**,
+- mean UNKNOWN cells/frame: **15,233.67**,
+- mean FREE/OCCUPIED reference conflicts before OCCUPIED override: **14.83 cells/frame**,
+- total near-ground LiDAR support points: **145,334**.
+
+**Claim boundary:** this is sparse development evidence, not dense ground truth.
+UNKNOWN remains a first-class state. Dense exact occupancy validation is still
+reserved for CARLA.
+
+Local evidence:
+
+- `results/v2/phase3_sparse_reference/reference_summary.json`
+- `results/v2/phase3_sparse_reference/per_frame_reference_summary.csv`
+- `results/v2/phase3_sparse_reference/reference_review.png`
+
+## 2026-12-14 — Gate 2B: Depth-Only FREE-Space Baseline
+
+### Motivation
+
+The intended Phase 3 fusion uses road/lane semantics plus metric depth and actor
+locations. The frozen Phase 1 SegFormer checkpoint is not currently present on
+the Windows/WSL machine, so the first deployable measurement baseline isolates
+metric depth instead of silently substituting a different segmentation model.
+
+For each sampled CAM_FRONT pixel:
+
+1. frozen Phase 2 metric depth supplies camera-forward Z,
+2. camera intrinsics backproject the pixel to camera XYZ,
+3. calibrated CAM_FRONT extrinsics transform camera XYZ to the nuScenes ego frame,
+4. points near the ego ground plane vote FREE in the 0.5 m occupancy grid.
+
+Exact visible nuScenes actor footprints are retained only as controlled
+OCCUPIED reference/scaffolding for this isolated free-space experiment.
+
+### Ground-height sensitivity
+
+A development-only sweep compared `|z_ego| <= 0.25, 0.50, 1.00 m` at fixed
+pixel stride 4. The same frozen depth inference was reused for all thresholds.
+
+| Ground tolerance | Sparse FREE recall | Known-space FREE precision | Known-space FREE F1 | False-FREE rate on occupied reference |
+|---:|---:|---:|---:|---:|
+| 0.25 m | **0.8555** | **0.8118** | **0.8236** | **0.1518** |
+| 0.50 m | 0.9048 | 0.7595 | 0.8160 | 0.2307 |
+| 1.00 m | 0.9167 | 0.6843 | 0.7680 | 0.3418 |
+
+The looser gates mainly buy FREE recall by converting known occupied space into
+FREE space. The **0.25 m** gate is therefore frozen as the depth-only
+development baseline.
+
+### Range behavior for the frozen 0.25 m baseline
+
+| Forward range | Sparse FREE recall | Known-space FREE precision | Known-space FREE F1 |
+|---:|---:|---:|---:|
+| 0–10 m | 0.9858 | 0.9792 | 0.9816 |
+| 10–20 m | 0.9547 | 0.8831 | 0.9083 |
+| 20–40 m | 0.5488 | 0.6922 | 0.5638 |
+| 40–60 m | 0.2470 | 0.2454 | 0.1919 |
+| 60–80 m | 0.0062 | 0.0377 | 0.0144 |
+
+This is a major Phase 3 finding: single-frame depth-only FREE-space reasoning is
+strong nearby, degrades sharply after 20 m, and is effectively unsupported by
+60–80 m under the frozen metric-depth model.
+
+Across all 81 development frames, the frozen 0.25 m baseline produced:
+
+- mean sparse FREE recall: **0.8555**,
+- mean false-FREE rate on exact occupied cells: **0.1518**,
+- mean known-space FREE precision: **0.8118**,
+- mean predicted FREE cells/frame: **1,680.79**,
+- mean fraction of predicted FREE cells landing in sparse-reference UNKNOWN:
+  **0.8033**.
+
+The UNKNOWN number is not an 80% error rate: the reference is intentionally
+sparse, so unsupported cells cannot be labeled false without additional truth.
+
+### False-FREE failure analysis
+
+A class/range diagnostic evaluated 810 CAM_FRONT-visible nuScenes object
+footprints.
+
+Highest cell-weighted false-FREE fractions:
+
+- traffic cones: **0.638** across 104 boxes,
+- adult pedestrians: **0.224** across 50 boxes,
+- bendy buses: **0.184** across 31 boxes,
+- cars: **0.152** across 513 boxes.
+
+By object range:
+
+- 0–10 m: **0.240**,
+- 10–20 m: **0.321**,
+- 20–40 m: **0.179**,
+- 40–60 m: **0.078**,
+- 60–80 m: **0.053**.
+
+This failure pattern is physically interpretable. A depth-only ground-height
+test cannot distinguish actual road surface from lower object surfaces and
+object/road contact regions. Therefore the next correction should be
+**semantic/object-aware gating**, not a looser vertical threshold.
+
+### Local evidence
+
+- `results/v2/phase3_depth_only_free_space/summary_stride4_z0.25.json`
+- `results/v2/phase3_depth_only_free_space/per_frame_stride4_z0.25.csv`
+- `results/v2/phase3_depth_only_free_space/review_stride4_z0.25.jpg`
+- `results/v2/phase3_depth_only_ground_sweep/ground_threshold_sweep_summary.json`
+- `results/v2/phase3_depth_only_conflicts/conflict_summary.json`
+
+### Current asset dependencies
+
+The following assets are not currently present on this Windows/WSL machine:
+
+- frozen Phase 1 `segformer_b2_8k_best.pt` / lane checkpoint,
+- V1 YOLO detector weight files,
+- nuScenes map-expansion JSON such as `boston-seaport.json`.
+
+These are local asset-availability constraints, not permission to substitute a
+different model or claim an experiment was run. Gate 2B is intentionally
+defined so it remains valid without them.
+
+### Gate 2B conclusion
+
+**Depth-only FREE-space inference is frozen as a measured baseline, not the
+final Phase 3 representation.** It provides a useful near-range corridor but
+fails on object-contact regions and at longer range. The next integrated
+experiment should add road/drivable semantic gating and then replace exact
+actor occupancy scaffolding with detector-driven actor measurements.
