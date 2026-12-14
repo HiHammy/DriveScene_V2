@@ -1,0 +1,38 @@
+{
+  "dataset": "nuScenes v1.0-mini",
+  "dataroot": "/home/michael/datasets/nuscenes",
+  "development_scenes": [
+    {
+      "name": "scene-0655",
+      "token": "bebf5f5b2a674631ab5c88fd1aa9e87a"
+    },
+    {
+      "name": "scene-0796",
+      "token": "c5224b9b454b4ded9b5d2d2634bbda8a"
+    }
+  ],
+  "consumed_phase2_holdout_scenes": [
+    "scene-0103",
+    "scene-0553"
+  ],
+  "grid": {
+    "x_forward_min_m": 0.0,
+    "x_forward_max_m": 80.0,
+    "y_left_min_m": -25.0,
+    "y_left_max_m": 25.0,
+    "resolution_m": 0.5
+  },
+  "state_encoding": {
+    "unknown": 0,
+    "free": 1,
+    "occupied": 2
+  },
+  "development_reference": {
+    "camera_channel": "CAM_FRONT",
+    "lidar_channel": "LIDAR_TOP",
+    "min_camera_depth_m": 1.0,
+    "max_camera_depth_m": 80.0,
+    "ground_abs_z_max_m": 0.25,
+    "semantics": "FREE requires a camera-visible near-ground LiDAR return; OCCUPIED uses a camera-visible nuScenes 3D annotation footprint; all other cells remain UNKNOWN."
+  }
+}
