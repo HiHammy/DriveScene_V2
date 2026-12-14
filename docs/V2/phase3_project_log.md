@@ -421,3 +421,127 @@ Gate 3A implementation:
 **Claim boundary:** a single occupied-evidence cell is not the actor's full
 physical extent. Physical center/extent and persistent actor state remain later
 world-model responsibilities.
+
+
+## 2026-12-14 — Temporal Occupancy Design Constraint: Ego Motion
+
+Before implementing Phase 3 temporal smoothing, the two development scenes were
+audited for actual keyframe spacing and ego motion using CAM_FRONT timestamps
+and nuScenes ego poses.
+
+Observed scene statistics:
+
+### scene-0655
+
+- frames: 41,
+- mean frame interval: ~0.495 s,
+- mean ego translation per frame: **4.07 m**,
+- median ego translation per frame: **4.21 m**,
+- maximum ego translation per frame: **4.79 m**,
+- mean absolute yaw change per frame: ~0.28 deg.
+
+### scene-0796
+
+- frames: 40,
+- mean frame interval: ~0.503 s,
+- mean ego translation per frame: **6.08 m**,
+- median ego translation per frame: **6.00 m**,
+- maximum ego translation per frame: **7.65 m**,
+- mean absolute yaw change per frame: ~0.21 deg.
+
+### Design consequence
+
+Naively averaging or exponentially smoothing consecutive ego-frame occupancy
+arrays would be geometrically wrong. At 0.5 m/cell, the ego vehicle moves
+roughly 8–15 grid cells between consecutive keyframes in these scenes.
+
+Therefore temporal Phase 3 updates must explicitly compensate ego motion.
+
+Planned split:
+
+- **static/free-space evidence:** may be transformed through ego poses into a
+  world-aligned representation, decayed over a bounded horizon, then
+  reprojected into the current ego grid;
+- **dynamic actor occupied evidence:** must not be accumulated as if it were
+  static, because that would create ghost trails behind moving objects;
+- current actor measurements may override FREE evidence in the current frame;
+- persistent dynamic actor state is reserved for Phase 4 tracking / Phase 5
+  world modeling.
+
+This separation is deliberate: temporal free-space stabilization and temporal
+actor tracking are different estimation problems and should not be conflated.
+
+
+### V1 YOLOv8m Asset Recovery for Gate 3B
+
+The standard V1 detector asset was recovered using the pinned V1 software
+version rather than substituting a different detector.
+
+- Ultralytics package: 8.4.69,
+- requested model: `yolov8m.pt`,
+- official asset source selected by Ultralytics:
+  `ultralytics/assets/releases/download/v8.4.0/yolov8m.pt`,
+- local path:
+  `models/v1/yolov8m.pt`,
+- file size: 52,136,884 bytes,
+- SHA-256:
+  `5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5`.
+
+This is the standard pretrained YOLOv8m model used by the V1 raw detector
+pipeline; V1 did not train a custom YOLO detector checkpoint.
+
+Gate 3B will use the V1 operating protocol as its starting point:
+
+- inference image size: 1280,
+- COCO actor classes used by the V1 sequence detector:
+  person, bicycle, car, motorcycle, bus, train, truck,
+- selected V1 aggregate confidence operating point: 0.20.
+
+Any Phase 3-specific deviation from that operating point must be justified and
+reported as a new ablation rather than silently changing the V1 detector.
+
+
+## 2026-12-14 — Gate 3B Predeclared YOLOv8m Actor-Occupancy Test
+
+Gate 3B replaces Gate 3A's exact 2D actor-region scaffolding with the recovered
+standard V1 YOLOv8m detector while leaving the metric-depth and camera-to-ego
+measurement path unchanged.
+
+Pipeline:
+
+`CAM_FRONT -> YOLOv8m box -> frozen metric depth -> camera XYZ -> ego XYZ -> occupied-evidence cell`
+
+Frozen detector starting point:
+
+- Ultralytics 8.4.69,
+- standard `yolov8m.pt`,
+- confidence 0.20,
+- NMS IoU 0.50,
+- image size 1280,
+- actor classes: person, bicycle, car, motorcycle, bus, train, truck.
+
+For evaluation only, YOLO detections are associated to compatible nuScenes
+actors using 2D box IoU with a 0.50 threshold and one-to-one assignment.
+
+Primary Gate 3B metrics:
+
+- detector match rate on measurement-eligible visible actors,
+- valid 3D actor-measurement coverage,
+- matched predicted point inside exact actor-footprint rate,
+- distance to matched actor footprint,
+- precision of occupied-evidence cells against the union of exact visible
+  actor footprints,
+- class and distance breakdowns.
+
+Known detector coverage limitation:
+
+- standard COCO YOLOv8m has no traffic-cone class.
+
+This matters because the Gate 2B failure analysis showed traffic cones were one
+of the strongest sources of false-FREE ground-contact leakage. The missing cone
+class will therefore remain an explicit Phase 3 limitation rather than being
+hidden by evaluation filtering.
+
+Implementation:
+
+`src/v2/evaluate_phase3_yolo_actor_occupancy.py`
