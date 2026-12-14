@@ -365,3 +365,59 @@ ID is 3.
 The strict gate is primary. The broad gate is an ablation, not an assumption
 that all alternative-drivable pixels should automatically be considered safe
 FREE space.
+
+
+## 2026-12-14 — Gate 3A Predeclared OCCUPIED-Measurement Baseline
+
+Phase 3 also needs actor-associated OCCUPIED evidence. The frozen Phase 2
+contract is intentionally respected: Phase 2 produces an
+**object-associated visible-surface metric measurement**, not a trustworthy
+physical actor center or full footprint.
+
+Therefore the first OCCUPIED representation will **not** paint a guessed
+car-sized rectangle around the measurement.
+
+Gate 3A representation:
+
+1. use an actor's 2D image region,
+2. sample the frozen metric-depth map with the Phase 2 robust central-patch
+   estimator,
+3. backproject the measurement through camera intrinsics,
+4. transform camera XYZ into the ego frame,
+5. mark one BEV cell as **OCCUPIED EVIDENCE** at the measured location.
+
+Gate 3A deliberately uses exact nuScenes projected 2D actor boxes only as
+measurement-region scaffolding. This isolates depth + geometry from detector
+error.
+
+The predicted continuous ego XY point is evaluated against the exact oriented
+nuScenes actor ground footprint.
+
+Primary Gate 3A metrics:
+
+- valid actor measurement rate,
+- fraction of predicted points landing inside the true actor footprint,
+- metric distance from the predicted point to the true footprint when outside,
+- precision of predicted occupied-evidence cells against exact occupied cells,
+- class and distance breakdowns.
+
+This is a representation/evaluation experiment, not detector evaluation.
+
+Gate 3B will replace the exact 2D region source with the reproducible V1
+detector:
+
+- Ultralytics version: 8.4.69,
+- standard model: `yolov8m.pt`,
+- V1 raw-sequence inference size: 1280,
+- selected V1 aggregate confidence operating point: 0.20.
+
+The standard YOLOv8m checkpoint is recoverable from the official Ultralytics
+model family; no custom V1 detector fine-tuning is required.
+
+Gate 3A implementation:
+
+`src/v2/evaluate_phase3_actor_occupied_measurements.py`
+
+**Claim boundary:** a single occupied-evidence cell is not the actor's full
+physical extent. Physical center/extent and persistent actor state remain later
+world-model responsibilities.
