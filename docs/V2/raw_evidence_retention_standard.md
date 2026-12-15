@@ -21,3 +21,6 @@ User decision 2026-12-15: raw data and exact numerical provenance are mandatory 
 
 ## Raw-data review before phase documentation (2026-12-15)
 - Review actual source sensor records, representative intermediate arrays and raw CSV rows with the user before presenting polished metrics. Explain file formats and the full data-to-statistic chain. Where dense intermediates were not preserved, propose a bounded 10-20-frame frozen replay with original RGB/LiDAR, depth arrays, semantic masks, detections, projected points, reference/predicted grids and per-frame counts. Label regenerated evidence explicitly, preserve original records, and obtain approval before running the replay. Do not imply that the replay has already occurred.
+
+## Complete review artwork retention (2026-12-15)
+- Save all approved numbered illustrations, graphs, explanatory weighting diagrams, mathematical examples and separate equation cards as PNG and SVG where feasible; do not omit an infographic merely because it is not a statistical plot. Preserve original measured imagery unchanged. Static versions of interactive diagrams must identify the selected state or include all discrete states.

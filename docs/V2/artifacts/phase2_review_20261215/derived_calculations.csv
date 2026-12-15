@@ -1,0 +1,12 @@
+calculation,source,formula,value
+holdout relative MAE reduction,phase2_metric_depth_final_holdout/final_holdout_results.json,100*(raw-adapted)/raw,39.41441982685472
+range 1-10 relative MAE change,phase2_metric_depth_final_holdout/final_holdout_results.json,100*(adapted-raw)/raw,-74.576465285144
+range 1-10 error in grid cell widths,phase2_metric_depth_final_holdout/final_holdout_results.json,adapted MAE/0.5,1.5371806319822654
+range 10-20 relative MAE change,phase2_metric_depth_final_holdout/final_holdout_results.json,100*(adapted-raw)/raw,-47.85306406391208
+range 10-20 error in grid cell widths,phase2_metric_depth_final_holdout/final_holdout_results.json,adapted MAE/0.5,5.583423346870423
+range 20-40 relative MAE change,phase2_metric_depth_final_holdout/final_holdout_results.json,100*(adapted-raw)/raw,-13.695056146292888
+range 20-40 error in grid cell widths,phase2_metric_depth_final_holdout/final_holdout_results.json,adapted MAE/0.5,9.265558396018422
+range 40-60 relative MAE change,phase2_metric_depth_final_holdout/final_holdout_results.json,100*(adapted-raw)/raw,10.321214757382553
+range 40-60 error in grid cell widths,phase2_metric_depth_final_holdout/final_holdout_results.json,adapted MAE/0.5,21.900924321393678
+range 60-80 relative MAE change,phase2_metric_depth_final_holdout/final_holdout_results.json,100*(adapted-raw)/raw,-8.145964852447138
+range 60-80 error in grid cell widths,phase2_metric_depth_final_holdout/final_holdout_results.json,adapted MAE/0.5,31.10839856551751

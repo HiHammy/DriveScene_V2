@@ -80,3 +80,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 16. Raw-data review and Phase 2 chat review (2026-12-15)
 - User agrees to reviewing raw source measurements and arrays together before each phase PDF; preserve targeted complete-chain examples in future with explicit regenerated provenance when needed. User authorizes Phase 2 illustrated technical review inside chat only, same structure as Phases 1 and 3. Wait for approval before exporting graphics or creating PDF. No new inference or training authorized in this request.
+
+## 17. Save every review visual and equation (2026-12-15)
+- User explicitly requests all chat visuals, quantitative plots, conceptual illustrations (including point weighting versus equal-bin weighting and logarithmic depth example), and equations preserved as PNG; also retain SVG for editability. Save all numbered figures and separate equation cards, original measured media unchanged, source inputs and formulas, and previews. Phase 2 export verified: 52 numbered visuals, 19 equation cards, 15 original measured files, 376 plot-source entries. No PDF or replay requested yet.

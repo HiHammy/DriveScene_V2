@@ -1,0 +1,26 @@
+{
+  "numbered_figures": 52,
+  "conceptual": 23,
+  "measured": 29,
+  "equation_cards": 19,
+  "original_measured_media": 15,
+  "plot_source_entries": 376,
+  "files": 199,
+  "bytes": 23061155,
+  "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase2_Review_Graphics",
+  "wsl_path": "/home/michael/DriveScene-phase3/results/v2/phase2_review_graphics",
+  "checks": [
+    "All PNGs decoded/verified in generator",
+    "All 71 PNG/SVG pairs exist",
+    "Original measured media SHA256 verified",
+    "WSL and Windows mirror SHA256 verified",
+    "Contact sheets reviewed and chart label overlap corrected",
+    "Matrix equation and range-change chart checked at full size"
+  ],
+  "limits": [
+    "Static redraws, not exact chat UI exports; figure 8 default slider state and figure 17 all three static states.",
+    "Figure 25 uses actual saved calibration knots rather than the original illustrative curve.",
+    "Historical full pixel-level holdout residuals remain unverified; no inference replay.",
+    "No PDF created."
+  ]
+}

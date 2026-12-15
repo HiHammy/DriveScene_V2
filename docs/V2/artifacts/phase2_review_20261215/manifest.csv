@@ -1,0 +1,87 @@
+path_or_stem,title,type,provenance
+01_conceptual_diagrams/01_from_pixels_to_meters,From pixels to meters,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/02_drivescene_v2_twelve_phase_roadmap,DriveScene V2 twelve phase roadmap,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/03_monocular_depth_ambiguity,Monocular depth ambiguity,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/04_camera_and_ego_coordinate_conventions,Camera and ego coordinate conventions,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/05_pinhole_camera_projection,Pinhole camera projection,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/06_calibrated_principal_point,Calibrated principal point,conceptual,Actual camera intrinsics on illustrative road; not original photograph.
+01_conceptual_diagrams/07_one_pixel_many_possible_depths,One pixel many possible depths,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/08_backprojection_example,Backprojection example,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/09_global_to_image_transform,Global to image transform,conceptual,Conceptual processing flow; actual stages named.
+02_measured_plots/10_transform_validation_against_devkit,Transform validation against devkit,measured,Original report/log values; logarithmic scale.
+01_conceptual_diagrams/11_relative_versus_metric_depth,Relative versus metric depth,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/12_relative_depth_ordering_accuracy,Relative depth ordering accuracy,measured,"Recomputed from 1,303 original vehicle observations."
+01_conceptual_diagrams/13_depth_anything_v2_architecture,Depth Anything V2 architecture,conceptual,Conceptual processing flow; actual stages named.
+02_measured_plots/14_early_metric_depth_diagnostics,Early metric depth diagnostics,measured,Recorded log values; seven vehicles in baseline. Surface target differs.
+01_conceptual_diagrams/15_camera_and_lidar_measurements,Camera and lidar measurements,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/16_time_aware_lidar_projection,Time aware lidar projection,conceptual,Conceptual processing flow; actual stages named.
+02_measured_plots/17_real_projected_depth_measurements,Real projected depth measurements,measured,"21 actual samples, every 150th row; all three static states saved in one figure."
+02_measured_plots/18_predicted_depth_versus_lidar_truth,Predicted depth versus lidar truth,measured,"21 original sampled rows, same as figure 17; no synthetic points."
+01_conceptual_diagrams/19_absolute_depth_errors,Absolute depth errors,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/20_zero_shot_depth_error_by_range,Zero shot depth error by range,measured,Measured values from original source; lower error is better.
+02_measured_plots/21_scene_level_dataset_split,Scene level dataset split,measured,Actual scene manifest; frame counts from recorded calibration and holdout files.
+02_measured_plots/22_fitted_depth_calibration_functions,Fitted depth calibration functions,measured,"Actual fitted coefficients; plotted functions, not measured scatter."
+02_measured_plots/23_global_calibration_results,Global calibration results,measured,Measured values from original source; lower error is better.
+02_measured_plots/24_signed_depth_bias_by_range,Signed depth bias by range,measured,Positive means overestimated depth; negative means underestimated.
+02_measured_plots/25_monotonic_mapping_and_extrapolation,Monotonic mapping and extrapolation,measured,Improved faithful redraw: actual 32 original knots replace illustrative interior curve.
+02_measured_plots/26_monotonic_calibration_tradeoff,Monotonic calibration tradeoff,measured,Measured original experimental results.
+01_conceptual_diagrams/27_dense_prediction_sparse_supervision,Dense prediction sparse supervision,conceptual,Illustrative point density; loss only at supported reference pixels.
+02_measured_plots/28_training_supervision_by_true_depth,Training supervision by true depth,measured,Computed from all 242 original per-frame records.
+01_conceptual_diagrams/29_head_only_depth_adaptation,Head only depth adaptation,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/30_why_logarithmic_depth_errors_are_useful,Why logarithmic depth errors are useful,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/31_point_weighting_versus_equal_bin_weighting,Point weighting versus equal bin weighting,measured,Top actual label proportions; bottom conceptual equal-bin case when all five eligible per-frame bins participate.
+02_measured_plots/32_run_1_validation_history,Run 1 validation history,measured,Original full-precision training history.
+02_measured_plots/33_run_2_validation_history,Run 2 validation history,measured,Original full-precision training history.
+02_measured_plots/34_reproduced_one_epoch_candidate,Reproduced one epoch candidate,measured,Measured original experimental results.
+02_measured_plots/35_model_selection_tradeoff,Model selection tradeoff,measured,"Original validation candidates, not final holdout."
+02_measured_plots/36_final_holdout_mean_absolute_error,Final holdout mean absolute error,measured,Original final holdout summary; relative reduction computed directly.
+02_measured_plots/37_final_holdout_relative_accuracy,Final holdout relative accuracy,measured,Measured original experimental results.
+02_measured_plots/38_final_holdout_depth_error_by_range,Final holdout depth error by range,measured,Measured original experimental results.
+02_measured_plots/39_relative_change_in_mae_by_range,Relative change in MAE by range,measured,Source-derived relative changes; negative means improved.
+01_conceptual_diagrams/40_object_depth_measurement,Object depth measurement,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/41_actual_object_xyz_measurement,Actual object XYZ measurement,measured,"First row of object XYZ CSV, top-down camera frame."
+02_measured_plots/42_object_level_xyz_error,Object level XYZ error,measured,Computed from 336 original observations.
+01_conceptual_diagrams/43_angular_versus_depth_oracle_experiments,Angular versus depth oracle experiments,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/44_object_xyz_error_decomposition,Object XYZ error decomposition,measured,Measured values from original source; lower error is better.
+01_conceptual_diagrams/45_object_depth_sampling_regions,Object depth sampling regions,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/46_depth_sampling_ablation,Depth sampling ablation,measured,Measured values from original source; lower error is better.
+01_conceptual_diagrams/47_visible_surface_versus_physical_center,Visible surface versus physical center,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+02_measured_plots/48_surface_versus_centroid_comparison,Surface versus centroid comparison,measured,Recomputed from 275 original object-associated observations.
+02_measured_plots/49_six_measured_visual_validation_cases,Six measured visual validation cases,measured,"Frame mean object Z error; internal validation, not holdout."
+01_conceptual_diagrams/50_camera_overlay_can_conceal_metric_error,Camera overlay can conceal metric error,conceptual,Conceptual redraw of approved chat illustration; not a model output.
+01_conceptual_diagrams/51_semantics_geometry_and_spatial_evidence,Semantics geometry and spatial evidence,conceptual,Conceptual handoff to future persistent actor state and uncertainty.
+02_measured_plots/52_depth_error_in_half_meter_grid_cell_widths,Depth error in half meter grid cell widths,measured,Scale comparison only; not measured BEV displacement.
+05_equations/01_camera_intrinsics,camera_intrinsics,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/02_pinhole_projection,pinhole_projection,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/03_backprojection,backprojection,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/04_backprojection_example,backprojection_example,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/05_rigid_transform,rigid_transform,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/06_transform_validation,transform_validation,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/07_raw_lidar_error,raw_lidar_error,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/08_mae,mae,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/09_rmse,rmse,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/10_absrel,absrel,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/11_delta1,delta1,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/12_scale_calibration,scale_calibration,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/13_affine_calibration,affine_calibration,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/14_signed_residual,signed_residual,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/15_silog_loss,silog_loss,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/16_run1_objective,run1_objective,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/17_run2_objective,run2_objective,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/18_holdout_improvement,holdout_improvement,equation,Mathematical expression from Phase 2 chat review; rendered static.
+05_equations/19_bounding_rectangle_anchor,bounding_rectangle_anchor,equation,Mathematical expression from Phase 2 chat review; rendered static.
+03_original_measured_examples/phase2_camera_calibration/cam_front_manual_3d_box.jpg,cam_front_manual_3d_box,original measured,/home/michael/DriveScene/results/v2/phase2_camera_calibration/cam_front_manual_3d_box.jpg
+03_original_measured_examples/phase2_camera_calibration/cam_front_manual_projection.jpg,cam_front_manual_projection,original measured,/home/michael/DriveScene/results/v2/phase2_camera_calibration/cam_front_manual_projection.jpg
+03_original_measured_examples/phase2_camera_calibration/cam_front_official_3d_boxes.png,cam_front_official_3d_boxes,original measured,/home/michael/DriveScene/results/v2/phase2_camera_calibration/cam_front_official_3d_boxes.png
+03_original_measured_examples/phase2_camera_calibration/cam_front_principal_point.jpg,cam_front_principal_point,original measured,/home/michael/DriveScene/results/v2/phase2_camera_calibration/cam_front_principal_point.jpg
+03_original_measured_examples/phase2_metric_depth_lidar/single_frame_lidar_projected_overlay.jpg,single_frame_lidar_projected_overlay,original measured,/home/michael/DriveScene/results/v2/phase2_metric_depth_lidar/single_frame_lidar_projected_overlay.jpg
+03_original_measured_examples/phase2_metric_depth_single/n015-2018-07-24-11-22-45+0800__CAM_FRONT__1532402927612460.png,n015-2018-07-24-11-22-45+0800__CAM_FRONT__1532402927612460,original measured,/home/michael/DriveScene/results/v2/phase2_metric_depth_single/n015-2018-07-24-11-22-45+0800__CAM_FRONT__1532402927612460.png
+03_original_measured_examples/phase2_relative_depth/n015-2018-07-24-11-22-45+0800__CAM_FRONT__1532402927612460.png,n015-2018-07-24-11-22-45+0800__CAM_FRONT__1532402927612460,original measured,/home/michael/DriveScene/results/v2/phase2_relative_depth/n015-2018-07-24-11-22-45+0800__CAM_FRONT__1532402927612460.png
+03_original_measured_examples/phase2_relative_depth_eval/single_frame_vehicle_relative_depth.jpg,single_frame_vehicle_relative_depth,original measured,/home/michael/DriveScene/results/v2/phase2_relative_depth_eval/single_frame_vehicle_relative_depth.jpg
+03_original_measured_examples/phase2_visual_validation/example_01.jpg,example_01,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/example_01.jpg
+03_original_measured_examples/phase2_visual_validation/example_02.jpg,example_02,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/example_02.jpg
+03_original_measured_examples/phase2_visual_validation/example_03.jpg,example_03,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/example_03.jpg
+03_original_measured_examples/phase2_visual_validation/example_04.jpg,example_04,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/example_04.jpg
+03_original_measured_examples/phase2_visual_validation/example_05.jpg,example_05,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/example_05.jpg
+03_original_measured_examples/phase2_visual_validation/example_06.jpg,example_06,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/example_06.jpg
+03_original_measured_examples/phase2_visual_validation/phase2_visual_validation_contact_sheet.jpg,phase2_visual_validation_contact_sheet,original measured,/home/michael/DriveScene/results/v2/phase2_visual_validation/phase2_visual_validation_contact_sheet.jpg
