@@ -1,0 +1,39 @@
+{
+  "archive_snapshot_files": 8167,
+  "archive_snapshot_bytes": 5353194316,
+  "phase3_live_original_files_checked": 7541,
+  "missing": 0,
+  "size_mismatches": 0,
+  "verification_scope": "Current source and archive path/size match; initial archive copies were SHA256 verified; no full new hash pass today. Review exports and QA excluded.",
+  "scene_csv_count": 146,
+  "all_metric_records": 210852,
+  "selected_frames": 5857,
+  "selected_grid_npz": 5857,
+  "raw_numeric_and_logs_bytes_by_phase": {
+    "1": 1064739,
+    "2": 6818667,
+    "3": 59702730
+  },
+  "phase_specific_unique_bytes": {
+    "1": 1931045634,
+    "2": 414025775,
+    "3": 320760086
+  },
+  "scope": "Deduplicated by hash within phase, includes ZIP overlap, excludes shared metadata/datasets and separately exported review folders. Phase 1 includes classical supplement.",
+  "recomputed_frame_macro": {
+    "free_recall": 0.611443537061424,
+    "occupied_recall": 0.22354008269137857,
+    "false_free": 0.056559981716625976,
+    "false_occupied": 0.0076227898408324545
+  },
+  "recomputed_micro": {
+    "free_recall": 0.6126732584048759,
+    "occupied_recall": 0.23095830135031406,
+    "false_free": 0.0470863919910916,
+    "false_occupied": 0.006782882233436005
+  },
+  "limitations": [
+    "Full per-frame dense depth, segmentation logits and every policy grid not established as saved; selected state and evidence/reference arrays are saved. Raw input datasets and frozen upstream models retained. No new inference.",
+    "Local archive is not off-device backup."
+  ]
+}
