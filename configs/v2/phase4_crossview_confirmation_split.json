@@ -1,0 +1,137 @@
+{
+  "confirmation": [
+    {
+      "name": "scene-0517",
+      "token": "55638ae3a8b34572aef756ee7fbce0df",
+      "log_token": "6577357788b24c35a3b0419c138f50db",
+      "nbr_samples": 40,
+      "first_sample_token": "4777f381d14a40b79e014b5038712d58",
+      "last_sample_token": "ab7d1d045d4b4a228a86ea12bf5bc43a"
+    },
+    {
+      "name": "scene-0514",
+      "token": "49eb09ab4c4142268131125d6e619a0c",
+      "log_token": "6577357788b24c35a3b0419c138f50db",
+      "nbr_samples": 40,
+      "first_sample_token": "1252b78b7ca74e64b3fae0c8246daeed",
+      "last_sample_token": "65c9efbd70de4f3a886cf377b99b4557"
+    },
+    {
+      "name": "scene-0584",
+      "token": "2eb0dd074d8e4a328fd2283184c4412e",
+      "log_token": "8e0ced20b9d847608afcfbc23056460e",
+      "nbr_samples": 40,
+      "first_sample_token": "8ab913b8a8c044d8bb3eb5086b3e1691",
+      "last_sample_token": "7f65c53357654ff9a9fa24a14ad63aa7"
+    },
+    {
+      "name": "scene-0586",
+      "token": "64eef73c4f564a3db415e965f6460012",
+      "log_token": "8e0ced20b9d847608afcfbc23056460e",
+      "nbr_samples": 41,
+      "first_sample_token": "6f9518216ad84c259251dad5b09461d6",
+      "last_sample_token": "53c339668957459396ee0797db2afe96"
+    },
+    {
+      "name": "scene-0259",
+      "token": "5e270cfc71714e2bb94bad445c6159a4",
+      "log_token": "cb3e914a6f0b4deea0efc8521ca1e671",
+      "nbr_samples": 40,
+      "first_sample_token": "a24259cab390421082cfe0f74f1ff8fd",
+      "last_sample_token": "3243c0bf70da464cb7a63d6ab739d811"
+    },
+    {
+      "name": "scene-0254",
+      "token": "55c853d5aab04850a8059dc95e62c2ad",
+      "log_token": "cb3e914a6f0b4deea0efc8521ca1e671",
+      "nbr_samples": 40,
+      "first_sample_token": "650513a5c5884b6881190c42cbf33c5c",
+      "last_sample_token": "97508efafeb648a2b1ef01cd81e8cdbf"
+    },
+    {
+      "name": "scene-0640",
+      "token": "55162149a9464d5bb0b0ebd914567e09",
+      "log_token": "8aa38e0d963f48ba84708bc8eb1a07c2",
+      "nbr_samples": 40,
+      "first_sample_token": "6dfb63de4cbf4239b936a418a3606089",
+      "last_sample_token": "ae3a4c7cddd7446c9078ecad1bd9fe3d"
+    },
+    {
+      "name": "scene-0645",
+      "token": "38b3010304734913bb148d17ebbc352b",
+      "log_token": "8aa38e0d963f48ba84708bc8eb1a07c2",
+      "nbr_samples": 41,
+      "first_sample_token": "c04467376ab44bc1bfd29dcd6aa5f6df",
+      "last_sample_token": "3df7c12a903d44bf909d85cf841c23ae"
+    }
+  ],
+  "new_cache": [
+    {
+      "name": "scene-0517",
+      "token": "55638ae3a8b34572aef756ee7fbce0df",
+      "log_token": "6577357788b24c35a3b0419c138f50db",
+      "nbr_samples": 40,
+      "first_sample_token": "4777f381d14a40b79e014b5038712d58",
+      "last_sample_token": "ab7d1d045d4b4a228a86ea12bf5bc43a"
+    },
+    {
+      "name": "scene-0514",
+      "token": "49eb09ab4c4142268131125d6e619a0c",
+      "log_token": "6577357788b24c35a3b0419c138f50db",
+      "nbr_samples": 40,
+      "first_sample_token": "1252b78b7ca74e64b3fae0c8246daeed",
+      "last_sample_token": "65c9efbd70de4f3a886cf377b99b4557"
+    },
+    {
+      "name": "scene-0584",
+      "token": "2eb0dd074d8e4a328fd2283184c4412e",
+      "log_token": "8e0ced20b9d847608afcfbc23056460e",
+      "nbr_samples": 40,
+      "first_sample_token": "8ab913b8a8c044d8bb3eb5086b3e1691",
+      "last_sample_token": "7f65c53357654ff9a9fa24a14ad63aa7"
+    },
+    {
+      "name": "scene-0586",
+      "token": "64eef73c4f564a3db415e965f6460012",
+      "log_token": "8e0ced20b9d847608afcfbc23056460e",
+      "nbr_samples": 41,
+      "first_sample_token": "6f9518216ad84c259251dad5b09461d6",
+      "last_sample_token": "53c339668957459396ee0797db2afe96"
+    },
+    {
+      "name": "scene-0259",
+      "token": "5e270cfc71714e2bb94bad445c6159a4",
+      "log_token": "cb3e914a6f0b4deea0efc8521ca1e671",
+      "nbr_samples": 40,
+      "first_sample_token": "a24259cab390421082cfe0f74f1ff8fd",
+      "last_sample_token": "3243c0bf70da464cb7a63d6ab739d811"
+    },
+    {
+      "name": "scene-0254",
+      "token": "55c853d5aab04850a8059dc95e62c2ad",
+      "log_token": "cb3e914a6f0b4deea0efc8521ca1e671",
+      "nbr_samples": 40,
+      "first_sample_token": "650513a5c5884b6881190c42cbf33c5c",
+      "last_sample_token": "97508efafeb648a2b1ef01cd81e8cdbf"
+    },
+    {
+      "name": "scene-0640",
+      "token": "55162149a9464d5bb0b0ebd914567e09",
+      "log_token": "8aa38e0d963f48ba84708bc8eb1a07c2",
+      "nbr_samples": 40,
+      "first_sample_token": "6dfb63de4cbf4239b936a418a3606089",
+      "last_sample_token": "ae3a4c7cddd7446c9078ecad1bd9fe3d"
+    },
+    {
+      "name": "scene-0645",
+      "token": "38b3010304734913bb148d17ebbc352b",
+      "log_token": "8aa38e0d963f48ba84708bc8eb1a07c2",
+      "nbr_samples": 41,
+      "first_sample_token": "c04467376ab44bc1bfd29dcd6aa5f6df",
+      "last_sample_token": "3df7c12a903d44bf909d85cf841c23ae"
+    }
+  ],
+  "model_sha256": "04158ac3ef4cf3ec6d3a13210256e1c658ea4c554d641f6a92bb1f065a66603a",
+  "prior_crossview_source_sha256": "aa59d7f8829e727e673a006d8b23392dced4c44873ec4bc20215d8c741a6c2d4",
+  "policy": "Frozen .70 learned overlap association chosen from pilot (higher verified precision and same shared coverage versus .50); compare metric-only and metric+appearance, no threshold changes. All 8 previously unused scenes from four previously unused recording logs. Independent of prior Phase4 recording logs, not necessarily model pretraining. No single-camera sealed holdout touched. Evaluate shared ID, verified precision, unverified links, duplicate IDs and handoffs. Minimum engineering confirmation: >=20 doubly matched opportunities, >=20 verified learned links, shared ID improves over metric-only by >=15 pp, verified precision >=.90 and zero same-camera duplicate outputs. Handoff separate; do not claim full surround."
+}

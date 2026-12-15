@@ -118,3 +118,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## Phase4 iteration-two requirements
 User requested three diagram PNGs, exact crops in chat and high-res redraws on Windows. Approval before jobs expected over30-40min; use30min conservative threshold. Preserve original benchmark, all model/data/code/plot evidence. No Phase5.
+
+## 27. Phase 4 runtime approval lifted (2026-12-15)
+- User explicitly removed 30-minute approval threshold for Phase 4 only and authorized continuing 4H-4O. Preserve prior experimental results and sealed single-camera holdout. No authorization to begin Phase 5. New independent cross-camera confirmation on eight scenes from four unused logs, frozen checkpoint and thresholds before inference.
