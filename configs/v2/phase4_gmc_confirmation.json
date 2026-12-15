@@ -1,0 +1,11 @@
+{
+  "variants": [
+    "classical_raw",
+    "gmc_appearance_raw"
+  ],
+  "selected": "gmc_appearance_raw",
+  "development_summary_sha": "4e00daf585e578c94d335ae4ffa91278bd439333e1676e0ec0038cef8f20882d",
+  "source_sha": "21aab09e5369421eb51963b7593efb6704e5a9959653d27b00ad6bb4cbcb47ea",
+  "confirmation_split_sha": "6dd6fdb6c7109a71cb4ff924dc46988985604324ea2dc668b67ea76b1c2024e9",
+  "selection": "Require HOTA gain >=.01, IDF1 nondecreasing and MOTA >= baseline-.02 on frozen eight previously unused scenes. No further tuning using this cohort without disclosure. The original fresh 20-scene final holdout remains sealed."
+}
