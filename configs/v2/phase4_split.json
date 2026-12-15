@@ -1,0 +1,363 @@
+{
+  "seed_string": "DriveScene-phase4-v1",
+  "selection": "SHA256 deterministic scene name order within disjoint recording log groups, split eligible official training log tokens by SHA256 order 2/3 development, 1/3 holdout; no image/annotation or model metric used. 20 scenes per cohort. All other eligible scenes unassigned. Official val excluded because Phase3 evaluated it. All mini excluded from trainval cohorts.",
+  "smoke_mini": [
+    {
+      "name": "scene-0655",
+      "token": "bebf5f5b2a674631ab5c88fd1aa9e87a",
+      "log_token": "6f7fe59adf984e55a82571ab4f17e4e2",
+      "nbr_samples": 41,
+      "first_sample_token": "5991fad3280c4f84b331536c32001a04",
+      "last_sample_token": "35833ae5808e4ef186d1fdebac3d9cf6"
+    },
+    {
+      "name": "scene-0796",
+      "token": "c5224b9b454b4ded9b5d2d2634bbda8a",
+      "log_token": "8ff48ad1df8e4966a2151730c92b7f3c",
+      "nbr_samples": 40,
+      "first_sample_token": "c1676a2feac74eee8aa38ca3901787d6",
+      "last_sample_token": "63c24b51feb94f14bec29022dae4975d"
+    }
+  ],
+  "development_trainval": [
+    {
+      "name": "scene-0471",
+      "token": "010fb5bcc7984d0f8f07f99e02366df1",
+      "log_token": "69271ec7af1f446ca16820ac46d2047a",
+      "nbr_samples": 40,
+      "first_sample_token": "1f757389dc2745baadc043c284e16881",
+      "last_sample_token": "1ba6ec2a0a2a42769a8c72b4e50ce2f7"
+    },
+    {
+      "name": "scene-0424",
+      "token": "4deb245e67374cd88e64d6557b652841",
+      "log_token": "75f5ca2350b346d19a39aa7439f61755",
+      "nbr_samples": 41,
+      "first_sample_token": "5c5b6e7ea6dd4560b281eabb5280c6c8",
+      "last_sample_token": "b92d5652514345c9b3427c433df1bd8b"
+    },
+    {
+      "name": "scene-0395",
+      "token": "dbfd4af0e0d744858e796ec69826e673",
+      "log_token": "efa31cf3cd2f452789ca7f3e7541ea69",
+      "nbr_samples": 40,
+      "first_sample_token": "8bd2edc1abef4c0aa97ae09832c97222",
+      "last_sample_token": "3e8aa78a7b5949f18a199a2f3e17163e"
+    },
+    {
+      "name": "scene-0670",
+      "token": "66be189398d74681a8b8db4b7dd52259",
+      "log_token": "169c1773af08486c80ed3e9540528290",
+      "nbr_samples": 41,
+      "first_sample_token": "b77c6c3c01fe4353a7798788daa0bbcd",
+      "last_sample_token": "3c95283108ff44e4b672257706b7f244"
+    },
+    {
+      "name": "scene-1101",
+      "token": "cfa36eca40364e5bb15f550a077a21c5",
+      "log_token": "8fefc430cbfa4c2191978c0df302eb98",
+      "nbr_samples": 40,
+      "first_sample_token": "8ac6c53be5e4438aacc163a391e0d963",
+      "last_sample_token": "340c6ba976c94c3fb3961ad9bf6d420b"
+    },
+    {
+      "name": "scene-0871",
+      "token": "f55c8c62235146d895f611176fd0a5dc",
+      "log_token": "65629cfc47fe489fabc497ead466a313",
+      "nbr_samples": 41,
+      "first_sample_token": "5f9dc902d6d84566b077a1bc3721feac",
+      "last_sample_token": "04dd8f57bd91482db15ce945ac965c84"
+    },
+    {
+      "name": "scene-0856",
+      "token": "5dd272b76c3f4e2582040a91f2be2dde",
+      "log_token": "2f3c08142bc04ac3af6a8cf6c721b816",
+      "nbr_samples": 41,
+      "first_sample_token": "c3e8973a581f4ef9a4332ed60d0a10a7",
+      "last_sample_token": "431117d3d86f48d794db0f055c6d0a3a"
+    },
+    {
+      "name": "scene-0400",
+      "token": "9f5f2211d6f943a89dd87bbe9703539d",
+      "log_token": "89a56a5dc3aa4e56a2e57b52de738da5",
+      "nbr_samples": 40,
+      "first_sample_token": "44a84c0712284f10962147b820255924",
+      "last_sample_token": "72a1f87ea8ac4bccaeff70a1aabccab5"
+    },
+    {
+      "name": "scene-0434",
+      "token": "e0a212aafd574781b122a6ba66599a1e",
+      "log_token": "75f5ca2350b346d19a39aa7439f61755",
+      "nbr_samples": 41,
+      "first_sample_token": "a1a5807c41e1433dbd6d6f5ca2345db6",
+      "last_sample_token": "11f9312f5e9d4ec1804e9d413ac4622e"
+    },
+    {
+      "name": "scene-0288",
+      "token": "5ab815cbcfee494499e41151890d6d8f",
+      "log_token": "6434493562e64d9aa36774bf8d98870e",
+      "nbr_samples": 40,
+      "first_sample_token": "0129fd9f327345aa8b0b970e97b5c4a9",
+      "last_sample_token": "fde92ce1f0ad46c6ace03854a4e41dea"
+    },
+    {
+      "name": "scene-1078",
+      "token": "c949ec2cca7047bdb67dce64b6c3586a",
+      "log_token": "8fefc430cbfa4c2191978c0df302eb98",
+      "nbr_samples": 40,
+      "first_sample_token": "e54a957358954c2fbec96cd497f19e0b",
+      "last_sample_token": "4a8bcdad197b4c879a1835e320749e67"
+    },
+    {
+      "name": "scene-0500",
+      "token": "1ec0b9bc3eca4b76b2610c519f843762",
+      "log_token": "20db5722b62c4c17bbff2d7b265a3c51",
+      "nbr_samples": 40,
+      "first_sample_token": "a234177a3f244ab1b93a01a09257abc6",
+      "last_sample_token": "59ea35f8647145adb6956ccbebbddcf6"
+    },
+    {
+      "name": "scene-0297",
+      "token": "3bc4553925494890a21ef7a15c40eaed",
+      "log_token": "6434493562e64d9aa36774bf8d98870e",
+      "nbr_samples": 39,
+      "first_sample_token": "d78178c0a4df44d2ae6c8bc012d7b502",
+      "last_sample_token": "f2b926b4a80146dfa46c604f854d2eee"
+    },
+    {
+      "name": "scene-0152",
+      "token": "bd210a5bc7004d8c94b68cf6366612a2",
+      "log_token": "da04ae0b72024818a6219d8dd138ea4b",
+      "nbr_samples": 39,
+      "first_sample_token": "38a589ffe74f42e19bb6075ea1e27c33",
+      "last_sample_token": "7534f0ab93144c6fa1d8b65887480b6c"
+    },
+    {
+      "name": "scene-0850",
+      "token": "b3f63d06b6c54ae6ae80d688f4966408",
+      "log_token": "2f3c08142bc04ac3af6a8cf6c721b816",
+      "nbr_samples": 41,
+      "first_sample_token": "2369be8f05c44b45a3a4e6936eadffe8",
+      "last_sample_token": "1bbdf36fd7ee48468d193a9ccc911801"
+    },
+    {
+      "name": "scene-1014",
+      "token": "29dee0b8210b410a9b3421f0cb39019f",
+      "log_token": "c9b039c47ec54cc7b5c0fcc7a5730e38",
+      "nbr_samples": 41,
+      "first_sample_token": "16ee046b02414d2a853f6b1f83ae81cc",
+      "last_sample_token": "d9a0b0338a0a4f54a4a25917a5484cb0"
+    },
+    {
+      "name": "scene-0467",
+      "token": "453453c849304ad69741891946d46453",
+      "log_token": "69271ec7af1f446ca16820ac46d2047a",
+      "nbr_samples": 40,
+      "first_sample_token": "2d87657fc1bb4c89973142bfecd55848",
+      "last_sample_token": "807c5e1acc04428899e684fb70d7c587"
+    },
+    {
+      "name": "scene-0041",
+      "token": "359f9c029ae44e1d9d47c05bc7915561",
+      "log_token": "d7fd2bb9696d43af901326664e42340b",
+      "nbr_samples": 40,
+      "first_sample_token": "1315ebfd98fd43f4894a95eea2a41761",
+      "last_sample_token": "302fa5e1a4394b158800a0bd289e54b3"
+    },
+    {
+      "name": "scene-0397",
+      "token": "fd2d419d4cf84a2d84922b9b7d2cea4d",
+      "log_token": "efa31cf3cd2f452789ca7f3e7541ea69",
+      "nbr_samples": 40,
+      "first_sample_token": "b93594cfacc944bca351b979e0c37397",
+      "last_sample_token": "6ef9d12f1b0a49a79cd90b913e8f6a8e"
+    },
+    {
+      "name": "scene-0886",
+      "token": "3289046b886f4c98a676bd7e6a3c6ef1",
+      "log_token": "65629cfc47fe489fabc497ead466a313",
+      "nbr_samples": 41,
+      "first_sample_token": "4747867a6289415d8069bf6ff2c4bda0",
+      "last_sample_token": "f09302efcfba43efadb19f0ef850b224"
+    }
+  ],
+  "sealed_holdout_trainval": [
+    {
+      "name": "scene-0698",
+      "token": "f68ef41fbd1142d3a74f71be605a2227",
+      "log_token": "4de1fda752ae4cf8b650a5245734eb4c",
+      "nbr_samples": 41,
+      "first_sample_token": "b92dfce61e604842ad66b5b79ac1cd7b",
+      "last_sample_token": "38aacb30d0af48009d14cadd2e3243e5"
+    },
+    {
+      "name": "scene-0364",
+      "token": "f13bd38bf9b64d579a63d4e7d750f592",
+      "log_token": "f8699afb7a2247e38549e4d250b4581b",
+      "nbr_samples": 40,
+      "first_sample_token": "9c79f0baaa4b4255a686e31f803ffed3",
+      "last_sample_token": "9aebdf4d5da34a2aadec0649c274c60a"
+    },
+    {
+      "name": "scene-0741",
+      "token": "66e050dbde3447e5a4b07f0d896f5864",
+      "log_token": "3a43824b84534c98bda1d07548db5817",
+      "nbr_samples": 41,
+      "first_sample_token": "ac9389646037415ba10fcc7ce5d069cc",
+      "last_sample_token": "8d856d78bfe8421e9eb2a4e1760a6e52"
+    },
+    {
+      "name": "scene-0664",
+      "token": "881c0b8d8efe4006a6c974128ee7f7c2",
+      "log_token": "6f7fe59adf984e55a82571ab4f17e4e2",
+      "nbr_samples": 41,
+      "first_sample_token": "8aa34f420f9f4cf0a3eb58577aacfde3",
+      "last_sample_token": "e2ae925140ff45d6a63a50e22dd72707"
+    },
+    {
+      "name": "scene-0131",
+      "token": "8857cf15fa7049a6b000490835d3b9fc",
+      "log_token": "343d984344e440c7952d1e403b572b2a",
+      "nbr_samples": 40,
+      "first_sample_token": "7db1dd74c9ba442caa316e383d0622b3",
+      "last_sample_token": "2457353f170345edacf29f6b75f3ba02"
+    },
+    {
+      "name": "scene-0375",
+      "token": "28d385e6db0e495da3a606b58e2432f0",
+      "log_token": "f8699afb7a2247e38549e4d250b4581b",
+      "nbr_samples": 40,
+      "first_sample_token": "f1ace09e43ed4f509879174105e756c5",
+      "last_sample_token": "55d0a593bc1141248e0a0d999925bede"
+    },
+    {
+      "name": "scene-0124",
+      "token": "bed8426a524d45afab05b19cf02386b2",
+      "log_token": "34d0574ea8f340179c82162c6ac069bc",
+      "nbr_samples": 40,
+      "first_sample_token": "f13681c5baa842e18612875866994266",
+      "last_sample_token": "9b319d72e7ef429faf15c9cf0b0863b1"
+    },
+    {
+      "name": "scene-0370",
+      "token": "105c227c304b4cb18e98a5be6b2d8302",
+      "log_token": "f8699afb7a2247e38549e4d250b4581b",
+      "nbr_samples": 40,
+      "first_sample_token": "335c80b0260a4c6dbd0052140f01ffa7",
+      "last_sample_token": "e95ce0e76a8e4d3cbd5aadaf9068d00c"
+    },
+    {
+      "name": "scene-0241",
+      "token": "dc9ef63b61394d3d8effeb51919f2144",
+      "log_token": "3313a6a85b264e4c86ee44d6e6329cf3",
+      "nbr_samples": 40,
+      "first_sample_token": "87ee8d76fc9f49f9b3deb79057801e3e",
+      "last_sample_token": "1b300a58590946f8bed0a5d995d81b51"
+    },
+    {
+      "name": "scene-0247",
+      "token": "93bdbe60d6d0495cbb39d6c811554905",
+      "log_token": "08ba46dd716d42a69d108638fef5bbb9",
+      "nbr_samples": 39,
+      "first_sample_token": "ea91245051274c1396b13e7fbbe3c649",
+      "last_sample_token": "18ad4cef580b4d67b082eeca293d2017"
+    },
+    {
+      "name": "scene-0440",
+      "token": "64e1ad8a976542ab86c427d714550d06",
+      "log_token": "b2685a235700404581dc7354dd5b4eda",
+      "nbr_samples": 41,
+      "first_sample_token": "0dcd66cdeafb4978be2a580289336198",
+      "last_sample_token": "bf4792be43ae41b78d8de96e0d07679b"
+    },
+    {
+      "name": "scene-0727",
+      "token": "52fa2df7fde34bd58ee30cff02b73f51",
+      "log_token": "4de1fda752ae4cf8b650a5245734eb4c",
+      "nbr_samples": 40,
+      "first_sample_token": "95065c0987c547bfa36dd77df479b736",
+      "last_sample_token": "1de29a5e5aef48c58fbfb682658a0d6b"
+    },
+    {
+      "name": "scene-0381",
+      "token": "eba4b7c19b5f48289e105937d03e5222",
+      "log_token": "eda311bda86f4e54857b0554639d6426",
+      "nbr_samples": 40,
+      "first_sample_token": "0a6d228a30604342ba6f4ccd7ee0cc05",
+      "last_sample_token": "7bf1eea00b624e98ae270badd4d8e224"
+    },
+    {
+      "name": "scene-0138",
+      "token": "7365754410624f2f85087003f4ed41ad",
+      "log_token": "343d984344e440c7952d1e403b572b2a",
+      "nbr_samples": 40,
+      "first_sample_token": "cb54b46ba586411da4ed583ad0bad9d4",
+      "last_sample_token": "a0ec29607e5644a4abfaef970542e123"
+    },
+    {
+      "name": "scene-0764",
+      "token": "dc8302cfccdb4812a0a4a60dde595e18",
+      "log_token": "3a43824b84534c98bda1d07548db5817",
+      "nbr_samples": 40,
+      "first_sample_token": "90376c128b9046c1986aea77093b8702",
+      "last_sample_token": "7d5467b98e28404386bb8b3d929067d0"
+    },
+    {
+      "name": "scene-0121",
+      "token": "ce2d6bdc33084dc1a2780f41f6740e06",
+      "log_token": "34d0574ea8f340179c82162c6ac069bc",
+      "nbr_samples": 40,
+      "first_sample_token": "952fe3dccc434805a99d4177199e5992",
+      "last_sample_token": "6ede2843a76347d0bffb268a305d2be8"
+    },
+    {
+      "name": "scene-0134",
+      "token": "d90b94e8bfd446cd9407f48665122268",
+      "log_token": "343d984344e440c7952d1e403b572b2a",
+      "nbr_samples": 40,
+      "first_sample_token": "e410f12e40cd4483b919061fbd6084df",
+      "last_sample_token": "e946d17c4e6d41d1a1b5779dbb0c472d"
+    },
+    {
+      "name": "scene-0705",
+      "token": "23e33c8bba1f411ba5871dc074f8dbf8",
+      "log_token": "4de1fda752ae4cf8b650a5245734eb4c",
+      "nbr_samples": 40,
+      "first_sample_token": "a91a76c51a5647afbd84ccfcb4653179",
+      "last_sample_token": "cb59af6a37e6498d83faf9f782e1dda3"
+    },
+    {
+      "name": "scene-0368",
+      "token": "54cdaaae372d421fa4734d66f51a8c48",
+      "log_token": "f8699afb7a2247e38549e4d250b4581b",
+      "nbr_samples": 40,
+      "first_sample_token": "6dcbedd662564f9eb6fd2329f9351b6d",
+      "last_sample_token": "97a0efe6826a42ddaa4c19508cdafffe"
+    },
+    {
+      "name": "scene-0710",
+      "token": "0c13be31e9854d97960d1af570db433f",
+      "log_token": "4de1fda752ae4cf8b650a5245734eb4c",
+      "nbr_samples": 40,
+      "first_sample_token": "d4bd7d13fd6b4db0a2af20960a762ed1",
+      "last_sample_token": "936e92b99f444ee2b43e17830e35e495"
+    }
+  ],
+  "excluded_mini": [
+    "scene-0061",
+    "scene-0103",
+    "scene-0553",
+    "scene-0655",
+    "scene-0757",
+    "scene-0796",
+    "scene-0916",
+    "scene-1077",
+    "scene-1094",
+    "scene-1100"
+  ],
+  "eligible_trainval_scenes": 694,
+  "eligible_logs": 50,
+  "dev_log_pool_count": 33,
+  "holdout_log_pool_count": 17,
+  "prior_use_caveat": "Fresh relative to documented DriveScene tuning and Phase3 benchmark; not proof independent of model pretraining. Mini smoke previously used. Holdout names frozen before Phase4 metrics; no holdout inference or labels in Phase4A."
+}
