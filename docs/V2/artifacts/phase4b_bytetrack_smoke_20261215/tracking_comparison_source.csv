@@ -1,0 +1,3 @@
+variant,gt,pred,tp,fp,fn,ignored_predictions,id_switches,fragments,idtp,idfp,idfn,idf1,mota
+cadence_aware_4_frames,462,307,211,96,251,14,54,25,107,200,355,0.27828348504551365,0.13203463203463206
+library_default_30_frames,462,329,227,102,235,14,60,27,109,220,353,0.27560050568900124,0.14069264069264065

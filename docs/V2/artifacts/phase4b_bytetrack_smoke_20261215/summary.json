@@ -1,0 +1,142 @@
+{
+  "cadence_aware_4_frames": {
+    "diagnostic": {
+      "gt": 462,
+      "pred": 307,
+      "tp": 211,
+      "fp": 96,
+      "fn": 251,
+      "ignored_predictions": 14,
+      "id_switches": 54,
+      "fragments": 25,
+      "idtp": 107,
+      "idfp": 200,
+      "idfn": 355,
+      "idf1": 0.27828348504551365,
+      "mota": 0.13203463203463206
+    },
+    "motmetrics": {
+      "num_objects": 462.0,
+      "num_predictions": 307.0,
+      "num_matches": 157.0,
+      "num_detections": 211.0,
+      "num_misses": 251.0,
+      "num_false_positives": 96.0,
+      "num_switches": 54.0,
+      "num_fragmentations": 25.0,
+      "idtp": 107.0,
+      "idfp": 200.0,
+      "idfn": 355.0,
+      "idf1": 0.27828348504551365,
+      "mota": 0.13203463203463206
+    },
+    "differences": {},
+    "scene_metrics": {
+      "scene-0655": {
+        "gt": 283,
+        "pred": 222,
+        "tp": 131,
+        "fp": 91,
+        "fn": 152,
+        "ignored_predictions": 13,
+        "id_switches": 46,
+        "fragments": 15,
+        "idtp": 60,
+        "idfp": 162,
+        "idfn": 223,
+        "idf1": 0.2376237623762376,
+        "mota": -0.021201413427561766
+      },
+      "scene-0796": {
+        "gt": 179,
+        "pred": 85,
+        "tp": 80,
+        "fp": 5,
+        "fn": 99,
+        "ignored_predictions": 1,
+        "id_switches": 8,
+        "fragments": 10,
+        "idtp": 47,
+        "idfp": 38,
+        "idfn": 132,
+        "idf1": 0.3560606060606061,
+        "mota": 0.3743016759776536
+      }
+    },
+    "output_rows": 321,
+    "track_ids": 60,
+    "low_confidence_outputs": 0,
+    "elapsed_s": 0.46877295400190633,
+    "buffer_frames": 4
+  },
+  "library_default_30_frames": {
+    "diagnostic": {
+      "gt": 462,
+      "pred": 329,
+      "tp": 227,
+      "fp": 102,
+      "fn": 235,
+      "ignored_predictions": 14,
+      "id_switches": 60,
+      "fragments": 27,
+      "idtp": 109,
+      "idfp": 220,
+      "idfn": 353,
+      "idf1": 0.27560050568900124,
+      "mota": 0.14069264069264065
+    },
+    "motmetrics": {
+      "num_objects": 462.0,
+      "num_predictions": 329.0,
+      "num_matches": 167.0,
+      "num_detections": 227.0,
+      "num_misses": 235.0,
+      "num_false_positives": 102.0,
+      "num_switches": 60.0,
+      "num_fragmentations": 27.0,
+      "idtp": 109.0,
+      "idfp": 220.0,
+      "idfn": 353.0,
+      "idf1": 0.27560050568900124,
+      "mota": 0.14069264069264065
+    },
+    "differences": {},
+    "scene_metrics": {
+      "scene-0655": {
+        "gt": 283,
+        "pred": 235,
+        "tp": 139,
+        "fp": 96,
+        "fn": 144,
+        "ignored_predictions": 13,
+        "id_switches": 51,
+        "fragments": 18,
+        "idtp": 60,
+        "idfp": 175,
+        "idfn": 223,
+        "idf1": 0.23166023166023167,
+        "mota": -0.028268551236749095
+      },
+      "scene-0796": {
+        "gt": 179,
+        "pred": 94,
+        "tp": 88,
+        "fp": 6,
+        "fn": 91,
+        "ignored_predictions": 1,
+        "id_switches": 9,
+        "fragments": 9,
+        "idtp": 49,
+        "idfp": 45,
+        "idfn": 130,
+        "idf1": 0.358974358974359,
+        "mota": 0.4078212290502793
+      }
+    },
+    "output_rows": 343,
+    "track_ids": 55,
+    "low_confidence_outputs": 0,
+    "elapsed_s": 0.6060558790049981,
+    "buffer_frames": 30
+  }
+}

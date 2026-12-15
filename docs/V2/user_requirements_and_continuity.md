@@ -106,3 +106,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 23. Phase 4 started (2026-12-15)
 - User authorized start. Separate phase4-work branch and worktree created, split frozen before evaluation. Gate 4A smoke data generated and preserved: 81 frames, 983 raw detections, 713 projected reference rows including 462 eligible, 8 synthetic cases and 4 analytical projection tests passed. All source and archive paths recorded in phase4_project_log.md. Provisional evaluator requires independent standard cross-check; no tracker or holdout evaluation yet.
+
+## 24. Phase 4B baseline and visual preference (2026-12-15)
+- User requests continued work, preserve Kalman filter prediction/new measurement/updated estimate illustration, prefers less futuristic blue styling for later adjustment. Saved static PNG/SVG redraw; generated alternative remains a chat attachment, not transferred. Candidate algorithm names only until contribution established. Phase 4B smoke ByteTrack run and motmetrics cross-check complete, no HOTA yet. All evidence and sources archived; no holdout accessed. See phase4_project_log.md.

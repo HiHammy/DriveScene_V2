@@ -91,3 +91,6 @@ results/v2/*
 *.pre_8k_backup
 .venv-phase2/
 *:Zone.Identifier
+
+# Phase 4 isolated dependency target
+.deps-phase4/

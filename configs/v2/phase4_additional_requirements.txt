@@ -1,0 +1,6 @@
+lap==0.5.12
+motmetrics==1.4.0
+pandas==2.2.3
+pytz==2025.2
+tzdata==2025.2
+xmltodict==0.14.2

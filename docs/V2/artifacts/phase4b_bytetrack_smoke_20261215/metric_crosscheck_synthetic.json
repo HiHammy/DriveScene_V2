@@ -1,0 +1,233 @@
+{
+  "perfect": {
+    "diagnostic": {
+      "gt": 6,
+      "pred": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "idtp": 6,
+      "idfp": 0,
+      "idfn": 0,
+      "idf1": 1.0,
+      "mota": 1.0
+    },
+    "motmetrics": {
+      "num_objects": 6.0,
+      "num_predictions": 6.0,
+      "num_matches": 6.0,
+      "num_detections": 6.0,
+      "num_misses": 0.0,
+      "num_false_positives": 0.0,
+      "num_switches": 0.0,
+      "num_fragmentations": 0.0,
+      "idtp": 6.0,
+      "idfp": 0.0,
+      "idfn": 0.0,
+      "idf1": 1.0,
+      "mota": 1.0
+    },
+    "differences": {}
+  },
+  "switch": {
+    "diagnostic": {
+      "gt": 4,
+      "pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "id_switches": 2,
+      "fragments": 0,
+      "idtp": 2,
+      "idfp": 2,
+      "idfn": 2,
+      "idf1": 0.5,
+      "mota": 0.5
+    },
+    "motmetrics": {
+      "num_objects": 4.0,
+      "num_predictions": 4.0,
+      "num_matches": 2.0,
+      "num_detections": 4.0,
+      "num_misses": 0.0,
+      "num_false_positives": 0.0,
+      "num_switches": 2.0,
+      "num_fragmentations": 0.0,
+      "idtp": 2.0,
+      "idfp": 2.0,
+      "idfn": 2.0,
+      "idf1": 0.5,
+      "mota": 0.5
+    },
+    "differences": {}
+  },
+  "gap": {
+    "diagnostic": {
+      "gt": 3,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 1,
+      "idtp": 2,
+      "idfp": 0,
+      "idfn": 1,
+      "idf1": 0.8,
+      "mota": 0.6666666666666667
+    },
+    "motmetrics": {
+      "num_objects": 3.0,
+      "num_predictions": 2.0,
+      "num_matches": 2.0,
+      "num_detections": 2.0,
+      "num_misses": 1.0,
+      "num_false_positives": 0.0,
+      "num_switches": 0.0,
+      "num_fragmentations": 1.0,
+      "idtp": 2.0,
+      "idfp": 0.0,
+      "idfn": 1.0,
+      "idf1": 0.8,
+      "mota": 0.6666666666666667
+    },
+    "differences": {}
+  },
+  "scene_reset": {
+    "diagnostic": {
+      "gt": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "idtp": 2,
+      "idfp": 0,
+      "idfn": 0,
+      "idf1": 1.0,
+      "mota": 1.0
+    },
+    "motmetrics": {
+      "num_objects": 2.0,
+      "num_predictions": 2.0,
+      "num_matches": 2.0,
+      "num_detections": 2.0,
+      "num_misses": 0.0,
+      "num_false_positives": 0.0,
+      "num_switches": 0.0,
+      "num_fragmentations": 0.0,
+      "idtp": 2.0,
+      "idfp": 0.0,
+      "idfn": 0.0,
+      "idf1": 1.0,
+      "mota": 1.0
+    },
+    "differences": {}
+  },
+  "class_mismatch": {
+    "diagnostic": {
+      "gt": 1,
+      "pred": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "idtp": 0,
+      "idfp": 1,
+      "idfn": 1,
+      "idf1": 0.0,
+      "mota": -1.0
+    },
+    "motmetrics": {
+      "num_objects": 1.0,
+      "num_predictions": 1.0,
+      "num_matches": 0.0,
+      "num_detections": 0.0,
+      "num_misses": 1.0,
+      "num_false_positives": 1.0,
+      "num_switches": 0.0,
+      "num_fragmentations": 0.0,
+      "idtp": 0.0,
+      "idfp": 1.0,
+      "idfn": 1.0,
+      "idf1": 0.0,
+      "mota": -1.0
+    },
+    "differences": {}
+  },
+  "crossing": {
+    "diagnostic": {
+      "gt": 4,
+      "pred": 4,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "idtp": 4,
+      "idfp": 0,
+      "idfn": 0,
+      "idf1": 1.0,
+      "mota": 1.0
+    },
+    "motmetrics": {
+      "num_objects": 4.0,
+      "num_predictions": 4.0,
+      "num_matches": 4.0,
+      "num_detections": 4.0,
+      "num_misses": 0.0,
+      "num_false_positives": 0.0,
+      "num_switches": 0.0,
+      "num_fragmentations": 0.0,
+      "idtp": 4.0,
+      "idfp": 0.0,
+      "idfn": 0.0,
+      "idf1": 1.0,
+      "mota": 1.0
+    },
+    "differences": {}
+  },
+  "empty": {
+    "diagnostic": {
+      "gt": 0,
+      "pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "idtp": 0,
+      "idfp": 0,
+      "idfn": 0,
+      "idf1": null,
+      "mota": null
+    },
+    "motmetrics": {
+      "num_objects": 0.0,
+      "num_predictions": 0.0,
+      "num_matches": 0.0,
+      "num_detections": 0.0,
+      "num_misses": 0.0,
+      "num_false_positives": 0.0,
+      "num_switches": 0.0,
+      "num_fragmentations": 0.0,
+      "idtp": 0.0,
+      "idfp": 0.0,
+      "idfn": 0.0,
+      "idf1": null,
+      "mota": null
+    },
+    "differences": {}
+  }
+}

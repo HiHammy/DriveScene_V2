@@ -1,0 +1,29 @@
+{
+  "base": {
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "tracker_type": "bytetrack"
+  },
+  "variants": {
+    "cadence_aware_4_frames": 4,
+    "library_default_30_frames": 30
+  },
+  "versions": {
+    "lap": "0.5.12",
+    "motmetrics": "1.4.0",
+    "pandas": "2.2.3",
+    "ultralytics": "8.4.69",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3"
+  },
+  "source_hashes": {
+    "frames.csv": "7d79df411cda72ba5bc099fe5eba92a132ecb272f00191ac4d1ac1f829d163db",
+    "references.csv": "d8500e9b6b6364e241143b176f14690e7275ec3aceadb0c2ec78e2134013604a",
+    "detections.csv": "cd02490ddd909ed340df2dc88333bce2f201073542d26cd4d4150bf571a8cb8a",
+    "frame_geometry.json": "443c95b23b76874bdeac892670a5597edcd015c68ff9139e784538f7b7884145"
+  },
+  "note": "Unmodified Ultralytics BYTETracker; fixed frame steps, not timestamp-aware. Buffer 4 predeclared for nominal 2 Hz; 30 exact library default. No selection by smoke scores. Class-agnostic library association; evaluation class-compatible. HOTA not yet assessed."
+}
