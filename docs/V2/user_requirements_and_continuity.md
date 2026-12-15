@@ -112,3 +112,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 25. Phase 4 gates 4C-4G authorized and executed (2026-12-15)
 - User explicitly says no need to ask for 4C, 4D, 4E, 4F or 4G separately; proceed through dependent gates, preserve raw evidence and do not force an architecture to pass. Custom tracker and comparative experiments complete through frozen final holdout; current 2D selected, hybrid/metric/context not adopted, two-view pilot exploratory and full surround deferred. No Phase 5 implementation authorized. Phase 4 guide and user review remain outstanding. Record architecture rationale and negative findings as required, and retain all future charts/equations.
+
+## 26. Phase 4 extension discussion (2026-12-15)
+- User considers closing Phase 4 premature; requests 5-10 further research tasks including deep learning and clarification of algorithm ownership. Proposed 4H-4O in phase4_second_iteration_proposal.md; planning only, no implementation or new training. Preserve consumed holdout and original candidate; fresh split required.
