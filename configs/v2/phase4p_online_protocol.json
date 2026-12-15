@@ -1,0 +1,152 @@
+{
+  "single_variants": [
+    {
+      "name": "classical_filtered",
+      "mode": "classical",
+      "raw": false
+    },
+    {
+      "name": "classical_raw",
+      "mode": "classical"
+    },
+    {
+      "name": "ds_track_a",
+      "mode": "appearance",
+      "gmc": true
+    },
+    {
+      "name": "small_appearance",
+      "model": "single/small_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "small_appearance_rank",
+      "model": "single/small_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "small_full",
+      "model": "single/small_full",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "intermediate_appearance",
+      "model": "single/intermediate_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "intermediate_appearance_rank",
+      "model": "single/intermediate_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_appearance",
+      "model": "single/large_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_appearance_rank",
+      "model": "single/large_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_full",
+      "model": "single/large_full",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_full_gmc",
+      "model": "single/large_full",
+      "mode": "learned",
+      "threshold": 0.4,
+      "gmc": true
+    }
+  ],
+  "cross_variants": [
+    {
+      "name": "metric",
+      "overlap": "metric"
+    },
+    {
+      "name": "metric_appearance",
+      "overlap": "metric_appearance"
+    },
+    {
+      "name": "small_overlap",
+      "overlap": "cross/small_cross_mlp"
+    },
+    {
+      "name": "intermediate_overlap",
+      "overlap": "cross/intermediate_cross_mlp"
+    },
+    {
+      "name": "large_overlap",
+      "overlap": "cross/large_cross_mlp"
+    },
+    {
+      "name": "small_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/small_handoff_mlp"
+    },
+    {
+      "name": "intermediate_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/intermediate_handoff_mlp"
+    },
+    {
+      "name": "large_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_mlp"
+    },
+    {
+      "name": "heuristic_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "heuristic"
+    },
+    {
+      "name": "large_handoff_090",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_mlp",
+      "handoff_threshold": 0.9
+    },
+    {
+      "name": "large_logistic_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_logistic"
+    }
+  ],
+  "model_hashes": {
+    "cross/intermediate_cross_mlp": "989fee66ece5bf550a924c6638f1cf7599ba8395859bd0c6779addad11de6e14",
+    "cross/large_cross_mlp": "40951c75e9038acc9baeed1e01b62dca3dcf487ba2607e9678b041eff92a25ae",
+    "cross/small_cross_mlp": "0797feb2ec7d1af5ce08a5e42307b576863aa1197e007398ad8306055ba15ad0",
+    "handoff/intermediate_handoff_mlp": "24d00731883d47246e0505fd0932798a9dbb5330e020f077f49809839b2debb8",
+    "handoff/large_handoff_logistic": "7061f6a7425499f2d95859a7cb3000b9a6d56b5ae3d428752bd4f970ffe5bcfa",
+    "handoff/large_handoff_mlp": "edb5d4fae2fa72bc4da057bc95a7bdd2e1d785b923da51b7be851d3721074f5d",
+    "handoff/small_handoff_mlp": "b966b203867e4a08029828455e00983edc9de1a4602dc01a160bd6ebf58d194d",
+    "single/intermediate_appearance": "2480b255d137052f8a9ba59167f7078aa526320b97b526faf140dbb939fbb1e2",
+    "single/intermediate_appearance_rank": "90e826f28ebc7fd587e8ecccaf32bcf970499049effe1f0b6b1da03d364cb8c6",
+    "single/large_appearance": "703aa12546fe51b0b83c5dd67ff37e516aa1b3e4d49dde4decf247b6cbf4a0e9",
+    "single/large_appearance_rank": "92aa8a31fd778766ea970470d34d2893df11089caafb626737296869a752804a",
+    "single/large_full": "3d5d35cdffe4b31bb2b473a751536a3458906bda288faa61ee5e1d06438ff5b2",
+    "single/small_appearance": "8d3893dd8491870b62c93c0543aa6cb7c368900a0dc7075e9c501e6db5f18691",
+    "single/small_appearance_rank": "2f283c2378a877cd007b72b673a94f889de85dbcacac78b4973e564e6d1d34c6",
+    "single/small_full": "22a9c8d11b6193280f1056cf1de41667a04c8e912dbdc863952d23a5c57c2fb6"
+  },
+  "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8",
+  "training_summary_sha": "02a58fdc7b3f1bf5ab4f93db4a5eb0a5c2a0bd5609ac708891f774ecca19db73",
+  "selection_rules": {
+    "single": "Learned candidate must improve HOTA by at least .01 absolute vs DS-Track-A, IDF1 no lower, MOTA no more than .02 lower; largest HOTA among qualified. If none, retain DS-Track-A and carry largest HOTA learned variant as diagnostic.",
+    "cross": "Large or intermediate overlap must improve shared rate at least .02 vs small overlap, verified precision >=.90 and no same-view duplicates. Retain small if no pass; fixed .70 threshold. For test compare all three scales and metric controls regardless.",
+    "handoff": "Compare all fixed handoff methods against large overlap-only and heuristic. At least 20 verified accepted handoff links, precision >=.90, zero duplicates, shared overlap rate no more than .02 below large overlap-only, at least .05 absolute better handoff rate than heuristic. Select highest handoff rate if qualified; otherwise no promotion. If large overlap not selected independently, combined handoff is diagnostic only.",
+    "test": "Repeat fixed development criteria on new test before any promotion; fixed variants and thresholds. No tuning on test. Report all predeclared variants; selection and checkpoint hashes frozen before any test cache. Test used once."
+  },
+  "limitations": "Same local tracker for cross/handoff as earlier pilot; cross-view module separate from DS-Track-A; 55 development scenes not independent; fixed epochs differ in optimizer steps; raw tracking pair scores not probabilities. GMC single candidate is exploratory feature-distribution shift. No full surround."
+}
