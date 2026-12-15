@@ -52,3 +52,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 8. Phase 3 supplemental diagnostic (2026-12-14 23:40 Central)
 - User approved the bounded root-cause investigation after seeing Phase 3 results and asked ETA. Completed the 81-frame development diagnostic; 17.60 s evaluation, 26.65 s process runtime. Results, caveats, class coverage and reproduction steps recorded in Phase 3 log. No additional data collection, training, or independent benchmark changes. Next: review findings with user before Phase 4.
+
+## 9. Technical review artwork preservation (2026-12-14 23:56 Central)
+- User liked the inline explanatory illustrations and requested a single folder containing all diagrams and plots. Exported redraws as PNG/SVG with source and manifest, plus original measured examples; Windows Downloads and Phase 3 worktree copies verified. Prefer this visual style in subsequent technical reviews. No PDF requested.
