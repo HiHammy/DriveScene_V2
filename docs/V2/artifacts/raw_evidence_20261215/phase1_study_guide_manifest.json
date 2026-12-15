@@ -1,11 +1,16 @@
 {
   "pages": 31,
-  "bytes": 5679038,
-  "sha256": "bad22f546495804b7825b47fbb0648ad05ca319be5cc5508ffe2588452b19a46",
+  "bytes": 5702902,
+  "sha256": "5f2e571c1e2f523748d883527cbf8a3c67e25da5df20680a21682f4229974b01",
   "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase1_Review_Graphics/05_technical_study_guide/DriveScene_V2_Phase1_Technical_Study_Guide.pdf",
   "all_pages_rendered_searchable": true,
   "mirror_match": true,
   "embedded_visual_assets": 50,
   "source_script": "src/v2/export_phase1_study_guide.py",
-  "qa": "All 31 pages rendered and text extraction passed. Corrected page 8 equation spacing visually rechecked."
+  "qa": "All 31 pages rendered and text extraction passed. Corrected page 8 equation spacing visually rechecked.",
+  "author": "Michael Arrant",
+  "repository_url": "https://github.com/HiHammy/DriveScene_V2",
+  "prior_sha256": "bad22f546495804b7825b47fbb0648ad05ca319be5cc5508ffe2588452b19a46",
+  "clickable_link_on_every_page": true,
+  "attribution_qa": "All pages raster-compared against prior PDF at 72 dpi; pixel differences restricted to footer attribution rectangle; URI and author verified."
 }

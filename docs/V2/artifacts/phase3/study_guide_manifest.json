@@ -2,11 +2,16 @@
   "title": "DriveScene V2 - Phase 3 Technical Study Guide",
   "pages": 29,
   "embedded_distinct_figures": 42,
-  "bytes": 5667098,
-  "sha256": "770776161dfa40b740923a656990f3caf64ad1f3ba15d4ae23275c9b04bf236a",
+  "bytes": 5689641,
+  "sha256": "affbdf059c36b8bd64026ced51e160acda77f35a3d3ce74960d089e8209cbbcb",
   "repository_relative_pdf": "results/v2/phase3_review_graphics/09_technical_study_guide/DriveScene_V2_Phase3_Technical_Study_Guide.pdf",
   "windows_pdf": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase3_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase3_Technical_Study_Guide.pdf",
   "source": "src/v2/export_phase3_study_guide.py",
   "verification": "All 29 pages rendered with PDFium and searchable text extracted; contact sheet and selected full-size pages inspected; corrected heading clipping; Windows copy hash matched.",
-  "scope": "Standalone beginner-accessible technical guide with full roadmap, formulas, experimental results, evidence, limitations and study questions. Phase 1 and 2 guides deferred; no new experiments. Local PDF contains dataset imagery, not tracked in Git."
+  "scope": "Standalone beginner-accessible technical guide with full roadmap, formulas, experimental results, evidence, limitations and study questions. Phase 1 and 2 guides deferred; no new experiments. Local PDF contains dataset imagery, not tracked in Git.",
+  "author": "Michael Arrant",
+  "repository_url": "https://github.com/HiHammy/DriveScene_V2",
+  "prior_sha256": "770776161dfa40b740923a656990f3caf64ad1f3ba15d4ae23275c9b04bf236a",
+  "clickable_link_on_every_page": true,
+  "attribution_qa": "All pages raster-compared against prior PDF at 72 dpi; pixel differences restricted to footer attribution rectangle; URI and author verified."
 }

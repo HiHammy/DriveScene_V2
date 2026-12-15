@@ -24,3 +24,8 @@ User decision 2026-12-15: raw data and exact numerical provenance are mandatory 
 
 ## Complete review artwork retention (2026-12-15)
 - Save all approved numbered illustrations, graphs, explanatory weighting diagrams, mathematical examples and separate equation cards as PNG and SVG where feasible; do not omit an infographic merely because it is not a statistical plot. Preserve original measured imagery unchanged. Static versions of interactive diagrams must identify the selected state or include all discrete states.
+
+## 20. Author attribution and repository link (2026-12-15)
+- User requests author name Michael Arrant and the primary repository URL https://github.com/HiHammy/DriveScene_V2 on every Phase 1-3 PDF and future guides. Use a consistent unobtrusive footer with a clickable link, and set PDF author metadata.
+- All three PDFs revised in place on WSL and Windows; 105 pages independently raster-compared at 72 dpi, only the attribution footer changed. Original pre-attribution copies retained in results/v2/study_guide_attribution_originals. No changes to content, figures, experimental results, or page counts. Current hashes and previous hashes recorded in study_guide_attribution_verification.json and individual manifests. Repository URL obtained from git origin; public visibility not verified or changed.
+- Phase 1 OpenCV images are a future documentation enhancement: actual clean-highway, challenging-road and BDD comparison images were reviewed; the existing three-page classical supplement remains unchanged by this attribution update. Retain all original archived media for future use.

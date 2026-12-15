@@ -313,13 +313,18 @@ def render_page(number,title,section,elements,pdf):
  elements_y(scale,True)
  ax.plot([x,W-x],[.57,.57],color=LINE,lw=.8)
  put(x,.43,"Phase 1 of 12  |  Research milestone  |  December 2026",8.6,MUT)
+ # Author attribution and repository link, in existing footer whitespace.
+ assert width("Michael Arrant  |",8.0)<=5.15-4.15
+ assert 5.15+width("github.com/HiHammy/DriveScene_V2",8.0)<7.35
+ put(4.15,.43,"Michael Arrant  |",8.0,MUT)
+ put(5.15,.43,"github.com/HiHammy/DriveScene_V2",8.0,TEAL).set_url("https://github.com/HiHammy/DriveScene_V2")
  put(W-x,.43,f"{number:02d} / {len(pages):02d}",8.6,MUT,True,ha="right")
  pdf.savefig(fig,dpi=200)
  fig.savefig(QA/f"page_{number:02d}.png",dpi=100)
  plt.close(fig)
  print(f"Page {number:02d}: {title} | layout bottom={bottom:.2f} in | figure scale={scale:.2f}",flush=True)
 def main():
- with PdfPages(PDF,metadata={"Title":"DriveScene V2 - Phase 1 Technical Study Guide","Subject":"Road and lane perception","Keywords":"BDD100K, segmentation, SegFormer, DeepLabV3, CLRerNet, perception","Creator":"DriveScene study guide exporter"}) as pdf:
+ with PdfPages(PDF,metadata={"Author":"Michael Arrant","Title":"DriveScene V2 - Phase 1 Technical Study Guide","Subject":"Road and lane perception","Keywords":"BDD100K, segmentation, SegFormer, DeepLabV3, CLRerNet, perception","Creator":"DriveScene study guide exporter"}) as pdf:
   for i,(title,section,els) in enumerate(pages,1):render_page(i,title,section,els,pdf)
   assert pdf.get_pagecount()==len(pages)
  assert len(set(used))==50,(len(set(used)),sorted(set(used)))

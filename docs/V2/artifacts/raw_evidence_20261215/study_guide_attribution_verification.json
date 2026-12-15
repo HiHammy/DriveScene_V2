@@ -1,0 +1,44 @@
+{
+  "1": {
+    "pages": 31,
+    "bytes": 5702902,
+    "sha256": "5f2e571c1e2f523748d883527cbf8a3c67e25da5df20680a21682f4229974b01",
+    "prior_sha256": "bad22f546495804b7825b47fbb0648ad05ca319be5cc5508ffe2588452b19a46",
+    "author": "Michael Arrant",
+    "repository_url": "https://github.com/HiHammy/DriveScene_V2",
+    "verified_pages": 31,
+    "pixel_diff_scope": "attribution footer only, all other pixels identical at 72 dpi",
+    "clickable_link_on_every_page": true,
+    "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase1_Review_Graphics/05_technical_study_guide/DriveScene_V2_Phase1_Technical_Study_Guide.pdf",
+    "repository_relative_pdf": "results/v2/phase1_review_graphics/05_technical_study_guide/DriveScene_V2_Phase1_Technical_Study_Guide.pdf",
+    "mirror_match": true
+  },
+  "2": {
+    "pages": 45,
+    "bytes": 12557546,
+    "sha256": "a1235c61e7ef4ce0ab1228ad49208c37f277b30dd79f63592103b33bf86d9740",
+    "prior_sha256": "2129c3a8fdf75cca4badc5752ad0c7a571bf0fe30a00cdf400df1ba2ce40aed2",
+    "author": "Michael Arrant",
+    "repository_url": "https://github.com/HiHammy/DriveScene_V2",
+    "verified_pages": 45,
+    "pixel_diff_scope": "attribution footer only, all other pixels identical at 72 dpi",
+    "clickable_link_on_every_page": true,
+    "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase2_Review_Graphics/06_technical_study_guide/DriveScene_V2_Phase2_Technical_Study_Guide.pdf",
+    "repository_relative_pdf": "results/v2/phase2_review_graphics/06_technical_study_guide/DriveScene_V2_Phase2_Technical_Study_Guide.pdf",
+    "mirror_match": true
+  },
+  "3": {
+    "pages": 29,
+    "bytes": 5689641,
+    "sha256": "affbdf059c36b8bd64026ced51e160acda77f35a3d3ce74960d089e8209cbbcb",
+    "prior_sha256": "770776161dfa40b740923a656990f3caf64ad1f3ba15d4ae23275c9b04bf236a",
+    "author": "Michael Arrant",
+    "repository_url": "https://github.com/HiHammy/DriveScene_V2",
+    "verified_pages": 29,
+    "pixel_diff_scope": "attribution footer only, all other pixels identical at 72 dpi",
+    "clickable_link_on_every_page": true,
+    "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase3_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase3_Technical_Study_Guide.pdf",
+    "repository_relative_pdf": "results/v2/phase3_review_graphics/09_technical_study_guide/DriveScene_V2_Phase3_Technical_Study_Guide.pdf",
+    "mirror_match": true
+  }
+}

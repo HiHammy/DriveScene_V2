@@ -9,3 +9,8 @@ Closeout disposition: Phases 1-3 are closed as research development and document
 Publication reminder: consider 12 short modular V2 videos, individual thumbnails/titles, a playlist and optional V1 split; brainstorming only, no video edits authorized. See publication_ideas.md.
 
 PDFs are saved inside each phase's existing Windows Downloads review graphics folder in its technical_study_guide subfolder. See phase1_2_3_document_closeout_qa.json for exact paths/hashes.
+
+## 20. Author attribution and repository link (2026-12-15)
+- User requests author name Michael Arrant and the primary repository URL https://github.com/HiHammy/DriveScene_V2 on every Phase 1-3 PDF and future guides. Use a consistent unobtrusive footer with a clickable link, and set PDF author metadata.
+- All three PDFs revised in place on WSL and Windows; 105 pages independently raster-compared at 72 dpi, only the attribution footer changed. Original pre-attribution copies retained in results/v2/study_guide_attribution_originals. No changes to content, figures, experimental results, or page counts. Current hashes and previous hashes recorded in study_guide_attribution_verification.json and individual manifests. Repository URL obtained from git origin; public visibility not verified or changed.
+- Phase 1 OpenCV images are a future documentation enhancement: actual clean-highway, challenging-road and BDD comparison images were reviewed; the existing three-page classical supplement remains unchanged by this attribution update. Retain all original archived media for future use.
