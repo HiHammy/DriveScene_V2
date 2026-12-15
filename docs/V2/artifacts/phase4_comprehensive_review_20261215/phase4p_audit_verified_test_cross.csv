@@ -1,0 +1,12 @@
+variant,shared,overlap_opportunities,handoff_correct,handoff_opportunities,duplicates,overlap_same,overlap_different,overlap_unknown,handoff_same,handoff_different,handoff_unknown
+metric,204,360,7,28,3,174,21,168,0,0,0
+metric_appearance,199,360,7,28,7,171,26,148,0,0,0
+small_overlap,235,360,5,28,7,221,12,179,0,0,0
+intermediate_overlap,242,360,5,28,4,238,10,201,0,0,0
+large_overlap,247,360,5,28,4,246,14,178,0,0,0
+small_handoff,244,360,7,28,4,243,14,177,18,4,16
+intermediate_handoff,242,360,10,28,16,241,14,176,31,17,60
+large_handoff,238,360,10,28,12,237,14,176,35,11,51
+heuristic_handoff,247,360,8,28,5,246,14,178,21,2,15
+large_handoff_090,243,360,7,28,5,242,14,178,24,4,23
+large_logistic_handoff,240,360,9,28,13,239,14,175,28,15,52

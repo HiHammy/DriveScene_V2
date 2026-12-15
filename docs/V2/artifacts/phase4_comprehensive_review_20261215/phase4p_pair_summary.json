@@ -1,0 +1,85 @@
+{
+  "scenes": 312,
+  "counts": {
+    "train": {
+      "single": {
+        "1": 48992,
+        "0": 49495
+      },
+      "cross": {
+        "-1": 10467,
+        "1": 1625,
+        "0": 8247
+      },
+      "handoff": {
+        "-1": 7260,
+        "0": 3977,
+        "1": 695
+      }
+    },
+    "development": {
+      "single": {
+        "1": 5972,
+        "0": 5965
+      },
+      "cross": {
+        "-1": 2315,
+        "0": 1647,
+        "1": 414
+      },
+      "handoff": {
+        "-1": 1803,
+        "1": 184,
+        "0": 754
+      }
+    }
+  },
+  "features": {
+    "single": [
+      "iou",
+      "log_image_mahalanobis",
+      "center_delta_norm",
+      "log_width_ratio",
+      "log_height_ratio",
+      "cosine",
+      "detection_conf",
+      "previous_conf",
+      "gap_s",
+      "log_hits",
+      "metric_valid",
+      "log_metric_distance",
+      "log_metric_residual_scaled",
+      "log_depth",
+      "log_depth_uncertainty"
+    ],
+    "cross": [
+      "cosine",
+      "log_distance",
+      "log_mahalanobis2",
+      "log_height_delta",
+      "front_projection",
+      "right_projection",
+      "front_conf",
+      "right_conf",
+      "log_front_depth",
+      "log_right_depth",
+      "log_width_ratio",
+      "log_height_ratio",
+      "time_delta"
+    ],
+    "handoff": [
+      "cosine",
+      "log_distance",
+      "log_predicted_distance",
+      "gap_s",
+      "log_prior_depth",
+      "log_current_depth",
+      "log_height_ratio",
+      "log_width_ratio",
+      "prior_conf",
+      "current_conf",
+      "velocity_valid"
+    ]
+  },
+  "scope": "Class-compatible IoU 0.5 matching; unknown labels not negative; supervision separate from features. Front-only single-camera, both views cross/handoff."
+}

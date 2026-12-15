@@ -1,0 +1,43 @@
+{
+  "development": {
+    "single_candidate": "small_full",
+    "single_qualified": true,
+    "single_selected": "small_full",
+    "single_qualified_variants": [
+      "small_appearance",
+      "small_appearance_rank",
+      "small_full",
+      "intermediate_appearance",
+      "intermediate_appearance_rank",
+      "large_appearance",
+      "large_appearance_rank",
+      "large_full",
+      "large_full_gmc"
+    ],
+    "overlap_selected": "small_overlap",
+    "overlap_qualified_variants": [],
+    "handoff_candidate": null,
+    "handoff_qualified_variants": [],
+    "handoff_eligible_for_promotion": false
+  },
+  "test_diagnostic_rankings": {
+    "single_candidate": "small_full",
+    "single_qualified": false,
+    "single_selected": "ds_track_a",
+    "single_qualified_variants": [],
+    "overlap_selected": "small_overlap",
+    "overlap_qualified_variants": [],
+    "handoff_candidate": null,
+    "handoff_qualified_variants": [],
+    "handoff_eligible_for_promotion": false
+  },
+  "single_pass": false,
+  "cross_pass": false,
+  "handoff_pass": false,
+  "single_final": "ds_track_a",
+  "cross_final": "retain_original_DS-Track-X",
+  "handoff_final": "no_promotion",
+  "test_summary_sha": "45a5fdd9faa63d382855e092b48b301eb8ea3554bd079bfacf7722faffc8fb5e",
+  "selection_sha": "bcc77628bb7d6b5a7b364bbc6263e38d3745f64989332685c3f84bb1cb5dc040",
+  "scope": "Provisional predeclared gate results; independent metric audit, raw evidence archive and technical review still required. No tuning."
+}
