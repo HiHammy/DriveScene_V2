@@ -1,0 +1,47 @@
+# DriveScene V2 - User requirements and continuity register
+
+Last reconciled: 2026-12-14 (Central time), after Phase 3 closeout at 2b207dd.
+Purpose: retain user decisions, questions, requests and unresolved items independently of chat availability. This is a curated register, not a verbatim transcript. Update it alongside phase logs whenever the user changes scope or preferences.
+
+## 1. Authorization and workflow (user-directed)
+- Desktop Commander access is not blanket permission. Operate only within the task authorized by the user; do not modify unrelated projects or launch unrelated work.
+- The user delegated Phase 3 implementation decisions and requested that the assistant lead the engineering work, then stop for review/study/defense.
+- Obtain explicit permission BEFORE any new run estimated at 30 minutes or longer. Explain purpose, estimated runtime, data, compute/resources, and alternatives; estimates are not guarantees. User authorized the approximately 45 GB trainval keyframe download and follow-on benchmark specifically.
+- Continue already-authorized dependent steps without asking again merely because a step finished. After the full benchmark, proceed with failure analysis, final measured visualization, documentation, evidence retention and Git closeout; this sequence is complete.
+- Preserve logs and report context as work happens. Before advancing phases, reconcile outstanding user questions, requests, assumptions, decisions, failures, and evidence into durable project documentation.
+- No Phase 4 implementation has been authorized by the latest request to catch up and reconcile documentation; next planned milestone is the Phase 3 technical review.
+
+## 2. User questions and decisions (recovered from prior conversations)
+| Question/request | Answer/decision and status |
+|---|---|
+| Is the OpenCV/classical lane pipeline easier/harder, better/worse than V1, and can we replicate and understand the algorithm? | Separate exploratory work, not adopted. Classical benchmark reported best mask IoU 2.37% (1,000 dev images), improved 9.43% on a frozen 800-image subset; SegFormer historical lane IoU 35.24% is not a matched-subset comparison. Clean-highway overlays alone are insufficient; difficult-scene and oracle-mask geometry failures remain. Source report path from prior chat: C:/Users/Michael/Downloads/ClassicalLane_Test_20261214/EXPERIMENT_SUMMARY.md (verify directly before citing). Math/algorithm review remains open if revisited. |
+| Why use nuScenes rather than BDD100K; should the project switch datasets? | No. BDD100K remains the 2D semantic/detection/tracking continuity dataset. nuScenes adds calibrated geometry, poses, metric LiDAR and 3D annotation evaluation. Reference LiDAR/annotations must not leak into camera prediction. |
+| Can we use a bigger evaluation set and obtain more meaningful statistics? | Approved and completed: 146 official validation scenes, 5,857 keyframes; exclude all mini overlap; frozen candidate; scene-cluster bootstrap and range breakdown. No tuning against this consumed test. |
+| Can we make the camera + YOLO + SegFormer visual easier to inspect? | User liked this style and requested clearer legend/playback layout. Final measured six-panel sequence uses legend above player overlay; 120/120 frames decoded; preserve video and its source evidence. User review still pending. |
+| Can the assistant lead implementation and then teach/review the work? | Yes. Implementation completed; review is the next milestone, not automatically another coding phase. Prepare elevator pitch, five-minute explanation, ten-minute explanation, and full technical paper/log-level explanation. Do not imply these were already delivered. |
+| What should happen after benchmark completion? | User explicitly said proceed without waiting. Failure analysis, visualization, evidence archive, report and Git checkpoint completed at 2b207dd. |
+| Can we avoid losing user requests when chats time out? | Maintain this register, cross-link relevant phase log entries, record new decisions and open questions before phase transitions. Latest explicit request: 2026-12-14 23:03 Central. |
+
+## 3. Presentation and study expectations
+- Preserve representative successes and failures, raw metrics, manifests, screenshots, plots, videos, and exact artifact paths. Distinguish conceptual graphics from actual measured outputs. Do not invent visuals or results.
+- Explain math, geometry, algorithm choices, what inputs/outputs mean, why each baseline or ablation was selected, and why unsuccessful alternatives were rejected. User should be able to defend the project without relying on assistant-generated code.
+- Explain how every phase feeds the integrated system, not a set of disconnected demos; follow final_report_context_notes.md.
+- For long training instructions, include a workload-specific runtime estimate and note variation by hardware, batch size and early stopping; use compact periodic milestones, not a line per sample.
+
+## 4. Explicitly open at Phase 3 handoff
+- User technical review / study / defense: all four explanation lengths above; include projection and coordinate math, sparse reference assumptions, evidence arbitration, temporal warp and pose source, evaluation denominators, split hygiene, bootstrap, failures and downstream implications.
+- Clarify exact Phase 4 design and approval after review. Compare a custom temporal tracker with V1 ByteTrack; do not treat surface measurements as physical centroids or current occupancy as a persistent map.
+- Research limitations, not completion blockers: near-field false-FREE, low occupied recall, long-range degradation, sparse UNKNOWN-heavy reference, surface-vs-footprint mismatch, external pose dependency for temporal warp; CARLA dense validation reserved for Phase 9. Improvements require development data and a new sealed test.
+- Git contains source and selected evidence, not the large datasets, model weights or local media archive. Preserve these; full external backup is not verified.
+- This register was reconstructed from available conversation retrieval and project files, not a full original chat export. Additional user requests may exist in the timed-out chat; append them if recovered. No need to ask the user to repeat documented facts.
+
+## 5. Where to update
+- Experiment details: phase1_project_log.md, phase2_project_log.md, phase3_project_log.md (later create the corresponding phase log).
+- Cross-phase explanation requirements: final_report_context_notes.md.
+- User decisions and open questions: this register.
+- Phase 3 measured results and reproducibility: artifacts/phase3/ and final_report/phase3.tex.
+
+## 6. Follow-up source verification
+- Verified the classical experiment report on the Windows machine. A copy is preserved as artifacts/classical_lane_exploration.md; source file remains unchanged. In addition to the metrics above, the report records the oracle support-density ablation, oracle lane-instance fitting, RANSAC contamination control, oracle row association and adaptive vanishing-point ROI. Adaptive ROI improved optimistic annotation support from 9/1,000 to 20/1,000; neither is verified ego-lane accuracy. These are separate exploratory experiments, not Phase 3 candidate inputs. The checkpoint gap noted in that report was subsequently addressed by metric reproduction of SegFormer in Phase 3 (not recovery of the identical original weights).
+- Phase 1 log contains repeated historical sections; retained as-is rather than deleting provenance. Phase 3 report source exists and is included by final_report/main.tex. Current compiled report PDF was not verified during this reconciliation; do not treat the earlier Phase2Complete.pdf as a Phase 3 report.
+- Frozen YOLOv8m, adapted depth-head and recovered SegFormer files exist locally. The Phase 3 experiment used the recovered foreground checkpoint (lane IoU .350115), not the historical best-lane checkpoint (.3524).
