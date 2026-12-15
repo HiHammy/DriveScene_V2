@@ -16,3 +16,27 @@
 
 ## Status
 Planning only. No new inference, training, split freeze, download or PDF. User to discuss scope before execution. No runtime estimates asserted without a pilot.
+
+## Frozen 4P allocation and retention
+{
+  "train": {
+    "scenes": 257,
+    "logs": 16,
+    "frames": 10348
+  },
+  "development": {
+    "scenes": 55,
+    "logs": 4,
+    "frames": 2223
+  },
+  "test": {
+    "scenes": 46,
+    "logs": 5,
+    "frames": 1832
+  },
+  "excluded": {
+    "scenes": 492,
+    "frames": 19746
+  }
+}
+Original train scenes preserved; excluded logs include official validation, prior holdouts and mini. Pilot two training scenes only; no test access before model freeze. User approved 35 GB incremental permanent target and selective retention; existing evidence unchanged. Two external 1 TB SSDs available for later redundant backup, not currently connected or used. Compact per-scene caches, no dense map persistence; keep raw labels, features, predictions, configs and representative diagnostics.
