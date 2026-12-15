@@ -4520,3 +4520,21 @@ Phase 9 — CARLA validation
 Phase 10 — Personal generalization
 Phase 11 — Ablations/failure database
 Phase 12 — Final report, demo, and defense
+
+## 2026-12-14 - Classical OpenCV lane investigation (post-closeout supplement)
+
+Source conversation: Recover V1 Project State. User requested a bounded, isolated experiment to reproduce the classical lane demonstration on the same footage, check it against existing V1/V2 lane work, and document the outcome for V2. No changes to the frozen V2 model, no retraining, and no use of the 1,000-image BDD100K holdout were authorized. The work was performed in C:/Users/Michael/Downloads/ClassicalLane_Test_20261214; the full report is archived at docs/V2/artifacts/classical_lane_exploration.md. This is a Phase 1 supplemental negative/educational result, not a reopening of Phase 1 or a Phase 3 input change.
+
+Eleven experiments are documented: clean/difficult/mountain video reproduction; parameter and temporal tests; semantic lane IoU; stronger line-segment/convergence detector; annotation semantics and false-acceptance diagnostic; oracle mask geometry; oracle support-density ablation; correctly associated lane-instance fitting; robust fitting under synthetic contamination; oracle row association; and adaptive vanishing-point ROI.
+
+Key quantitative evidence:
+- Clean highway accepted 1251/1260 (99.3%); difficult highway 100/484 (20.7%); mountain 563/1199 (47.0%). Acceptance is not accuracy.
+- On the original 1,000-image BDD development set, historical-mask paint micro IoU .023699; corrected C/L mask .024196; fixed ego-boundary fit .004370 (historical mask).
+- Stronger classical line-segment/convergence: .094347 micro IoU on the 800-image comparison subset after selection on 200 images. Entire development set had been explored; no independent test. Historical SegFormer-B2 lane IoU .3524 is on all 1,000 dev images; not a matched-subset head-to-head comparison.
+- Default fitter accepted 131/1000 images; only 9/131 accepted pairs met an optimistic annotation proximity criterion. Adaptive ROI accepted 203/1000, with 20/1000 meeting that criterion. Neither is independently labeled ego-lane accuracy.
+- Oracle all-lane masks: 66 accepted / 32 supported; thicker masks or lower support threshold did not resolve geometry failures.
+- Oracle correctly associated instance quadratic fitting: .196 px MAE on 19,457 held interior rows. Synthetic 20% outlier contamination: LS 10.851 px vs RANSAC .943 px; oracle slope association 99.79% correct vs nearest 65.98%. Privileged inputs and synthetic noise are not deployable accuracy.
+- Retain SegFormer for downstream use. A possible later hybrid uses learned evidence, explicit instance association, robust image-space fitting (RANSAC), and temporal uncertainty. Do not imply it has been implemented or evaluated. Need genuine ego-lane labels and common evaluation metrics before claiming improvement. No further classical tuning merely to increase acceptance or improve visual appearance.
+- The recovered Phase 3 SegFormer checkpoint now exists (metric reproduction, not historical identical weights). It was not used in the classical experiments; a direct hybrid comparison remains open.
+
+Full methods, paths, per-experiment metrics and caveats: docs/V2/artifacts/classical_lane_exploration.md. Keep the original experiment folder and raw results. The user requested that this investigation be recorded in Phase 1 before advancing.

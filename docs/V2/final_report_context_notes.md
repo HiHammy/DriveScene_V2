@@ -314,3 +314,8 @@ If something seems obvious because it has been discussed repeatedly during devel
 If the answer is no, state it explicitly in the report.
 
 Do not rely on project history, prior conversations, or implicit AI context to connect important architectural ideas for the reader.
+
+
+## 11. Phase 1 supplemental classical-lane investigation (2026-12-14)
+
+The isolated OpenCV investigation from Recover V1 Project State is a useful negative result and educational baseline, not a replacement for SegFormer or proof that classical geometry cannot work. Include a concise discussion in the final report: distinguish heuristic acceptance from measured accuracy, do not present unmatched development-subset IoUs as a controlled head-to-head, and explain why oracle masks alone did not solve instance selection / fixed perspective geometry. A future hybrid needs learned evidence, robust association/fitting and appropriate ego-lane ground truth; it is not yet validated. See phase1_project_log.md and artifacts/classical_lane_exploration.md.
