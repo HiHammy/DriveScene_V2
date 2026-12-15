@@ -18,3 +18,6 @@ User decision 2026-12-15: raw data and exact numerical provenance are mandatory 
 
 ## Numerical plotting verification (2026-12-15)
 - All new measured plotting scripts must load original machine-readable data directly, record source keys and calculations, and assert displayed values against source-derived values. Avoid manually transcribed plot numbers. Legacy charts must be audited against available source data before PDF revisions. Independently recompute metrics from the lowest-level surviving evidence when feasible. Report gaps and scope; numerical agreement does not prove physical ground truth or a fresh inference rerun.
+
+## Raw-data review before phase documentation (2026-12-15)
+- Review actual source sensor records, representative intermediate arrays and raw CSV rows with the user before presenting polished metrics. Explain file formats and the full data-to-statistic chain. Where dense intermediates were not preserved, propose a bounded 10-20-frame frozen replay with original RGB/LiDAR, depth arrays, semantic masks, detections, projected points, reference/predicted grids and per-frame counts. Label regenerated evidence explicitly, preserve original records, and obtain approval before running the replay. Do not imply that the replay has already occurred.

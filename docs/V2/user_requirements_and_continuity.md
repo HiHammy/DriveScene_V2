@@ -77,3 +77,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 15. Numerical provenance proof (2026-12-15)
 - User explicitly requests proof of graph integrity, raw data origins and what Python evaluation scripts actually process. All 5,857 selected Phase 3 grids independently checked against CSV counts; six headline metrics reproduced, all 15 frozen hashes match, 92/92 plotted source inputs in figures 21-35 match rounding. Legacy chart generator manually entered rounded summary values; require source-driven plotting going forward. Figure 36 Phase 1 context excluded from this audit. No inference rerun; intermediate dense arrays not saved per frame. See phase3_numerical_provenance.md and two verification scripts/reports.
+
+## 16. Raw-data review and Phase 2 chat review (2026-12-15)
+- User agrees to reviewing raw source measurements and arrays together before each phase PDF; preserve targeted complete-chain examples in future with explicit regenerated provenance when needed. User authorizes Phase 2 illustrated technical review inside chat only, same structure as Phases 1 and 3. Wait for approval before exporting graphics or creating PDF. No new inference or training authorized in this request.
