@@ -55,3 +55,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 9. Technical review artwork preservation (2026-12-14 23:56 Central)
 - User liked the inline explanatory illustrations and requested a single folder containing all diagrams and plots. Exported redraws as PNG/SVG with source and manifest, plus original measured examples; Windows Downloads and Phase 3 worktree copies verified. Prefer this visual style in subsequent technical reviews. No PDF requested.
+
+## 10. Visual evidence retention and curation (2026-12-15 00:06 Central)
+- User explicitly wants both exploratory technical diagrams and original measured visual evidence, including model overlays and separate better, typical and poor examples for presentations. Retain original screenshots/videos, preserve provenance, and provide easy-to-find curated clips rather than only summary graphs. Sparse-reference figure approved after revision; keep visible cell borders and legend.

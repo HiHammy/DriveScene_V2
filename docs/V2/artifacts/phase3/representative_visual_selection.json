@@ -1,0 +1,88 @@
+[
+  {
+    "file": "01_better_scene-0104.mp4",
+    "scene": "scene-0104",
+    "frames": 39,
+    "selection": "Highest occupied recall among scenes with >=1000 occupied reference cells, >=100 near occupied cells, and <=5% near false-free (post hoc).",
+    "metrics": {
+      "scene": "scene-0104",
+      "frames": "39",
+      "location": "boston-seaport",
+      "description": "Start car, cross intersection, skyscraper occluded by traffic light, parked bicycles, parked cars, cross intersection",
+      "near_ref_occupied": "524",
+      "near_false_free": "1",
+      "near_false_free_micro": "0.0019083969465648854",
+      "occ_ref": "17384",
+      "occupied_recall_micro": "0.38523930050621263",
+      "free_recall_micro": "0.6369626608095388"
+    },
+    "exact_grid_parity": true,
+    "decoded_frames": 39
+  },
+  {
+    "file": "04_near_false_free_scene-0274.mp4",
+    "scene": "scene-0274",
+    "frames": 40,
+    "selection": "near_false_free",
+    "metrics": {
+      "selection": "near_false_free",
+      "scene": "scene-0274",
+      "frames": 40,
+      "location": "singapore-onenorth",
+      "description": "Peds, construction zone, construction workers, barriers, cars, jaywalker",
+      "near_ref_occupied": 183,
+      "near_false_free": 99,
+      "near_false_free_micro": 0.5409836065573771,
+      "occ_ref": 13463,
+      "occupied_recall_micro": 0.2724504196687217,
+      "free_recall_micro": 0.71106051982546
+    },
+    "exact_grid_parity": true,
+    "source": "Split and re-encoded from verified original closeout video",
+    "decoded_frames": 40
+  },
+  {
+    "file": "03_poor_scene-0927.mp4",
+    "scene": "scene-0927",
+    "frames": 40,
+    "selection": "low_occupied_recall",
+    "metrics": {
+      "selection": "low_occupied_recall",
+      "scene": "scene-0927",
+      "frames": 40,
+      "location": "singapore-queenstown",
+      "description": "Parked cars, peds on sidewalk, peds, trees, intersection",
+      "near_ref_occupied": 0,
+      "near_false_free": 0,
+      "near_false_free_micro": null,
+      "occ_ref": 5749,
+      "occupied_recall_micro": 0.013219690380935815,
+      "free_recall_micro": 0.5095310391363023
+    },
+    "exact_grid_parity": true,
+    "source": "Split and re-encoded from verified original closeout video",
+    "decoded_frames": 40
+  },
+  {
+    "file": "02_typical_scene-1073.mp4",
+    "scene": "scene-1073",
+    "frames": 40,
+    "selection": "typical_occupied_recall",
+    "metrics": {
+      "selection": "typical_occupied_recall",
+      "scene": "scene-1073",
+      "frames": 40,
+      "location": "singapore-hollandvillage",
+      "description": "Night, scooters, turn left, dense traffic",
+      "near_ref_occupied": 2004,
+      "near_false_free": 221,
+      "near_false_free_micro": 0.11027944111776447,
+      "occ_ref": 15267,
+      "occupied_recall_micro": 0.2307591537302679,
+      "free_recall_micro": 0.4192505231120411
+    },
+    "exact_grid_parity": true,
+    "source": "Split and re-encoded from verified original closeout video",
+    "decoded_frames": 40
+  }
+]

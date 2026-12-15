@@ -198,14 +198,29 @@ p=rng.uniform([.5,1.3],[9.5,8.4],(125,2));a.scatter(p[:,0],p[:,1],c=G,s=10,alpha
 line(a,[6,6.9,8.9,8],[7,7.7,7.7,7],R);line(a,[8,8.9],[5,5.7],R);line(a,[8.9,8.9],[5.7,7.7],R)
 txt(a,5,.3,"nuScenes: metric 3D reference",11,bold=True)
 save(f,"15_dataset_roles","Dataset roles","conceptual","Illustrative, not dataset sample imagery.")
-# 16 sparse reference
-f,aa=diagram("Sparse reference is not dense physical truth",2,(9,5.5))
+# 16 sparse reference (revised to match approved layout)
+f,aa=plt.subplots(1,2,figsize=(12,8))
+f.suptitle("Sparse reference is not dense physical truth",fontsize=25,fontweight="bold",y=.97)
 for i,a in enumerate(aa):
- full={(c,r) for c in range(2,7) for r in range(1,10)}
- free=full if not i else {(c,r) for c,r in full if (r*3+c*7)%13==0}
- grid(a,1.4,1.2,9,11,.72,free=free,occ={(c,r) for c in (5,6) for r in range(6,9)})
- ego(a,4.6,.8);txt(a,5,9.6,["Conceptual physical scene","Sparse reference labels"][i],12,bold=True)
-save(f,"16_sparse_reference","Sparse versus dense reference","conceptual","UNKNOWN is not automatically FREE.")
+ a.set(xlim=(0,10),ylim=(0,12),aspect="equal");a.axis("off")
+ rect(a,.15,.3,9.7,11.35,"#f0f3f7",edge="#dbe1e9",rounding=.35,lw=1.5)
+ rect(a,.15,10.35,9.7,1.3,"#e1e6ee",rounding=.3)
+ txt(a,5,11.0,["Conceptual physical scene","Sparse reference labels"][i],15,bold=True)
+ occ={(c,r) for c in (4,5) for r in (5,6,7)}
+ sparse={(3,7),(2,5),(1,3)}
+ for r in range(9):
+  for c in range(6):
+   k=(c,r);state="O" if k in occ else "F" if not i or k in sparse else ""
+   color="#48c94d" if state=="F" else "#ff665c" if state=="O" else "#e9edf2"
+   edge="#209a33" if state=="F" else "#b92b22" if state=="O" else "#a1aab6"
+   x=2.0+c*1.0;y=1.65+r*.93
+   rect(a,x,y,1,.93,color,edge=edge,lw=1.15)
+   if state:txt(a,x+.5,y+.465,state,14,INK,bold=True)
+ ego(a,5,1.0)
+f.subplots_adjust(top=.88,bottom=.12,wspace=.05,left=.02,right=.98)
+from matplotlib.patches import Patch
+f.legend(handles=[Patch(facecolor="#48c94d",edgecolor="#209a33",label="Free"),Patch(facecolor="#ff665c",edgecolor="#b92b22",label="Occupied"),Patch(facecolor="#e9edf2",edgecolor="#a1aab6",label="Unknown / unlabeled"),Line2D([0],[0],marker="^",color="w",markerfacecolor=B,markersize=12,label="Ego")],loc="lower center",bbox_to_anchor=(.5,.045),ncol=4,frameon=True,fontsize=13)
+save(f,"16_sparse_reference","Sparse versus dense reference","conceptual","Revised to match approved chat image: explicit cell borders, aligned occupied footprint, sparse free labels and legend. Illustrative only.")
 # 17 metrics
 f,aa=diagram("What the occupancy metrics count",3,(10,4))
 for a,(title,t,p,good) in zip(aa,[("True FREE",G,G,True),("False FREE",R,G,False),("Missed occupied",R,N,False)]):
