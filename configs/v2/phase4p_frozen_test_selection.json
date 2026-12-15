@@ -1,0 +1,206 @@
+{
+  "protocol_sha": "64f626ca6f090b18168a1552a58320eed5f3a67679b4bab4f1689e6235169466",
+  "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8",
+  "development_summary_sha": "5d2928d0b57c63e04ac68ee7237f08f34ec2227aa78c6c3c2bb1ffb7e4c97159",
+  "radial_proxy_sha": "6e4f72e7962837607be54c76050e34d07dc8f64a1482c757a6818f122a1a0be0",
+  "test_scenes": [
+    "scene-0979",
+    "scene-0070",
+    "scene-0072",
+    "scene-0188",
+    "scene-0384",
+    "scene-0075",
+    "scene-0386",
+    "scene-0983",
+    "scene-0066",
+    "scene-0981",
+    "scene-0073",
+    "scene-0177",
+    "scene-0180",
+    "scene-0182",
+    "scene-0187",
+    "scene-0076",
+    "scene-0984",
+    "scene-0980",
+    "scene-0067",
+    "scene-0978",
+    "scene-0982",
+    "scene-0990",
+    "scene-0001",
+    "scene-0385",
+    "scene-0179",
+    "scene-0074",
+    "scene-0185",
+    "scene-0178",
+    "scene-0064",
+    "scene-0068",
+    "scene-0062",
+    "scene-0975",
+    "scene-0065",
+    "scene-0181",
+    "scene-0977",
+    "scene-0989",
+    "scene-0063",
+    "scene-0976",
+    "scene-0069",
+    "scene-0071",
+    "scene-0183",
+    "scene-0991",
+    "scene-0988",
+    "scene-0383",
+    "scene-0002",
+    "scene-0184"
+  ],
+  "development_decision": {
+    "single_candidate": "small_full",
+    "single_qualified": true,
+    "single_selected": "small_full",
+    "single_qualified_variants": [
+      "small_appearance",
+      "small_appearance_rank",
+      "small_full",
+      "intermediate_appearance",
+      "intermediate_appearance_rank",
+      "large_appearance",
+      "large_appearance_rank",
+      "large_full",
+      "large_full_gmc"
+    ],
+    "overlap_selected": "small_overlap",
+    "overlap_qualified_variants": [],
+    "handoff_candidate": null,
+    "handoff_qualified_variants": [],
+    "handoff_eligible_for_promotion": false
+  },
+  "single_variants": [
+    {
+      "name": "classical_filtered",
+      "mode": "classical",
+      "raw": false
+    },
+    {
+      "name": "classical_raw",
+      "mode": "classical"
+    },
+    {
+      "name": "ds_track_a",
+      "mode": "appearance",
+      "gmc": true
+    },
+    {
+      "name": "small_appearance",
+      "model": "single/small_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "small_appearance_rank",
+      "model": "single/small_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "small_full",
+      "model": "single/small_full",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "intermediate_appearance",
+      "model": "single/intermediate_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "intermediate_appearance_rank",
+      "model": "single/intermediate_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_appearance",
+      "model": "single/large_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_appearance_rank",
+      "model": "single/large_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_full",
+      "model": "single/large_full",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_full_gmc",
+      "model": "single/large_full",
+      "mode": "learned",
+      "threshold": 0.4,
+      "gmc": true
+    }
+  ],
+  "cross_variants": [
+    {
+      "name": "metric",
+      "overlap": "metric"
+    },
+    {
+      "name": "metric_appearance",
+      "overlap": "metric_appearance"
+    },
+    {
+      "name": "small_overlap",
+      "overlap": "cross/small_cross_mlp"
+    },
+    {
+      "name": "intermediate_overlap",
+      "overlap": "cross/intermediate_cross_mlp"
+    },
+    {
+      "name": "large_overlap",
+      "overlap": "cross/large_cross_mlp"
+    },
+    {
+      "name": "small_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/small_handoff_mlp"
+    },
+    {
+      "name": "intermediate_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/intermediate_handoff_mlp"
+    },
+    {
+      "name": "large_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_mlp"
+    },
+    {
+      "name": "heuristic_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "heuristic"
+    },
+    {
+      "name": "large_handoff_090",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_mlp",
+      "handoff_threshold": 0.9
+    },
+    {
+      "name": "large_logistic_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_logistic"
+    }
+  ],
+  "source_hashes": {
+    "cache_phase4p_test.py": "f96a250b5eb2910e5b108f1853ef2900352679cc9d811d727826fd994eb7c119",
+    "prepare_phase4p_test_pairs.py": "4a90f3d77af784bf0368364bdfdcbe95fdfa85f0489b7ddc7e435541205551b3",
+    "run_phase4p_online.py": "63e8bfb068fcb33b647b433b92b22da32cbc43f06b2114c9c75455633e1e3ca9",
+    "run_phase4p_test_pipeline.py": "8e6d09bc5ed5625511876c315739b141f5c4208159507b9c67bc2c383209064b"
+  },
+  "scope": "All previously declared variants evaluated once on test for transparency; promotion limited to development-selected variants that also meet identical test gates. No post-test selection or threshold adjustment."
+}

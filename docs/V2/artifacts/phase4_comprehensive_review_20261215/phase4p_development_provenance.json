@@ -1,0 +1,130 @@
+{
+  "cohort": "development",
+  "source_sha": "63e8bfb068fcb33b647b433b92b22da32cbc43f06b2114c9c75455633e1e3ca9",
+  "protocol_sha": "64f626ca6f090b18168a1552a58320eed5f3a67679b4bab4f1689e6235169466",
+  "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8",
+  "single": [
+    {
+      "name": "classical_filtered",
+      "mode": "classical",
+      "raw": false
+    },
+    {
+      "name": "classical_raw",
+      "mode": "classical"
+    },
+    {
+      "name": "ds_track_a",
+      "mode": "appearance",
+      "gmc": true
+    },
+    {
+      "name": "small_appearance",
+      "model": "single/small_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "small_appearance_rank",
+      "model": "single/small_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "small_full",
+      "model": "single/small_full",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "intermediate_appearance",
+      "model": "single/intermediate_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "intermediate_appearance_rank",
+      "model": "single/intermediate_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_appearance",
+      "model": "single/large_appearance",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_appearance_rank",
+      "model": "single/large_appearance_rank",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_full",
+      "model": "single/large_full",
+      "mode": "learned",
+      "threshold": 0.4
+    },
+    {
+      "name": "large_full_gmc",
+      "model": "single/large_full",
+      "mode": "learned",
+      "threshold": 0.4,
+      "gmc": true
+    }
+  ],
+  "cross": [
+    {
+      "name": "metric",
+      "overlap": "metric"
+    },
+    {
+      "name": "metric_appearance",
+      "overlap": "metric_appearance"
+    },
+    {
+      "name": "small_overlap",
+      "overlap": "cross/small_cross_mlp"
+    },
+    {
+      "name": "intermediate_overlap",
+      "overlap": "cross/intermediate_cross_mlp"
+    },
+    {
+      "name": "large_overlap",
+      "overlap": "cross/large_cross_mlp"
+    },
+    {
+      "name": "small_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/small_handoff_mlp"
+    },
+    {
+      "name": "intermediate_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/intermediate_handoff_mlp"
+    },
+    {
+      "name": "large_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_mlp"
+    },
+    {
+      "name": "heuristic_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "heuristic"
+    },
+    {
+      "name": "large_handoff_090",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_mlp",
+      "handoff_threshold": 0.9
+    },
+    {
+      "name": "large_logistic_handoff",
+      "overlap": "cross/large_cross_mlp",
+      "handoff": "handoff/large_handoff_logistic"
+    }
+  ]
+}
