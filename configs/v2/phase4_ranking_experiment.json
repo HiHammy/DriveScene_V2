@@ -1,0 +1,21 @@
+{
+  "status": "Frozen before ranking experiment metrics. Both old and fresh development are now known development cohorts. Independent final holdout remains sealed.",
+  "train": "Exact expanded training pairs, only 26 training scenes; BCE plus within-track candidate ranking softplus(negative logit - positive logit). Pair groups scene/rollout/current frame/track/association stage. Known positive and negative candidates only. 30 fixed epochs, seed 42, same data/normalization for BCE control.",
+  "models": [
+    "motion_bce",
+    "motion_rank",
+    "appearance_bce",
+    "appearance_rank"
+  ],
+  "selection": "Compare raw box online outputs with frozen classical raw baseline, require pooled HOTA +.01, IDF1 nondecreasing, MOTA no more than .02 lower, and HOTA no decrease in either development cohort. No final holdout if learned candidate fails. Report BCE control vs ranking separately.",
+  "variants": [
+    "classical_raw",
+    "motion_bce_40",
+    "motion_rank_40",
+    "motion_rank_rerank",
+    "appearance_bce_40",
+    "appearance_rank_40",
+    "appearance_rank_rerank"
+  ],
+  "scope": "No new labels from fresh confirmation or holdout; no ground truth at inference. Balanced BCE score not calibrated probability. No claim of novelty."
+}
