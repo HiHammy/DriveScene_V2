@@ -1,0 +1,343 @@
+{
+  "status": "Frozen after GMC candidate passed two development cohorts and independent confirmation; learned single-camera candidates failed and are not evaluated on final holdout. No retuning on this set.",
+  "holdout": [
+    {
+      "name": "scene-0157",
+      "token": "d0b2d916178a402a842c88f394d7d7e8",
+      "log_token": "d0450edaed4a46f898403f45fa9e5f0d",
+      "nbr_samples": 40,
+      "first_sample_token": "37ca0461e1b04dc6b43278e827d117c0",
+      "last_sample_token": "96c34cc2e6ce49b5adcb9424cd9425a7"
+    },
+    {
+      "name": "scene-1003",
+      "token": "126aa95f38b649fa857d48672c8ad808",
+      "log_token": "6175c3299ae0482791f4ab1e9d54b326",
+      "nbr_samples": 41,
+      "first_sample_token": "4036ddd62a8a491f98c96502651ef157",
+      "last_sample_token": "cebff3ea8c7049caa066202925952453"
+    },
+    {
+      "name": "scene-0959",
+      "token": "31cb85777b814e0ab6ae6d146964b6ae",
+      "log_token": "0986cb758b1d43fdaa051ab23d45582b",
+      "nbr_samples": 41,
+      "first_sample_token": "f26fd879e4b64cccbc7c04ef05af6abb",
+      "last_sample_token": "b7ffc9b29366437ba95155579891dbd9"
+    },
+    {
+      "name": "scene-0815",
+      "token": "c5b36e5275cc4a2285d095e87347c49a",
+      "log_token": "246e7da6bb344941bac92be421a545e2",
+      "nbr_samples": 40,
+      "first_sample_token": "cfcf0b8a86cb469eb711a7e34353158b",
+      "last_sample_token": "c68a3b00e89b4b92b8c723d457879804"
+    },
+    {
+      "name": "scene-0574",
+      "token": "08be42eb2186411d8e2201225329f1c6",
+      "log_token": "84ff0dbb8d7343ab95e776c4955d5884",
+      "nbr_samples": 40,
+      "first_sample_token": "c528d83548aa4770be117f8f89d30c23",
+      "last_sample_token": "c88d0b34cdb0493ab6b3d4810596069f"
+    },
+    {
+      "name": "scene-0359",
+      "token": "2987b4494fcc4639bdd6d714a94b2c72",
+      "log_token": "ddc03471df3e4c9bb9663629a4097743",
+      "nbr_samples": 40,
+      "first_sample_token": "d74a5ac7f8214c5d9651711b122fbdbe",
+      "last_sample_token": "2b6330a585ea4076a1c8067f11be8525"
+    },
+    {
+      "name": "scene-0352",
+      "token": "1d914f73a4a243c3acac50d24f083aac",
+      "log_token": "ddc03471df3e4c9bb9663629a4097743",
+      "nbr_samples": 40,
+      "first_sample_token": "d779846b17874ee28f90c27701e5f02e",
+      "last_sample_token": "a402bff32036426bbde0c1c43042562f"
+    },
+    {
+      "name": "scene-0050",
+      "token": "9a81caa3d5134d7f87ee4786ccef68f7",
+      "log_token": "f38ef5a1e9c941aabb2155768670b92a",
+      "nbr_samples": 39,
+      "first_sample_token": "990723056b344e0bbc58cf3faffdaecf",
+      "last_sample_token": "d7e9b28136e048278c1cda3abefb45dc"
+    },
+    {
+      "name": "scene-1046",
+      "token": "4f679c8f8f6d4f5d8466253dda4733ba",
+      "log_token": "853a9f9fe7e84bb8b24bff8ebf23f287",
+      "nbr_samples": 40,
+      "first_sample_token": "748e4f5f1a1c4c8cbbcb825ba9ebc739",
+      "last_sample_token": "4f18e09cb41d4b5582adf45e2f0c00ac"
+    },
+    {
+      "name": "scene-1054",
+      "token": "add2303ca41d445c8339e05769745fc0",
+      "log_token": "853a9f9fe7e84bb8b24bff8ebf23f287",
+      "nbr_samples": 40,
+      "first_sample_token": "4fc2faa8790b43de8c29c79e97c410ca",
+      "last_sample_token": "d93b115e5798404f9d8c1aba0a8f46dc"
+    },
+    {
+      "name": "scene-0997",
+      "token": "599c50b42e294116bd702c9e5cc830a3",
+      "log_token": "6175c3299ae0482791f4ab1e9d54b326",
+      "nbr_samples": 41,
+      "first_sample_token": "ceb305d93c7a46baba06a4b9e3cf163f",
+      "last_sample_token": "8fc160b635fe445bbc9c9476c8c737a6"
+    },
+    {
+      "name": "scene-0008",
+      "token": "9a61a88ed9094334a73aa93c08222110",
+      "log_token": "47620afea3c443f6a761e885273cb531",
+      "nbr_samples": 40,
+      "first_sample_token": "cb58ac9c08e244d3a96feb126da39d0f",
+      "last_sample_token": "e7fdedf7efcc430aa0985791dfb4f98f"
+    },
+    {
+      "name": "scene-0316",
+      "token": "c74a3a7265ae45f99f65628fbd7cd2a4",
+      "log_token": "0f1b01dd18d8438794fb3445517633df",
+      "nbr_samples": 39,
+      "first_sample_token": "97e5a42b5690436392a4a4121ad2b6fc",
+      "last_sample_token": "5ea68f9c690e4abd99e713fd3445fa2b"
+    },
+    {
+      "name": "scene-0176",
+      "token": "c7492bdc08f8450fa580b7787331f0c9",
+      "log_token": "b05f285d53744542a3413476d6dd9270",
+      "nbr_samples": 39,
+      "first_sample_token": "9fa08d55fc6e413f8a3fffb0e32849a6",
+      "last_sample_token": "bcfe4c33810c496f9a9674a869c8f101"
+    },
+    {
+      "name": "scene-1110",
+      "token": "57146b2ebf10432f84b15a3038fe1755",
+      "log_token": "f93e8d66ce4b4fbea7062d19b1fe29fb",
+      "nbr_samples": 40,
+      "first_sample_token": "be75cf94ec3841cca384e1c9a2499a00",
+      "last_sample_token": "5abb17189643497f8600a187fb20aa55"
+    },
+    {
+      "name": "scene-0193",
+      "token": "2ce2df158372461fa91ce77455656f81",
+      "log_token": "b5622d4dcb0d4549b813b3ffb96fbdc9",
+      "nbr_samples": 40,
+      "first_sample_token": "6c202306c9f845ecb923e522e88d10f1",
+      "last_sample_token": "9c365d40b0854671992804b210c13921"
+    },
+    {
+      "name": "scene-0573",
+      "token": "47a73fb6a41a4c4b9fe2897254dd3671",
+      "log_token": "84ff0dbb8d7343ab95e776c4955d5884",
+      "nbr_samples": 41,
+      "first_sample_token": "a9fd76dde0294063b2b2092d4f38daeb",
+      "last_sample_token": "8f835a9467a54827a75e1df17c55797a"
+    },
+    {
+      "name": "scene-0806",
+      "token": "aa54277d163d419b9f952b014112643e",
+      "log_token": "246e7da6bb344941bac92be421a545e2",
+      "nbr_samples": 41,
+      "first_sample_token": "f0ae148e72ec475fa0b152e89209ad58",
+      "last_sample_token": "517b4cd85c6944329d0ba2e723430130"
+    },
+    {
+      "name": "scene-0192",
+      "token": "1fa63d31aaa7459383b4414715cd12db",
+      "log_token": "b5622d4dcb0d4549b813b3ffb96fbdc9",
+      "nbr_samples": 40,
+      "first_sample_token": "d614bc7059634973afe8b0ff29898a4b",
+      "last_sample_token": "b20cad4cad66447fbc37688a0edf5d1a"
+    },
+    {
+      "name": "scene-1044",
+      "token": "f634de95cc7043b8b38ceaac67d472cf",
+      "log_token": "853a9f9fe7e84bb8b24bff8ebf23f287",
+      "nbr_samples": 41,
+      "first_sample_token": "d0d926a2cc76418989979a1be2ffab4d",
+      "last_sample_token": "e53461ff3c614c2294259ba3a86d2319"
+    }
+  ],
+  "new_cache": [
+    {
+      "name": "scene-0157",
+      "token": "d0b2d916178a402a842c88f394d7d7e8",
+      "log_token": "d0450edaed4a46f898403f45fa9e5f0d",
+      "nbr_samples": 40,
+      "first_sample_token": "37ca0461e1b04dc6b43278e827d117c0",
+      "last_sample_token": "96c34cc2e6ce49b5adcb9424cd9425a7"
+    },
+    {
+      "name": "scene-1003",
+      "token": "126aa95f38b649fa857d48672c8ad808",
+      "log_token": "6175c3299ae0482791f4ab1e9d54b326",
+      "nbr_samples": 41,
+      "first_sample_token": "4036ddd62a8a491f98c96502651ef157",
+      "last_sample_token": "cebff3ea8c7049caa066202925952453"
+    },
+    {
+      "name": "scene-0959",
+      "token": "31cb85777b814e0ab6ae6d146964b6ae",
+      "log_token": "0986cb758b1d43fdaa051ab23d45582b",
+      "nbr_samples": 41,
+      "first_sample_token": "f26fd879e4b64cccbc7c04ef05af6abb",
+      "last_sample_token": "b7ffc9b29366437ba95155579891dbd9"
+    },
+    {
+      "name": "scene-0815",
+      "token": "c5b36e5275cc4a2285d095e87347c49a",
+      "log_token": "246e7da6bb344941bac92be421a545e2",
+      "nbr_samples": 40,
+      "first_sample_token": "cfcf0b8a86cb469eb711a7e34353158b",
+      "last_sample_token": "c68a3b00e89b4b92b8c723d457879804"
+    },
+    {
+      "name": "scene-0574",
+      "token": "08be42eb2186411d8e2201225329f1c6",
+      "log_token": "84ff0dbb8d7343ab95e776c4955d5884",
+      "nbr_samples": 40,
+      "first_sample_token": "c528d83548aa4770be117f8f89d30c23",
+      "last_sample_token": "c88d0b34cdb0493ab6b3d4810596069f"
+    },
+    {
+      "name": "scene-0359",
+      "token": "2987b4494fcc4639bdd6d714a94b2c72",
+      "log_token": "ddc03471df3e4c9bb9663629a4097743",
+      "nbr_samples": 40,
+      "first_sample_token": "d74a5ac7f8214c5d9651711b122fbdbe",
+      "last_sample_token": "2b6330a585ea4076a1c8067f11be8525"
+    },
+    {
+      "name": "scene-0352",
+      "token": "1d914f73a4a243c3acac50d24f083aac",
+      "log_token": "ddc03471df3e4c9bb9663629a4097743",
+      "nbr_samples": 40,
+      "first_sample_token": "d779846b17874ee28f90c27701e5f02e",
+      "last_sample_token": "a402bff32036426bbde0c1c43042562f"
+    },
+    {
+      "name": "scene-0050",
+      "token": "9a81caa3d5134d7f87ee4786ccef68f7",
+      "log_token": "f38ef5a1e9c941aabb2155768670b92a",
+      "nbr_samples": 39,
+      "first_sample_token": "990723056b344e0bbc58cf3faffdaecf",
+      "last_sample_token": "d7e9b28136e048278c1cda3abefb45dc"
+    },
+    {
+      "name": "scene-1046",
+      "token": "4f679c8f8f6d4f5d8466253dda4733ba",
+      "log_token": "853a9f9fe7e84bb8b24bff8ebf23f287",
+      "nbr_samples": 40,
+      "first_sample_token": "748e4f5f1a1c4c8cbbcb825ba9ebc739",
+      "last_sample_token": "4f18e09cb41d4b5582adf45e2f0c00ac"
+    },
+    {
+      "name": "scene-1054",
+      "token": "add2303ca41d445c8339e05769745fc0",
+      "log_token": "853a9f9fe7e84bb8b24bff8ebf23f287",
+      "nbr_samples": 40,
+      "first_sample_token": "4fc2faa8790b43de8c29c79e97c410ca",
+      "last_sample_token": "d93b115e5798404f9d8c1aba0a8f46dc"
+    },
+    {
+      "name": "scene-0997",
+      "token": "599c50b42e294116bd702c9e5cc830a3",
+      "log_token": "6175c3299ae0482791f4ab1e9d54b326",
+      "nbr_samples": 41,
+      "first_sample_token": "ceb305d93c7a46baba06a4b9e3cf163f",
+      "last_sample_token": "8fc160b635fe445bbc9c9476c8c737a6"
+    },
+    {
+      "name": "scene-0008",
+      "token": "9a61a88ed9094334a73aa93c08222110",
+      "log_token": "47620afea3c443f6a761e885273cb531",
+      "nbr_samples": 40,
+      "first_sample_token": "cb58ac9c08e244d3a96feb126da39d0f",
+      "last_sample_token": "e7fdedf7efcc430aa0985791dfb4f98f"
+    },
+    {
+      "name": "scene-0316",
+      "token": "c74a3a7265ae45f99f65628fbd7cd2a4",
+      "log_token": "0f1b01dd18d8438794fb3445517633df",
+      "nbr_samples": 39,
+      "first_sample_token": "97e5a42b5690436392a4a4121ad2b6fc",
+      "last_sample_token": "5ea68f9c690e4abd99e713fd3445fa2b"
+    },
+    {
+      "name": "scene-0176",
+      "token": "c7492bdc08f8450fa580b7787331f0c9",
+      "log_token": "b05f285d53744542a3413476d6dd9270",
+      "nbr_samples": 39,
+      "first_sample_token": "9fa08d55fc6e413f8a3fffb0e32849a6",
+      "last_sample_token": "bcfe4c33810c496f9a9674a869c8f101"
+    },
+    {
+      "name": "scene-1110",
+      "token": "57146b2ebf10432f84b15a3038fe1755",
+      "log_token": "f93e8d66ce4b4fbea7062d19b1fe29fb",
+      "nbr_samples": 40,
+      "first_sample_token": "be75cf94ec3841cca384e1c9a2499a00",
+      "last_sample_token": "5abb17189643497f8600a187fb20aa55"
+    },
+    {
+      "name": "scene-0193",
+      "token": "2ce2df158372461fa91ce77455656f81",
+      "log_token": "b5622d4dcb0d4549b813b3ffb96fbdc9",
+      "nbr_samples": 40,
+      "first_sample_token": "6c202306c9f845ecb923e522e88d10f1",
+      "last_sample_token": "9c365d40b0854671992804b210c13921"
+    },
+    {
+      "name": "scene-0573",
+      "token": "47a73fb6a41a4c4b9fe2897254dd3671",
+      "log_token": "84ff0dbb8d7343ab95e776c4955d5884",
+      "nbr_samples": 41,
+      "first_sample_token": "a9fd76dde0294063b2b2092d4f38daeb",
+      "last_sample_token": "8f835a9467a54827a75e1df17c55797a"
+    },
+    {
+      "name": "scene-0806",
+      "token": "aa54277d163d419b9f952b014112643e",
+      "log_token": "246e7da6bb344941bac92be421a545e2",
+      "nbr_samples": 41,
+      "first_sample_token": "f0ae148e72ec475fa0b152e89209ad58",
+      "last_sample_token": "517b4cd85c6944329d0ba2e723430130"
+    },
+    {
+      "name": "scene-0192",
+      "token": "1fa63d31aaa7459383b4414715cd12db",
+      "log_token": "b5622d4dcb0d4549b813b3ffb96fbdc9",
+      "nbr_samples": 40,
+      "first_sample_token": "d614bc7059634973afe8b0ff29898a4b",
+      "last_sample_token": "b20cad4cad66447fbc37688a0edf5d1a"
+    },
+    {
+      "name": "scene-1044",
+      "token": "f634de95cc7043b8b38ceaac67d472cf",
+      "log_token": "853a9f9fe7e84bb8b24bff8ebf23f287",
+      "nbr_samples": 41,
+      "first_sample_token": "d0d926a2cc76418989979a1be2ffab4d",
+      "last_sample_token": "e53461ff3c614c2294259ba3a86d2319"
+    }
+  ],
+  "variants": [
+    "classical_raw",
+    "classical_filtered",
+    "gmc_appearance_raw"
+  ],
+  "comparators": [
+    "bytetrack_4_high040",
+    "ocsort",
+    "botsort_resnet_gmc"
+  ],
+  "chosen": "gmc_appearance_raw",
+  "selection_sha": "d075d5a6b27462b6b8f384e2527aa50e6ae20cab6465980faae04e3fffb2d824",
+  "gmc_source_sha": "21aab09e5369421eb51963b7593efb6704e5a9959653d27b00ad6bb4cbcb47ea",
+  "appearance_weight_sha": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "detector_config_sha": "8d1184fe7e588ee4fb6935097f87950b11e557a6ca3ce251c96b274b1b7ce1cd",
+  "acceptance": "For promotion beyond original DS-Track-C, HOTA gain >=.01 vs strongest of original classical filtered/raw, IDF1 nondecreasing, MOTA >= baseline-.02. Report vs stronger library baselines without changing their configurations. Report all comparisons even if candidate fails. Projected box metrics, not official 3D MOT. No training or tuning on final holdout."
+}
