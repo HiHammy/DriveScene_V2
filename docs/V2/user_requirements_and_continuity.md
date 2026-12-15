@@ -115,3 +115,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 26. Phase 4 extension discussion (2026-12-15)
 - User considers closing Phase 4 premature; requests 5-10 further research tasks including deep learning and clarification of algorithm ownership. Proposed 4H-4O in phase4_second_iteration_proposal.md; planning only, no implementation or new training. Preserve consumed holdout and original candidate; fresh split required.
+
+## Phase4 iteration-two requirements
+User requested three diagram PNGs, exact crops in chat and high-res redraws on Windows. Approval before jobs expected over30-40min; use30min conservative threshold. Preserve original benchmark, all model/data/code/plot evidence. No Phase5.

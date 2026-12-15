@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "ds_track_c": {
+      "frames": 957,
+      "median_ms": 2.714489,
+      "p95_ms": 21.5896452,
+      "mean_ms": 5.3954528923719955,
+      "python_peak_alloc_bytes": 411568
+    },
+    "iteration2_classical": {
+      "frames": 957,
+      "median_ms": 4.93331,
+      "p95_ms": 47.101374799999945,
+      "mean_ms": 11.15659925182863,
+      "python_peak_alloc_bytes": 426612
+    },
+    "iteration2_mlp_motion": {
+      "frames": 957,
+      "median_ms": 5.574865,
+      "p95_ms": 49.118316,
+      "mean_ms": 11.758018746081506,
+      "python_peak_alloc_bytes": 314696
+    },
+    "bytetrack": {
+      "frames": 957,
+      "median_ms": 0.842438,
+      "p95_ms": 1.7389305999999998,
+      "mean_ms": 0.8902917345872519,
+      "python_peak_alloc_bytes": 207367
+    },
+    "ocsort": {
+      "frames": 957,
+      "median_ms": 1.326529,
+      "p95_ms": 3.1664626,
+      "mean_ms": 1.4592054524555902,
+      "python_peak_alloc_bytes": 369221
+    }
+  },
+  "frames_per_repeat": 319,
+  "repeats": 3,
+  "cpu": "x86_64",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "scope": "Cached observation tracker-only wall time; no detector/depth/appearance inference, file decode, rendering, or metric evaluation. Custom tracker emits debug state and candidate cost records, library baselines do not; not equal logging instrumentation. Python tracemalloc on one scene only; excludes most native/GPU allocations. Machine load outside experiment uncontrolled. No end-to-end FPS claim."
+}

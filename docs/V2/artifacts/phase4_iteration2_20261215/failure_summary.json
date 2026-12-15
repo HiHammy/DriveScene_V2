@@ -1,0 +1,144 @@
+{
+  "reference_rows": 3768,
+  "raw_matches": 2351,
+  "track_matches": 1697,
+  "missed_despite_raw_match": 686,
+  "missed_without_raw_match": 1385,
+  "unmatched_outputs": 948,
+  "unmatched_outputs_with_raw_match": 48,
+  "groups": {
+    "range": [
+      {
+        "group": "range",
+        "value": "0-10",
+        "n": 266,
+        "raw_matches": 176,
+        "track_matches": 142,
+        "missed_despite_raw_match": 38,
+        "switches": 15
+      },
+      {
+        "group": "range",
+        "value": "10-20",
+        "n": 549,
+        "raw_matches": 384,
+        "track_matches": 309,
+        "missed_despite_raw_match": 83,
+        "switches": 54
+      },
+      {
+        "group": "range",
+        "value": "20-40",
+        "n": 1262,
+        "raw_matches": 806,
+        "track_matches": 600,
+        "missed_despite_raw_match": 221,
+        "switches": 49
+      },
+      {
+        "group": "range",
+        "value": "40-60",
+        "n": 967,
+        "raw_matches": 566,
+        "track_matches": 391,
+        "missed_despite_raw_match": 179,
+        "switches": 10
+      },
+      {
+        "group": "range",
+        "value": "60+",
+        "n": 724,
+        "raw_matches": 419,
+        "track_matches": 255,
+        "missed_despite_raw_match": 165,
+        "switches": 9
+      }
+    ],
+    "visibility": [
+      {
+        "group": "visibility",
+        "value": "2",
+        "n": 493,
+        "raw_matches": 225,
+        "track_matches": 166,
+        "missed_despite_raw_match": 67,
+        "switches": 13
+      },
+      {
+        "group": "visibility",
+        "value": "3",
+        "n": 713,
+        "raw_matches": 371,
+        "track_matches": 208,
+        "missed_despite_raw_match": 169,
+        "switches": 37
+      },
+      {
+        "group": "visibility",
+        "value": "4",
+        "n": 2562,
+        "raw_matches": 1755,
+        "track_matches": 1323,
+        "missed_despite_raw_match": 450,
+        "switches": 87
+      }
+    ],
+    "class_id": [
+      {
+        "group": "class_id",
+        "value": "0",
+        "n": 785,
+        "raw_matches": 311,
+        "track_matches": 171,
+        "missed_despite_raw_match": 147,
+        "switches": 17
+      },
+      {
+        "group": "class_id",
+        "value": "1",
+        "n": 39,
+        "raw_matches": 5,
+        "track_matches": 2,
+        "missed_despite_raw_match": 3,
+        "switches": 0
+      },
+      {
+        "group": "class_id",
+        "value": "2",
+        "n": 2379,
+        "raw_matches": 1735,
+        "track_matches": 1311,
+        "missed_despite_raw_match": 448,
+        "switches": 119
+      },
+      {
+        "group": "class_id",
+        "value": "3",
+        "n": 14,
+        "raw_matches": 0,
+        "track_matches": 0,
+        "missed_despite_raw_match": 0,
+        "switches": 0
+      },
+      {
+        "group": "class_id",
+        "value": "5",
+        "n": 93,
+        "raw_matches": 72,
+        "track_matches": 56,
+        "missed_despite_raw_match": 16,
+        "switches": 0
+      },
+      {
+        "group": "class_id",
+        "value": "7",
+        "n": 458,
+        "raw_matches": 228,
+        "track_matches": 157,
+        "missed_despite_raw_match": 72,
+        "switches": 1
+      }
+    ]
+  },
+  "note": "Reference overlap/match statuses under approximate projected-box protocol, not definitive physical false positives or causal attribution."
+}

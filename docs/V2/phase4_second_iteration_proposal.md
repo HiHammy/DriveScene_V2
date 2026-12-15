@@ -13,3 +13,6 @@ Proposed gates (subject to review, not authorized execution):
 4O: freeze chosen architecture, fresh final holdout and matched-detector comparisons, HOTA/AssA/DetA/IDF1, unmatched outputs, switches, fragments, range/class breakdown, scene/log paired uncertainty and controlled runtime/memory. Document ablations and negative results; visual guide/PDF after chat review. Do not claim novel or safety-qualified tracking, official nuScenes 3D results, or guaranteed improvements.
 
 Research precedents for later full review: Deep SORT https://arxiv.org/abs/1703.07402 ; OC-SORT https://openaccess.thecvf.com/content/CVPR2023/html/Cao_Observation-Centric_SORT_Rethinking_SORT_for_Robust_Multi-Object_Tracking_CVPR_2023_paper.html ; graph-based learned association https://arxiv.org/abs/1907.05315 ; CC-3DT https://proceedings.mlr.press/v205/fischer23a.html . Architecture rationale, source data, plots, code and reproducibility mandatory. Prioritize 4H-4L; temporal and surround gates conditional on evidence. No new training, installs, inference or data downloads initiated by this plan.
+
+## Execution outcome
+4H-4N researched through expanded single-camera confirmation, all-mini cadence and trained two-view overlap pilot. 4O final adoption gate not met; new holdout sealed. Phase remains open; see project log and artifact summaries.

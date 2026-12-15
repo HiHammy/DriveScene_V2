@@ -326,3 +326,6 @@ Document the distinction between observed surfaces and full annotation footprint
 
 ## Phase 4 experimental outcome (2026-12-15)
 Custom timestamp-aware 2D Kalman tracker selected after controlled 13-variant comparison across 20 development scenes (806 frames). Hybrid, metric-only and semantic/occupied-context variants rejected under frozen criteria. Independent 20-scene holdout (803 frames) HOTA 30.74% vs matched-threshold ByteTrack 24.36%, IDF1 36.87% vs27.17%, motmetrics MOTA 4.20% vs3.01%, more unmatched output and higher absolute switches. No official nuScenes MOT claims; projected cuboid diagnostic, not tight visible labels. Cross-camera two-view exploratory results insufficient for full surround adoption. Include detailed architecture rationale and negative outcomes in Phase 4 report. All raw numerical evidence retained, see phase4_project_log.md and artifact manifests. No Phase 5 yet.
+
+## Phase4 iteration2
+Trained supervised association MLPs, expanded10507 pairs; fresh development rejected single-camera learned candidate. Higher cadence improves HOTA/IDF1 but MOTA falls. Learned front/right overlap shared41/45, verified41/42,19 unverified, handoffs1/5. Keep original primary, fresh holdout sealed. Report negative findings and runtime caveats.

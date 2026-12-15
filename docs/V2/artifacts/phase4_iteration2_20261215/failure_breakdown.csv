@@ -1,0 +1,15 @@
+group,value,n,raw_matches,track_matches,missed_despite_raw_match,switches
+range,0-10,266,176,142,38,15
+range,10-20,549,384,309,83,54
+range,20-40,1262,806,600,221,49
+range,40-60,967,566,391,179,10
+range,60+,724,419,255,165,9
+visibility,2,493,225,166,67,13
+visibility,3,713,371,208,169,37
+visibility,4,2562,1755,1323,450,87
+class_id,0,785,311,171,147,17
+class_id,1,39,5,2,3,0
+class_id,2,2379,1735,1311,448,119
+class_id,3,14,0,0,0,0
+class_id,5,93,72,56,16,0
+class_id,7,458,228,157,72,1

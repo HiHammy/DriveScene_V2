@@ -1,0 +1,9 @@
+{
+  "expanded_npz_decoded": 803,
+  "source_image_hashes_verified": 803,
+  "event_metric_packets": 58,
+  "pilot_pairs": 2938,
+  "expanded_pairs": 10507,
+  "fresh_final_holdout_untouched": true,
+  "scope": "Source rows and events reconciled; no independent off-device backup. Metrics still use projected cuboid diagnostics."
+}

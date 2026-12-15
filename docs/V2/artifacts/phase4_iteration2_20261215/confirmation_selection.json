@@ -1,0 +1,13 @@
+{
+  "selected": "mlp_motion_40_raw",
+  "model": "mlp_motion",
+  "mode": "mlp_motion",
+  "threshold": 0.4,
+  "raw_boxes": true,
+  "old_development_pass": true,
+  "old_development_candidates": [
+    "mlp_motion_40_raw",
+    "mlp_appearance_30"
+  ],
+  "note": "If no candidate passes, best learned variant is diagnostic only; frozen before fresh development metrics."
+}

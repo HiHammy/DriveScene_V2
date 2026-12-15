@@ -1,0 +1,10 @@
+{
+  "camera_source_hashes_verified": 962,
+  "right_depth_arrays": 481,
+  "side_embeddings": 3330,
+  "scored_candidate_labels_verified": 2665,
+  "pair_auc_recomputed": 0.9749820788530466,
+  "link_metrics_reconstructed": true,
+  "fresh_baseline_packets": 8,
+  "scope": "Conditional projected-reference verification; no independent final holdout and no safety claims."
+}
