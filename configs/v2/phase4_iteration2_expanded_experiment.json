@@ -1,0 +1,20 @@
+{
+  "status": "Frozen before expanded model training or fresh development metrics.",
+  "training": "26 training scenes; collect classical, appearance heuristic and deterministic every-fifth-frame dropout rollouts on training only; exact repeated feature records deduplicated. Use old six development scenes for checkpoint and threshold selection; fresh eight development scenes only for confirmation. No old or fresh final holdout labels used.",
+  "networks": [
+    "logistic_full",
+    "mlp_motion",
+    "mlp_appearance",
+    "mlp_full"
+  ],
+  "thresholds": [
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "rerank": "0.5 classical cost + 0.5 learned incompatibility, only classical-valid edges, optional learned veto at .4 (+.1 on low confidence pass).",
+  "raw_box_policy": "Compare identical associations with raw detector boxes vs Kalman-filtered boxes.",
+  "selection": "Choose largest HOTA on old development among learned variants that improve HOTA by at least 0.01, IDF1 nondecreasing, and MOTA no more than 0.02 lower than original classical filtered tracker. Compare against classical raw output also; require selected learned HOTA greater than strongest classical output. If none passes, report best learned candidate as diagnostic only, no adoption. Freeze decision before fresh development evaluation. On fresh development require HOTA improvement >=.01 over original, no IDF1 regression and MOTA >= baseline-.02, also HOTA greater than classical raw. No final holdout unless all criteria met. Thresholds are research selection rules, not safety criteria.",
+  "runtime_cap_seconds": 1500
+}
