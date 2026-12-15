@@ -584,3 +584,26 @@ Compared three predeclared localization methods using exact projected 2D boxes o
 Flat-ground ray valid for only 582/701 (.8302), and its small increase in exact footprint hits is accompanied by worse median/P90 and lower within-1m coverage on the same subset. Lower patch is worse across metrics. Do not adopt either alternative as a replacement. Flat-ground assumptions, occlusion, box geometry, and long-range monocular depth remain limitations. The next integrated prototype must explicitly distinguish low-confidence actor measurement evidence from confirmed occupancy; temporal accumulation of dynamic actor points is not justified by these results.
 
 Script: src/v2/diagnose_phase3_actor_ground_contact.py. Outputs: results/v2/phase3_actor_ground_contact_diagnostic/{summary.json,measurements.csv}.
+
+## 2026-12-14 - Integrated occupancy evidence and one-step temporal ablation
+
+Ran 81 development frames using the verified SegFormer recovery, frozen metric depth, and cached Gate 3B YOLO detections. The detection cache is used only for inference box coordinates and predicted metric actor points; annotation-derived fields are not used for prediction. The sparse reference is used for scoring only. No consumed Phase 2 holdout reuse.
+
+The first implementation applied a current projected detection veto to both current and historical FREE evidence. The corrected v2 comparison applies that veto to the historical carry only, preserving current evidence, and adds a repeated-evidence intersection arm. The original outputs remain in phase3_integrated_evidence; corrected outputs in phase3_integrated_evidence_v2.
+
+| Method | Mean sparse FREE recall | Mean known precision | Mean F1 | Mean false-FREE on occupied |
+|---|---:|---:|---:|---:|
+| Broad semantic | .6158 | .9252 | .7335 | .0544 |
+| YOLO box pixel veto | .6130 | .9392 | .7364 | .0464 |
+| Box + actor point veto (current) | .6128 | .9394 | .7363 | .0463 |
+| One-frame carry, unaligned | .6634 | .9071 | .7604 | .0775 |
+| One-frame carry, ego aligned | .6491 | .9190 | .7558 | .0643 |
+| Current AND aligned previous | .4923 | .9804 | .6584 | .0084 |
+
+Box veto reduces false-FREE with small recall loss; point veto has negligible incremental effect. Ego alignment reduces false-FREE compared to unaligned carry but carry still worsens false-FREE versus the current-frame policy. Two-frame agreement is a conservative repeated-evidence layer, not a claim of confirmed physical free space. Sequence starts have no prior evidence. Do not promote historical-only evidence to FREE by default. Do not accumulate actor points as static obstacles.
+
+Actor point evidence: 725 predicted cells across 81 frames; 202 overlap reference occupied, 14 overlap reference free, 509 reference unknown. Unknown does not constitute either a hit or a false positive. State 2 in candidate_state is an uncalibrated actor point hypothesis, NOT a verified obstacle footprint. Current-frame candidate state, actor evidence and temporal layers are stored separately.
+
+Outputs: per-frame metrics CSV, actor evidence CSV, summary JSON, per-frame JPG and NPZ, and 2 fps camera/BEV MP4. Video writing completed; independent playback-readback command was refused by Desktop Commander command checker and has not been verified. The visual uses real measured outputs. Not frozen as a final Phase 3 system; outstanding work includes geometry tests, range/class localization diagnostics, conservative evidence interface and final artifact review.
+
+Script: src/v2/evaluate_phase3_integrated_evidence.py.
