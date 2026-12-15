@@ -1,0 +1,130 @@
+{
+  "status": "Frozen before development metrics. Smoke metrics inspected; choices below are development hypotheses, not final.",
+  "common": {
+    "lost_age_seconds": 2,
+    "output_geometry": "filtered boxes primary; raw detector boxes diagnostic",
+    "low_conf": 0.1,
+    "class_gate": true,
+    "alpha": 0.6
+  },
+  "candidates": [
+    [
+      "custom_2d",
+      "2d",
+      0.6,
+      false,
+      0.25,
+      false,
+      0.0
+    ],
+    [
+      "metric_only",
+      "metric",
+      0.6,
+      false,
+      0.25,
+      false,
+      0.0
+    ],
+    [
+      "hybrid",
+      "hybrid",
+      0.6,
+      false,
+      0.25,
+      false,
+      0.0
+    ],
+    [
+      "hybrid_semantic",
+      "hybrid",
+      0.6,
+      "semantic",
+      0.25,
+      false,
+      0.0
+    ],
+    [
+      "hybrid_surface",
+      "hybrid",
+      0.6,
+      "surface",
+      0.25,
+      false,
+      0.0
+    ],
+    [
+      "hybrid_both",
+      "hybrid",
+      0.6,
+      "both",
+      0.25,
+      false,
+      0.0
+    ],
+    [
+      "hybrid_strict",
+      "hybrid",
+      0.6,
+      false,
+      0.25,
+      true,
+      0.0
+    ],
+    [
+      "hybrid_output025",
+      "hybrid",
+      0.6,
+      false,
+      0.25,
+      false,
+      0.25
+    ],
+    [
+      "hybrid_high040",
+      "hybrid",
+      0.6,
+      false,
+      0.4,
+      false,
+      0.0
+    ],
+    [
+      "custom_2d_high040",
+      "2d",
+      0.6,
+      false,
+      0.4,
+      false,
+      0.0
+    ]
+  ],
+  "fields": [
+    "name",
+    "mode",
+    "alpha",
+    "context",
+    "high",
+    "strict",
+    "output_min"
+  ],
+  "baseline_variants": [
+    [
+      "bytetrack_4",
+      4,
+      0.25
+    ],
+    [
+      "bytetrack_30",
+      30,
+      0.25
+    ],
+    [
+      "bytetrack_4_high040",
+      4,
+      0.4
+    ]
+  ],
+  "decision": "Rank development HOTA, require MOTA >= best matched-threshold ByteTrack MOTA - 0.05 and IDF1 >= ByteTrack. For preferred geometry, require HOTA > corresponding custom 2D and report unmatched counts/recall, ID switches and scene-level paired results. If none qualifies, no winner or holdout opening. Context retained only if HOTA improves over plain hybrid without MOTA degradation >0.02. Raw box outputs diagnostic, not used for selection.",
+  "limitations": "Empirical regularized second moment from Phase2 internal validation is not a calibrated measurement covariance; no new supervised training. No tuning against reserved holdout. The chosen threshold criteria are engineering decision rules, not safety requirements."
+}
