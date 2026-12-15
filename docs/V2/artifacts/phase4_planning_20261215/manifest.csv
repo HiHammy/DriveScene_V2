@@ -1,0 +1,7 @@
+stem,title,kind,provenance
+01_conceptual_diagrams/01_v1_vs_v2_tracking,V1 versus proposed V2 tracking,conceptual,Planning schematic; no Phase 4 experiment or improvement claimed.
+01_conceptual_diagrams/02_phase1_2_3_inputs,Phase 1-3 tracking inputs,conceptual,Optional context; Phase 2 metric observations primary. Not implemented.
+01_conceptual_diagrams/03_2d_vs_metric_association,2D versus metric association,conceptual,Illustrative positions and distances; not measured outputs.
+01_conceptual_diagrams/04_custom_tracking_loop,Proposed custom tracking loop,conceptual,Proposed design; no implementation authorized or completed.
+01_conceptual_diagrams/05_six_camera_surround,Six-camera surround perception,conceptual,"Schematic fields of view, not calibrated camera poses; front-only first."
+02_measured_plots/06_phase2_depth_error_context,Phase 2 depth error limits metric tracking,measured,"Original Phase 2 holdout JSON, read directly; not Phase 4 metrics."
