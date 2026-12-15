@@ -61,3 +61,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 11. Technical understanding outstanding (2026-12-15 00:14 Central)
 - User has elected to defer Phase 3 study; most concepts are not yet understood. Implementation and evidence closeout are complete, but technical mastery and independent defense are explicitly open. Resume study later using the saved graphics, measured examples, and phase3_project_log.md; do not infer mastery from milestone completion. No Phase 4 implementation authorization given in this request.
+
+## 12. Standalone phase study guides (2026-12-15 00:16 Central)
+- User requested self-contained PDF study guides, starting with Phase 3 only. Write for an unfamiliar technical reader, not just the user; include all 12 phases briefly, distinguish the current phase and dive into it. Embed prior conceptual images, measured plots and camera output examples. Phase 3 guide complete (29 pages, 42 figures); later create Phase 1 and 2 guides using recovered artwork or generate additional diagrams where necessary. Preserve these as study resources separate from the final formal report.
