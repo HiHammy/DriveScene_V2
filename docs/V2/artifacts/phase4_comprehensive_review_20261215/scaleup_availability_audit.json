@@ -1,0 +1,16 @@
+{
+  "total_scenes": 850,
+  "total_keyframes": 34149,
+  "total_logs": 68,
+  "phase4_manifest_scenes": 90,
+  "phase4_manifest_logs": 45,
+  "previous_phase4_holdout_scenes": 40,
+  "candidate_scenes_outside_phase4_logs": 195,
+  "candidate_logs_outside_phase4": 23,
+  "candidate_keyframes_outside_phase4_logs": 7809,
+  "phase3_benchmark_scenes": 146,
+  "candidate_scenes_outside_phase3_benchmark_and_phase4_logs": 53,
+  "candidate_logs_outside_phase3_benchmark_and_phase4": 6,
+  "candidate_keyframes_outside_phase3_benchmark_and_phase4_logs": 2111,
+  "scope": "Metadata-only preliminary eligibility audit. Does not establish zero exposure across all earlier phase caches or pretrained models. No split frozen, inference or training started."
+}
