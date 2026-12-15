@@ -1,0 +1,73 @@
+\subsection{Objective and output contract}
+Phase 3 constructs a camera-centric bird's-eye-view (BEV) evidence grid from a single front RGB image, known camera calibration and the upstream models. The forward range is $[0,80)$ m and lateral range $[-25,25)$ m at 0.5 m resolution, yielding $160\times100$ cells. The state labels are UNKNOWN (0), FREE evidence (1), and OCCUPIED surface evidence (2). These are uncalibrated evidence labels, not probabilities, dense physical occupancy, or verified traversability. Unknown is an explicit abstention, not a negative class.
+
+\subsection{Geometry and evidence fusion}
+For a pixel $(u,v)$ and estimated metric camera-axis depth $z$, the backprojection is
+\begin{equation}
+\mathbf p_c=zK^{-1}[u,v,1]^{T},\qquad
+\mathbf p_e=R_{ec}\mathbf p_c+\mathbf t_{ec}.
+\end{equation}
+The ego-forward and left coordinates select a half-metre grid cell. The upstream components are the recovered BDD100K SegFormer-B2 (road and lane semantics), the adapted Depth Anything V2 Small metric-depth head, and YOLOv8m detections. The recovery achieved lane IoU 0.3501 on the original 1,000-image development set; it is not the exact historical checkpoint. The depth and segmentation models are frozen during Phase 3 evaluation.
+
+The FREE candidate uses broad road/lane semantic support (main, alternative and lane classes), metric geometry and a detection-box pixel veto, with an additional actor-point veto. The occupied-surface candidate uses the inner 60\% of each qualifying detection box in both axes, sampled every four pixels, excluding road/lane semantic classes, with depth in $[1,80)$ m and ego height in $(0.25,4)$ m. It rasterizes observed surfaces, rather than filling an assumed actor footprint. At least one eligible pixel supplies occupied evidence. For masks $F_t$ and $O_t$ the selected state is
+\begin{equation}
+S_t(i)=
+\begin{cases}
+1 & F_t(i)\land\neg O_t(i),\\
+2 & O_t(i)\land\neg F_t(i),\\
+0 & \text{otherwise}.
+\end{cases}
+\end{equation}
+Conflicting evidence is retained in a separate mask and abstains in the primary grid. Neither box-associated depth nor surface pixels represent measured physical actor centroids.
+
+\subsection{Temporal support and design selection}
+Previous FREE evidence is transformed from the prior ego frame through the global frame into the current ego frame using dataset poses; the transformed cells are requantized. Only adjacent same-scene frames with positive time separation at most 0.75 s participate. Ego-aligned carry increases coverage but also increases false-FREE, and unaligned carry is worse. Two-frame agreement provides a conservative advisory mask; it is not a proof of physical free space. The selected primary state uses current-frame evidence; historical-only FREE and moving-actor accumulation are not promoted. Future tracking and persistent world-state estimation must model temporal association, motion and uncertainty explicitly.
+
+\subsection{Reference construction and evaluation protocol}
+The reference uses front-camera-visible near-ground LiDAR returns with absolute ego height at most 0.25 m as FREE support, and camera-visible annotated 3D footprints as OCCUPIED support, with occupied precedence. All remaining cells are UNKNOWN. LiDAR and annotation information enter scoring only, not prediction. This is a sparse reference, with annotation footprints compared against predicted visible surfaces; its scope must be kept distinct from dense occupancy.
+For predicted FREE $P_F$, predicted occupied $P_O$ and disjoint reference sets $R_F,R_O$:
+\begin{equation}
+r_F=\frac{|P_F\cap R_F|}{|R_F|},\quad
+e_F=\frac{|P_F\cap R_O|}{|R_O|},\quad
+r_O=\frac{|P_O\cap R_O|}{|R_O|}.
+\end{equation}
+Known-space FREE precision is $|P_F\cap R_F|/|P_F\cap(R_F\cup R_O)|$; the occupied counterpart is defined symmetrically. False-occupied uses $|P_O\cap R_F|/|R_F|$. Undefined frame metrics are omitted from the corresponding macro mean; pooled micro rates are reported separately. Unknown reference cells do not enter known-space precision.
+
+The 81-frame development experiment and expanded 323-frame diagnostic informed candidate selection; six of the added mini scenes had previously contributed to depth calibration. The independent test uses nuScenes v1.0 trainval keyframes, the official validation split of 150 scenes (6,019 samples), excluding the four validation scenes present in the previously used ten-scene mini release (0103, 0553, 0796, 0916). This yields 146 scenes and 5,857 keyframes. All required keyframe files were verified. The candidate was frozen at Git commit \texttt{a8764db}, with model, source and split SHA-256 hashes recorded before full evaluation. No parameter selection on the independent set is permitted. Independence is relative to DriveScene development, not a claim about upstream foundation-model training data. BDD100K remains the semantic source, and nuScenes supplies calibrated geometric validation.
+
+\subsection{Independent results}
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & FREE recall & False-FREE & OCC recall & False-OCC\\
+\midrule
+Point baseline & 61.38 & 6.69 & 0.53 & 0.03\\
+Surface $\geq1$ (selected) & 61.14 & 5.66 & 22.35 & 0.76\\
+Surface $\geq3$ & 61.17 & 5.77 & 12.62 & 0.56\\
+Repeated FREE + surface & 51.61 & 2.82 & 22.89 & 0.85\\
+Aligned carry & 64.39 & 6.90 & 22.21 & 0.74\\
+Unaligned carry & 65.39 & 7.18 & 21.96 & 0.73\\
+\bottomrule
+\end{tabular}
+\caption{Independent validation frame-macro rates in percent. The selected policy was fixed on development data. These comparisons do not select a new policy on the test set.}
+\label{tab:phase3-independent}
+\end{table}
+
+The selected policy's frame-macro known FREE and OCCUPIED precision are 91.56\% and 94.74\%. The corresponding development diagnostic rates were 66.87\% FREE recall, 5.60\% false-FREE, and 23.43\% occupied recall. The independent results confirm the multi-pixel surface improvement over the point baseline (approximately $42.5\times$ occupied recall), while absolute recall remains low.
+
+Across 93,712,000 cell observations, the reference has 1,464,864 FREE, 1,849,940 occupied and 90,397,196 unknown cells. Of 2,027,025 predicted occupied cells, 427,259 overlap reference occupied, 9,936 overlap reference FREE and 1,589,830 overlap reference unknown (78.43\%). Pooled micro FREE recall, false-FREE and known FREE precision are 61.27\%, 4.71\% and 91.15\%; occupied recall, false-occupied and known occupied precision are 23.10\%, 0.68\% and 97.73\%. The high known precision therefore cannot be reported as overall occupancy precision.
+
+Scene-cluster bootstrap (2,000 resamples of 146 scenes, seed 42) gives equal-scene-weighted mean and 95\% empirical percentile interval: FREE recall 61.14\% [59.05,63.28]; false-FREE 5.56\% [4.85,6.26]; occupied recall 22.01\% [20.34,23.72]; false-occupied 0.76\% [0.66,0.89]. These are descriptive scene-resampling intervals, not guarantees over arbitrary driving domains or independent grid cells.
+
+\MaybeFigure{figures/phase3_independent_range.png}{Independent frame-macro range breakdown. Low false-FREE at long distance coincides with very low FREE recall; it does not demonstrate safe perception.}{fig:phase3-range}
+
+\subsection{Failure analysis and claim boundary}
+Near-field 0--10 m false-FREE is 19.47\% on the 2,153 frames with nonzero reference occupied support in that band (pooled: 10,818/74,637 = 14.49\%). Occupied recall there is only 15.86\% frame-macro. At 60--80 m, FREE recall falls to 0.22\%; only 29 of 14,224 reference FREE cells are recovered. Known FREE precision in this band is 8.29\% frame-macro, and support is sparse. Geographic breakdown is also uneven: FREE recall is 65.56\% in Boston Seaport versus 37.00\% in Singapore Holland Village. These differences do not isolate the effect of weather, traffic, lighting or geography.
+
+All 5,857 stored state grids were audited against their reference masks and per-frame counts. Of 1,422,681 missed reference occupied cells, 1,405,515 lack occupied-surface evidence, while 17,166 have conflicting FREE and occupied evidence. This distinguishes absence of surface evidence from conflict arbitration, but does not determine whether depth, detection, semantics, occlusion, or the surface-vs-footprint comparison dominates the absence. Review scenes were selected post hoc with minimum support: scene-0274 (99/183 near occupied cells falsely FREE), scene-0927 (76/5,749 occupied cells recovered), and scene-1073 (23.08\% pooled occupied recall, close to aggregate). They illustrate failure and typical behavior, not unbiased examples of performance. The review and frozen thresholds must remain unchanged after test inspection.
+
+\ClaimBoundary{Phase 3 is a validated research evidence interface, not a production occupancy or collision-avoidance system. Near-field false-FREE, limited occupied recall, unverified reference-unknown predictions, and long-range degradation preclude safety claims. Phase 4 should consume the detector-associated measurements and preserve their uncertainty; Phase 5 must not equate this grid with a persistent physical world state. Further improvements require development data and a new sealed test, rather than tuning against the 146-scene independent result.}
+
+\subsection{Reproducibility and handoff}
+The complete per-scene tables, source hashes, split manifest, summary, failure rankings, and grid audit are recorded under \texttt{docs/V2/artifacts/phase3/}. The raw per-frame masks, metric CSVs and review panels are preserved locally in \texttt{results/v2/phase3\_closeout/independent\_evidence.zip}. The measured visualization uses camera, segmentation, metric depth and BEV panels with the reference explicitly marked. Dataset imagery and model weights are local assets; a Git checkpoint is not a backup of either. The original mini dataset remains intact. The final benchmark took 1,254.2 s after model initialization (about 20.9 min); this is an offline evaluation runtime, not a controlled real-time inference latency benchmark.

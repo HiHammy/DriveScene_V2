@@ -1,0 +1,51 @@
+{
+  "dataset_root": "/home/michael/datasets/nuscenes_trainval",
+  "archives": 11,
+  "archive_bytes": 45364368802,
+  "trainval_scenes": 850,
+  "trainval_samples": 34149,
+  "official_validation_scenes": 150,
+  "official_validation_samples": 6019,
+  "mini_names_excluded": [
+    "scene-0061",
+    "scene-0103",
+    "scene-0553",
+    "scene-0655",
+    "scene-0757",
+    "scene-0796",
+    "scene-0916",
+    "scene-1077",
+    "scene-1094",
+    "scene-1100"
+  ],
+  "excluded_validation_scenes": [
+    "scene-0103",
+    "scene-0553",
+    "scene-0796",
+    "scene-0916"
+  ],
+  "independent_validation_scenes": 146,
+  "independent_validation_samples": 5857,
+  "keyframe_files_by_channel": {
+    "RADAR_FRONT": 34149,
+    "RADAR_FRONT_LEFT": 34149,
+    "RADAR_FRONT_RIGHT": 34149,
+    "RADAR_BACK_LEFT": 34149,
+    "RADAR_BACK_RIGHT": 34149,
+    "LIDAR_TOP": 34149,
+    "CAM_FRONT": 34149,
+    "CAM_FRONT_RIGHT": 34149,
+    "CAM_BACK_RIGHT": 34149,
+    "CAM_BACK": 34149,
+    "CAM_BACK_LEFT": 34149,
+    "CAM_FRONT_LEFT": 34149
+  },
+  "independent_required_files_by_channel": {
+    "LIDAR_TOP": 5857,
+    "CAM_FRONT": 5857
+  },
+  "missing_keyframe_file_examples": [],
+  "incomplete_validation_sample_examples": [],
+  "complete": true,
+  "elapsed_seconds": 1352.7399539500002
+}

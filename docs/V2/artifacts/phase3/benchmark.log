@@ -1,0 +1,253 @@
+Loading full trainval metadata...
+xFormers not available
+xFormers not available
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Scene 1/146 scene-0003 | frames 40/5857 | elapsed 10.0s
+Scene 2/146 scene-0012 | frames 80/5857 | elapsed 18.2s
+Scene 3/146 scene-0013 | frames 120/5857 | elapsed 26.7s
+Scene 4/146 scene-0014 | frames 160/5857 | elapsed 34.8s
+Scene 5/146 scene-0015 | frames 200/5857 | elapsed 43.2s
+Scene 6/146 scene-0016 | frames 240/5857 | elapsed 51.8s
+Scene 7/146 scene-0017 | frames 280/5857 | elapsed 60.8s
+Scene 8/146 scene-0018 | frames 320/5857 | elapsed 69.6s
+Scene 9/146 scene-0035 | frames 360/5857 | elapsed 77.9s
+Scene 10/146 scene-0036 | frames 400/5857 | elapsed 86.4s
+Scene 11/146 scene-0038 | frames 440/5857 | elapsed 94.6s
+Scene 12/146 scene-0039 | frames 480/5857 | elapsed 102.8s
+Scene 13/146 scene-0092 | frames 520/5857 | elapsed 111.3s
+Scene 14/146 scene-0093 | frames 559/5857 | elapsed 119.7s
+Scene 15/146 scene-0094 | frames 599/5857 | elapsed 128.4s
+Scene 16/146 scene-0095 | frames 638/5857 | elapsed 136.8s
+Scene 17/146 scene-0096 | frames 677/5857 | elapsed 145.1s
+Scene 18/146 scene-0097 | frames 716/5857 | elapsed 153.6s
+Scene 19/146 scene-0098 | frames 755/5857 | elapsed 161.8s
+Scene 20/146 scene-0099 | frames 794/5857 | elapsed 170.4s
+Scene 21/146 scene-0100 | frames 834/5857 | elapsed 178.9s
+Scene 22/146 scene-0101 | frames 874/5857 | elapsed 187.7s
+Scene 23/146 scene-0102 | frames 914/5857 | elapsed 196.2s
+Scene 24/146 scene-0104 | frames 953/5857 | elapsed 204.8s
+Scene 25/146 scene-0105 | frames 992/5857 | elapsed 213.6s
+Scene 26/146 scene-0106 | frames 1032/5857 | elapsed 222.2s
+Scene 27/146 scene-0107 | frames 1072/5857 | elapsed 230.4s
+Scene 28/146 scene-0108 | frames 1111/5857 | elapsed 238.9s
+Scene 29/146 scene-0109 | frames 1151/5857 | elapsed 247.4s
+Scene 30/146 scene-0110 | frames 1191/5857 | elapsed 255.7s
+Scene 31/146 scene-0221 | frames 1230/5857 | elapsed 263.4s
+Scene 32/146 scene-0268 | frames 1269/5857 | elapsed 271.3s
+Scene 33/146 scene-0269 | frames 1309/5857 | elapsed 279.5s
+Scene 34/146 scene-0270 | frames 1349/5857 | elapsed 287.9s
+Scene 35/146 scene-0271 | frames 1388/5857 | elapsed 295.8s
+Scene 36/146 scene-0272 | frames 1427/5857 | elapsed 303.6s
+Scene 37/146 scene-0273 | frames 1466/5857 | elapsed 311.4s
+Scene 38/146 scene-0274 | frames 1506/5857 | elapsed 320.1s
+Scene 39/146 scene-0275 | frames 1546/5857 | elapsed 328.9s
+Scene 40/146 scene-0276 | frames 1586/5857 | elapsed 338.0s
+Scene 41/146 scene-0277 | frames 1626/5857 | elapsed 346.5s
+Scene 42/146 scene-0278 | frames 1666/5857 | elapsed 354.6s
+Scene 43/146 scene-0329 | frames 1705/5857 | elapsed 363.2s
+Scene 44/146 scene-0330 | frames 1744/5857 | elapsed 371.4s
+Scene 45/146 scene-0331 | frames 1783/5857 | elapsed 379.8s
+Scene 46/146 scene-0332 | frames 1823/5857 | elapsed 388.5s
+Scene 47/146 scene-0344 | frames 1863/5857 | elapsed 397.5s
+Scene 48/146 scene-0345 | frames 1902/5857 | elapsed 406.0s
+Scene 49/146 scene-0346 | frames 1942/5857 | elapsed 413.9s
+Scene 50/146 scene-0519 | frames 1983/5857 | elapsed 422.9s
+Scene 51/146 scene-0520 | frames 2024/5857 | elapsed 431.9s
+Scene 52/146 scene-0521 | frames 2064/5857 | elapsed 440.3s
+Scene 53/146 scene-0522 | frames 2104/5857 | elapsed 449.0s
+Scene 54/146 scene-0523 | frames 2144/5857 | elapsed 458.0s
+Scene 55/146 scene-0524 | frames 2185/5857 | elapsed 466.7s
+Scene 56/146 scene-0552 | frames 2226/5857 | elapsed 475.2s
+Scene 57/146 scene-0554 | frames 2267/5857 | elapsed 484.2s
+Scene 58/146 scene-0555 | frames 2307/5857 | elapsed 492.9s
+Scene 59/146 scene-0556 | frames 2347/5857 | elapsed 501.3s
+Scene 60/146 scene-0557 | frames 2387/5857 | elapsed 509.7s
+Scene 61/146 scene-0558 | frames 2428/5857 | elapsed 518.5s
+Scene 62/146 scene-0559 | frames 2469/5857 | elapsed 527.3s
+Scene 63/146 scene-0560 | frames 2509/5857 | elapsed 535.8s
+Scene 64/146 scene-0561 | frames 2549/5857 | elapsed 544.5s
+Scene 65/146 scene-0562 | frames 2589/5857 | elapsed 553.4s
+Scene 66/146 scene-0563 | frames 2629/5857 | elapsed 562.0s
+Scene 67/146 scene-0564 | frames 2669/5857 | elapsed 570.7s
+Scene 68/146 scene-0565 | frames 2709/5857 | elapsed 579.4s
+Scene 69/146 scene-0625 | frames 2749/5857 | elapsed 587.9s
+Scene 70/146 scene-0626 | frames 2789/5857 | elapsed 596.4s
+Scene 71/146 scene-0627 | frames 2830/5857 | elapsed 605.1s
+Scene 72/146 scene-0629 | frames 2870/5857 | elapsed 614.0s
+Scene 73/146 scene-0630 | frames 2911/5857 | elapsed 622.7s
+Scene 74/146 scene-0632 | frames 2951/5857 | elapsed 630.8s
+Scene 75/146 scene-0633 | frames 2991/5857 | elapsed 639.1s
+Scene 76/146 scene-0634 | frames 3031/5857 | elapsed 648.0s
+Scene 77/146 scene-0635 | frames 3071/5857 | elapsed 657.7s
+Scene 78/146 scene-0636 | frames 3111/5857 | elapsed 666.4s
+Scene 79/146 scene-0637 | frames 3151/5857 | elapsed 675.1s
+Scene 80/146 scene-0638 | frames 3192/5857 | elapsed 684.0s
+Scene 81/146 scene-0770 | frames 3232/5857 | elapsed 692.8s
+Scene 82/146 scene-0771 | frames 3273/5857 | elapsed 702.0s
+Scene 83/146 scene-0775 | frames 3314/5857 | elapsed 710.9s
+Scene 84/146 scene-0777 | frames 3354/5857 | elapsed 719.7s
+Scene 85/146 scene-0778 | frames 3394/5857 | elapsed 728.2s
+Scene 86/146 scene-0780 | frames 3435/5857 | elapsed 736.9s
+Scene 87/146 scene-0781 | frames 3475/5857 | elapsed 745.4s
+Scene 88/146 scene-0782 | frames 3516/5857 | elapsed 753.9s
+Scene 89/146 scene-0783 | frames 3557/5857 | elapsed 763.1s
+Scene 90/146 scene-0784 | frames 3598/5857 | elapsed 772.1s
+Scene 91/146 scene-0794 | frames 3638/5857 | elapsed 780.8s
+Scene 92/146 scene-0795 | frames 3678/5857 | elapsed 789.5s
+Scene 93/146 scene-0797 | frames 3718/5857 | elapsed 797.7s
+Scene 94/146 scene-0798 | frames 3758/5857 | elapsed 806.5s
+Scene 95/146 scene-0799 | frames 3798/5857 | elapsed 815.0s
+Scene 96/146 scene-0800 | frames 3838/5857 | elapsed 823.5s
+Scene 97/146 scene-0802 | frames 3879/5857 | elapsed 832.0s
+Scene 98/146 scene-0904 | frames 3920/5857 | elapsed 841.2s
+Scene 99/146 scene-0905 | frames 3960/5857 | elapsed 849.9s
+Scene 100/146 scene-0906 | frames 4001/5857 | elapsed 858.8s
+Scene 101/146 scene-0907 | frames 4041/5857 | elapsed 867.2s
+Scene 102/146 scene-0908 | frames 4082/5857 | elapsed 875.6s
+Scene 103/146 scene-0909 | frames 4122/5857 | elapsed 884.2s
+Scene 104/146 scene-0910 | frames 4162/5857 | elapsed 892.7s
+Scene 105/146 scene-0911 | frames 4202/5857 | elapsed 901.3s
+Scene 106/146 scene-0912 | frames 4242/5857 | elapsed 909.8s
+Scene 107/146 scene-0913 | frames 4282/5857 | elapsed 918.7s
+Scene 108/146 scene-0914 | frames 4323/5857 | elapsed 927.3s
+Scene 109/146 scene-0915 | frames 4364/5857 | elapsed 936.2s
+Scene 110/146 scene-0917 | frames 4405/5857 | elapsed 944.9s
+Scene 111/146 scene-0919 | frames 4446/5857 | elapsed 953.2s
+Scene 112/146 scene-0920 | frames 4487/5857 | elapsed 961.6s
+Scene 113/146 scene-0921 | frames 4528/5857 | elapsed 970.1s
+Scene 114/146 scene-0922 | frames 4569/5857 | elapsed 978.6s
+Scene 115/146 scene-0923 | frames 4609/5857 | elapsed 986.8s
+Scene 116/146 scene-0924 | frames 4649/5857 | elapsed 995.0s
+Scene 117/146 scene-0925 | frames 4689/5857 | elapsed 1003.2s
+Scene 118/146 scene-0926 | frames 4730/5857 | elapsed 1011.8s
+Scene 119/146 scene-0927 | frames 4770/5857 | elapsed 1020.1s
+Scene 120/146 scene-0928 | frames 4810/5857 | elapsed 1028.7s
+Scene 121/146 scene-0929 | frames 4850/5857 | elapsed 1036.9s
+Scene 122/146 scene-0930 | frames 4890/5857 | elapsed 1045.1s
+Scene 123/146 scene-0931 | frames 4930/5857 | elapsed 1053.4s
+Scene 124/146 scene-0962 | frames 4971/5857 | elapsed 1061.8s
+Scene 125/146 scene-0963 | frames 5011/5857 | elapsed 1070.3s
+Scene 126/146 scene-0966 | frames 5052/5857 | elapsed 1079.2s
+Scene 127/146 scene-0967 | frames 5093/5857 | elapsed 1087.8s
+Scene 128/146 scene-0968 | frames 5134/5857 | elapsed 1096.6s
+Scene 129/146 scene-0969 | frames 5174/5857 | elapsed 1105.3s
+Scene 130/146 scene-0971 | frames 5214/5857 | elapsed 1113.9s
+Scene 131/146 scene-0972 | frames 5255/5857 | elapsed 1122.6s
+Scene 132/146 scene-1059 | frames 5295/5857 | elapsed 1130.9s
+Scene 133/146 scene-1060 | frames 5335/5857 | elapsed 1139.1s
+Scene 134/146 scene-1061 | frames 5376/5857 | elapsed 1147.3s
+Scene 135/146 scene-1062 | frames 5416/5857 | elapsed 1155.8s
+Scene 136/146 scene-1063 | frames 5456/5857 | elapsed 1163.7s
+Scene 137/146 scene-1064 | frames 5496/5857 | elapsed 1171.9s
+Scene 138/146 scene-1065 | frames 5536/5857 | elapsed 1180.6s
+Scene 139/146 scene-1066 | frames 5576/5857 | elapsed 1189.0s
+Scene 140/146 scene-1067 | frames 5616/5857 | elapsed 1197.2s
+Scene 141/146 scene-1068 | frames 5656/5857 | elapsed 1205.4s
+Scene 142/146 scene-1069 | frames 5696/5857 | elapsed 1213.8s
+Scene 143/146 scene-1070 | frames 5737/5857 | elapsed 1222.1s
+Scene 144/146 scene-1071 | frames 5777/5857 | elapsed 1230.2s
+Scene 145/146 scene-1072 | frames 5817/5857 | elapsed 1238.5s
+Scene 146/146 scene-1073 | frames 5857/5857 | elapsed 1246.8s
+{
+  "frames": 5857,
+  "scenes": 146,
+  "selected": {
+    "frames": 5857,
+    "free_recall": {
+      "mean": 0.6114435370614265,
+      "median": 0.6233333333333333,
+      "p10": 0.39321099285523703,
+      "p90": 0.8302803129074318,
+      "n": 5857
+    },
+    "false_free": {
+      "mean": 0.05655998171662605,
+      "median": 0.03076923076923077,
+      "p10": 0.0,
+      "p90": 0.14675415960865645,
+      "n": 5608
+    },
+    "free_known_precision": {
+      "mean": 0.915590041765656,
+      "median": 0.9556003584229391,
+      "p10": 0.7688786127167629,
+      "p90": 1.0,
+      "n": 5850
+    },
+    "occupied_recall": {
+      "mean": 0.22354008269137945,
+      "median": 0.21875,
+      "p10": 0.0,
+      "p90": 0.44746446407990786,
+      "n": 5608
+    },
+    "false_occupied": {
+      "mean": 0.007622789840832442,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.02367985641773467,
+      "n": 5857
+    },
+    "occupied_known_precision": {
+      "mean": 0.9473818693879257,
+      "median": 0.9935483870967742,
+      "p10": 0.9083045977011495,
+      "p90": 1.0,
+      "n": 4970
+    },
+    "occupied_reference_unknown_fraction": {
+      "mean": 0.7922712391203492,
+      "median": 0.8009592326139089,
+      "p10": 0.6201243319305803,
+      "p90": 0.989247311827957,
+      "n": 5433
+    },
+    "reference_free": 1464864.0,
+    "reference_occupied": 1849940.0,
+    "reference_unknown": 90397196.0,
+    "free_tp": 897483.0,
+    "false_free_cells": 87107.0,
+    "occupied_tp": 427259.0,
+    "false_occupied_cells": 9936.0,
+    "predicted_free": 4269596.0,
+    "predicted_occupied": 2027025.0,
+    "predicted_occupied_unknown": 1589830.0,
+    "micro": {
+      "free_recall": 0.6126732584048759,
+      "false_free": 0.0470863919910916,
+      "occupied_recall": 0.23095830135031406,
+      "false_occupied": 0.006782882233436005,
+      "occupied_known_precision": 0.977273299099944,
+      "free_known_precision": 0.9115296722493627
+    }
+  },
+  "scene_macro_bootstrap_95pct": {
+    "free_recall": {
+      "scene_mean": 0.6113788994374674,
+      "low": 0.5904561113346649,
+      "high": 0.6328188083452224,
+      "scenes": 146
+    },
+    "false_free": {
+      "scene_mean": 0.05562064987006003,
+      "low": 0.048528601048080725,
+      "high": 0.06264298512866014,
+      "scenes": 146
+    },
+    "occupied_recall": {
+      "scene_mean": 0.22009961249338847,
+      "low": 0.20342258173420869,
+      "high": 0.23717054031773738,
+      "scenes": 146
+    },
+    "false_occupied": {
+      "scene_mean": 0.007624688825468986,
+      "low": 0.006566590613179521,
+      "high": 0.00891733505707326,
+      "scenes": 146
+    }
+  }
+}

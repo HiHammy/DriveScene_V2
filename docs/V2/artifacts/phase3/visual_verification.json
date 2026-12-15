@@ -1,0 +1,55 @@
+{
+  "selected_scenes": [
+    {
+      "selection": "near_false_free",
+      "scene": "scene-0274",
+      "frames": 40,
+      "location": "singapore-onenorth",
+      "description": "Peds, construction zone, construction workers, barriers, cars, jaywalker",
+      "near_ref_occupied": 183,
+      "near_false_free": 99,
+      "near_false_free_micro": 0.5409836065573771,
+      "occ_ref": 13463,
+      "occupied_recall_micro": 0.2724504196687217,
+      "free_recall_micro": 0.71106051982546
+    },
+    {
+      "selection": "low_occupied_recall",
+      "scene": "scene-0927",
+      "frames": 40,
+      "location": "singapore-queenstown",
+      "description": "Parked cars, peds on sidewalk, peds, trees, intersection",
+      "near_ref_occupied": 0,
+      "near_false_free": 0,
+      "near_false_free_micro": null,
+      "occ_ref": 5749,
+      "occupied_recall_micro": 0.013219690380935815,
+      "free_recall_micro": 0.5095310391363023
+    },
+    {
+      "selection": "typical_occupied_recall",
+      "scene": "scene-1073",
+      "frames": 40,
+      "location": "singapore-hollandvillage",
+      "description": "Night, scooters, turn left, dense traffic",
+      "near_ref_occupied": 2004,
+      "near_false_free": 221,
+      "near_false_free_micro": 0.11027944111776447,
+      "occ_ref": 15267,
+      "occupied_recall_micro": 0.2307591537302679,
+      "free_recall_micro": 0.4192505231120411
+    }
+  ],
+  "frames": 120,
+  "decoded_frames": 120,
+  "state_difference_cells": 0,
+  "fps": 2,
+  "video": "/home/michael/DriveScene-phase3/results/v2/phase3_closeout/phase3_final_measured_sequences.mp4",
+  "stills": [
+    "scene-0274_001_near_false_free.jpg",
+    "scene-0274_020_near_false_free.jpg",
+    "scene-0927_020_low_occupied_recall.jpg",
+    "scene-1073_020_typical_occupied_recall.jpg"
+  ],
+  "local_only": "Dataset imagery and video are retained locally, not added to Git by this script."
+}

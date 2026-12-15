@@ -1,0 +1,147 @@
+scene,frames,location,description,near_ref_occupied,near_false_free,near_false_free_micro,occ_ref,occupied_recall_micro,free_recall_micro
+scene-0003,40,singapore-onenorth,"Parking lot, barrier, exit parking lot",323,87,0.2693498452012384,6040,0.29751655629139073,0.4734609313338595
+scene-0012,40,singapore-onenorth,"Nature, bus stop, parked cars, bus exits from the intersection",4,0,0.0,2384,0.19043624161073824,0.5228341436199888
+scene-0013,40,singapore-onenorth,"Follow bus, parked cars, trash cans, parked bicycles, nature",2,0,0.0,9108,0.40996925779534477,0.5529590046259372
+scene-0014,40,singapore-onenorth,"Follow bus, cross intersection, nature",244,82,0.3360655737704918,7362,0.534773159467536,0.503433321286592
+scene-0015,40,singapore-onenorth,"Narrow road, following bus, bus on opposite lane, parked cars",180,32,0.17777777777777778,14833,0.37645789793029055,0.51677275073112
+scene-0016,40,singapore-onenorth,"Turn left, people on both sides, parked vans",203,2,0.009852216748768473,3747,0.35388310648518817,0.6179775280898876
+scene-0017,40,singapore-onenorth,"Barriers, peds, arriving at busy intersection",127,27,0.2125984251968504,14629,0.19878323877230158,0.7521577089054531
+scene-0018,40,singapore-onenorth,"Merge left, turn into unloading zone",860,149,0.17325581395348838,9448,0.34250635055038103,0.6390577507598785
+scene-0035,40,singapore-onenorth,"Parking lots, trash can, bump, scooter, peds, potential jaywalkers, bus stop, oncoming bus",113,5,0.04424778761061947,10184,0.2605066771406127,0.5748423756519032
+scene-0036,40,singapore-onenorth,"Parked bicycle, construction, peds, workers, construction vehicle, bike racks",306,74,0.24183006535947713,6783,0.09228954739790653,0.680516665161232
+scene-0038,40,singapore-onenorth,"Parked construction vehicles, peds, garbage",310,28,0.09032258064516129,6871,0.4485518847329355,0.6856331238701903
+scene-0039,40,singapore-onenorth,"Busy street, parked cars, parking lot, ped sitting at bus stop, motorcycle driving",76,5,0.06578947368421052,6747,0.246776345042241,0.6046842854882102
+scene-0092,40,boston-seaport,"Drive through passage, peds walking alongside lane",275,49,0.1781818181818182,17078,0.19984775734863566,0.5731183666855708
+scene-0093,39,boston-seaport,"Turn right, parking lots, cross intersection",154,5,0.032467532467532464,14177,0.15715595683148761,0.7796131817049888
+scene-0094,40,boston-seaport,"Oncoming cyclist, cars, wait at intersection",144,27,0.1875,9521,0.15586598046423694,0.7687671650900214
+scene-0095,39,boston-seaport,"Wait at intersection, peds occluded, start driving",743,197,0.2651413189771198,27513,0.2745247701086759,0.8156312625250501
+scene-0096,39,boston-seaport,"Cross busy intersection, cyclist nearby, construction barriers and cones",1049,249,0.23736892278360344,17734,0.13595353558136913,0.7002486325211338
+scene-0097,39,boston-seaport,"Wait at red light, turns green, cross intersection",2060,396,0.19223300970873786,11943,0.27748471908230765,0.5800191335246686
+scene-0098,39,boston-seaport,"Parked cars, peds, bus stop, bicycle rack, sign trailer, bicyclist, ped carrying object, bridge",806,111,0.13771712158808933,12269,0.2967642024614883,0.7364543956576525
+scene-0099,39,boston-seaport,"Parked vans, switch lane, construction zone in the right, bike following in rear, passed by active motorcycle",920,107,0.11630434782608695,23188,0.20980679661894083,0.6572320035658569
+scene-0100,40,boston-seaport,"Wait at red light, oncoming cyclist, peds, parked bicycle, parked construction car",4360,724,0.16605504587155964,19655,0.25596540320529126,0.24556820302295204
+scene-0101,40,boston-seaport,"Concrete mixer spinning, traffic cones, wait at red light, move onto bridge, lane change",1505,182,0.12093023255813953,16102,0.21978636194261583,0.5973822575232128
+scene-0102,40,boston-seaport,"Turn right at intersection, cross bridge, many peds",185,1,0.005405405405405406,3489,0.2470621954714818,0.5988635269190022
+scene-0104,39,boston-seaport,"Start car, cross intersection, skyscraper occluded by traffic light, parked bicycles, parked cars, cross intersection",524,1,0.0019083969465648854,17384,0.38523930050621263,0.6369626608095388
+scene-0105,39,boston-seaport,"Parking lots, peds, parked cars, cars on elevated bridge, truck",536,38,0.0708955223880597,23319,0.3003988164157983,0.8042686627554116
+scene-0106,40,boston-seaport,"Drive between buildings under construction, slow down at intersection, several traffic cones and temporary barriers",573,68,0.11867364746945899,16351,0.23919026359244083,0.6688469247810951
+scene-0107,40,boston-seaport,"Cross busy intersection, bendy bus changing lane",240,14,0.058333333333333334,15614,0.38164467785320866,0.6798296210843908
+scene-0108,39,boston-seaport,"Construction zone, waiting for car to pass, turn right",566,150,0.26501766784452296,13430,0.1516753536857781,0.7091595845136922
+scene-0109,40,boston-seaport,"Cross roundabout, construction vehicle, ped walking along the road side",262,54,0.20610687022900764,32377,0.04836766840658492,0.6229238483234096
+scene-0110,40,boston-seaport,"Parked car with open bonnet, parked cars, oncoming truck, oncoming cyclists",415,4,0.00963855421686747,14929,0.21588853908500236,0.6301907528063427
+scene-0221,39,singapore-onenorth,"Pedestrian crossing, stopped vehicle",679,108,0.15905743740795286,7963,0.39331910084139143,0.7460166144627537
+scene-0268,39,singapore-onenorth,"Construction zone, stopped at red light, parked cars",610,29,0.047540983606557376,9835,0.35821047280122015,0.5354415596083011
+scene-0269,40,singapore-onenorth,"Parked bicycles, peds sitting outside the restaurant, parked scooter",22,1,0.045454545454545456,2779,0.15509175962576466,0.5450302931062715
+scene-0270,40,singapore-onenorth,"Peds, pedestrian walk on the roadside, motorcycles",8,0,0.0,3753,0.12816413535837995,0.6806729203814249
+scene-0271,39,singapore-onenorth,"Overtake parked car, parked bicycle",185,12,0.06486486486486487,5423,0.17352019177576986,0.513776959091258
+scene-0272,39,singapore-onenorth,"Stopped for oncoming car, motorcycle",106,17,0.16037735849056603,4374,0.3010973936899863,0.5011727912431587
+scene-0273,39,singapore-onenorth,"Barriers, peds loading car trunk, luggage on sidewalk, parked bicycles, lane change",163,14,0.08588957055214724,3620,0.17154696132596686,0.49893223234624146
+scene-0274,40,singapore-onenorth,"Peds, construction zone, construction workers, barriers, cars, jaywalker",183,99,0.5409836065573771,13463,0.2724504196687217,0.71106051982546
+scene-0275,40,singapore-onenorth,"Peds, bus, barriers, stopped at intersection",902,54,0.0598669623059867,8574,0.27245159785397716,0.7236960656722394
+scene-0276,40,singapore-onenorth,"Intersection, peds, cars, scooter, parked bicycle",151,7,0.046357615894039736,8625,0.15571014492753624,0.686642471452598
+scene-0277,40,singapore-onenorth,"Jaywalker, peds, parked bike",21,15,0.7142857142857143,6412,0.1567373674360574,0.5896197948098975
+scene-0278,40,singapore-onenorth,"Motorcycle suddenly rushes out, truck, peds",99,7,0.0707070707070707,1145,0.17641921397379912,0.5648965417450441
+scene-0329,39,boston-seaport,"Parked trucks, parked cars, avoid parked truck, ped, turn right",778,133,0.17095115681233933,16814,0.2936838348994885,0.6315999361939704
+scene-0330,39,boston-seaport,"Ped walking along the road, bus stops with waiting passenger, dense parked cars at the left",10,7,0.7,4566,0.12001752080595707,0.7458119658119658
+scene-0331,39,boston-seaport,"Heavy truck, container, turn left",278,42,0.1510791366906475,30512,0.04729286837965391,0.6368725685548914
+scene-0332,40,boston-seaport,"Peds crossing, parked cars",151,62,0.4105960264900662,22394,0.4136375814950433,0.5473798761091578
+scene-0344,40,singapore-onenorth,"Wait at intersection, construction, bus, scooter",571,122,0.2136602451838879,16094,0.08723747980613894,0.8453682690323912
+scene-0345,39,singapore-onenorth,"Cross the intersection, construction, scooter, turn right, parked buses, navigated through traffic cones",588,48,0.08163265306122448,13732,0.19953393533352753,0.6568392840049775
+scene-0346,40,singapore-onenorth,"Cross intersection, scooter, nature, peds crossing",121,27,0.2231404958677686,2253,0.38304482911673327,0.5226041125380447
+scene-0519,41,boston-seaport,"Passing under flyover, oncoming truck, pedestrians, parked cars",152,0,0.0,24310,0.24245166598107776,0.6662979351032449
+scene-0520,41,boston-seaport,"Pedestrian, parked vehicles",229,9,0.039301310043668124,27908,0.29188763078687113,0.7447944957450661
+scene-0521,40,boston-seaport,"Parking lot, ped, parked bicycle, peds crossing crosswalk",268,24,0.08955223880597014,20049,0.28076213277470197,0.6838478747203579
+scene-0522,40,boston-seaport,"Parked bicycle, pedestrian, parked cars, cyclist, construction zone",708,186,0.2627118644067797,25439,0.22520539329376155,0.673059866962306
+scene-0523,40,boston-seaport,"Oncoming bus, parked car on center divider, pedestrian, roundabout, parked trucks",463,44,0.09503239740820735,53082,0.036792132926415734,0.60485428739397
+scene-0524,41,boston-seaport,"Parking lot, parked truck, pedestrian, oncoming truck",555,35,0.06306306306306306,18590,0.21861215707369552,0.6296391531670523
+scene-0552,41,boston-seaport,"Bendy bus, school bus, parking lot, turn left, parked bus, overtake truck",85,0,0.0,15473,0.21340399405415886,0.6435458786936237
+scene-0554,41,boston-seaport,"Wait at intersection, ped crossing, ped with stroller, cyclist, barriers",0,0,,6623,0.08394987165936886,0.7476925404751097
+scene-0555,40,boston-seaport,"Cross intersection, construction, big truck",849,169,0.19905771495877503,15809,0.10544626478588146,0.7058174523570712
+scene-0556,40,boston-seaport,"Turn left, oncoming vehicle, pedestrian, parked truck, passengers exiting car",876,102,0.11643835616438356,16443,0.29562731861582436,0.49497785938006267
+scene-0557,40,boston-seaport,"Parked cars, pedestrian, stopped at intersection, oncoming vehicle",247,43,0.17408906882591094,4555,0.15521405049396267,0.7165636834761809
+scene-0558,41,boston-seaport,"Turning right, parked cars, peds, parked bicycle",590,201,0.34067796610169493,16089,0.23742929952141215,0.803291309787316
+scene-0559,41,boston-seaport,"Passing intersection, pedestrian, parked cars, construction zone, construction vehicles",759,77,0.10144927536231885,19430,0.33046834791559443,0.7056321094978267
+scene-0560,40,boston-seaport,"Arrive at intersection, parked cars, statue, peds, ped with stroller, flag, bendy bus",2194,224,0.10209662716499544,12610,0.21514670896114196,0.8434237995824635
+scene-0561,40,boston-seaport,"Wait at intersection, turning left, cars turning together, parking lot",0,0,,10750,0.1958139534883721,0.8252805129379437
+scene-0562,40,boston-seaport,"Parked cars, pedestrians, pedestrians on flyover, parked bicycles on bikeracks, barricades, passing below flyover",872,147,0.16857798165137614,19671,0.20858116008337146,0.8361105665555774
+scene-0563,40,boston-seaport,"Change lane and stop, slight traffic congestion due to traffic light, ped on overpass, parked cars, cyclist",2945,439,0.14906621392190153,15475,0.3729886914378029,0.5191468734852157
+scene-0564,40,boston-seaport,"Parked car, pedestrian, turning right, construction zone",3038,392,0.12903225806451613,17267,0.349336885388313,0.5074508560558022
+scene-0565,40,boston-seaport,"Turning right, pedestrian with suitcase, pedestrian, construction zone, parked car",432,77,0.17824074074074073,26538,0.20694852664104305,0.684656183120871
+scene-0625,40,boston-seaport,"Rain, peds, construction",845,89,0.10532544378698225,13854,0.3391078388912949,0.8441027088036117
+scene-0626,40,boston-seaport,"Rain, construction, bendy bus, roundabout",775,277,0.3574193548387097,20103,0.26244839078744464,0.6518212427303336
+scene-0627,41,boston-seaport,"Rain, industrial",25,0,0.0,12344,0.22245625405055086,0.5535447946703789
+scene-0629,40,boston-seaport,"Rain, industrial, turn twice",354,0,0.0,18686,0.20598308894359413,0.5178316690442225
+scene-0630,41,boston-seaport,"Rain, construction, fence, special construction vehicle, nature, crane, wait at intersection, parking lot, cross intersection",40,26,0.65,13104,0.40483821733821734,0.6845611285266457
+scene-0632,40,boston-seaport,"Rain, industrial, turn right, turn right, parked cars",69,0,0.0,3125,0.27168,0.5626127409095224
+scene-0633,40,boston-seaport,"Rain, industrial, parked trucks at parking lot",0,0,,13196,0.12140042437102153,0.47706301080938573
+scene-0634,40,boston-seaport,"Rain, industrial, parking lot, semi backing up",319,0,0.0,51614,0.1431200836982214,0.4932077522188009
+scene-0635,40,boston-seaport,"Stationary in rain, semi backing up",0,0,,59222,0.14378102732092804,0.41689708141321047
+scene-0636,40,boston-seaport,"Rain, turn right, parked trucks",105,11,0.10476190476190476,3221,0.17665321328779882,0.5461412151067323
+scene-0637,40,boston-seaport,"Rain, parked cars, peds, jaywalker, water reflections, parked bicycle, ped with umbrella, cross intersection",248,10,0.04032258064516129,17858,0.22314928883413596,0.7331761291492835
+scene-0638,41,boston-seaport,"Rain, turn left, water reflections, jaywalker, parked cars",399,2,0.005012531328320802,11891,0.3215877554452948,0.7688152240638428
+scene-0770,40,boston-seaport,"Stationary ego vehicle, parking lot, ped on road",305,40,0.13114754098360656,8726,0.08274123309649324,0.5844398112586415
+scene-0771,41,boston-seaport,"Stationary ego vehicle, person getting out of ego vehicle, parking lot, peds",226,38,0.168141592920354,10791,0.20118617366323788,0.5910086575571086
+scene-0775,41,boston-seaport,"Stationary ego vehicle, parking lot, peds, truck, cars pass by",573,65,0.11343804537521815,15285,0.310107948969578,0.6184148077835786
+scene-0777,40,boston-seaport,"Stationary ego vehicle, parking lot, person getting inside ego vehicle",365,61,0.16712328767123288,4038,0.12976721149083706,0.5995594713656388
+scene-0778,40,boston-seaport,"Parking lot, U turn, parked cars, peds",138,20,0.14492753623188406,3880,0.17345360824742267,0.5389023303196231
+scene-0780,41,boston-seaport,"Parked cars, stop at red light, jaywalker, peds, bus",2396,382,0.15943238731218698,21796,0.40126628739218206,0.6310214375788147
+scene-0781,40,boston-seaport,"Stop at red light, bus, low traffic, peds, ped crossing crosswalk",2450,414,0.1689795918367347,17322,0.4680752799907632,0.639823717948718
+scene-0782,41,boston-seaport,"Parked cars, peds, crossing intersection, bus, trailer, cones",984,87,0.08841463414634146,15148,0.328888302086084,0.6273711391399345
+scene-0783,41,boston-seaport,"Cars, parked cars, overtaking a bus, peds, parked scooter, truck, arrive at intersection, cones",603,88,0.14593698175787728,23459,0.31032865851059294,0.7254472782641797
+scene-0784,41,boston-seaport,"Waiting at intersection, parked cars, bus, peds, flags",0,0,,11239,0.14289527538037192,0.7148271874598484
+scene-0794,40,singapore-queenstown,"Wait at intersection, many vehicles, motorcycles, light turns green",2631,283,0.10756366400608133,30291,0.2882704433660163,0.5630196647749769
+scene-0795,40,singapore-queenstown,"Motorcycle, cars, trucks, bus, cross intersection, stopped bus, cones, peds on sidewalk",181,16,0.08839779005524862,12083,0.18290159728544236,0.6171200521257534
+scene-0797,40,singapore-queenstown,"Cars, bus passing by, car overtaking us, wait",686,135,0.1967930029154519,6522,0.3618521925789635,0.594455977530834
+scene-0798,40,singapore-queenstown,"Start at intersection, dense traffic, stopped scooter, parked bicycles, cross intersection, truck, bus, peds",652,79,0.12116564417177914,11834,0.29178637823221226,0.6345168204268009
+scene-0799,40,singapore-queenstown,"Cars, cross intersection, motorcycle overtaking us, parking lot, truck, arrive at intersection",30,16,0.5333333333333333,6214,0.2727711618925008,0.6900882861563666
+scene-0800,40,singapore-queenstown,"Peds on sidewalk, cones, bus, cross intersection, parked bicycle",8,0,0.0,5336,0.25112443778110943,0.6227302204928664
+scene-0802,41,singapore-queenstown,"Cones, cross intersection, peds on sidewalk, parking lot, parked bicycle",0,0,,4873,0.21136876667350707,0.6420403860189766
+scene-0904,41,boston-seaport,"Rain, parked cars, bus, peds, barriers, cross intersection, ped crossing crosswalk, construction site, cones, scooter, arrive at intersection",748,401,0.536096256684492,18411,0.19146162620172724,0.7378860489882854
+scene-0905,40,boston-seaport,"Rain, construction site, barriers, cones, peds crossing crosswalk, ship, parked cars, truck, peds, large truck",473,41,0.08668076109936575,15479,0.22753407842883908,0.7687614399023796
+scene-0906,41,boston-seaport,"Rain, parked cars, parked bicycle, peds, cones, cross intersection, parking lot, turning right",438,26,0.0593607305936073,21411,0.2638363458035589,0.813141683778234
+scene-0907,40,boston-seaport,"Rain, turn right, parked cars, parking lot, peds, bus, truck, waiting",1264,147,0.11629746835443038,17218,0.2637937042629806,0.6913655848132272
+scene-0908,41,boston-seaport,"Rain, parked cars, truck, parked scooter, cones, ped",963,122,0.12668743509865005,9197,0.1821246058497336,0.6790913101014556
+scene-0909,40,boston-seaport,"Rain, ped, cones, parked cars, construction site, construction vehicle, parking lot, barriers",320,22,0.06875,12395,0.20814844695441712,0.6653074718977298
+scene-0910,40,boston-seaport,"Rain, parked cars, sign trailer, construction, construction vehicle, crane, cones, truck, ped with umbrella, cross intersection, bicycle, peds crossing crosswalk, bicyclist, potential jaywalkers",1234,46,0.03727714748784441,24826,0.3089100136953194,0.7537332646755922
+scene-0911,40,boston-seaport,"Rain, parked cars, trucks, peds crossing crosswalk, peds, parked bicycles, bicycle rack",475,25,0.05263157894736842,24205,0.2025201404668457,0.695263754963131
+scene-0912,40,boston-seaport,"Rain, parked cars, trucks, parking lot, construction vehicle",158,10,0.06329113924050633,14442,0.1512948345104556,0.7070193285859614
+scene-0913,40,boston-seaport,"Rain, parked cars, semi trailers, barriers, construction vehicle, parking lot, parked buses",750,370,0.49333333333333335,20168,0.054789765965886555,0.5783151572625257
+scene-0914,41,boston-seaport,"Rain, parking lot, bicycle rack, buses, jaywalker, parked scooter, arrive at intersection",965,51,0.05284974093264249,21148,0.19363533194628332,0.5851144078451094
+scene-0915,41,boston-seaport,"Rain, parked cars, turn left, peds, bus, truck, ped crossing crosswalk, suitcase, cones",1730,105,0.06069364161849711,27106,0.30952556629528516,0.634887839433294
+scene-0917,41,singapore-queenstown,"Peds, jaywalkers, nature, parking lot, bus, turn left",140,12,0.08571428571428572,10038,0.25961346881848973,0.7391161671406694
+scene-0919,41,singapore-queenstown,"Greeneries, parking lot, parked car, ped, motorcycle",8,0,0.0,693,0.15873015873015872,0.5648854961832062
+scene-0920,41,singapore-queenstown,"Motorcycle, parked cars, peds, truck",3,0,0.0,2599,0.041554444016929586,0.46631944444444445
+scene-0921,41,singapore-queenstown,"Bus, peds, truck, turn left",118,6,0.05084745762711865,5301,0.2527824938690813,0.6087767611264102
+scene-0922,41,singapore-queenstown,"Buses, peds",150,0,0.0,5199,0.18580496249278708,0.7043203196537084
+scene-0923,40,singapore-queenstown,"Parked cars, peds on sidewalk, peds, trees, pole, intersection",187,24,0.12834224598930483,2828,0.2263083451202263,0.6566913248150639
+scene-0924,40,singapore-queenstown,"Cleaner cleaning street, nature, parked car, trash can, parked vehicles, parked bicycle, parking lot, bump, parked bicycle",3,3,1.0,4621,0.3929885306210777,0.6471271651880017
+scene-0925,40,singapore-queenstown,"Wait, peds crossing crosswalk, bus",208,31,0.14903846153846154,6778,0.1895839480672765,0.6312042310821806
+scene-0926,41,singapore-queenstown,"Intersection, turn right, ped on the sidewalk, cars, stopped car, parked vehicles",150,15,0.1,5272,0.36513657056145676,0.6573454913880445
+scene-0927,40,singapore-queenstown,"Parked cars, peds on sidewalk, peds, trees, intersection",0,0,,5749,0.013219690380935815,0.5095310391363023
+scene-0928,40,singapore-queenstown,"Peds on sidewalk, parked cars, intersection, peds on sidewalk, turn right, motorcycle, parked vehicles, tree",77,12,0.15584415584415584,6972,0.1944922547332186,0.5768084754179772
+scene-0929,40,singapore-queenstown,"Ped, car, turn right, peds on sidewalk, pole, signboard, intersection",80,7,0.0875,1182,0.08629441624365482,0.4447387005649718
+scene-0930,40,singapore-queenstown,"Intersection, ped on sidewalk, motorcycle, parked cars, bushes",244,29,0.11885245901639344,6766,0.2119420632574638,0.6046593716907872
+scene-0931,40,singapore-queenstown,"Turn right, parked scooters, nature, parking lot, peds, bump, arrive at parking bay",148,19,0.12837837837837837,5232,0.05103211009174312,0.6082277618853017
+scene-0962,41,singapore-onenorth,"Bus, many peds, changing lane, parked van, cones, low traffic",126,4,0.031746031746031744,5694,0.09694415173867228,0.6393454388860977
+scene-0963,40,singapore-onenorth,"Motorcycle, wait at intersection, cones, cars, bus",40,3,0.075,8853,0.3100643849542528,0.6895123192092448
+scene-0966,41,singapore-onenorth,"Many peds, construction, peds unloading trucks, narrow road, avoidance, parked scooter, parking lot, parked bicycles",892,68,0.07623318385650224,7046,0.41427760431450467,0.6807546471839453
+scene-0967,41,singapore-onenorth,"Peds on sidewalk, parked cars, parked motorcycle",198,23,0.11616161616161616,2930,0.20341296928327646,0.6191460055096418
+scene-0968,41,singapore-onenorth,"Wait at intersection, peds on sidewalk, turn right, cones, cross intersection",139,3,0.02158273381294964,10173,0.18175562764179692,0.51837298988576
+scene-0969,40,singapore-onenorth,"Cones, cars, many peds, changing lane, parking lot, parked cars, parked motorcycles",613,103,0.16802610114192496,24101,0.3166673582009045,0.6374914525739963
+scene-0971,40,singapore-onenorth,"Cross T junction, peds, parked motorcycles, turn right, jaywalker",28,0,0.0,5493,0.246131440014564,0.7139182623606745
+scene-0972,41,singapore-onenorth,"Parked bicycles, peds, ped walk along the road, parked cars, motorcycle, bus",534,70,0.13108614232209737,11356,0.15251849242691087,0.6129681065032085
+scene-1059,40,singapore-hollandvillage,"Night, residential, car turning",474,37,0.07805907172995781,2268,0.07451499118165784,0.22831107227562103
+scene-1060,40,singapore-hollandvillage,"Night, rain, turn, ped in dark",11,0,0.0,269,0.0,0.1471084217835532
+scene-1061,41,singapore-hollandvillage,"Night, turn, trash can, residential",182,19,0.1043956043956044,1492,0.08780160857908847,0.1721685596008916
+scene-1062,40,singapore-hollandvillage,"Night, difficult lighting, parked bicycle, wait at intersection, construction",140,8,0.05714285714285714,5533,0.16139526477498645,0.40565723793677205
+scene-1063,40,singapore-hollandvillage,"Night, bump, ped, difficult lighting, trash bins, residential area",20,0,0.0,211,0.0,0.32602739726027397
+scene-1064,40,singapore-hollandvillage,"Night, trash cans, wait for scooter, turn right, parking lot",49,13,0.2653061224489796,2577,0.06984866123399301,0.25612353567625135
+scene-1065,40,singapore-hollandvillage,"Rain, Night, bump, motorcycle, difficult lighting, overtake parked car",67,6,0.08955223880597014,2743,0.1079110462996719,0.2811903853491034
+scene-1066,40,singapore-hollandvillage,"Night, bump, scooter, difficult lighting",248,31,0.125,5148,0.10567210567210568,0.3671821136609869
+scene-1067,40,singapore-hollandvillage,"Night, rain, bump, ped in dark, arrive at intersection",787,165,0.2096569250317662,8588,0.18723800652072659,0.440385739333723
+scene-1068,40,singapore-hollandvillage,"Night, wait at intersection, motorcycle, turn left",849,281,0.3309776207302709,7884,0.2979452054794521,0.46090116279069765
+scene-1069,40,singapore-hollandvillage,"Night, truck, congestion, parked bicycle",839,71,0.08462455303933254,11328,0.20489053672316385,0.5050922978994271
+scene-1070,41,singapore-hollandvillage,"Night, congestion, peds, motorcycle",563,54,0.09591474245115453,5972,0.2808104487608841,0.46373924852874604
+scene-1071,40,singapore-hollandvillage,"Night, scooters, peds, parked bicycle, bus stop, cross intersection,  ped with bag near road",94,7,0.07446808510638298,3884,0.2708547888774459,0.4972401979444233
+scene-1072,40,singapore-hollandvillage,"Night, bus stop, scooter, trash can pushable / pullables, residential",346,127,0.3670520231213873,6188,0.2239819004524887,0.43440881966218264
+scene-1073,40,singapore-hollandvillage,"Night, scooters, turn left, dense traffic",2004,221,0.11027944111776447,15267,0.2307591537302679,0.4192505231120411

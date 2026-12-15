@@ -1,0 +1,23 @@
+{
+  "candidate_commit": "a8764db",
+  "sha256": {
+    "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth": "f628a4e5bd5edb033f7ca1c9649b0710015d45c7c4609122b193b058e177de83",
+    "/home/michael/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best.pt": "6d83858a79d58052ee045165d0308faa69cf6c50517fa4579a1ebdbdc99f9f79",
+    "/home/michael/DriveScene/models/v1/yolov8m.pt": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_expanded_mini.py": "b1bb9552137be99ab39c1895b17dd04e7c4170b056108c486a64412cec3eee28",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_integrated_evidence.py": "5bb511486ec68bbcc8d90e8b95a02f7057898b8636a9d1a56e93c2f351aad82a",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_semantic_gated_free_space.py": "e3b71a41620cd862e04341e64828f6f82ef29cf8aeae8a3f0f1d41c50c034f98",
+    "/home/michael/DriveScene-phase3/src/v2/build_phase3_sparse_occupancy_reference.py": "82b2a38b685b55e6a934b00dbe4751643528b3f309b7bb53bf9ce474c204516a",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_depth_only_free_space.py": "ded5c9a9f41bfc26e8f4dc587ffe91e9769996cca072ed6ba606ccd12543d074",
+    "/home/michael/DriveScene-phase3/src/v2/export_phase3_candidate_interface.py": "5845b127671023b3d5353b895f6e99b16a0a010b7a3e538411bff283a50d0ff9",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_actor_occupied_measurements.py": "cada0a1d2bd89f3b05a9eec42165f14204d54fc0089afb575d198f18018d4db4",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_yolo_actor_occupancy.py": "ff3ced5ce497fedee9d13b253b7d136c9b03c221e58f0849a447e189ec9278d5",
+    "/home/michael/DriveScene-phase3/src/v2/phase3_occupancy_grid.py": "9c3ff18582f5c18c402f9abb5350634cc2b110ee563fac8a22993654d881579e",
+    "/home/michael/DriveScene-phase3/configs/v2/phase3_occupancy.json": "b6757ce8a286219be9e4b1c9eaa54deef1aae008d9d826c2e100fc70c801ae4c",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_independent_validation.py": "047bf98cb30647887e24be869d477fbd854e7efcd704c08c5d2cac34c9ae0246",
+    "/home/michael/DriveScene-phase3/results/v2/phase3_trainval_preparation/frozen_independent_validation_scenes.json": "210708e5f719dd798c20441690f509752778c68fd3a1603b1359d6a3990ed2ca"
+  },
+  "scenes": 146,
+  "expected_frames": 5857,
+  "policy": "official validation excluding every mini scene; selected surface_1 and predeclared comparison variants; no tuning"
+}
