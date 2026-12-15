@@ -631,3 +631,23 @@ All 81 stored NPZ grids and JPG panels decoded and passed shape, encoding, FREE/
 Current candidate: broad road semantics + YOLO box/point veto; current FREE evidence is primary; repeated ego-aligned FREE evidence is stricter advisory support; history-only evidence and spatial actor uncertainty proposals are advisory, not confirmed occupied or free. Retain UNKNOWN where evidence is absent. State 2 is explicitly an actor-point hypothesis pending better localization. Do not call Phase 3 final until scope and evidence limitations are reviewed.
 
 Script: src/v2/audit_phase3_evidence_artifacts.py.
+
+## 2026-12-14 - Multi-pixel occupied evidence and expanded mini diagnostic
+
+Dataset decision confirmed against Phase 2 log: BDD100K remains the semantic/detection/2D generalization source. nuScenes was added, not substituted, for calibrated metric geometry and sparse occupancy validation. LiDAR and 3D annotations are reference-only.
+
+Multi-pixel actor evidence: within each YOLO box, use the inner 60% in both axes, stride 4, semantic class 0, valid metric depth [1,80) m, ego height (0.25,4) m. Rasterize observed surface evidence, not a filled actor extent. Compared point, >=1 pixel, >=3 pixels, and depth-coherent >=3 pixels. The >=1 candidate raised mean occupied recall from .00462 to .21129 before conflict arbitration. FREE/occupied conflicts abstain to UNKNOWN. Current evidence is primary; repeated FREE and history-only evidence are retained as distinct advisory layers. Integrated surface candidate on 81 frames: FREE recall .61019, false-FREE .04262, known FREE precision .94491, occupied recall .20761, false-occupied .00864, known occupied precision .97620. Video successfully decoded all 81 frames; nine review selections saved. Outputs: results/v2/phase3_actor_surface_evidence and results/v2/phase3_candidate_interface.
+
+Expanded diagnostic (fixed parameters, new inference, 76.54 s process runtime): 8 scenes, 323 keyframes, 5,168,000 cells; 84,732 reference FREE, 117,865 occupied, 4,965,403 unknown. The original 81 candidate grids reproduced exactly, zero differing cells. Cohorts: original Phase 3 development (0655,0796); six prior Phase 2 calibration scenes (0061,0757,0916,1077,1094,1100). Excluded consumed Phase 2 final holdout 0103,0553. No untouched end-to-end holdout exists locally.
+
+| Cohort | FREE recall | Known FREE precision | False-FREE | Occupied recall | Known occupied precision | False-occupied |
+|---|---:|---:|---:|---:|---:|---:|
+| Original 81 | .61019 | .94491 | .04262 | .20761 | .97620 | .00864 |
+| Added 242 | .68830 | .91724 | .06045 | .24328 | .94150 | .01190 |
+| All 323 | .66871 | .92418 | .05596 | .23431 | .94947 | .01108 |
+
+These are frame-macro means, not IID confidence intervals. Pooled micro FREE recall .66252, false-FREE .04101, known FREE precision .92072, occupied recall .24923, false-occupied .01019, known occupied precision .97146. Predicted occupied cells total 143,585, of which 113,347 (78.94% pooled; mean per-frame fraction 82.17%) land in reference UNKNOWN. Known precision is not overall occupancy precision.
+
+Distance-bin macro FREE recall: 0-10 .8454; 10-20 .6816; 20-40 .2752; 40-60 .0729; 60-80 .0000. Occupied recall .2053/.3043/.2779/.1222/.0485 respectively. Sparse FREE support beyond 40 m is extremely limited. Scene occupied recall range .1121-.3484; false-FREE range .0266-.0901. Near-range false-FREE (0-10 m) .1359, a significant limitation. Two-frame agreement: FREE recall .55884, false-FREE .02190; aligned carry .70761/.07394; unaligned carry .71724/.07815. Historical-only evidence not promoted to FREE.
+
+Artifacts: results/v2/phase3_expanded_mini_diagnostic/{summary.json,per_frame_range_metrics.csv,frames/,reviews/}. Scripts: evaluate_phase3_actor_surface_evidence.py, export_phase3_candidate_interface.py, evaluate_phase3_expanded_mini.py. Expanded diagnostic is not a final generalization test because the added scenes contributed to prior depth calibration. Additional non-mini scenes needed for independent final evaluation; freeze thresholds before accessing them. Do not launch any new run estimated >=30 minutes without user approval. Keep original data and artifacts.
