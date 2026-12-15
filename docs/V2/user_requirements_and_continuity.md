@@ -83,3 +83,11 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 17. Save every review visual and equation (2026-12-15)
 - User explicitly requests all chat visuals, quantitative plots, conceptual illustrations (including point weighting versus equal-bin weighting and logarithmic depth example), and equations preserved as PNG; also retain SVG for editability. Save all numbered figures and separate equation cards, original measured media unchanged, source inputs and formulas, and previews. Phase 2 export verified: 52 numbered visuals, 19 equation cards, 15 original measured files, 376 plot-source entries. No PDF or replay requested yet.
+
+## 18. Publication idea - modular YouTube series (2026-12-15)
+- User is brainstorming a DriveScene V2 series of approximately twelve shorter videos, potentially one per numbered phase, instead of a single ~30-minute walkthrough. Each episode would have its own informative title and thumbnail so viewers can browse the series and select topics they care about.
+- Consider applying the same modular approach to the older V1 video. Preserve the existing V1 video/animation assets and scripts; no editing, splitting, recording, or publishing is authorized by this idea.
+- Revisit during publication planning: compare standalone episodes, a playlist, and an optional consolidated overview; prioritize clear narrative and useful content rather than forcing equal runtimes or exactly twelve episodes.
+
+## 19. Phase 1-3 documentation closeout (2026-12-15)
+- User authorizes final Phase 2 PDF and closure of Phases 1-3 unless explicitly reopened. 45-page Phase 2 guide includes all 86 assets; all three PDFs independently rendered and verified, 105 pages total. 31 original Phase 2 numerical files including 11 CSVs verified across both review copies; 244 original CSV entries in shared evidence archive hash-verified. Research closure is not proof of solved perception or recovery of all historical raw data. Preserve limitations and independent-backup requirement; no new inference or Phase 4 implementation. See phase1_2_3_closeout.md.

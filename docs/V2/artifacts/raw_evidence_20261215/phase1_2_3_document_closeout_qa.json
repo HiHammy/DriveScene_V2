@@ -1,0 +1,32 @@
+{
+  "pdfs": {
+    "1": {
+      "pages": 31,
+      "bytes": 5679038,
+      "sha256": "bad22f546495804b7825b47fbb0648ad05ca319be5cc5508ffe2588452b19a46",
+      "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase1_Review_Graphics/05_technical_study_guide/DriveScene_V2_Phase1_Technical_Study_Guide.pdf",
+      "all_pages_rendered_searchable": true,
+      "mirror_match": true
+    },
+    "2": {
+      "pages": 45,
+      "bytes": 12522797,
+      "sha256": "2129c3a8fdf75cca4badc5752ad0c7a571bf0fe30a00cdf400df1ba2ce40aed2",
+      "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase2_Review_Graphics/06_technical_study_guide/DriveScene_V2_Phase2_Technical_Study_Guide.pdf",
+      "all_pages_rendered_searchable": true,
+      "mirror_match": true
+    },
+    "3": {
+      "pages": 29,
+      "bytes": 5667098,
+      "sha256": "770776161dfa40b740923a656990f3caf64ad1f3ba15d4ae23275c9b04bf236a",
+      "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase3_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase3_Technical_Study_Guide.pdf",
+      "all_pages_rendered_searchable": true,
+      "mirror_match": true
+    }
+  },
+  "phase2_original_numerical_files_verified": 31,
+  "phase2_original_csv_files": 11,
+  "archived_original_csv_files_hash_verified": 244,
+  "scope": "Existing surviving results and recorded inventory; historical missing data remain missing. No inference rerun."
+}

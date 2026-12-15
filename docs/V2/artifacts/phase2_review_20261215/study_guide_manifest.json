@@ -1,0 +1,14 @@
+{
+  "pages": 45,
+  "bytes": 12522797,
+  "sha256": "2129c3a8fdf75cca4badc5752ad0c7a571bf0fe30a00cdf400df1ba2ce40aed2",
+  "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase2_Review_Graphics/06_technical_study_guide/DriveScene_V2_Phase2_Technical_Study_Guide.pdf",
+  "all_pages_rendered_searchable": true,
+  "mirror_match": true,
+  "embedded_visual_assets": 86,
+  "numbered_figures": 52,
+  "equation_cards": 19,
+  "original_measured_images": 15,
+  "source_script": "src/v2/export_phase2_study_guide.py",
+  "qa": "All 45 pages rendered independently with PDFium; text extraction passed; full contact sheet and selected full-size pages visually inspected; WSL/Windows hash match."
+}

@@ -737,3 +737,17 @@ Data flow: evaluate_phase3_independent_validation.py reads CAM_FRONT JPEGs, came
 Critical distinction: export_phase3_review_graphics.py used manually transcribed rounded experimental values, not direct file reads. Verified against original source values today, but future measured plotting scripts must read original CSV/JSON directly and retain exact inputs and assertions. Do not silently overwrite archived approved figures or PDFs. The current audit verifies numerical consistency and frozen inputs, not a fresh sensor-to-inference rerun or independent verification of the physical truth of sparse references. Re-run frozen pipeline on selected raw frames if desired to test source-to-grid reproducibility separately. No new experiment performed.
 
 Reports: phase3_grid_to_metric_proof.json, phase3_chart_value_verification.csv. Scripts: src/v2/verify_phase3_grid_to_metric.py and verify_phase3_review_chart_values.py. Copies in Windows Downloads/DriveScene_V2_Raw_Evidence/05_phase3_raw_data_inspection.
+
+## 2026-12-15 - Phase 1-3 documentation closeout
+
+# Phases 1-3 research and documentation closeout (2026-12-15)
+
+User authorized Phase 2 PDF and asked to close Phases 1-3 unless explicitly reopened. Phase 2 PDF completed using the same template as Phases 1 and 3: 45 pages, all 52 numbered figures, 19 equation cards, 15 original measured images (86 distinct visual assets). Phase 1: 31 pages, 50 figures; Phase 3: 29 pages, 42 figures. Total 105 pages and 178 distinct embedded assets across the three guides. All 105 pages independently rendered and text extraction passed; both WSL and Windows copies hash-match. Phase 1 final corrected equation spacing rechecked visually. Phase 2 full contact sheet and selected full-size pages visually checked.
+
+All 31 surviving original Phase 2 numerical files (including 11 CSVs) hash-match live source and both review mirrors. All 244 original CSV file entries in the shared raw evidence archive hash-match the original snapshot inventory. Phase 2 review plot inputs (376 entries), source data and formulas preserved. This verifies surviving files in scope; it does not assert recovery of missing historical data. No inference/training/tuning performed.
+
+Closeout disposition: Phases 1-3 are closed as research development and documentation milestones, not as production or safety-qualified perception. Phase 1 unresolved structured lane topology/ego lane assignment and missing historical SegFormer weights/evaluation data; recovered weights separate. Phase 2 long-range errors and regression in 40-60 m holdout range; complete historical per-pixel holdout residuals not established as saved. Phase 3 occupied recall and false-FREE limitations; full dense intermediate outputs per frame not retained. Targeted frozen replays may be useful later with approval, never silently replacing original results or tuning consumed holdout data. Independent off-device backup still needed. Technical study and interview defense can occur after closeout. No Phase 4 work authorized by this closeout.
+
+Publication reminder: consider 12 short modular V2 videos, individual thumbnails/titles, a playlist and optional V1 split; brainstorming only, no video edits authorized. See publication_ideas.md.
+
+PDFs are saved inside each phase's existing Windows Downloads review graphics folder in its technical_study_guide subfolder. See phase1_2_3_document_closeout_qa.json for exact paths/hashes.

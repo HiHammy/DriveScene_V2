@@ -4542,3 +4542,17 @@ Full methods, paths, per-experiment metrics and caveats: docs/V2/artifacts/class
 ## 2026-12-15 - Raw evidence preservation and visual review
 
 User approved the revised 22-section illustrated Phase 1 chat review in principle and asked that raw evidence and all artwork be saved before PDF creation. Exported 35 numbered figures plus extra 10b: 25 conceptual and 11 measured figures, PNG/SVG, plus 14 unmodified original measured images. Figure 17 uses actual original screenshots. Saved full available recovery training/per-image data, DeepLab history, plot values and explicit formula/input/result table. Example relative lane IoU improvement (.2120-.1387)/.1387 = 52.847873% (display 52.8%). Full Phase 1 review index: phase1_visual_review.md. Original historical SegFormer weights/history gaps remain. No new training or Phase 1 PDF.
+
+## 2026-12-15 - Phase 1-3 documentation closeout
+
+# Phases 1-3 research and documentation closeout (2026-12-15)
+
+User authorized Phase 2 PDF and asked to close Phases 1-3 unless explicitly reopened. Phase 2 PDF completed using the same template as Phases 1 and 3: 45 pages, all 52 numbered figures, 19 equation cards, 15 original measured images (86 distinct visual assets). Phase 1: 31 pages, 50 figures; Phase 3: 29 pages, 42 figures. Total 105 pages and 178 distinct embedded assets across the three guides. All 105 pages independently rendered and text extraction passed; both WSL and Windows copies hash-match. Phase 1 final corrected equation spacing rechecked visually. Phase 2 full contact sheet and selected full-size pages visually checked.
+
+All 31 surviving original Phase 2 numerical files (including 11 CSVs) hash-match live source and both review mirrors. All 244 original CSV file entries in the shared raw evidence archive hash-match the original snapshot inventory. Phase 2 review plot inputs (376 entries), source data and formulas preserved. This verifies surviving files in scope; it does not assert recovery of missing historical data. No inference/training/tuning performed.
+
+Closeout disposition: Phases 1-3 are closed as research development and documentation milestones, not as production or safety-qualified perception. Phase 1 unresolved structured lane topology/ego lane assignment and missing historical SegFormer weights/evaluation data; recovered weights separate. Phase 2 long-range errors and regression in 40-60 m holdout range; complete historical per-pixel holdout residuals not established as saved. Phase 3 occupied recall and false-FREE limitations; full dense intermediate outputs per frame not retained. Targeted frozen replays may be useful later with approval, never silently replacing original results or tuning consumed holdout data. Independent off-device backup still needed. Technical study and interview defense can occur after closeout. No Phase 4 work authorized by this closeout.
+
+Publication reminder: consider 12 short modular V2 videos, individual thumbnails/titles, a playlist and optional V1 split; brainstorming only, no video edits authorized. See publication_ideas.md.
+
+PDFs are saved inside each phase's existing Windows Downloads review graphics folder in its technical_study_guide subfolder. See phase1_2_3_document_closeout_qa.json for exact paths/hashes.
