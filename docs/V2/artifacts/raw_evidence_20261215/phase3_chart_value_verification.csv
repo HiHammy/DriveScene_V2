@@ -1,0 +1,93 @@
+figure,metric,plotted_value,source_value_full_precision,source_rounded,source_file,matches
+21,0.25 free recall,85.55,85.54995600467291,85.55,ground_threshold_sweep_summary.json,True
+21,0.25 false free,15.18,15.180565757898105,15.18,ground_threshold_sweep_summary.json,True
+21,0.5 free recall,90.48,90.47951548202086,90.48,ground_threshold_sweep_summary.json,True
+21,0.5 false free,23.07,23.07397597560064,23.07,ground_threshold_sweep_summary.json,True
+21,1.0 free recall,91.67,91.66949730402074,91.67,ground_threshold_sweep_summary.json,True
+21,1.0 false free,34.18,34.18097193510668,34.18,ground_threshold_sweep_summary.json,True
+22,depth_only recall,85.55,85.54995600467291,85.55,semantic_gate_ablation_summary.json,True
+22,depth_only false free,15.18,15.180565757898105,15.18,semantic_gate_ablation_summary.json,True
+22,strict_main_plus_lane recall,47.74,47.7441476064069,47.74,semantic_gate_ablation_summary.json,True
+22,strict_main_plus_lane false free,4.32,4.320727691694723,4.32,semantic_gate_ablation_summary.json,True
+22,broad_all_drivable_plus_lane recall,61.58,61.58307824129534,61.58,semantic_gate_ablation_summary.json,True
+22,broad_all_drivable_plus_lane false free,5.44,5.439814189714287,5.44,semantic_gate_ablation_summary.json,True
+22,integrated recall,61.02,61.01890595385302,61.02,candidate_interface/summary.json,True
+22,integrated false free,4.26,4.262417601899021,4.26,candidate_interface/summary.json,True
+23,point,0.53,0.5263221890287709,0.53,independent/summary.json,True
+23,surface_3,12.62,12.623930874646996,12.62,independent/summary.json,True
+23,surface_1,22.35,22.354008269137946,22.35,independent/summary.json,True
+24,selected,20.76,20.76081358071938,20.76,root_cause_dev/summary.json,True
+24,baseline_any,21.13,21.128561299801035,21.13,root_cause_dev/summary.json,True
+24,det_no_semantic,21.13,21.131202086755547,21.13,root_cause_dev/summary.json,True
+24,det_no_height,22.33,22.327689003798834,22.33,root_cause_dev/summary.json,True
+24,gt_normal,26.9,26.898763064062663,26.9,root_cause_dev/summary.json,True
+24,gt_neither,29.11,29.111630938436484,29.11,root_cause_dev/summary.json,True
+24,gt_oracle_depth,6.36,6.359138403781382,6.36,root_cause_dev/summary.json,True
+24,lidar_surface,6.82,6.815221748755232,6.82,root_cause_dev/summary.json,True
+25,surface_1 false_free,5.66,5.655998171662605,5.66,independent/summary.json,True
+25,surface_1 free_recall,61.14,61.14435370614265,61.14,independent/summary.json,True
+25,aligned_carry false_free,6.9,6.895598474015828,6.9,independent/summary.json,True
+25,aligned_carry free_recall,64.39,64.39321948977329,64.39,independent/summary.json,True
+25,unaligned_carry false_free,7.18,7.180161391456988,7.18,independent/summary.json,True
+25,unaligned_carry free_recall,65.39,65.3912440843763,65.39,independent/summary.json,True
+25,repeat_surface_1 false_free,2.82,2.818214232811953,2.82,independent/summary.json,True
+25,repeat_surface_1 free_recall,51.61,51.60943803282317,51.61,independent/summary.json,True
+26,reference_free,1464864,1464864,1464864,closeout/audit.json,True
+26,reference_occupied,1849940,1849940,1849940,closeout/audit.json,True
+26,reference_unknown,90397196,90397196,90397196,closeout/audit.json,True
+27,free_recall,61.14,61.14435370614265,61.14,independent/summary.json,True
+27,free_known_precision,91.56,91.5590041765656,91.56,independent/summary.json,True
+27,occupied_recall,22.35,22.354008269137946,22.35,independent/summary.json,True
+27,occupied_known_precision,94.74,94.73818693879257,94.74,independent/summary.json,True
+27,false_free,5.66,5.655998171662605,5.66,independent/summary.json,True
+27,false_occupied,0.76,0.7622789840832442,0.76,independent/summary.json,True
+28,0-10,82.82,82.81995459423793,82.82,independent/summary.json,True
+28,10-20,61.9,61.89625279047435,61.9,independent/summary.json,True
+28,20-40,23.64,23.636285910535467,23.64,independent/summary.json,True
+28,40-60,5.34,5.3433479441705245,5.34,independent/summary.json,True
+28,60-80,0.22,0.22031853567914594,0.22,independent/summary.json,True
+29,0-10,19.47,19.471204147446404,19.47,independent/summary.json,True
+29,10-20,15.38,15.37841856078122,15.38,independent/summary.json,True
+29,20-40,5.38,5.384429321142548,5.38,independent/summary.json,True
+29,40-60,2.01,2.0087409771052047,2.01,independent/summary.json,True
+29,60-80,0.47,0.4656017564455416,0.47,independent/summary.json,True
+30,0-10,15.86,15.855030364299461,15.86,independent/summary.json,True
+30,10-20,32.55,32.54719120893018,32.55,independent/summary.json,True
+30,20-40,27.03,27.033375219755218,27.03,independent/summary.json,True
+30,40-60,14.31,14.307388972088042,14.31,independent/summary.json,True
+30,60-80,6.73,6.72609010099109,6.73,independent/summary.json,True
+31,0,0.769,0.7685903159911327,0.769,phase2 final_holdout_results.json,True
+31,1,2.792,2.7917116734352114,2.792,phase2 final_holdout_results.json,True
+31,2,4.633,4.632779198009211,4.633,phase2 final_holdout_results.json,True
+31,3,10.95,10.950462160696839,10.95,phase2 final_holdout_results.json,True
+31,4,15.554,15.554199282758756,15.554,phase2 final_holdout_results.json,True
+32,vehicle.bus.bendy matched,22,22,22,root_cause_dev/summary.json,True
+32,vehicle.bus.bendy eligible,31,31,31,root_cause_dev/summary.json,True
+32,vehicle.car matched,294,294,294,root_cause_dev/summary.json,True
+32,vehicle.car eligible,510,510,510,root_cause_dev/summary.json,True
+32,human.pedestrian.adult matched,15,15,15,root_cause_dev/summary.json,True
+32,human.pedestrian.adult eligible,50,50,50,root_cause_dev/summary.json,True
+32,vehicle.truck matched,8,8,8,root_cause_dev/summary.json,True
+32,vehicle.truck eligible,36,36,36,root_cause_dev/summary.json,True
+32,vehicle.motorcycle matched,0,0,0,root_cause_dev/summary.json,True
+32,vehicle.motorcycle eligible,9,9,9,root_cause_dev/summary.json,True
+32,vehicle.trailer matched,0,0,0,root_cause_dev/summary.json,True
+32,vehicle.trailer eligible,16,16,16,root_cause_dev/summary.json,True
+32,movable_object.trafficcone matched,0,0,0,root_cause_dev/summary.json,True
+32,movable_object.trafficcone eligible,101,101,101,root_cause_dev/summary.json,True
+33,occupied_miss_no_surface_evidence,1405515,1405515,1405515,closeout/audit.json,True
+33,occupied_miss_conflict,17166,17166,17166,closeout/audit.json,True
+34,matched,373,373,373,root_cause_dev/summary.json,True
+34,unmatched,429,429,429,root_cause_dev/summary.json,True
+35,free_recall,66.87,66.87108492685248,66.87,expanded_mini/summary.json,True
+35,free_known_precision,92.42,92.41783622977333,92.42,expanded_mini/summary.json,True
+35,false_free,5.6,5.596362101872621,5.6,expanded_mini/summary.json,True
+35,occupied_recall,23.43,23.430608198386356,23.43,expanded_mini/summary.json,True
+35,occupied_known_precision,94.95,94.94746038156124,94.95,expanded_mini/summary.json,True
+35,false_occupied,1.11,1.107981435034286,1.11,expanded_mini/summary.json,True
+35,independent free_recall,61.14,61.14435370614265,61.14,independent/summary.json,True
+35,independent free_known_precision,91.56,91.5590041765656,91.56,independent/summary.json,True
+35,independent false_free,5.66,5.655998171662605,5.66,independent/summary.json,True
+35,independent occupied_recall,22.35,22.354008269137946,22.35,independent/summary.json,True
+35,independent occupied_known_precision,94.74,94.73818693879257,94.74,independent/summary.json,True
+35,independent false_occupied,0.76,0.7622789840832442,0.76,independent/summary.json,True

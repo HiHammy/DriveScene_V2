@@ -1,0 +1,52 @@
+{
+  "frames_checked": 5857,
+  "csv_count_mismatches": 0,
+  "state_invariant_failures": 0,
+  "macro_recomputed_from_grid_arrays": {
+    "free_recall": 0.6114435370614265,
+    "occupied_recall": 0.22354008269137945,
+    "false_free": 0.05655998171662605,
+    "false_occupied": 0.007622789840832442,
+    "free_known_precision": 0.915590041765656,
+    "occupied_known_precision": 0.9473818693879257
+  },
+  "support": {
+    "free_recall": 5857,
+    "occupied_recall": 5608,
+    "false_free": 5608,
+    "false_occupied": 5857,
+    "free_known_precision": 5850,
+    "occupied_known_precision": 4970
+  },
+  "cell_counts": {
+    "reference_free": 1464864,
+    "reference_occupied": 1849940,
+    "reference_unknown": 90397196,
+    "free_tp": 897483,
+    "false_free_cells": 87107,
+    "occupied_tp": 427259,
+    "false_occupied_cells": 9936,
+    "predicted_free": 4269596,
+    "predicted_occupied": 2027025,
+    "predicted_occupied_unknown": 1589830,
+    "conflict_cells": 32663
+  },
+  "frozen_input_hashes": {
+    "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth": "match",
+    "/home/michael/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best.pt": "match",
+    "/home/michael/DriveScene/models/v1/yolov8m.pt": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_expanded_mini.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_integrated_evidence.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_semantic_gated_free_space.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/build_phase3_sparse_occupancy_reference.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_depth_only_free_space.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/export_phase3_candidate_interface.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_actor_occupied_measurements.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_yolo_actor_occupancy.py": "match",
+    "/home/michael/DriveScene-phase3/src/v2/phase3_occupancy_grid.py": "match",
+    "/home/michael/DriveScene-phase3/configs/v2/phase3_occupancy.json": "match",
+    "/home/michael/DriveScene-phase3/src/v2/evaluate_phase3_independent_validation.py": "match",
+    "/home/michael/DriveScene-phase3/results/v2/phase3_trainval_preparation/frozen_independent_validation_scenes.json": "match"
+  },
+  "scope": "Independent recomputation from saved selected grids, not rerunning neural networks from raw sensors. Comparison policies are saved as CSV counts, not all per-policy grids."
+}
