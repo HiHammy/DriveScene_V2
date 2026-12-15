@@ -1,0 +1,29 @@
+{
+  "state": "Selected research prototype after frozen independent evaluation, not production qualified. Phase 4 experimental closure pending user review/study guide.",
+  "working_names": {
+    "DS-Track-C": "Original custom classical 2D Kalman tracker, preserved as comparison",
+    "DS-Track-A": "Selected timestamp-aware classical image tracker, background GMC, frozen appearance features, raw detection output boxes",
+    "DS-Track-X": "Separately validated learned two-camera simultaneous overlap association research module; not a full surround tracker"
+  },
+  "single_camera": {
+    "chosen": "gmc_appearance_raw",
+    "frozen_selection_sha256": "b2b22d8336671ee207b30f582d6fafd177b47949054e71e0ba17ab77806f53cc",
+    "implementation_sha256": "58099fdebcdde0024ded15c13ebbbb5a67329fb3e2e79da718707f31da78ee5d",
+    "tracker_sha256": "22d69b88967385cab7f92f290b328f1ae75ce122e7102b12243a82e2e62d930d",
+    "original_tracker_sha256": "0ef42044eb4c6384c5f2a0b3ee4ed45975e51487c2337dd20c1b3a430ee89a44",
+    "verified_summary_sha256": "8582d756e67c488532817266ebc19583f186cf7f19ea9a12a780289e93c7710a",
+    "runtime_summary_sha256": "a3c59cf696ce92ec2e484e338888351aa17ae242664ca355b96913a26c1433fb"
+  },
+  "crossview": {
+    "selected_for_research_overlap": "learned_070",
+    "checkpoint_sha256": "04158ac3ef4cf3ec6d3a13210256e1c658ea4c554d641f6a92bb1f065a66603a",
+    "implementation_sha256": "6413538fd652ecd1833621ffa3e367fef040aaf42295fb99398f310f858a049e",
+    "confirmation_summary_sha256": "4c58653e30c68e8396f2ba50909aaa6d6d4472f04e3cc7934cafd7c55dbf6a35",
+    "handoff": "No promotion. Heuristic exploratory best, very small support and already inspected cohorts. Trained MLP .70 caused one duplicate in old development."
+  },
+  "rejected": [
+    "Fixed and selective metric association; semantic and occupied-surface context; single-camera learned BCE and ranking association; soft assignment; learned temporal handoff; full surround deployment"
+  ],
+  "holdout_governance": "Original and iteration3 803-frame holdouts both consumed; crossview confirmation cohort consumed; all future architecture changes require new split and honest disclosure. No further tuning from these outcomes. No Phase5 implementation.",
+  "disclosure": "Working names chosen by assistant based on earlier user-approved naming discussion, not literature novelty or trademark clearance. Baselines are tested configurations, not claims of best possible tuning. Approximate projected 2D box protocol, not official nuScenes MOT."
+}

@@ -1,0 +1,208 @@
+{
+  "counts": [
+    {
+      "cohort": "development",
+      "label": 1,
+      "n": 15
+    },
+    {
+      "cohort": "development",
+      "label": 0,
+      "n": 66
+    },
+    {
+      "cohort": "development",
+      "label": -1,
+      "n": 156
+    },
+    {
+      "cohort": "confirmation",
+      "label": 0,
+      "n": 91
+    },
+    {
+      "cohort": "confirmation",
+      "label": 1,
+      "n": 21
+    },
+    {
+      "cohort": "confirmation",
+      "label": -1,
+      "n": 354
+    },
+    {
+      "cohort": "train",
+      "label": -1,
+      "n": 657
+    },
+    {
+      "cohort": "train",
+      "label": 0,
+      "n": 312
+    },
+    {
+      "cohort": "train",
+      "label": 1,
+      "n": 33
+    }
+  ],
+  "pair_metrics": {
+    "logistic": {
+      "train": {
+        "n": 345,
+        "positive": 33,
+        "auc": 0.8887917637917638
+      },
+      "development": {
+        "n": 81,
+        "positive": 15,
+        "auc": 0.8949494949494949
+      },
+      "confirmation": {
+        "n": 112,
+        "positive": 21,
+        "auc": 0.8644688644688645
+      }
+    },
+    "mlp": {
+      "train": {
+        "n": 345,
+        "positive": 33,
+        "auc": 0.9761072261072261
+      },
+      "development": {
+        "n": 81,
+        "positive": 15,
+        "auc": 0.9191919191919192
+      },
+      "confirmation": {
+        "n": 112,
+        "positive": 21,
+        "auc": 0.9445316588173731
+      }
+    }
+  },
+  "variants": {
+    "overlap_only": {
+      "development": {
+        "accepted_handoff": 0,
+        "verified_same": 0,
+        "verified_different": 0,
+        "unverified": 0,
+        "shared": 41,
+        "overlap_opportunities": 45,
+        "handoff_correct": 1,
+        "handoff_opportunities": 5,
+        "duplicates": 0
+      },
+      "confirmation": {
+        "accepted_handoff": 0,
+        "verified_same": 0,
+        "verified_different": 0,
+        "unverified": 0,
+        "shared": 43,
+        "overlap_opportunities": 45,
+        "handoff_correct": 1,
+        "handoff_opportunities": 8,
+        "duplicates": 0
+      }
+    },
+    "handoff_heuristic": {
+      "development": {
+        "accepted_handoff": 4,
+        "verified_same": 3,
+        "verified_different": 0,
+        "unverified": 1,
+        "shared": 42,
+        "overlap_opportunities": 45,
+        "handoff_correct": 2,
+        "handoff_opportunities": 5,
+        "duplicates": 0
+      },
+      "confirmation": {
+        "accepted_handoff": 17,
+        "verified_same": 7,
+        "verified_different": 0,
+        "unverified": 10,
+        "shared": 43,
+        "overlap_opportunities": 45,
+        "handoff_correct": 6,
+        "handoff_opportunities": 8,
+        "duplicates": 0
+      }
+    },
+    "handoff_logistic_070": {
+      "development": {
+        "accepted_handoff": 5,
+        "verified_same": 2,
+        "verified_different": 2,
+        "unverified": 1,
+        "shared": 42,
+        "overlap_opportunities": 45,
+        "handoff_correct": 1,
+        "handoff_opportunities": 5,
+        "duplicates": 0
+      },
+      "confirmation": {
+        "accepted_handoff": 15,
+        "verified_same": 5,
+        "verified_different": 1,
+        "unverified": 9,
+        "shared": 40,
+        "overlap_opportunities": 45,
+        "handoff_correct": 5,
+        "handoff_opportunities": 8,
+        "duplicates": 0
+      }
+    },
+    "handoff_mlp_070": {
+      "development": {
+        "accepted_handoff": 5,
+        "verified_same": 2,
+        "verified_different": 1,
+        "unverified": 2,
+        "shared": 42,
+        "overlap_opportunities": 45,
+        "handoff_correct": 2,
+        "handoff_opportunities": 5,
+        "duplicates": 1
+      },
+      "confirmation": {
+        "accepted_handoff": 12,
+        "verified_same": 5,
+        "verified_different": 0,
+        "unverified": 7,
+        "shared": 43,
+        "overlap_opportunities": 45,
+        "handoff_correct": 5,
+        "handoff_opportunities": 8,
+        "duplicates": 0
+      }
+    },
+    "handoff_mlp_090": {
+      "development": {
+        "accepted_handoff": 2,
+        "verified_same": 2,
+        "verified_different": 0,
+        "unverified": 0,
+        "shared": 41,
+        "overlap_opportunities": 45,
+        "handoff_correct": 2,
+        "handoff_opportunities": 5,
+        "duplicates": 0
+      },
+      "confirmation": {
+        "accepted_handoff": 3,
+        "verified_same": 1,
+        "verified_different": 0,
+        "unverified": 2,
+        "shared": 43,
+        "overlap_opportunities": 45,
+        "handoff_correct": 2,
+        "handoff_opportunities": 8,
+        "duplicates": 0
+      }
+    }
+  },
+  "scope": "Exploratory temporal handoff on cached local tracks. 8 original training scenes only; both evaluation cohorts previously inspected for overlap, not independent final handoff test. Labels attached only for supervised training and evaluation. Small positive support and handoff denominators; no promotion to full surround. Fixed 30 epochs. Overlap scorer unchanged, additional current-root conflict guard. No single-camera holdout touched."
+}

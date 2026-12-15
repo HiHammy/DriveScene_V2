@@ -1,0 +1,50 @@
+{
+  "files": 971,
+  "bytes": 3230763523,
+  "folders": [
+    "phase4_crossview_confirmation_cache",
+    "phase4_crossview_confirmation_appearance",
+    "phase4_crossview_confirmation",
+    "phase4_gmc_development",
+    "phase4_gmc_confirmation",
+    "phase4_ranking_development",
+    "phase4_iteration3_final_holdout_cache",
+    "phase4_iteration3_final_holdout",
+    "phase4_iteration3_final_baselines",
+    "phase4_crossview_handoff_pilot",
+    "phase4_iteration3_verification",
+    "phase4_iteration3_runtime",
+    "phase4_iteration3_review"
+  ],
+  "verified": true,
+  "videos": [
+    {
+      "category": "better",
+      "scene": "scene-0806",
+      "frames": 41,
+      "candidate_hota": 0.5243997550892702,
+      "classical_hota": 0.4671430696834259,
+      "botsort_hota": 0.44971807776830536,
+      "eligible_refs": 257
+    },
+    {
+      "category": "typical",
+      "scene": "scene-0008",
+      "frames": 40,
+      "candidate_hota": 0.3482342257245939,
+      "classical_hota": 0.31330831380475843,
+      "botsort_hota": 0.2719746470199065,
+      "eligible_refs": 106
+    },
+    {
+      "category": "poor",
+      "scene": "scene-1054",
+      "frames": 40,
+      "candidate_hota": 0.10250084307425612,
+      "classical_hota": 0.08495229167779333,
+      "botsort_hota": 0.09858198504297488,
+      "eligible_refs": 73
+    }
+  ],
+  "scope": "New iteration3 evidence only, not prior archives or original dataset. Every inventoried file hash compared against WSL. Manifest added after inventory."
+}

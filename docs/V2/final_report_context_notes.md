@@ -329,3 +329,6 @@ Custom timestamp-aware 2D Kalman tracker selected after controlled 13-variant co
 
 ## Phase4 iteration2
 Trained supervised association MLPs, expanded10507 pairs; fresh development rejected single-camera learned candidate. Higher cadence improves HOTA/IDF1 but MOTA falls. Learned front/right overlap shared41/45, verified41/42,19 unverified, handoffs1/5. Keep original primary, fresh holdout sealed. Report negative findings and runtime caveats.
+
+## Phase 4 final research result
+DS-Track-A selected, final 803-frame holdout HOTA37.69%, IDF1 45.46%, MOTA18.27%; BoT-SORT 34.61/41.71/21.86, ByteTrack29.01/31.37/12.04, OC-SORT29.07/31.11/11.42, original filtered34.15/40.06/15.46. All 120 packets audited independently. Report raw-box ablation and negative learned single-camera results, class failures and runtime (17.39 FPS serial on RTX2080 SUPER, excluded components explicit). DS-Track-X learned simultaneous two-view overlap independently confirmed 43/45 conditional shared IDs, handoff not adopted. No official nuScenes MOT or state-of-art claim. Detailed sources in artifacts/phase4_iteration3_20261215. No Phase5.

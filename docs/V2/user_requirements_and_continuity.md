@@ -121,3 +121,6 @@ User requested three diagram PNGs, exact crops in chat and high-res redraws on W
 
 ## 27. Phase 4 runtime approval lifted (2026-12-15)
 - User explicitly removed 30-minute approval threshold for Phase 4 only and authorized continuing 4H-4O. Preserve prior experimental results and sealed single-camera holdout. No authorization to begin Phase 5. New independent cross-camera confirmation on eight scenes from four unused logs, frozen checkpoint and thresholds before inference.
+
+## 28. Phase 4 verification and final disposition (2026-12-15)
+- User removed runtime approval threshold for Phase4 only and authorized completing remaining gates. Recovered both interrupted experiments without restarting WSL. Final candidate, library baselines, independent metrics, runtime and class-specific failures verified; selected working names DS-Track-A and DS-Track-X. Both final holdouts consumed; do not tune using them. No Phase5. Preserve source-driven figures and actual good/typical/poor videos; visual study-guide/PDF requires separate review. Windows mirror verification separate. See phase4_project_log.md and phase4_research_disposition.json.
