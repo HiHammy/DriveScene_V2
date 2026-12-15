@@ -1,0 +1,13 @@
+{
+  "status": "Predeclared before new GMC evaluation; old and fresh development cohorts both already inspected in iteration2, so both are now development only. Independent confirmation uses crossview confirmation cohort if eligible; single-camera final holdout sealed.",
+  "variants": [
+    "classical_raw",
+    "gmc_raw",
+    "gmc_filtered",
+    "gmc_appearance_raw",
+    "gmc_soft_assignment_raw"
+  ],
+  "gmc": "Sparse background optical flow on half-resolution grayscale images; exclude previous/current detector regions; forward-backward check <=1.5 half-res pixels; RANSAC partial affine threshold 2.0 px; min 15 inliers and 50% support; scale .8-1.25 and abs rotation <=15deg; identity fallback. Apply similarity to predicted state center and velocities, log scale to size, Jacobian covariance; add transform residual noise. Not true physical ego pose.",
+  "selection": "Require pooled HOTA >= classical raw +0.01, IDF1 >= classical raw, MOTA >= classical raw -0.02, and HOTA >= classical raw in both old and fresh development cohorts. Freeze winning variant before additional independent confirmation. No learned single-camera promotion merely from cross-camera success.",
+  "scope": "No model weight updates or holdout reads in this run. Detector/appearance inputs frozen. Raw output uses detector geometry, not filtered bbox. Candidate tests inspect full 14 known dev scenes."
+}
