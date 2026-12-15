@@ -545,3 +545,28 @@ hidden by evaluation filtering.
 Implementation:
 
 `src/v2/evaluate_phase3_yolo_actor_occupancy.py`
+
+## 2026-12-14 - SegFormer Recovery Verified; Gate 2C and Gate 3A/3B Results
+
+Recovered model trained with the documented Phase 1 4+8 epoch recipe on RTX 2080 SUPER in 130.78 min. Original checkpoint remains unlocated; this is a metric reproduction, not an identical-weight claim.
+
+Recovered foreground checkpoint: /home/michael/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best.pt
+SHA-256: 6d83858a79d58052ee045165d0308faa69cf6c50517fa4579a1ebdbdc99f9f79.
+
+Independent evaluation (1,000 original BDD100K dev images): pixel accuracy 0.951940, overall mIoU 0.691074, foreground mIoU 0.601028, background/drivable/alternative/lane IoU 0.961211/0.776722/0.676247/0.350115. Historical best foreground mIoU 0.5995; differences do not establish meaningful improvement. Twelve representative images and summary/per-image CSVs saved under results/v2/segformer_b2_8k_recovery_verified_dev/.
+
+Gate 2C on 81 development frames, no Phase 2 holdout reuse:
+
+| Variant | Sparse FREE recall | Known precision | F1 | False-FREE on occupied |
+|---|---:|---:|---:|---:|
+| Depth only | .8555 | .8118 | .8236 | .1518 |
+| Strict main+lane | .4774 | .9305 | .6264 | .0432 |
+| Broad main+alternative+lane | .6158 | .9252 | .7335 | .0544 |
+
+Semantic gating reduces false-FREE substantially but sacrifices sparse FREE recall. Broad gate is a candidate, not yet frozen. Results and six-panel review: results/v2/phase3_semantic_gated_free_space/.
+
+Gate 3A exact 2D box scaffolding: 790 eligible actors, 785 valid measurements (99.37%); 137/785 inside true footprint (17.45%); median distance to footprint 3.670 m, P90 19.526 m; mean per-frame occupied-cell precision .2775. Gate 3B actual YOLO: 785 eligible actors, 409 matched with valid 3D measurements (52.10% coverage); 104/409 inside matched footprint (25.43%); median distance 1.756 m, P90 12.064 m; mean per-frame occupied-cell precision .2439. These populations differ, so the matched-subset result cannot be interpreted as evidence that YOLO boxes improve metric localization. Pedestrians: zero footprint hits in both tests. Depth-patch occupied-cell baseline is not adequate to freeze unqualified occupied labels.
+
+Next diagnostic: on the same development frames and exact 2D regions, compare central-patch depth, lower-center patch depth, and calibrated bottom-center ray intersection with assumed ego ground plane. Record coverage and errors on common valid subsets, by range/category; flag clipping and invalid rays. Flat-ground hypothesis is not guaranteed by camera geometry and must be tested. No holdout tuning.
+
+User operating constraint: obtain explicit permission before launching any new run estimated at 30 minutes or longer. Preserve generated figures and videos for final report and visualization; distinguish conceptual renderings from actual measured outputs.
