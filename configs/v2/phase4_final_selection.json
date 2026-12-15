@@ -1,0 +1,104 @@
+{
+  "selection": "custom_2d_high040",
+  "mode": "2d",
+  "high": 0.4,
+  "low": 0.1,
+  "max_age_seconds": 2,
+  "alpha": 0.6,
+  "context": false,
+  "strict": false,
+  "output_min": 0,
+  "output_geometry": "filtered",
+  "reason": "Highest development HOTA; sole qualifying candidate under predeclared criteria. Current metric/hybrid/context variants rejected. Freeze before holdout. No further tuning using these scenes.",
+  "comparators": [
+    "bytetrack_4_high040",
+    "bytetrack_4",
+    "bytetrack_30"
+  ],
+  "development_summary_sha": "53222732ab834564b90e98db860625f617a0374772f152c82018002b0e1dbf40",
+  "split_sha": "8a57b77df5f3f4f3f6f2a9dbec9d573ec5b307ea39139ff95a3f1d4a7f4ac5de",
+  "detector_config_sha": "8d1184fe7e588ee4fb6935097f87950b11e557a6ca3ce251c96b274b1b7ce1cd",
+  "tracker_sha": "0ef42044eb4c6384c5f2a0b3ee4ed45975e51487c2337dd20c1b3a430ee89a44",
+  "eligibility": [
+    {
+      "name": "custom_2d",
+      "qualifies": false,
+      "HOTA": 0.33981681420091303,
+      "IDF1": 0.4227000544365814,
+      "MOTA": -0.013535031847133672,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "metric_only",
+      "qualifies": false,
+      "HOTA": 0.2849735842977202,
+      "IDF1": 0.3274432023079697,
+      "MOTA": -0.3059978768577494,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid",
+      "qualifies": false,
+      "HOTA": 0.30488536069102884,
+      "IDF1": 0.36163093320114015,
+      "MOTA": -0.20833333333333326,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid_semantic",
+      "qualifies": false,
+      "HOTA": 0.30640824087656165,
+      "IDF1": 0.3624828958825725,
+      "MOTA": -0.20116772823779194,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid_surface",
+      "qualifies": false,
+      "HOTA": 0.3064368355998834,
+      "IDF1": 0.36137999503598905,
+      "MOTA": -0.19904458598726116,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid_both",
+      "qualifies": false,
+      "HOTA": 0.30760502862446343,
+      "IDF1": 0.36223410871999007,
+      "MOTA": -0.19532908704883223,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid_strict",
+      "qualifies": false,
+      "HOTA": 0.32791615460790213,
+      "IDF1": 0.40035340148933485,
+      "MOTA": -0.12314225053078554,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid_output025",
+      "qualifies": false,
+      "HOTA": 0.3149491179392038,
+      "IDF1": 0.3794858061060525,
+      "MOTA": -0.07749469214437377,
+      "matched_threshold_baseline_mota": 0.07298301486199577
+    },
+    {
+      "name": "hybrid_high040",
+      "qualifies": false,
+      "HOTA": 0.32206238454236713,
+      "IDF1": 0.3863052781740371,
+      "MOTA": 0.007430997876857748,
+      "matched_threshold_baseline_mota": 0.10881104033970279
+    },
+    {
+      "name": "custom_2d_high040",
+      "qualifies": true,
+      "HOTA": 0.35277363495197855,
+      "IDF1": 0.4515827225947295,
+      "MOTA": 0.16242038216560506,
+      "matched_threshold_baseline_mota": 0.10881104033970279
+    }
+  ]
+}
