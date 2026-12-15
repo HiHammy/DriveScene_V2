@@ -4538,3 +4538,7 @@ Key quantitative evidence:
 - The recovered Phase 3 SegFormer checkpoint now exists (metric reproduction, not historical identical weights). It was not used in the classical experiments; a direct hybrid comparison remains open.
 
 Full methods, paths, per-experiment metrics and caveats: docs/V2/artifacts/classical_lane_exploration.md. Keep the original experiment folder and raw results. The user requested that this investigation be recorded in Phase 1 before advancing.
+
+## 2026-12-15 - Raw evidence preservation and visual review
+
+User approved the revised 22-section illustrated Phase 1 chat review in principle and asked that raw evidence and all artwork be saved before PDF creation. Exported 35 numbered figures plus extra 10b: 25 conceptual and 11 measured figures, PNG/SVG, plus 14 unmodified original measured images. Figure 17 uses actual original screenshots. Saved full available recovery training/per-image data, DeepLab history, plot values and explicit formula/input/result table. Example relative lane IoU improvement (.2120-.1387)/.1387 = 52.847873% (display 52.8%). Full Phase 1 review index: phase1_visual_review.md. Original historical SegFormer weights/history gaps remain. No new training or Phase 1 PDF.

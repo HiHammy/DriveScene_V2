@@ -1,0 +1,120 @@
+figure,source,metric,category,value,unit,limitations
+6,data/manifests/v2/bdd100k_lane_split.csv,split,Training,8000,images,
+6,data/manifests/v2/bdd100k_lane_split.csv,split,Development,1000,images,
+6,data/manifests/v2/bdd100k_lane_split.csv,split,Holdout,1000,images,
+10b,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane IoU,V1 baseline,13.87,percent,Common 1000-image development split.
+10b,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Foreground mIoU,V1 baseline,32.98,percent,Common 1000-image development split.
+10b,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane IoU,8k DeepLabV3,21.2,percent,Common 1000-image development split.
+10b,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Foreground mIoU,8k DeepLabV3,49.04,percent,Common 1000-image development split.
+13,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane IoU,V1 DeepLabV3,13.87,percent,Historical best lane and best foreground came from different epochs.
+13,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Foreground mIoU,V1 DeepLabV3,32.98,percent,Historical best lane and best foreground came from different epochs.
+13,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane IoU,8k DeepLabV3,21.2,percent,Historical best lane and best foreground came from different epochs.
+13,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Foreground mIoU,8k DeepLabV3,49.04,percent,Historical best lane and best foreground came from different epochs.
+13,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane IoU,8k SegFormer-B2,35.24,percent,Historical best lane and best foreground came from different epochs.
+13,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Foreground mIoU,8k SegFormer-B2,59.95,percent,Historical best lane and best foreground came from different epochs.
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,1,41.69681966304779,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,2,43.2074636220932,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,3,42.45858192443848,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,4,42.16711223125458,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,5,54.306429624557495,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,6,56.349337100982666,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,7,57.02782869338989,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,8,57.97576904296875,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,9,58.914369344711304,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,10,59.504419565200806,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,11,59.23481583595276,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Foreground mIoU,12,60.10281443595886,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,1,25.27940571308136,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,2,27.37886607646942,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,3,27.114632725715637,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,4,26.569488644599915,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,5,30.595651268959045,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,6,32.048431038856506,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,7,32.92562961578369,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,8,32.857510447502136,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,9,34.18283760547638,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,10,34.237274527549744,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,11,34.1804176568985,percent,"Full precision from CSV, not chart-rounded values."
+14,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Lane IoU,12,35.011544823646545,percent,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,1,1.0465923954211176,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,2,0.9780851783454418,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,3,0.952069009181112,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,4,0.9358639524392783,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,5,0.8615591107606888,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,6,0.7606693289130926,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,7,0.7092238525841386,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,8,0.6688757460620254,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,9,0.5989380595441908,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,10,0.5628378542196005,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,11,0.5438571969699114,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Training loss,12,0.5164419593736529,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,1,0.989439086675644,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,2,0.9946282956600189,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,3,0.9806041829288006,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,4,0.9992058998942375,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,5,0.8205075325965882,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,6,0.8292133476138115,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,7,0.8251632387638093,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,8,0.8421978133320809,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,9,0.8280212269872427,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,10,0.8382558443248272,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,11,0.9094604658186436,loss,"Full precision from CSV, not chart-rounded values."
+15,results/v2/segformer_b2_8k_recovery_20261214_history.csv,Validation loss,12,0.8935011357665062,loss,"Full precision from CSV, not chart-rounded values."
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,Recovered class IoU,Background,96.12109354636156,%,1000-image recovered checkpoint development evaluation.
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,Recovered class IoU,Main drivable road,77.67215543738604,%,1000-image recovered checkpoint development evaluation.
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,Recovered class IoU,Alternative road,67.6247411818037,%,1000-image recovered checkpoint development evaluation.
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,Recovered class IoU,Lane markings,35.01154559003834,%,1000-image recovered checkpoint development evaluation.
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,pixel_accuracy,Recovered checkpoint,95.1940185546875,percent,
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,mean_iou,Recovered checkpoint,69.1073839388974,percent,
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,foreground_mean_iou,Recovered checkpoint,60.10281406974269,percent,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_iou,c8618b44-a824d6ae,0.6640316205533597,ratio,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_intersection_pixels,c8618b44-a824d6ae,840,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_union_pixels,c8618b44-a824d6ae,1265,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,ground_truth_lane_pixels,c8618b44-a824d6ae,870,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,predicted_lane_pixels,c8618b44-a824d6ae,1235,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_iou,c6bb7ee7-9fec7fdb,0.3444947803821154,ratio,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_intersection_pixels,c6bb7ee7-9fec7fdb,1749,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_union_pixels,c6bb7ee7-9fec7fdb,5077,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,ground_truth_lane_pixels,c6bb7ee7-9fec7fdb,2240,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,predicted_lane_pixels,c6bb7ee7-9fec7fdb,4586,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_iou,b20b1e63-4d8478a4,0.0,ratio,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_intersection_pixels,b20b1e63-4d8478a4,0,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,lane_union_pixels,b20b1e63-4d8478a4,528,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,ground_truth_lane_pixels,b20b1e63-4d8478a4,0,pixels,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,predicted_lane_pixels,b20b1e63-4d8478a4,528,pixels,
+21,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane-count audit,More than 4 raw candidates,57.53333333333333,%,9000-image train/development audit; grouping exploratory.
+21,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane-count audit,More than 4 after grouping,42.111111111111114,%,9000-image train/development audit; grouping exploratory.
+21,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",lane count audit,raw,5178,count,
+21,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",lane count audit,grouped,3790,count,
+21,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",lane count audit,total,9000,count,
+21,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",lane count audit,maximum grouped count,25,count,
+26,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",adapter validation,markings,36361,count,
+26,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",adapter validation,roundtrip images,501,count,
+26,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",adapter validation,decode failures,0,count,
+26,"docs/V2/final_report/main.tex, Phase 1 semantic progression table",adapter validation,roundtrip failures,0,count,
+31,"docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files; docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane marking IoU comparison,Classical paint filtering,2.3699,%,Different evaluation subsets; not a matched head-to-head. Classical line segment method selected on 200 and evaluated on 800 development images.
+31,"docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files; docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane marking IoU comparison,Classical fitted ego boundaries,0.437,%,Different evaluation subsets; not a matched head-to-head. Classical line segment method selected on 200 and evaluated on 800 development images.
+31,"docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files; docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane marking IoU comparison,Improved line segment detector,9.4347,%,Different evaluation subsets; not a matched head-to-head. Classical line segment method selected on 200 and evaluated on 800 development images.
+31,"docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files; docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane marking IoU comparison,8k DeepLabV3,21.2,%,Different evaluation subsets; not a matched head-to-head. Classical line segment method selected on 200 and evaluated on 800 development images.
+31,"docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files; docs/V2/final_report/main.tex, Phase 1 semantic progression table",Lane marking IoU comparison,Historical SegFormer-B2,35.24,%,Different evaluation subsets; not a matched head-to-head. Classical line segment method selected on 200 and evaluated on 800 development images.
+33,docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files,Least squares,20% outliers,10.851,pixels,Synthetic contamination with privileged association; not end-to-end camera accuracy.
+33,docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files,RANSAC,20% outliers,0.943,pixels,Synthetic contamination with privileged association; not end-to-end camera accuracy.
+33,docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files,Least squares,40% outliers,15.687,pixels,Synthetic contamination with privileged association; not end-to-end camera accuracy.
+33,docs/V2/artifacts/classical_lane_exploration.md; original ClassicalLane_Test_20261214 CSV files,RANSAC,40% outliers,3.692,pixels,Synthetic contamination with privileged association; not end-to-end camera accuracy.
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,development images,1000-image recovered evaluation,1000,count,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,annotated lane present,1000-image recovered evaluation,945,count,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,annotated lane present with zero intersection,1000-image recovered evaluation,8,count,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,annotated lane absent,1000-image recovered evaluation,55,count,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,annotated lane absent with nonzero prediction,1000-image recovered evaluation,23,count,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,pooled intersection pixels,1000-image recovered evaluation,1419798,count,
+17,results/v2/segformer_b2_8k_recovery_verified_dev/per_image_lane_iou.csv,pooled union pixels,1000-image recovered evaluation,4055228,count,
+35,results/v2/phase3_semantic_gated_free_space/semantic_gate_ablation_summary.json,FREE recall,Depth only,85.54995600467291,percent,Full precision converted from ratio; plotted values rounded.
+35,results/v2/phase3_semantic_gated_free_space/semantic_gate_ablation_summary.json,False-FREE,Depth only,15.180565757898105,percent,Full precision converted from ratio; plotted values rounded.
+35,results/v2/phase3_semantic_gated_free_space/semantic_gate_ablation_summary.json,FREE recall,Broad semantic gate,61.58307824129534,percent,Full precision converted from ratio; plotted values rounded.
+35,results/v2/phase3_semantic_gated_free_space/semantic_gate_ablation_summary.json,False-FREE,Broad semantic gate,5.439814189714287,percent,Full precision converted from ratio; plotted values rounded.
+35,results/v2/phase3_candidate_interface/summary.json,FREE recall,Integrated candidate,61.01890595385302,percent,Full precision converted from ratio; plotted values rounded.
+35,results/v2/phase3_candidate_interface/summary.json,False-FREE,Integrated candidate,4.262417601899021,percent,Full precision converted from ratio; plotted values rounded.
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,lane_iou,Recovered checkpoint raw ratio,0.3501154559003834,ratio,
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,foreground_mean_iou,Recovered checkpoint raw ratio,0.6010281406974269,ratio,
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,pixel_accuracy,Recovered checkpoint raw ratio,0.951940185546875,ratio,
+16,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv,mean_iou,Recovered checkpoint raw ratio,0.691073839388974,ratio,

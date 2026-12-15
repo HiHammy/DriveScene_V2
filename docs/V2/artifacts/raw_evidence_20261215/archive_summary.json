@@ -1,0 +1,139 @@
+{
+  "groups": {
+    "DriveScene": {
+      "files": 216,
+      "bytes": 1481894343,
+      "extensions": {
+        ".png": 6,
+        ".jpg": 73,
+        ".pt": 7,
+        ".csv": 26,
+        ".zip": 3,
+        ".json": 18,
+        ".log": 1,
+        ".npy": 1,
+        ".pth": 4,
+        ".pdf": 2,
+        ".Identifier": 2,
+        ".tex": 2,
+        ".text": 1,
+        ".md": 4,
+        ".py": 65,
+        ".yaml": 1
+      }
+    },
+    "DriveScene-phase3": {
+      "files": 7706,
+      "bytes": 788310188,
+      "extensions": {
+        ".csv": 188,
+        ".json": 47,
+        ".npz": 6585,
+        ".jpg": 746,
+        ".mp4": 4,
+        ".log": 6,
+        ".zip": 1,
+        ".py": 94,
+        ".png": 16,
+        ".lock": 1,
+        ".pt": 4,
+        ".pdf": 1,
+        ".md": 8,
+        ".tex": 3,
+        ".text": 1,
+        ".yaml": 1
+      }
+    },
+    "DriveScene-phase3-audit": {
+      "files": 100,
+      "bytes": 11563401,
+      "extensions": {
+        ".csv": 8,
+        ".json": 1,
+        ".pdf": 1,
+        ".tex": 2,
+        ".text": 1,
+        ".png": 1,
+        ".jpg": 14,
+        ".md": 5,
+        ".py": 66,
+        ".yaml": 1
+      }
+    },
+    "classical": {
+      "files": 119,
+      "bytes": 436279618,
+      "extensions": {
+        ".md": 1,
+        ".csv": 22,
+        ".jpg": 48,
+        ".py": 14,
+        ".mp4": 29,
+        ".txt": 5
+      }
+    },
+    "dataset_metadata": {
+      "files": 26,
+      "bytes": 2635146766,
+      "extensions": {
+        ".json": 26
+      }
+    }
+  },
+  "total_files": 8167,
+  "total_bytes": 5353194316,
+  "dataset_roots": [
+    {
+      "path": "/home/michael/DriveScene/data/bdd100k_source",
+      "files": 20000,
+      "bytes": 763962003,
+      "extensions": {
+        ".jpg": 10000,
+        ".json": 10000
+      },
+      "note": "Original source dataset retained in place; full sensor/image dataset not duplicated into this archive."
+    },
+    {
+      "path": "/home/michael/datasets/nuscenes",
+      "files": 31225,
+      "bytes": 9542593755,
+      "extensions": {
+        ".tgz": 1,
+        ".txt": 1,
+        ".pcd": 13263,
+        ".bin": 3935,
+        ".jpg": 14008,
+        ".json": 13,
+        ".png": 4
+      },
+      "note": "Original source dataset retained in place; full sensor/image dataset not duplicated into this archive."
+    },
+    {
+      "path": "/home/michael/datasets/nuscenes_trainval",
+      "files": 409807,
+      "bytes": 58444359314,
+      "extensions": {
+        ".txt": 11,
+        "": 1,
+        ".json": 13,
+        ".pcd": 170735,
+        ".bin": 34149,
+        ".jpg": 204894,
+        ".png": 4
+      },
+      "note": "Original source dataset retained in place; full sensor/image dataset not duplicated into this archive."
+    }
+  ],
+  "source_git_heads": {
+    "DriveScene": "a33c8b763db50b62b54034e3fab625d1122affa5",
+    "DriveScene-phase3": "54038a62a6998ad27b0e7cd2acb71bbd5ed858fb",
+    "DriveScene-phase3-audit": "b31cb4a98ca59f828875f898cda50fd75106dc78"
+  },
+  "limits": [
+    "Missing historical SegFormer checkpoint and original full training/evaluation files were not recovered by this archive.",
+    "Original full sensor and BDD image/label datasets remain at their existing paths; source metadata and split manifests are copied.",
+    "This is a local archive on the same computer, not an independent off-device backup.",
+    "Original source files have not been moved, deleted, reformatted or modified.",
+    "File copies checked by SHA256; no claim that all historical outputs ever produced survive."
+  ]
+}

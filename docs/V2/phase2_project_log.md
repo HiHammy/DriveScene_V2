@@ -3675,3 +3675,7 @@ The next system-development phase is:
 
     Phase 3 — Occupancy and Free Space
 
+
+## 2026-12-15 - Raw evidence preservation and visual review
+
+Original surviving Phase 2 raw numerical artifacts, calibration metadata, split manifests, model weights and source code are included in the V2 raw evidence archive. Final holdout JSON has full-precision aggregate/bin metrics; preservation of every original per-pixel prediction/residual is not verified. Preserve consumed holdout and do not tune against it. Phase 2 illustrated chat review/PDF remain pending.
