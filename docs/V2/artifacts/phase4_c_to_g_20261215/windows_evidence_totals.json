@@ -1,0 +1,37 @@
+{
+  "folders": [
+    {
+      "folder": "01_phase4a_smoke",
+      "files": 26,
+      "bytes": 2387980
+    },
+    {
+      "folder": "02_phase4b_bytetrack_smoke",
+      "files": 37,
+      "bytes": 6910304
+    },
+    {
+      "folder": "03_phase4cdef_smoke",
+      "files": 146,
+      "bytes": 420597482
+    },
+    {
+      "folder": "04_phase4_development",
+      "files": 2463,
+      "bytes": 4041253845
+    },
+    {
+      "folder": "05_phase4g_multicamera",
+      "files": 103,
+      "bytes": 403812293
+    },
+    {
+      "folder": "06_phase4_final_holdout",
+      "files": 455,
+      "bytes": 45261914
+    }
+  ],
+  "total_files": 3230,
+  "total_bytes": 4920223818,
+  "scope": "Local Windows evidence archives; source datasets/checkpoints and planning art separate. No independent off-device backup. All mirrored numerical evidence checked by per-gate hash inventory; two archive summaries copied after inventory."
+}

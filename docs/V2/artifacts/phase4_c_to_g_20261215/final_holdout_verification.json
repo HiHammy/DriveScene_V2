@@ -1,0 +1,39 @@
+{
+  "frames": 803,
+  "raw_detections": 9517,
+  "reference_rows": 6903,
+  "scene_variant_packets": 80,
+  "source_image_hashes_verified": 803,
+  "event_counts_reconciled": true,
+  "independent_metric_difference_packets": 3,
+  "representative_videos": [
+    {
+      "category": "better",
+      "scene": "scene-0241",
+      "custom_hota": 0.43643980256570253,
+      "byte_hota": 0.36357290597019903,
+      "delta": 0.0728668965955035,
+      "frames": 40,
+      "selection": "post-hoc custom HOTA rank; >=25 eligible reference observations; no model changes"
+    },
+    {
+      "category": "typical",
+      "scene": "scene-0698",
+      "custom_hota": 0.2918677201523949,
+      "byte_hota": 0.1587277140160685,
+      "delta": 0.13314000613632643,
+      "frames": 41,
+      "selection": "post-hoc custom HOTA rank; >=25 eligible reference observations; no model changes"
+    },
+    {
+      "category": "poor",
+      "scene": "scene-0381",
+      "custom_hota": 0.17828596559553853,
+      "byte_hota": 0.1320776000933191,
+      "delta": 0.046208365502219434,
+      "frames": 40,
+      "selection": "post-hoc custom HOTA rank; >=25 eligible reference observations; no model changes"
+    }
+  ],
+  "holdout_consumed": true
+}

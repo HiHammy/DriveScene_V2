@@ -4,3 +4,4 @@ pandas==2.2.3
 pytz==2025.2
 tzdata==2025.2
 xmltodict==0.14.2
+trackeval==1.0.0

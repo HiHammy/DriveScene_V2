@@ -1,0 +1,10 @@
+{
+  "keyframes": 81,
+  "camera_frames": 486,
+  "projected_observations": 1923,
+  "unique_actor_frame_observations": 1567,
+  "simultaneous_multiview": 351,
+  "unique_instances_seen_multiple_cameras": 116,
+  "disjoint_consecutive_view_transitions": 24,
+  "scope": "Oracle geometric feasibility, not camera-specific visibility annotations or measured cross-camera tracker. File existence verified, not all six image streams decoded. No holdout."
+}

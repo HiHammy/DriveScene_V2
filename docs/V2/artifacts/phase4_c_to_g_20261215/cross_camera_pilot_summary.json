@@ -1,0 +1,28 @@
+{
+  "frames": 81,
+  "right_detections": 713,
+  "variants": {
+    "metric_only": {
+      "pair_proposals": 72,
+      "accepted": 22,
+      "verifiable_same": 9,
+      "verifiable_different": 1,
+      "unverified": 12,
+      "simultaneously_matched_actor_views": 24,
+      "same_global_id": 11,
+      "shared_id_rate": 0.4583333333333333
+    },
+    "metric_bidirectional_projection": {
+      "pair_proposals": 38,
+      "accepted": 15,
+      "verifiable_same": 3,
+      "verifiable_different": 1,
+      "unverified": 11,
+      "simultaneously_matched_actor_views": 24,
+      "same_global_id": 3,
+      "shared_id_rate": 0.125
+    }
+  },
+  "elapsed_s": 39.810003138001775,
+  "scope": "Exploratory two-view online linking of independent local hybrid trackers. Existing front and new right-camera RGB depth. Pair precision only among matched projected-reference IDs, not all proposed matches; simultaneous shared ID is not a full cross-camera HOTA or handoff score. No claim of full surround tracking. Same covariance proxy from front applied to side, uncalibrated. Prior outputs never rewritten. No holdout."
+}

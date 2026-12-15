@@ -109,3 +109,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 24. Phase 4B baseline and visual preference (2026-12-15)
 - User requests continued work, preserve Kalman filter prediction/new measurement/updated estimate illustration, prefers less futuristic blue styling for later adjustment. Saved static PNG/SVG redraw; generated alternative remains a chat attachment, not transferred. Candidate algorithm names only until contribution established. Phase 4B smoke ByteTrack run and motmetrics cross-check complete, no HOTA yet. All evidence and sources archived; no holdout accessed. See phase4_project_log.md.
+
+## 25. Phase 4 gates 4C-4G authorized and executed (2026-12-15)
+- User explicitly says no need to ask for 4C, 4D, 4E, 4F or 4G separately; proceed through dependent gates, preserve raw evidence and do not force an architecture to pass. Custom tracker and comparative experiments complete through frozen final holdout; current 2D selected, hybrid/metric/context not adopted, two-view pilot exploratory and full surround deferred. No Phase 5 implementation authorized. Phase 4 guide and user review remain outstanding. Record architecture rationale and negative findings as required, and retain all future charts/equations.

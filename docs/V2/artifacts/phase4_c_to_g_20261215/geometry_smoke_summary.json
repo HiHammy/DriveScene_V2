@@ -1,0 +1,14 @@
+{
+  "frames": 81,
+  "rows": 983,
+  "valid": 982,
+  "elapsed_s": 31.152406096007326,
+  "depth_sha": "f628a4e5bd5edb033f7ca1c9649b0710015d45c7c4609122b193b058e177de83",
+  "seg_sha": "6d83858a79d58052ee045165d0308faa69cf6c50517fa4579a1ebdbdc99f9f79",
+  "input_sha": {
+    "frames.csv": "7d79df411cda72ba5bc099fe5eba92a132ecb272f00191ac4d1ac1f829d163db",
+    "detections.csv": "cd02490ddd909ed340df2dc88333bce2f201073542d26cd4d4150bf571a8cb8a",
+    "frame_geometry.json": "443c95b23b76874bdeac892670a5597edcd015c68ff9139e784538f7b7884145"
+  },
+  "scope": "CAM_FRONT smoke only. RGB inference, no reference used for measurements. Surface context is frozen Phase3 non-road depth-sampled occupied evidence, no FREE or full footprint claim. Raw depth, semantic and surface grids retained per frame."
+}

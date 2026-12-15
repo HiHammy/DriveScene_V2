@@ -1,0 +1,4 @@
+category,scene,custom_hota,byte_hota,delta,frames,selection
+better,scene-0241,0.43643980256570253,0.36357290597019903,0.0728668965955035,40,post-hoc custom HOTA rank; >=25 eligible reference observations; no model changes
+typical,scene-0698,0.2918677201523949,0.1587277140160685,0.13314000613632643,41,post-hoc custom HOTA rank; >=25 eligible reference observations; no model changes
+poor,scene-0381,0.17828596559553853,0.1320776000933191,0.046208365502219434,40,post-hoc custom HOTA rank; >=25 eligible reference observations; no model changes

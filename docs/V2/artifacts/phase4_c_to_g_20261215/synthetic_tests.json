@@ -1,0 +1,13 @@
+{
+  "variable_dt": true,
+  "closed_form_update": true,
+  "missing_covariance_growth": true,
+  "gap_recovery": true,
+  "expiration": true,
+  "class_gate": true,
+  "low_confidence_recovery": true,
+  "geometry_disambiguation": true,
+  "missing_metric_fallback": true,
+  "empty_frame": true,
+  "trackeval_perfect_and_switch": true
+}

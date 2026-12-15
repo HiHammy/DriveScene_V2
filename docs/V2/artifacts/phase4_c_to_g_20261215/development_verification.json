@@ -1,0 +1,10 @@
+{
+  "development_frames": 806,
+  "detections": 7370,
+  "reference_rows": 4545,
+  "measurements": 7370,
+  "npz_decoded": 806,
+  "scene_variant_packets": 260,
+  "events_reconciled": true,
+  "scope": "Existing numerical outputs and matching events verified; not independent off-device backup. HOTA source arrays preserved. Source RGBs retained at original dataset root. Empty reference scene retained."
+}
