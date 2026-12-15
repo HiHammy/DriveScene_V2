@@ -1,0 +1,104 @@
+{
+  "train": [
+    {
+      "name": "scene-0300",
+      "token": "da783af4b5124333911684dbaf31d969",
+      "log_token": "6434493562e64d9aa36774bf8d98870e",
+      "nbr_samples": 40,
+      "first_sample_token": "49ecae0c10774aaa80d27bd32faee705",
+      "last_sample_token": "99fa5f258a55483eb892e03b09c56357"
+    },
+    {
+      "name": "scene-0412",
+      "token": "055a607b74e04001adef097225a8661a",
+      "log_token": "89a56a5dc3aa4e56a2e57b52de738da5",
+      "nbr_samples": 41,
+      "first_sample_token": "30478e56a3d241c3a3dc687ccaecc9a9",
+      "last_sample_token": "6991beaecaeb4c23a485b0750de9ac68"
+    },
+    {
+      "name": "scene-0891",
+      "token": "782f9486adbd4546a492e69b6697ef70",
+      "log_token": "65629cfc47fe489fabc497ead466a313",
+      "nbr_samples": 40,
+      "first_sample_token": "337da3ae168d4416b01d97951cfd71c8",
+      "last_sample_token": "ae74917266254648838ae3b5a6ac0ccc"
+    },
+    {
+      "name": "scene-0480",
+      "token": "5c76a3728b8b4d02ae20bd69fb928aa1",
+      "log_token": "69271ec7af1f446ca16820ac46d2047a",
+      "nbr_samples": 40,
+      "first_sample_token": "0388857dfc59499ea1d56b66b34c70a8",
+      "last_sample_token": "42997dc30c484c469dd08a8126c872f5"
+    },
+    {
+      "name": "scene-0432",
+      "token": "d4c560022dda448dabb0b60fb62dd6ba",
+      "log_token": "75f5ca2350b346d19a39aa7439f61755",
+      "nbr_samples": 40,
+      "first_sample_token": "0b3ff43d8b59425b87681ddc4be778e5",
+      "last_sample_token": "b809dab1f8a64726aef3bee7205c88ba"
+    },
+    {
+      "name": "scene-0510",
+      "token": "ccf96ecd7161425ba7c5b5dbad79b600",
+      "log_token": "20db5722b62c4c17bbff2d7b265a3c51",
+      "nbr_samples": 41,
+      "first_sample_token": "9340ecbe36ce4eb69d18e8a1b16f0022",
+      "last_sample_token": "18a287fbd70c41549fe1111cd77b84b6"
+    },
+    {
+      "name": "scene-0284",
+      "token": "4284a8d9b40d42edb9725543db91381e",
+      "log_token": "6434493562e64d9aa36774bf8d98870e",
+      "nbr_samples": 39,
+      "first_sample_token": "e7ffd4f8a3254208a1d80f1582a10f95",
+      "last_sample_token": "a1f25d10fc794ced8b0b4662a56b49d9"
+    },
+    {
+      "name": "scene-0287",
+      "token": "ab8bf18dfce14db4b8213b88f5dc1429",
+      "log_token": "6434493562e64d9aa36774bf8d98870e",
+      "nbr_samples": 40,
+      "first_sample_token": "35ac6a2b3aa94bf48a3f49665e8e3021",
+      "last_sample_token": "435b7c7917794ec2bfb4eb5fa9ea5d41"
+    }
+  ],
+  "development": [
+    {
+      "name": "scene-0021",
+      "token": "03ee880dd4e348f4b3407f0d073c7c70",
+      "log_token": "bc41a49366734ebf978d6a71981537dc",
+      "nbr_samples": 40,
+      "first_sample_token": "46f7968fb3d94da1a35cee3fd2cdd9c7",
+      "last_sample_token": "04a58655c5f847118011c66becbf23b8"
+    },
+    {
+      "name": "scene-0792",
+      "token": "34ca95580d2d4c45a68b471d5afb3e27",
+      "log_token": "18f99982fba24684a9ea03c0cdc53fc8",
+      "nbr_samples": 40,
+      "first_sample_token": "bda08df9732a4daf8bdcc20a8d92dcd7",
+      "last_sample_token": "3e3d45a704a34dd5a77f9fd90f587756"
+    },
+    {
+      "name": "scene-0536",
+      "token": "6b80170cd8404e6298d353bf1fa8dc0c",
+      "log_token": "6c12081a828548b6b0a36f12d53be6ca",
+      "nbr_samples": 40,
+      "first_sample_token": "5865c1e3b8874499807d2d399880ee4e",
+      "last_sample_token": "ba34d49410a34d92b787c793add175c9"
+    },
+    {
+      "name": "scene-0203",
+      "token": "8e1f7ff7dc9940da8eeca3c06ae1aa4d",
+      "log_token": "ab1e1b004548466f86b31f879a2d9e50",
+      "nbr_samples": 40,
+      "first_sample_token": "d638a9d96f0743de948ccbc25cfc8720",
+      "last_sample_token": "3cd5191c292e49c3beb6eebbe847fdd8"
+    }
+  ],
+  "selection": "Hash by scene, maximize recording-log diversity. 8 new train scenes, 4 fresh development scenes. Frozen before right camera inference. 30 fixed training epochs, no dev model/threshold selection. Report metric and appearance heuristics, learned scores .5/.7 and two consecutive evidence option; no full surround adoption from pilot.",
+  "scope": "No final holdout."
+}
