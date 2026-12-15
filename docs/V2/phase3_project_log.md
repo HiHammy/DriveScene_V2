@@ -570,3 +570,17 @@ Gate 3A exact 2D box scaffolding: 790 eligible actors, 785 valid measurements (9
 Next diagnostic: on the same development frames and exact 2D regions, compare central-patch depth, lower-center patch depth, and calibrated bottom-center ray intersection with assumed ego ground plane. Record coverage and errors on common valid subsets, by range/category; flag clipping and invalid rays. Flat-ground hypothesis is not guaranteed by camera geometry and must be tested. No holdout tuning.
 
 User operating constraint: obtain explicit permission before launching any new run estimated at 30 minutes or longer. Preserve generated figures and videos for final report and visualization; distinguish conceptual renderings from actual measured outputs.
+
+## 2026-12-14 - Actor ground-contact diagnostic
+
+Compared three predeclared localization methods using exact projected 2D boxes on the same 81 dev frames. Restricted to measurable actors whose exact footprint intersects the configured grid (701); 582 actors valid for all three methods. No holdout reuse.
+
+| Method (common 582) | Inside footprint | Within 0.5m | Within 1m | Median distance (m) | P90 (m) |
+|---|---:|---:|---:|---:|---:|
+| Central depth | .1942 | .2784 | .3540 | 2.473 | 13.388 |
+| Lower depth (80% box height) | .1340 | .2062 | .2715 | 3.435 | 14.535 |
+| Flat-ground bottom-center ray | .2148 | .2595 | .3299 | 2.993 | 14.632 |
+
+Flat-ground ray valid for only 582/701 (.8302), and its small increase in exact footprint hits is accompanied by worse median/P90 and lower within-1m coverage on the same subset. Lower patch is worse across metrics. Do not adopt either alternative as a replacement. Flat-ground assumptions, occlusion, box geometry, and long-range monocular depth remain limitations. The next integrated prototype must explicitly distinguish low-confidence actor measurement evidence from confirmed occupancy; temporal accumulation of dynamic actor points is not justified by these results.
+
+Script: src/v2/diagnose_phase3_actor_ground_contact.py. Outputs: results/v2/phase3_actor_ground_contact_diagnostic/{summary.json,measurements.csv}.
