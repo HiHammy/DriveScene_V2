@@ -607,3 +607,19 @@ Actor point evidence: 725 predicted cells across 81 frames; 202 overlap referenc
 Outputs: per-frame metrics CSV, actor evidence CSV, summary JSON, per-frame JPG and NPZ, and 2 fps camera/BEV MP4. Video writing completed; independent playback-readback command was refused by Desktop Commander command checker and has not been verified. The visual uses real measured outputs. Not frozen as a final Phase 3 system; outstanding work includes geometry tests, range/class localization diagnostics, conservative evidence interface and final artifact review.
 
 Script: src/v2/evaluate_phase3_integrated_evidence.py.
+
+## 2026-12-14 - Cross-scene actor uncertainty and temporal transform tests
+
+Synthetic ego-warp tests PASS identity, pure translation, 90-degree yaw and out-of-grid rejection. These test bookkeeping, not motion/occupancy quality.
+
+Cross-scene diagnostic: fit empirical radii from matched actor point-to-footprint distances in one development scene, bin by predicted forward range (0-20, 20-40, 40-80 m), test on the other scene, reverse. Bands with fewer than 15 samples fall back to pooled calibration. All valid in-grid detections contribute to predicted region masks. Exact labels only for calibration on the other dev scene and evaluation. The two scenes are not independent final holdouts; adjacent observations are correlated.
+
+| Empirical calibration quantile | Matched footprint intersection (409) | Mean grid area | Mean reference occupied covered | Mean reference FREE conflict |
+|---|---:|---:|---:|---:|
+| .50 | .5110 | .1048 | .3309 | .1197 |
+| .80 | .8264 | .2928 | .7341 | .3082 |
+| .90 | .9071 | .4094 | .8485 | .3949 |
+
+Radii vary markedly between scene folds (e.g. nominal .80 for predicted 0-20 m is .807 m in one fold and 9.133 m in the other with pooled fallback). High intersection is achieved partly by huge area inflation, not better localization. The regions are uncalibrated spatial hypotheses, not occupied footprints or per-cell probability; do not promote to hard OCCUPIED or globally veto FREE. Keep current point evidence separate and preserve historical-only FREE evidence as advisory. Two-frame FREE agreement is a stricter optional evidence layer, not a safety guarantee.
+
+Script: src/v2/audit_phase3_actor_uncertainty.py. Outputs: results/v2/phase3_actor_uncertainty/{summary.json,per_frame_regions.csv}.
