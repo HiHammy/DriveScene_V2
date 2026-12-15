@@ -1,0 +1,129 @@
+file,section,kind,source,caption
+05_equations/projection_transform.png,4,equation,Mathematical notation,Global point to camera coordinate
+05_equations/projection_transform.svg,4,equation,Mathematical notation,Global point to camera coordinate
+05_equations/pinhole_projection.png,4,equation,Mathematical notation,Pinhole image coordinates
+05_equations/pinhole_projection.svg,4,equation,Mathematical notation,Pinhole image coordinates
+05_equations/iou.png,5,equation,Mathematical notation,Intersection over Union
+05_equations/iou.svg,5,equation,Mathematical notation,Intersection over Union
+05_equations/idf1.png,5,equation,Mathematical notation,Identity F1
+05_equations/idf1.svg,5,equation,Mathematical notation,Identity F1
+05_equations/mota.png,5,equation,Mathematical notation,Multiple Object Tracking Accuracy
+05_equations/mota.svg,5,equation,Mathematical notation,Multiple Object Tracking Accuracy
+05_equations/hota.png,5,equation,Mathematical notation,HOTA at localization threshold
+05_equations/hota.svg,5,equation,Mathematical notation,HOTA at localization threshold
+05_equations/state.png,7.1,equation,Mathematical notation,Eight-dimensional box state
+05_equations/state.svg,7.1,equation,Mathematical notation,Eight-dimensional box state
+05_equations/positive_width.png,7.1,equation,Mathematical notation,Positive dimension reconstruction
+05_equations/positive_width.svg,7.1,equation,Mathematical notation,Positive dimension reconstruction
+05_equations/prediction.png,7.2,equation,Mathematical notation,State prediction
+05_equations/prediction.svg,7.2,equation,Mathematical notation,State prediction
+05_equations/cov_prediction.png,7.2,equation,Mathematical notation,Covariance prediction
+05_equations/cov_prediction.svg,7.2,equation,Mathematical notation,Covariance prediction
+05_equations/process_noise.png,7.2,equation,Mathematical notation,Acceleration-driven process covariance
+05_equations/process_noise.svg,7.2,equation,Mathematical notation,Acceleration-driven process covariance
+05_equations/innovation.png,7.3,equation,Mathematical notation,Innovation residual
+05_equations/innovation.svg,7.3,equation,Mathematical notation,Innovation residual
+05_equations/innovation_cov.png,7.3,equation,Mathematical notation,Innovation covariance
+05_equations/innovation_cov.svg,7.3,equation,Mathematical notation,Innovation covariance
+05_equations/gain.png,7.3,equation,Mathematical notation,Kalman gain
+05_equations/gain.svg,7.3,equation,Mathematical notation,Kalman gain
+05_equations/measurement_update.png,7.3,equation,Mathematical notation,State correction
+05_equations/measurement_update.svg,7.3,equation,Mathematical notation,State correction
+05_equations/joseph.png,7.3,equation,Mathematical notation,Joseph covariance update
+05_equations/joseph.svg,7.3,equation,Mathematical notation,Joseph covariance update
+05_equations/mahalanobis.png,7.4,equation,Mathematical notation,Squared Mahalanobis innovation distance
+05_equations/mahalanobis.svg,7.4,equation,Mathematical notation,Squared Mahalanobis innovation distance
+05_equations/image_cost.png,7.4,equation,Mathematical notation,Normalized image cost
+05_equations/image_cost.svg,7.4,equation,Mathematical notation,Normalized image cost
+05_equations/backprojection.png,8,equation,Mathematical notation,Metric backprojection
+05_equations/backprojection.svg,8,equation,Mathematical notation,Metric backprojection
+05_equations/camera_ego.png,8,equation,Mathematical notation,Camera-to-ego transform
+05_equations/camera_ego.svg,8,equation,Mathematical notation,Camera-to-ego transform
+05_equations/hybrid_cost.png,9,equation,Mathematical notation,Initial hybrid hypothesis
+05_equations/hybrid_cost.svg,9,equation,Mathematical notation,Initial hybrid hypothesis
+05_equations/embedding_normalization.png,15,equation,Mathematical notation,Unit length embedding
+05_equations/embedding_normalization.svg,15,equation,Mathematical notation,Unit length embedding
+05_equations/cosine.png,15,equation,Mathematical notation,Cosine similarity
+05_equations/cosine.svg,15,equation,Mathematical notation,Cosine similarity
+05_equations/hidden_1.png,16,equation,Mathematical notation,First hidden layer
+05_equations/hidden_1.svg,16,equation,Mathematical notation,First hidden layer
+05_equations/hidden_2.png,16,equation,Mathematical notation,Second hidden layer
+05_equations/hidden_2.svg,16,equation,Mathematical notation,Second hidden layer
+05_equations/logit.png,16,equation,Mathematical notation,Output logit
+05_equations/logit.svg,16,equation,Mathematical notation,Output logit
+05_equations/sigmoid.png,16,equation,Mathematical notation,Compatibility score
+05_equations/sigmoid.svg,16,equation,Mathematical notation,Compatibility score
+05_equations/weighted_bce.png,16,equation,Mathematical notation,Weighted binary cross-entropy
+05_equations/weighted_bce.svg,16,equation,Mathematical notation,Weighted binary cross-entropy
+05_equations/parameter_count.png,16,equation,Mathematical notation,Appearance MLP trainable parameters
+05_equations/parameter_count.svg,16,equation,Mathematical notation,Appearance MLP trainable parameters
+05_equations/ranking_combined.png,18,equation,Mathematical notation,Combined loss
+05_equations/ranking_combined.svg,18,equation,Mathematical notation,Combined loss
+05_equations/ranking_softplus.png,18,equation,Mathematical notation,Within-track ranking loss
+05_equations/ranking_softplus.svg,18,equation,Mathematical notation,Within-track ranking loss
+05_equations/affine_transform.png,20,equation,Mathematical notation,Image-space similarity transform
+05_equations/affine_transform.svg,20,equation,Mathematical notation,Image-space similarity transform
+05_equations/warp_covariance.png,20,equation,Mathematical notation,Warp covariance
+05_equations/warp_covariance.svg,20,equation,Mathematical notation,Warp covariance
+05_equations/appearance_cost.png,21,equation,Mathematical notation,Appearance association cost
+05_equations/appearance_cost.svg,21,equation,Mathematical notation,Appearance association cost
+05_equations/state_transition.png,7.2,equation,TeX fragment,Constant velocity transition
+05_equations/state_transition.svg,7.2,equation,TeX fragment,Constant velocity transition
+05_equations/acceleration_matrix.png,7.2,equation,TeX fragment,Acceleration input
+05_equations/acceleration_matrix.svg,7.2,equation,TeX fragment,Acceleration input
+05_equations/similarity_matrix.png,20,equation,TeX fragment,Similarity transform
+05_equations/similarity_matrix.svg,20,equation,TeX fragment,Similarity transform
+05_equations/pair_label.png,13,equation,TeX fragment,Binary supervised label
+05_equations/pair_label.svg,13,equation,TeX fragment,Binary supervised label
+02_measured_plots/01_smoke_hota_idf1.png,9,measured,results/v2/phase4cdef_smoke/comparison.csv,Initial 81-frame smoke comparison
+02_measured_plots/01_smoke_hota_idf1.svg,9,measured,results/v2/phase4cdef_smoke/comparison.csv,Initial 81-frame smoke comparison
+02_measured_plots/02_smoke_mota.png,9,measured,results/v2/phase4cdef_smoke/comparison.csv,Initial smoke test: MOTA
+02_measured_plots/02_smoke_mota.svg,9,measured,results/v2/phase4cdef_smoke/comparison.csv,Initial smoke test: MOTA
+02_measured_plots/03_classical_development.png,10,measured,results/v2/phase4_development_comparison/comparison.csv,806-frame development: 13 configurations
+02_measured_plots/03_classical_development.svg,10,measured,results/v2/phase4_development_comparison/comparison.csv,806-frame development: 13 configurations
+02_measured_plots/04_first_holdout.png,11,measured,results/v2/phase4_final_holdout/comparison.csv,First independent holdout: 803 frames
+02_measured_plots/04_first_holdout.svg,11,measured,results/v2/phase4_final_holdout/comparison.csv,First independent holdout: 803 frames
+02_measured_plots/05_failure_status.png,12,measured,results/v2/phase4_iteration2_review/plots/range_failure_source.csv,"Observed matching statuses, not causal ground truth."
+02_measured_plots/05_failure_status.svg,12,measured,results/v2/phase4_iteration2_review/plots/range_failure_source.csv,"Observed matching statuses, not causal ground truth."
+02_measured_plots/06_range_median_error.png,14,measured,results/v2/phase4_iteration2_expanded/metric_reliability_coverage.csv,Metric error by predicted range
+02_measured_plots/06_range_median_error.svg,14,measured,results/v2/phase4_iteration2_expanded/metric_reliability_coverage.csv,Metric error by predicted range
+02_measured_plots/07_reliability_coverage.png,14,measured,results/v2/phase4_iteration2_expanded/metric_reliability_coverage.csv,Coverage of training-derived 90th percentile bounds
+02_measured_plots/07_reliability_coverage.svg,14,measured,results/v2/phase4_iteration2_expanded/metric_reliability_coverage.csv,Coverage of training-derived 90th percentile bounds
+02_measured_plots/08_pair_metrics.png,17,measured,results/v2/phase4_iteration2_expanded/pair_metrics.json,"Pair metrics, not online tracking."
+02_measured_plots/08_pair_metrics.svg,17,measured,results/v2/phase4_iteration2_expanded/pair_metrics.json,"Pair metrics, not online tracking."
+02_measured_plots/09_learned_confirmation.png,17,measured,results/v2/phase4_iteration2_expanded/fresh_development_confirmation/comparison.csv,Fresh development: learned candidate failed confirmation
+02_measured_plots/09_learned_confirmation.svg,17,measured,results/v2/phase4_iteration2_expanded/fresh_development_confirmation/comparison.csv,Fresh development: learned candidate failed confirmation
+02_measured_plots/10_ranking_comparison.png,18,measured,results/v2/phase4_ranking_development/comparison.csv,Ranking loss: pooled known development
+02_measured_plots/10_ranking_comparison.svg,18,measured,results/v2/phase4_ranking_development/comparison.csv,Ranking loss: pooled known development
+02_measured_plots/11_cadence.png,19,measured,results/v2/phase4_iteration2_review/plots/all_mini_cadence_source.csv,Camera cadence and missing-observation tests
+02_measured_plots/11_cadence.svg,19,measured,results/v2/phase4_iteration2_review/plots/all_mini_cadence_source.csv,Camera cadence and missing-observation tests
+02_measured_plots/12_gmc_development.png,21,measured,results/v2/phase4_gmc_development/comparison.csv,Camera motion and appearance ablation
+02_measured_plots/12_gmc_development.svg,21,measured,results/v2/phase4_gmc_development/comparison.csv,Camera motion and appearance ablation
+02_measured_plots/13_gmc_confirmation.png,21,measured,results/v2/phase4_gmc_confirmation/comparison.csv,Independent eight-scene confirmation
+02_measured_plots/13_gmc_confirmation.svg,21,measured,results/v2/phase4_gmc_confirmation/comparison.csv,Independent eight-scene confirmation
+02_measured_plots/14_final_metrics.png,26,measured,results/v2/phase4_iteration3_verification/verified_comparison.csv,Final frozen 803-frame benchmark
+02_measured_plots/14_final_metrics.svg,26,measured,results/v2/phase4_iteration3_verification/verified_comparison.csv,Final frozen 803-frame benchmark
+02_measured_plots/15_hota_decomposition.png,26,measured,results/v2/phase4_iteration3_verification/verified_comparison.csv,Final detection and association components
+02_measured_plots/15_hota_decomposition.svg,26,measured,results/v2/phase4_iteration3_verification/verified_comparison.csv,Final detection and association components
+02_measured_plots/16_switches.png,27,measured,results/v2/phase4_iteration3_verification/verified_comparison.csv,225 to 132.
+02_measured_plots/16_switches.svg,27,measured,results/v2/phase4_iteration3_verification/verified_comparison.csv,225 to 132.
+02_measured_plots/17_bootstrap.png,28,measured,results/v2/phase4_iteration3_verification/summary.json,13 recording logs; 95% percentile interval.
+02_measured_plots/17_bootstrap.svg,28,measured,results/v2/phase4_iteration3_verification/summary.json,13 recording logs; 95% percentile interval.
+02_measured_plots/18_representative_scenes.png,29,measured,results/v2/phase4_iteration3_review/representative_videos/selection.csv,"Post-hoc good, typical and poor scene ranks."
+02_measured_plots/18_representative_scenes.svg,29,measured,results/v2/phase4_iteration3_review/representative_videos/selection.csv,"Post-hoc good, typical and poor scene ranks."
+02_measured_plots/19_class_recall.png,30,measured,results/v2/phase4_iteration3_review/class_failure_breakdown.csv,Approximate projected reference.
+02_measured_plots/19_class_recall.svg,30,measured,results/v2/phase4_iteration3_review/class_failure_breakdown.csv,Approximate projected reference.
+02_measured_plots/20_runtime.png,31,measured,results/v2/phase4_iteration3_runtime/summary.json,366 synchronized measurements.
+02_measured_plots/20_runtime.svg,31,measured,results/v2/phase4_iteration3_runtime/summary.json,366 synchronized measurements.
+02_measured_plots/21_crossview_development.png,23,measured,results/v2/phase4_iteration2_cross_view_learned/summary.json,Conditional on actor matched in both views.
+02_measured_plots/21_crossview_development.svg,23,measured,results/v2/phase4_iteration2_cross_view_learned/summary.json,Conditional on actor matched in both views.
+02_measured_plots/22_crossview_confirmation.png,24,measured,results/v2/phase4_crossview_confirmation/summary.json,Conditional on actor matched in both views.
+02_measured_plots/22_crossview_confirmation.svg,24,measured,results/v2/phase4_crossview_confirmation/summary.json,Conditional on actor matched in both views.
+02_measured_plots/23_handoff.png,25,measured,results/v2/phase4_iteration3_review/plots/handoff_source.csv,Small previously inspected cohort.
+02_measured_plots/23_handoff.svg,25,measured,results/v2/phase4_iteration3_review/plots/handoff_source.csv,Small previously inspected cohort.
+02_measured_plots/24_scene_allocation.png,13,measured,configs/v2/phase4_iteration2_expanded_split.json,"Scene allocation, not exported video counts."
+02_measured_plots/24_scene_allocation.svg,13,measured,configs/v2/phase4_iteration2_expanded_split.json,"Scene allocation, not exported video counts."
+02_measured_plots/25_three_cohort_hota.png,21,measured,See 25_three_cohort_hota_source.csv for original source paths.,Do not compare different cohort scores as a longitudinal improvement.
+02_measured_plots/25_three_cohort_hota.svg,21,measured,See 25_three_cohort_hota_source.csv for original source paths.,Do not compare different cohort scores as a longitudinal improvement.
+02_measured_plots/26_shared_id_grid.png,24,measured,results/v2/phase4_crossview_confirmation/summary.json,Counts only; tiles are not ordered by actual actor ID.
+02_measured_plots/26_shared_id_grid.svg,24,measured,results/v2/phase4_crossview_confirmation/summary.json,Counts only; tiles are not ordered by actual actor ID.

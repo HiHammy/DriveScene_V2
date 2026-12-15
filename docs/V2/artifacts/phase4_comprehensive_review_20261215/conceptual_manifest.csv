@@ -1,0 +1,65 @@
+file,section,kind,source,caption
+01_conceptual_diagrams/01_roadmap.png,1,conceptual,Static redraw of chat review,All twelve phases.
+01_conceptual_diagrams/01_roadmap.svg,1,conceptual,Static redraw of chat review,All twelve phases.
+01_conceptual_diagrams/02_tracking_sequence.png,2,conceptual,Static redraw of chat review,Three frames with persistent IDs.
+01_conceptual_diagrams/02_tracking_sequence.svg,2,conceptual,Static redraw of chat review,Three frames with persistent IDs.
+01_conceptual_diagrams/03_hybrid_hypothesis.png,3,conceptual,Static redraw of chat review,Original architecture hypothesis.
+01_conceptual_diagrams/03_hybrid_hypothesis.svg,3,conceptual,Static redraw of chat review,Original architecture hypothesis.
+01_conceptual_diagrams/04_six_camera_layout.png,4,conceptual,Static redraw of chat review,Front and front-right are tested views.
+01_conceptual_diagrams/04_six_camera_layout.svg,4,conceptual,Static redraw of chat review,Front and front-right are tested views.
+01_conceptual_diagrams/05_projected_reference.png,4,conceptual,Static redraw of chat review,Camera calibration and ego-pose transformation.
+01_conceptual_diagrams/05_projected_reference.svg,4,conceptual,Static redraw of chat review,Camera calibration and ego-pose transformation.
+01_conceptual_diagrams/06_iou_overlap.png,5,conceptual,Static redraw of chat review,"100 x 65 boxes, shift 30 px."
+01_conceptual_diagrams/06_iou_overlap.svg,5,conceptual,Static redraw of chat review,"100 x 65 boxes, shift 30 px."
+01_conceptual_diagrams/07_identity_switch.png,5,conceptual,Static redraw of chat review,Identity swap in frame three.
+01_conceptual_diagrams/07_identity_switch.svg,5,conceptual,Static redraw of chat review,Identity swap in frame three.
+01_conceptual_diagrams/08_metric_relationship.png,5,conceptual,Static redraw of chat review,LocA separately measures localization.
+01_conceptual_diagrams/08_metric_relationship.svg,5,conceptual,Static redraw of chat review,LocA separately measures localization.
+01_conceptual_diagrams/09_bytetrack_passes.png,6,conceptual,Static redraw of chat review,Simplified ByteTrack principle.
+01_conceptual_diagrams/09_bytetrack_passes.svg,6,conceptual,Static redraw of chat review,Simplified ByteTrack principle.
+01_conceptual_diagrams/10_custom_tracker_loop.png,7,conceptual,Static redraw of chat review,Retained state feeds the next frame.
+01_conceptual_diagrams/10_custom_tracker_loop.svg,7,conceptual,Static redraw of chat review,Retained state feeds the next frame.
+01_conceptual_diagrams/11_image_state.png,7.1,conceptual,Static redraw of chat review,"Box center, dimensions and rates."
+01_conceptual_diagrams/11_image_state.svg,7.1,conceptual,Static redraw of chat review,"Box center, dimensions and rates."
+01_conceptual_diagrams/12_kalman_update.png,7.3,conceptual,Static redraw of chat review,"Prior mean 4 variance 4, measurement 7 variance 4."
+01_conceptual_diagrams/12_kalman_update.svg,7.3,conceptual,Static redraw of chat review,"Prior mean 4 variance 4, measurement 7 variance 4."
+01_conceptual_diagrams/13_low_high_uncertainty_gating.png,7.4,conceptual,Static redraw of chat review,Low/high uncertainty with outside/inside gate.
+01_conceptual_diagrams/13_low_high_uncertainty_gating.svg,7.4,conceptual,Static redraw of chat review,Low/high uncertainty with outside/inside gate.
+01_conceptual_diagrams/14_assignment_matrix.png,7.5,conceptual,Static redraw of chat review,Synthetic association example.
+01_conceptual_diagrams/14_assignment_matrix.svg,7.5,conceptual,Static redraw of chat review,Synthetic association example.
+01_conceptual_diagrams/15_track_lifecycle.png,7.6,conceptual,Static redraw of chat review,Lifecycle including recovery.
+01_conceptual_diagrams/15_track_lifecycle.svg,7.6,conceptual,Static redraw of chat review,Lifecycle including recovery.
+01_conceptual_diagrams/16_metric_backprojection.png,8,conceptual,Static redraw of chat review,Point is not necessarily object centroid.
+01_conceptual_diagrams/16_metric_backprojection.svg,8,conceptual,Static redraw of chat review,Point is not necessarily object centroid.
+01_conceptual_diagrams/17_surface_vs_center.png,8,conceptual,Static redraw of chat review,Different measurement targets.
+01_conceptual_diagrams/17_surface_vs_center.svg,8,conceptual,Static redraw of chat review,Different measurement targets.
+01_conceptual_diagrams/18_supervised_pairs.png,13,conceptual,Static redraw of chat review,User-favored pair illustration.
+01_conceptual_diagrams/18_supervised_pairs.svg,13,conceptual,Static redraw of chat review,User-favored pair illustration.
+01_conceptual_diagrams/19_appearance_embedding.png,15,conceptual,Static redraw of chat review,Pretrained backbone remained frozen.
+01_conceptual_diagrams/19_appearance_embedding.svg,15,conceptual,Static redraw of chat review,Pretrained backbone remained frozen.
+01_conceptual_diagrams/20_association_mlp.png,16,conceptual,Static redraw of chat review,Illustrative nodes; actual widths labeled.
+01_conceptual_diagrams/20_association_mlp.svg,16,conceptual,Static redraw of chat review,Illustrative nodes; actual widths labeled.
+01_conceptual_diagrams/21_overfitting_schematic.png,17,conceptual,Static redraw of chat review,"Synthetic schematic, not actual loss data."
+01_conceptual_diagrams/21_overfitting_schematic.svg,17,conceptual,Static redraw of chat review,"Synthetic schematic, not actual loss data."
+01_conceptual_diagrams/22_ranking_candidates.png,18,conceptual,Static redraw of chat review,Synthetic ranking scores.
+01_conceptual_diagrams/22_ranking_candidates.svg,18,conceptual,Static redraw of chat review,Synthetic ranking scores.
+01_conceptual_diagrams/23_camera_cadence.png,19,conceptual,Static redraw of chat review,Same annotated keyframes plus intermediate images.
+01_conceptual_diagrams/23_camera_cadence.svg,19,conceptual,Static redraw of chat review,Same annotated keyframes plus intermediate images.
+01_conceptual_diagrams/24_camera_motion.png,20,conceptual,Static redraw of chat review,Conceptual optical-flow feature motion.
+01_conceptual_diagrams/24_camera_motion.svg,20,conceptual,Static redraw of chat review,Conceptual optical-flow feature motion.
+01_conceptual_diagrams/25_gmc_pipeline.png,20,conceptual,Static redraw of chat review,"Image-space compensation, not full physical ego-motion."
+01_conceptual_diagrams/25_gmc_pipeline.svg,20,conceptual,Static redraw of chat review,"Image-space compensation, not full physical ego-motion."
+01_conceptual_diagrams/26_selected_architecture.png,21,conceptual,Static redraw of chat review,Selected single-camera architecture.
+01_conceptual_diagrams/26_selected_architecture.svg,21,conceptual,Static redraw of chat review,Selected single-camera architecture.
+01_conceptual_diagrams/27_front_front_right_shared_actor.png,22,conceptual,Static redraw of chat review,User-favored shared actor illustration.
+01_conceptual_diagrams/27_front_front_right_shared_actor.svg,22,conceptual,Static redraw of chat review,User-favored shared actor illustration.
+01_conceptual_diagrams/28_local_global_identity.png,22,conceptual,Static redraw of chat review,Local IDs linked to shared global ID.
+01_conceptual_diagrams/28_local_global_identity.svg,22,conceptual,Static redraw of chat review,Local IDs linked to shared global ID.
+01_conceptual_diagrams/29_cross_camera_mlp.png,23,conceptual,Static redraw of chat review,Illustrative nodes; actual widths labeled.
+01_conceptual_diagrams/29_cross_camera_mlp.svg,23,conceptual,Static redraw of chat review,Illustrative nodes; actual widths labeled.
+01_conceptual_diagrams/30_temporal_handoff.png,25,conceptual,Static redraw of chat review,Dormant identity across a gap.
+01_conceptual_diagrams/30_temporal_handoff.svg,25,conceptual,Static redraw of chat review,Dormant identity across a gap.
+01_conceptual_diagrams/31_final_modules.png,32,conceptual,Static redraw of chat review,"Separate modules, not integrated surround system."
+01_conceptual_diagrams/31_final_modules.svg,32,conceptual,Static redraw of chat review,"Separate modules, not integrated surround system."
+01_conceptual_diagrams/32_phase5_integration.png,37,conceptual,Static redraw of chat review,Future integration.
+01_conceptual_diagrams/32_phase5_integration.svg,37,conceptual,Static redraw of chat review,Future integration.

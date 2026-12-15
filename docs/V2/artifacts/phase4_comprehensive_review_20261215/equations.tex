@@ -1,0 +1,190 @@
+% Standalone LaTeX fragments for future guide; no PDF compiled.
+% projection_transform | section 4 | Global point to camera coordinate
+\[
+\mathbf{p}_c=T_{c\leftarrow e}T_{e\leftarrow g}\mathbf{p}_g
+\]
+
+% pinhole_projection | section 4 | Pinhole image coordinates
+\[
+u=f_x X_c/Z_c+c_x,\quad v=f_yY_c/Z_c+c_y
+\]
+
+% iou | section 5 | Intersection over Union
+\[
+\mathrm{IoU}(A,B)=\frac{|A\cap B|}{|A\cup B|}
+\]
+
+% idf1 | section 5 | Identity F1
+\[
+\mathrm{IDF1}=\frac{2\,\mathrm{IDTP}}{2\,\mathrm{IDTP}+\mathrm{IDFP}+\mathrm{IDFN}}
+\]
+
+% mota | section 5 | Multiple Object Tracking Accuracy
+\[
+\mathrm{MOTA}=1-\frac{\mathrm{FN}+\mathrm{FP}+\mathrm{IDSW}}{\mathrm{GT}}
+\]
+
+% hota | section 5 | HOTA at localization threshold
+\[
+\mathrm{HOTA}_{\alpha}=\sqrt{\mathrm{DetA}_{\alpha}\mathrm{AssA}_{\alpha}}
+\]
+
+% state | section 7.1 | Eight-dimensional box state
+\[
+\mathbf{x}=[c_x,c_y,\log w,\log h,\dot{c}_x,\dot{c}_y,\dot{\log w},\dot{\log h}]^{T}
+\]
+
+% positive_width | section 7.1 | Positive dimension reconstruction
+\[
+w=e^{s_w},\quad s_w=\log w
+\]
+
+% prediction | section 7.2 | State prediction
+\[
+\hat{\mathbf{x}}_{k|k-1}=F(\Delta t)\hat{\mathbf{x}}_{k-1|k-1}
+\]
+
+% cov_prediction | section 7.2 | Covariance prediction
+\[
+P_{k|k-1}=FP_{k-1|k-1}F^T+Q
+\]
+
+% process_noise | section 7.2 | Acceleration-driven process covariance
+\[
+Q=G\Sigma_aG^T
+\]
+
+% innovation | section 7.3 | Innovation residual
+\[
+\mathbf{r}=\mathbf{z}-H\hat{\mathbf{x}}^{-}
+\]
+
+% innovation_cov | section 7.3 | Innovation covariance
+\[
+S=HP^{-}H^T+R
+\]
+
+% gain | section 7.3 | Kalman gain
+\[
+K=P^{-}H^TS^{-1}
+\]
+
+% measurement_update | section 7.3 | State correction
+\[
+\hat{\mathbf{x}}^{+}=\hat{\mathbf{x}}^{-}+K\mathbf{r}
+\]
+
+% joseph | section 7.3 | Joseph covariance update
+\[
+P^{+}=(I-KH)P^{-}(I-KH)^T+KRK^T
+\]
+
+% mahalanobis | section 7.4 | Squared Mahalanobis innovation distance
+\[
+d_M^2=(\mathbf{z}-H\hat{\mathbf{x}})^TS^{-1}(\mathbf{z}-H\hat{\mathbf{x}})
+\]
+
+% image_cost | section 7.4 | Normalized image cost
+\[
+C_{2D}=0.7(1-\mathrm{IoU})+0.3\min(1,d_M^2/13.2767)
+\]
+
+% backprojection | section 8 | Metric backprojection
+\[
+\mathbf{p}_c=ZK_{\mathrm{cam}}^{-1}[u,v,1]^T
+\]
+
+% camera_ego | section 8 | Camera-to-ego transform
+\[
+\mathbf{p}_e=R_{ec}\mathbf{p}_c+\mathbf{t}_{ec}
+\]
+
+% hybrid_cost | section 9 | Initial hybrid hypothesis
+\[
+C_{\mathrm{hybrid}}=\alpha C_{2D}+(1-\alpha)C_{\mathrm{metric}}
+\]
+
+% embedding_normalization | section 15 | Unit length embedding
+\[
+\hat{\mathbf{e}}=\mathbf{e}/\|\mathbf{e}\|_2
+\]
+
+% cosine | section 15 | Cosine similarity
+\[
+s_{\mathrm{appearance}}=\frac{\mathbf{e}_i^T\mathbf{e}_j}{\|\mathbf{e}_i\|_2\|\mathbf{e}_j\|_2}
+\]
+
+% hidden_1 | section 16 | First hidden layer
+\[
+\mathbf{h}_1=\mathrm{ReLU}(W_1\mathbf{x}+\mathbf{b}_1)
+\]
+
+% hidden_2 | section 16 | Second hidden layer
+\[
+\mathbf{h}_2=\mathrm{ReLU}(W_2\mathbf{h}_1+\mathbf{b}_2)
+\]
+
+% logit | section 16 | Output logit
+\[
+z=W_3\mathbf{h}_2+b_3
+\]
+
+% sigmoid | section 16 | Compatibility score
+\[
+p=\sigma(z)=\frac{1}{1+e^{-z}}
+\]
+
+% weighted_bce | section 16 | Weighted binary cross-entropy
+\[
+\mathcal{L}_{\mathrm{BCE}}=-\frac{1}{N}\sum_{i=1}^N[w_+y_i\log p_i+(1-y_i)\log(1-p_i)]
+\]
+
+% parameter_count | section 16 | Appearance MLP trainable parameters
+\[
+(10\cdot32+32)+(32\cdot16+16)+(16\cdot1+1)=897
+\]
+
+% ranking_combined | section 18 | Combined loss
+\[
+\mathcal{L}=\mathcal{L}_{\mathrm{BCE}}+0.5\mathcal{L}_{\mathrm{rank}}
+\]
+
+% ranking_softplus | section 18 | Within-track ranking loss
+\[
+\mathcal{L}_{\mathrm{rank}}=\mathrm{softplus}(z_{\mathrm{negative}}-z_{\mathrm{positive}})
+\]
+
+% affine_transform | section 20 | Image-space similarity transform
+\[
+\mathbf{p}^{\prime}=A\mathbf{p}+\mathbf{t}
+\]
+
+% warp_covariance | section 20 | Warp covariance
+\[
+P^{\prime}=JPJ^T+Q_{\mathrm{warp}}
+\]
+
+% appearance_cost | section 21 | Appearance association cost
+\[
+C_{\mathrm{appearance}}=0.65C_{2D}+0.35(1-s_{\mathrm{appearance}})
+\]
+
+% state_transition | section 7.2 | Constant velocity transition
+\[
+F(\Delta t)=\begin{bmatrix}I_4&\Delta t I_4\\0&I_4\end{bmatrix}
+\]
+
+% acceleration_matrix | section 7.2 | Acceleration input
+\[
+G=\begin{bmatrix}\frac12\Delta t^2 I\\\Delta t I\end{bmatrix}
+\]
+
+% similarity_matrix | section 20 | Similarity transform
+\[
+A=s\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}
+\]
+
+% pair_label | section 13 | Binary supervised label
+\[
+y_{ij}=\begin{cases}1,&\text{same physical actor}\\0,&\text{different physical actors}\end{cases}
+\]
