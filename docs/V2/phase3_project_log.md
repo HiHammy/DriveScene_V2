@@ -623,3 +623,11 @@ Cross-scene diagnostic: fit empirical radii from matched actor point-to-footprin
 Radii vary markedly between scene folds (e.g. nominal .80 for predicted 0-20 m is .807 m in one fold and 9.133 m in the other with pooled fallback). High intersection is achieved partly by huge area inflation, not better localization. The regions are uncalibrated spatial hypotheses, not occupied footprints or per-cell probability; do not promote to hard OCCUPIED or globally veto FREE. Keep current point evidence separate and preserve historical-only FREE evidence as advisory. Two-frame FREE agreement is a stricter optional evidence layer, not a safety guarantee.
 
 Script: src/v2/audit_phase3_actor_uncertainty.py. Outputs: results/v2/phase3_actor_uncertainty/{summary.json,per_frame_regions.csv}.
+
+## 2026-12-14 - Integrated evidence artifact audit
+
+All 81 stored NPZ grids and JPG panels decoded and passed shape, encoding, FREE/actor exclusivity, reference exclusivity, temporal subset/superset, per-frame metric reconciliation and scene reset invariants (2 scenes). Total current FREE evidence cells 73,743, repeated FREE evidence 37,305, actor point hypotheses 725. Nine reproducibly selected review images: three high-F1, three high false-FREE and three low-recall (selection categories can overlap). Artifacts under results/v2/phase3_evidence_artifact_audit/{summary.json,review_manifest.csv,review/}. MP4 write completed in preceding run; playback remains unverified because the readback command was refused. Audit verifies output consistency, not dense occupancy or safety. 
+
+Current candidate: broad road semantics + YOLO box/point veto; current FREE evidence is primary; repeated ego-aligned FREE evidence is stricter advisory support; history-only evidence and spatial actor uncertainty proposals are advisory, not confirmed occupied or free. Retain UNKNOWN where evidence is absent. State 2 is explicitly an actor-point hypothesis pending better localization. Do not call Phase 3 final until scope and evidence limitations are reviewed.
+
+Script: src/v2/audit_phase3_evidence_artifacts.py.
