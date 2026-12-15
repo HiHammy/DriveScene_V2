@@ -1,0 +1,20 @@
+{
+  "pilot": {
+    "keyframes": 81,
+    "camera_frames": 162,
+    "detections": 263,
+    "reference_rows": 150,
+    "valid_metric": 263,
+    "bytes": 854468,
+    "elapsed_s": 20.148540725989733,
+    "cohort": "pilot",
+    "scenes": 2,
+    "peak_torch_allocated_bytes": 613849600,
+    "wall_s": 20.149770148011157
+  },
+  "train_dev_keyframes": 12571,
+  "train_dev_camera_frames": 25142,
+  "pilot_linear_projection_bytes": 132611323.80246915,
+  "pilot_linear_projection_seconds": 3127.0037711903324,
+  "scope": "Rough extrapolation from two training scenes, one sparse; not a bound. Cache only, no training or test inference. Dense maps are not persisted."
+}
