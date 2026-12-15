@@ -49,3 +49,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 ## 7. Recover V1 Project State reconciliation (2026-12-14 23:36 Central)
 - Recovered the Dec 14 classical-lane discussion: user authorized a bounded isolated experiment on the same footage, without V2 changes/retraining, and requested documentation for V2 and comparison with prior lane work. The full 11-experiment report had already been archived; the missing Phase 1 cross-reference and final-report requirement are now added.
 - User requested a Phase 3 data summary before deciding whether to authorize further data collection. No further experiments or Phase 4 implementation authorized by that request. Preserve the current frozen independent benchmark and distinguish additional sample volume from additional evidence types.
+
+## 8. Phase 3 supplemental diagnostic (2026-12-14 23:40 Central)
+- User approved the bounded root-cause investigation after seeing Phase 3 results and asked ETA. Completed the 81-frame development diagnostic; 17.60 s evaluation, 26.65 s process runtime. Results, caveats, class coverage and reproduction steps recorded in Phase 3 log. No additional data collection, training, or independent benchmark changes. Next: review findings with user before Phase 4.

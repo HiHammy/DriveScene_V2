@@ -1,0 +1,1828 @@
+{
+  "frames": 81,
+  "scenes": [
+    "scene-0655",
+    "scene-0796"
+  ],
+  "seconds": 17.59729330600021,
+  "parity": "81 selected state grids and reference occupied unions exactly reproduced",
+  "frame_union": {
+    "selected": {
+      "hits": 10985,
+      "reference": 37850,
+      "micro": 0.29022457067371205,
+      "macro": 0.20760813580719378
+    },
+    "baseline_any": {
+      "hits": 11091,
+      "reference": 37850,
+      "micro": 0.2930250990752972,
+      "macro": 0.21128561299801035
+    },
+    "det_normal": {
+      "hits": 11091,
+      "reference": 37850,
+      "micro": 0.2930250990752972,
+      "macro": 0.21128561299801035
+    },
+    "det_no_semantic": {
+      "hits": 11093,
+      "reference": 37850,
+      "micro": 0.2930779392338177,
+      "macro": 0.21131202086755546
+    },
+    "det_no_height": {
+      "hits": 11663,
+      "reference": 37850,
+      "micro": 0.3081373844121532,
+      "macro": 0.22327689003798834
+    },
+    "det_neither": {
+      "hits": 11665,
+      "reference": 37850,
+      "micro": 0.3081902245706737,
+      "macro": 0.22330329790753348
+    },
+    "gt_normal": {
+      "hits": 14102,
+      "reference": 37850,
+      "micro": 0.37257595772787316,
+      "macro": 0.26898763064062664
+    },
+    "gt_no_semantic": {
+      "hits": 14106,
+      "reference": 37850,
+      "micro": 0.3726816380449141,
+      "macro": 0.269098888537748
+    },
+    "gt_no_height": {
+      "hits": 15033,
+      "reference": 37850,
+      "micro": 0.39717305151915455,
+      "macro": 0.29053666961778163
+    },
+    "gt_neither": {
+      "hits": 15047,
+      "reference": 37850,
+      "micro": 0.39754293262879786,
+      "macro": 0.29111630938436484
+    },
+    "gt_common_pred": {
+      "hits": 15030,
+      "reference": 37850,
+      "micro": 0.39709379128137384,
+      "macro": 0.29055981565889505
+    },
+    "gt_oracle_depth": {
+      "hits": 2513,
+      "reference": 37850,
+      "micro": 0.06639365918097755,
+      "macro": 0.06359138403781382
+    },
+    "gt_oracle_depth_gated": {
+      "hits": 2462,
+      "reference": 37850,
+      "micro": 0.06504623513870542,
+      "macro": 0.06272874043662365
+    },
+    "lidar_surface": {
+      "hits": 2626,
+      "reference": 37850,
+      "micro": 0.06937912813738441,
+      "macro": 0.06815221748755232
+    }
+  },
+  "frame_extra": {
+    "selected": {
+      "free": 208,
+      "unknown": 25697,
+      "pred": 36890
+    },
+    "baseline_any": {
+      "free": 270,
+      "unknown": 26163,
+      "pred": 37524
+    },
+    "det_normal": {
+      "free": 270,
+      "unknown": 26163,
+      "pred": 37524
+    },
+    "det_no_semantic": {
+      "free": 270,
+      "unknown": 26225,
+      "pred": 37588
+    },
+    "det_no_height": {
+      "free": 277,
+      "unknown": 28485,
+      "pred": 40425
+    },
+    "det_neither": {
+      "free": 277,
+      "unknown": 28557,
+      "pred": 40499
+    },
+    "gt_normal": {
+      "free": 366,
+      "unknown": 35837,
+      "pred": 50305
+    },
+    "gt_no_semantic": {
+      "free": 378,
+      "unknown": 35941,
+      "pred": 50425
+    },
+    "gt_no_height": {
+      "free": 461,
+      "unknown": 38867,
+      "pred": 54361
+    },
+    "gt_neither": {
+      "free": 485,
+      "unknown": 39061,
+      "pred": 54593
+    },
+    "gt_common_pred": {
+      "free": 458,
+      "unknown": 38975,
+      "pred": 54463
+    },
+    "gt_oracle_depth": {
+      "free": 159,
+      "unknown": 1608,
+      "pred": 4280
+    },
+    "gt_oracle_depth_gated": {
+      "free": 159,
+      "unknown": 1590,
+      "pred": 4211
+    },
+    "lidar_surface": {
+      "free": 133,
+      "unknown": 299,
+      "pred": 3058
+    }
+  },
+  "actors": {
+    "actors": 810,
+    "eligible": 802,
+    "matched": 373,
+    "supported_lidar": 545,
+    "metrics": {
+      "baseline_any": {
+        "hits": 11156,
+        "reference": 38039,
+        "micro": 0.2932779515760141,
+        "macro": 0.24040918654288101
+      },
+      "selected": {
+        "hits": 11050,
+        "reference": 38039,
+        "micro": 0.2904913378374826,
+        "macro": 0.23824168686938024
+      },
+      "det_normal": {
+        "hits": 6789,
+        "reference": 38039,
+        "micro": 0.1784747233102868,
+        "macro": 0.12646737872352992
+      },
+      "det_no_semantic": {
+        "hits": 6789,
+        "reference": 38039,
+        "micro": 0.1784747233102868,
+        "macro": 0.12646737872352992
+      },
+      "det_no_height": {
+        "hits": 6963,
+        "reference": 38039,
+        "micro": 0.18304897605089512,
+        "macro": 0.13075315167450677
+      },
+      "det_neither": {
+        "hits": 6963,
+        "reference": 38039,
+        "micro": 0.18304897605089512,
+        "macro": 0.13075315167450677
+      },
+      "gt_normal": {
+        "hits": 11176,
+        "reference": 38039,
+        "micro": 0.2938037277530955,
+        "macro": 0.2490618673036113
+      },
+      "gt_no_semantic": {
+        "hits": 11178,
+        "reference": 38039,
+        "micro": 0.29385630537080365,
+        "macro": 0.24910845477158242
+      },
+      "gt_no_height": {
+        "hits": 11749,
+        "reference": 38039,
+        "micro": 0.3088672152264781,
+        "macro": 0.27330917301696217
+      },
+      "gt_neither": {
+        "hits": 11761,
+        "reference": 38039,
+        "micro": 0.30918268093272694,
+        "macro": 0.27391400795546145
+      },
+      "gt_common_pred": {
+        "hits": 11745,
+        "reference": 38039,
+        "micro": 0.3087620599910618,
+        "macro": 0.27358953567498207
+      },
+      "gt_oracle_depth": {
+        "hits": 2244,
+        "reference": 38039,
+        "micro": 0.058992087068534926,
+        "macro": 0.08561534737934524
+      },
+      "gt_oracle_depth_gated": {
+        "hits": 2205,
+        "reference": 38039,
+        "micro": 0.057966823523226164,
+        "macro": 0.08374544405949018
+      },
+      "lidar_surface": {
+        "hits": 2610,
+        "reference": 38039,
+        "micro": 0.06861379110912484,
+        "macro": 0.07874228980406829
+      }
+    }
+  },
+  "eligible_actors": {
+    "actors": 802,
+    "eligible": 802,
+    "matched": 373,
+    "supported_lidar": 541,
+    "metrics": {
+      "baseline_any": {
+        "hits": 11138,
+        "reference": 37730,
+        "micro": 0.29520275642724625,
+        "macro": 0.24244068728022886
+      },
+      "selected": {
+        "hits": 11033,
+        "reference": 37730,
+        "micro": 0.2924198250728863,
+        "macro": 0.24028273873217945
+      },
+      "det_normal": {
+        "hits": 6789,
+        "reference": 37730,
+        "micro": 0.17993639014047177,
+        "macro": 0.127728898710797
+      },
+      "det_no_semantic": {
+        "hits": 6789,
+        "reference": 37730,
+        "micro": 0.17993639014047177,
+        "macro": 0.127728898710797
+      },
+      "det_no_height": {
+        "hits": 6963,
+        "reference": 37730,
+        "micro": 0.18454810495626822,
+        "macro": 0.13205742251415273
+      },
+      "det_neither": {
+        "hits": 6963,
+        "reference": 37730,
+        "micro": 0.18454810495626822,
+        "macro": 0.13205742251415273
+      },
+      "gt_normal": {
+        "hits": 11176,
+        "reference": 37730,
+        "micro": 0.29620991253644313,
+        "macro": 0.25154627495751264
+      },
+      "gt_no_semantic": {
+        "hits": 11178,
+        "reference": 37730,
+        "micro": 0.29626292075271665,
+        "macro": 0.25159332713838123
+      },
+      "gt_no_height": {
+        "hits": 11749,
+        "reference": 37730,
+        "micro": 0.3113967664988073,
+        "macro": 0.2760354490570316
+      },
+      "gt_neither": {
+        "hits": 11761,
+        "reference": 37730,
+        "micro": 0.31171481579644844,
+        "macro": 0.2766463172617504
+      },
+      "gt_common_pred": {
+        "hits": 11745,
+        "reference": 37730,
+        "micro": 0.3112907500662603,
+        "macro": 0.2763186083500443
+      },
+      "gt_oracle_depth": {
+        "hits": 2244,
+        "reference": 37730,
+        "micro": 0.05947521865889213,
+        "macro": 0.08646936580706939
+      },
+      "gt_oracle_depth_gated": {
+        "hits": 2205,
+        "reference": 37730,
+        "micro": 0.05844155844155844,
+        "macro": 0.08458081008502126
+      },
+      "lidar_surface": {
+        "hits": 2596,
+        "reference": 37730,
+        "micro": 0.06880466472303207,
+        "macro": 0.07883867141804105
+      }
+    }
+  },
+  "matched_actors": {
+    "actors": 373,
+    "eligible": 373,
+    "matched": 373,
+    "supported_lidar": 282,
+    "metrics": {
+      "baseline_any": {
+        "hits": 7504,
+        "reference": 21577,
+        "micro": 0.3477777262826158,
+        "macro": 0.3119957378426817
+      },
+      "selected": {
+        "hits": 7411,
+        "reference": 21577,
+        "micro": 0.34346758122074433,
+        "macro": 0.30800425558079486
+      },
+      "det_normal": {
+        "hits": 6789,
+        "reference": 21577,
+        "micro": 0.3146405895166149,
+        "macro": 0.2746342540645019
+      },
+      "det_no_semantic": {
+        "hits": 6789,
+        "reference": 21577,
+        "micro": 0.3146405895166149,
+        "macro": 0.2746342540645019
+      },
+      "det_no_height": {
+        "hits": 6963,
+        "reference": 21577,
+        "micro": 0.3227047318904389,
+        "macro": 0.2839411604727895
+      },
+      "det_neither": {
+        "hits": 6963,
+        "reference": 21577,
+        "micro": 0.3227047318904389,
+        "macro": 0.2839411604727895
+      },
+      "gt_normal": {
+        "hits": 7600,
+        "reference": 21577,
+        "micro": 0.3522269082819669,
+        "macro": 0.3150406306917518
+      },
+      "gt_no_semantic": {
+        "hits": 7600,
+        "reference": 21577,
+        "micro": 0.3522269082819669,
+        "macro": 0.3150406306917518
+      },
+      "gt_no_height": {
+        "hits": 7843,
+        "reference": 21577,
+        "micro": 0.36348890021782454,
+        "macro": 0.32791232266708664
+      },
+      "gt_neither": {
+        "hits": 7848,
+        "reference": 21577,
+        "micro": 0.3637206284469574,
+        "macro": 0.3280164704359727
+      },
+      "gt_common_pred": {
+        "hits": 7839,
+        "reference": 21577,
+        "micro": 0.36330351763451824,
+        "macro": 0.3276454032403815
+      },
+      "gt_oracle_depth": {
+        "hits": 1166,
+        "reference": 21577,
+        "micro": 0.05403902303378597,
+        "macro": 0.06217552168063955
+      },
+      "gt_oracle_depth_gated": {
+        "hits": 1157,
+        "reference": 21577,
+        "micro": 0.0536219122213468,
+        "macro": 0.061950588096839634
+      },
+      "lidar_surface": {
+        "hits": 1950,
+        "reference": 21577,
+        "micro": 0.09037400936182045,
+        "macro": 0.08906757869008682
+      }
+    }
+  },
+  "by_class": {
+    "human.pedestrian.adult": {
+      "actors": 50,
+      "eligible": 50,
+      "matched": 15,
+      "supported_lidar": 37,
+      "metrics": {
+        "baseline_any": {
+          "hits": 39,
+          "reference": 294,
+          "micro": 0.1326530612244898,
+          "macro": 0.12878571428571428
+        },
+        "selected": {
+          "hits": 39,
+          "reference": 294,
+          "micro": 0.1326530612244898,
+          "macro": 0.12878571428571428
+        },
+        "det_normal": {
+          "hits": 15,
+          "reference": 294,
+          "micro": 0.05102040816326531,
+          "macro": 0.05057142857142857
+        },
+        "det_no_semantic": {
+          "hits": 15,
+          "reference": 294,
+          "micro": 0.05102040816326531,
+          "macro": 0.05057142857142857
+        },
+        "det_no_height": {
+          "hits": 15,
+          "reference": 294,
+          "micro": 0.05102040816326531,
+          "macro": 0.05057142857142857
+        },
+        "det_neither": {
+          "hits": 15,
+          "reference": 294,
+          "micro": 0.05102040816326531,
+          "macro": 0.05057142857142857
+        },
+        "gt_normal": {
+          "hits": 62,
+          "reference": 294,
+          "micro": 0.2108843537414966,
+          "macro": 0.2056825396825397
+        },
+        "gt_no_semantic": {
+          "hits": 62,
+          "reference": 294,
+          "micro": 0.2108843537414966,
+          "macro": 0.2056825396825397
+        },
+        "gt_no_height": {
+          "hits": 62,
+          "reference": 294,
+          "micro": 0.2108843537414966,
+          "macro": 0.2056825396825397
+        },
+        "gt_neither": {
+          "hits": 62,
+          "reference": 294,
+          "micro": 0.2108843537414966,
+          "macro": 0.2056825396825397
+        },
+        "gt_common_pred": {
+          "hits": 62,
+          "reference": 294,
+          "micro": 0.2108843537414966,
+          "macro": 0.2056825396825397
+        },
+        "gt_oracle_depth": {
+          "hits": 47,
+          "reference": 294,
+          "micro": 0.1598639455782313,
+          "macro": 0.15128571428571427
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 47,
+          "reference": 294,
+          "micro": 0.1598639455782313,
+          "macro": 0.15128571428571427
+        },
+        "lidar_surface": {
+          "hits": 48,
+          "reference": 294,
+          "micro": 0.16326530612244897,
+          "macro": 0.16865079365079363
+        }
+      }
+    },
+    "human.pedestrian.construction_worker": {
+      "actors": 4,
+      "eligible": 4,
+      "matched": 0,
+      "supported_lidar": 2,
+      "metrics": {
+        "baseline_any": {
+          "hits": 11,
+          "reference": 19,
+          "micro": 0.5789473684210527,
+          "macro": 0.625
+        },
+        "selected": {
+          "hits": 11,
+          "reference": 19,
+          "micro": 0.5789473684210527,
+          "macro": 0.625
+        },
+        "det_normal": {
+          "hits": 0,
+          "reference": 19,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_semantic": {
+          "hits": 0,
+          "reference": 19,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_height": {
+          "hits": 0,
+          "reference": 19,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_neither": {
+          "hits": 0,
+          "reference": 19,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_normal": {
+          "hits": 6,
+          "reference": 19,
+          "micro": 0.3157894736842105,
+          "macro": 0.3375
+        },
+        "gt_no_semantic": {
+          "hits": 6,
+          "reference": 19,
+          "micro": 0.3157894736842105,
+          "macro": 0.3375
+        },
+        "gt_no_height": {
+          "hits": 6,
+          "reference": 19,
+          "micro": 0.3157894736842105,
+          "macro": 0.3375
+        },
+        "gt_neither": {
+          "hits": 6,
+          "reference": 19,
+          "micro": 0.3157894736842105,
+          "macro": 0.3375
+        },
+        "gt_common_pred": {
+          "hits": 6,
+          "reference": 19,
+          "micro": 0.3157894736842105,
+          "macro": 0.3375
+        },
+        "gt_oracle_depth": {
+          "hits": 2,
+          "reference": 19,
+          "micro": 0.10526315789473684,
+          "macro": 0.09166666666666667
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 2,
+          "reference": 19,
+          "micro": 0.10526315789473684,
+          "macro": 0.09166666666666667
+        },
+        "lidar_surface": {
+          "hits": 1,
+          "reference": 19,
+          "micro": 0.05263157894736842,
+          "macro": 0.05
+        }
+      }
+    },
+    "human.pedestrian.police_officer": {
+      "actors": 1,
+      "eligible": 1,
+      "matched": 1,
+      "supported_lidar": 1,
+      "metrics": {
+        "baseline_any": {
+          "hits": 4,
+          "reference": 5,
+          "micro": 0.8,
+          "macro": 0.8
+        },
+        "selected": {
+          "hits": 4,
+          "reference": 5,
+          "micro": 0.8,
+          "macro": 0.8
+        },
+        "det_normal": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_semantic": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_height": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_neither": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_normal": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_no_semantic": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_no_height": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_neither": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_common_pred": {
+          "hits": 0,
+          "reference": 5,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_oracle_depth": {
+          "hits": 2,
+          "reference": 5,
+          "micro": 0.4,
+          "macro": 0.4
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 2,
+          "reference": 5,
+          "micro": 0.4,
+          "macro": 0.4
+        },
+        "lidar_surface": {
+          "hits": 2,
+          "reference": 5,
+          "micro": 0.4,
+          "macro": 0.4
+        }
+      }
+    },
+    "movable_object.trafficcone": {
+      "actors": 104,
+      "eligible": 101,
+      "matched": 0,
+      "supported_lidar": 69,
+      "metrics": {
+        "baseline_any": {
+          "hits": 36,
+          "reference": 309,
+          "micro": 0.11650485436893204,
+          "macro": 0.11137820512820512
+        },
+        "selected": {
+          "hits": 36,
+          "reference": 309,
+          "micro": 0.11650485436893204,
+          "macro": 0.11137820512820512
+        },
+        "det_normal": {
+          "hits": 0,
+          "reference": 309,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_semantic": {
+          "hits": 0,
+          "reference": 309,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_height": {
+          "hits": 0,
+          "reference": 309,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_neither": {
+          "hits": 0,
+          "reference": 309,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_normal": {
+          "hits": 42,
+          "reference": 309,
+          "micro": 0.13592233009708737,
+          "macro": 0.14262820512820512
+        },
+        "gt_no_semantic": {
+          "hits": 42,
+          "reference": 309,
+          "micro": 0.13592233009708737,
+          "macro": 0.14262820512820512
+        },
+        "gt_no_height": {
+          "hits": 69,
+          "reference": 309,
+          "micro": 0.22330097087378642,
+          "macro": 0.2283653846153846
+        },
+        "gt_neither": {
+          "hits": 70,
+          "reference": 309,
+          "micro": 0.22653721682847897,
+          "macro": 0.23157051282051283
+        },
+        "gt_common_pred": {
+          "hits": 70,
+          "reference": 309,
+          "micro": 0.22653721682847897,
+          "macro": 0.23157051282051283
+        },
+        "gt_oracle_depth": {
+          "hits": 63,
+          "reference": 309,
+          "micro": 0.20388349514563106,
+          "macro": 0.20272435897435898
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 60,
+          "reference": 309,
+          "micro": 0.1941747572815534,
+          "macro": 0.1939102564102564
+        },
+        "lidar_surface": {
+          "hits": 43,
+          "reference": 309,
+          "micro": 0.13915857605177995,
+          "macro": 0.12980769230769232
+        }
+      }
+    },
+    "vehicle.bus.bendy": {
+      "actors": 31,
+      "eligible": 31,
+      "matched": 22,
+      "supported_lidar": 30,
+      "metrics": {
+        "baseline_any": {
+          "hits": 1987,
+          "reference": 3887,
+          "micro": 0.5111911499871367,
+          "macro": 0.4978654904726646
+        },
+        "selected": {
+          "hits": 1968,
+          "reference": 3887,
+          "micro": 0.506303061487008,
+          "macro": 0.49308013717288
+        },
+        "det_normal": {
+          "hits": 1478,
+          "reference": 3887,
+          "micro": 0.38024183174684845,
+          "macro": 0.37045075967755214
+        },
+        "det_no_semantic": {
+          "hits": 1478,
+          "reference": 3887,
+          "micro": 0.38024183174684845,
+          "macro": 0.37045075967755214
+        },
+        "det_no_height": {
+          "hits": 1480,
+          "reference": 3887,
+          "micro": 0.38075636737844093,
+          "macro": 0.3709607765706019
+        },
+        "det_neither": {
+          "hits": 1480,
+          "reference": 3887,
+          "micro": 0.38075636737844093,
+          "macro": 0.3709607765706019
+        },
+        "gt_normal": {
+          "hits": 1799,
+          "reference": 3887,
+          "micro": 0.46282480061744274,
+          "macro": 0.4506959469842503
+        },
+        "gt_no_semantic": {
+          "hits": 1799,
+          "reference": 3887,
+          "micro": 0.46282480061744274,
+          "macro": 0.4506959469842503
+        },
+        "gt_no_height": {
+          "hits": 1809,
+          "reference": 3887,
+          "micro": 0.4653974787754052,
+          "macro": 0.45315197929665174
+        },
+        "gt_neither": {
+          "hits": 1814,
+          "reference": 3887,
+          "micro": 0.4666838178543864,
+          "macro": 0.45440511212873197
+        },
+        "gt_common_pred": {
+          "hits": 1809,
+          "reference": 3887,
+          "micro": 0.4653974787754052,
+          "macro": 0.45316614232371555
+        },
+        "gt_oracle_depth": {
+          "hits": 154,
+          "reference": 3887,
+          "micro": 0.03961924363262156,
+          "macro": 0.04024991923315567
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 146,
+          "reference": 3887,
+          "micro": 0.03756110110625161,
+          "macro": 0.03820178815276653
+        },
+        "lidar_surface": {
+          "hits": 438,
+          "reference": 3887,
+          "micro": 0.11268330331875483,
+          "macro": 0.11140592107232015
+        }
+      }
+    },
+    "vehicle.bus.rigid": {
+      "actors": 7,
+      "eligible": 7,
+      "matched": 4,
+      "supported_lidar": 7,
+      "metrics": {
+        "baseline_any": {
+          "hits": 248,
+          "reference": 1063,
+          "micro": 0.2333019755409219,
+          "macro": 0.22001842294606797
+        },
+        "selected": {
+          "hits": 248,
+          "reference": 1063,
+          "micro": 0.2333019755409219,
+          "macro": 0.22001842294606797
+        },
+        "det_normal": {
+          "hits": 167,
+          "reference": 1063,
+          "micro": 0.1571025399811853,
+          "macro": 0.14828092870326587
+        },
+        "det_no_semantic": {
+          "hits": 167,
+          "reference": 1063,
+          "micro": 0.1571025399811853,
+          "macro": 0.14828092870326587
+        },
+        "det_no_height": {
+          "hits": 167,
+          "reference": 1063,
+          "micro": 0.1571025399811853,
+          "macro": 0.14828092870326587
+        },
+        "det_neither": {
+          "hits": 167,
+          "reference": 1063,
+          "micro": 0.1571025399811853,
+          "macro": 0.14828092870326587
+        },
+        "gt_normal": {
+          "hits": 281,
+          "reference": 1063,
+          "micro": 0.264346190028222,
+          "macro": 0.2489398496405855
+        },
+        "gt_no_semantic": {
+          "hits": 281,
+          "reference": 1063,
+          "micro": 0.264346190028222,
+          "macro": 0.2489398496405855
+        },
+        "gt_no_height": {
+          "hits": 281,
+          "reference": 1063,
+          "micro": 0.264346190028222,
+          "macro": 0.2489398496405855
+        },
+        "gt_neither": {
+          "hits": 281,
+          "reference": 1063,
+          "micro": 0.264346190028222,
+          "macro": 0.2489398496405855
+        },
+        "gt_common_pred": {
+          "hits": 281,
+          "reference": 1063,
+          "micro": 0.264346190028222,
+          "macro": 0.2489398496405855
+        },
+        "gt_oracle_depth": {
+          "hits": 74,
+          "reference": 1063,
+          "micro": 0.06961429915333961,
+          "macro": 0.06904042814379142
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 74,
+          "reference": 1063,
+          "micro": 0.06961429915333961,
+          "macro": 0.06904042814379142
+        },
+        "lidar_surface": {
+          "hits": 34,
+          "reference": 1063,
+          "micro": 0.03198494825964252,
+          "macro": 0.032851187315565245
+        }
+      }
+    },
+    "vehicle.car": {
+      "actors": 513,
+      "eligible": 510,
+      "matched": 294,
+      "supported_lidar": 324,
+      "metrics": {
+        "baseline_any": {
+          "hits": 7119,
+          "reference": 26228,
+          "micro": 0.2714274820802196,
+          "macro": 0.2655665222065283
+        },
+        "selected": {
+          "hits": 7044,
+          "reference": 26228,
+          "micro": 0.26856794265670275,
+          "macro": 0.2626708057088132
+        },
+        "det_normal": {
+          "hits": 3709,
+          "reference": 26228,
+          "micro": 0.14141375629098674,
+          "macro": 0.14040056652263855
+        },
+        "det_no_semantic": {
+          "hits": 3709,
+          "reference": 26228,
+          "micro": 0.14141375629098674,
+          "macro": 0.14040056652263855
+        },
+        "det_no_height": {
+          "hits": 3881,
+          "reference": 26228,
+          "micro": 0.14797163336891872,
+          "macro": 0.14713675671095575
+        },
+        "det_neither": {
+          "hits": 3881,
+          "reference": 26228,
+          "micro": 0.14797163336891872,
+          "macro": 0.14713675671095575
+        },
+        "gt_normal": {
+          "hits": 6916,
+          "reference": 26228,
+          "micro": 0.2636876620405673,
+          "macro": 0.2586828055468172
+        },
+        "gt_no_semantic": {
+          "hits": 6918,
+          "reference": 26228,
+          "micro": 0.2637639164251944,
+          "macro": 0.2587563647067716
+        },
+        "gt_no_height": {
+          "hits": 7428,
+          "reference": 26228,
+          "micro": 0.28320878450510906,
+          "macro": 0.2785378774481173
+        },
+        "gt_neither": {
+          "hits": 7434,
+          "reference": 26228,
+          "micro": 0.2834375476589904,
+          "macro": 0.278767382027175
+        },
+        "gt_common_pred": {
+          "hits": 7425,
+          "reference": 26228,
+          "micro": 0.28309440292816834,
+          "macro": 0.27836741377375984
+        },
+        "gt_oracle_depth": {
+          "hits": 1588,
+          "reference": 26228,
+          "micro": 0.06054598139393015,
+          "macro": 0.061939870266201694
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 1561,
+          "reference": 26228,
+          "micro": 0.059516547201464085,
+          "macro": 0.06096300939760414
+        },
+        "lidar_surface": {
+          "hits": 1391,
+          "reference": 26228,
+          "micro": 0.05303492450815922,
+          "macro": 0.05261345433205936
+        }
+      }
+    },
+    "vehicle.construction": {
+      "actors": 38,
+      "eligible": 37,
+      "matched": 29,
+      "supported_lidar": 35,
+      "metrics": {
+        "baseline_any": {
+          "hits": 1115,
+          "reference": 3543,
+          "micro": 0.3147050522156365,
+          "macro": 0.3054059805973727
+        },
+        "selected": {
+          "hits": 1111,
+          "reference": 3543,
+          "micro": 0.31357606548123057,
+          "macro": 0.3042769304761613
+        },
+        "det_normal": {
+          "hits": 1072,
+          "reference": 3543,
+          "micro": 0.30256844482077333,
+          "macro": 0.2939681784981047
+        },
+        "det_no_semantic": {
+          "hits": 1072,
+          "reference": 3543,
+          "micro": 0.30256844482077333,
+          "macro": 0.2939681784981047
+        },
+        "det_no_height": {
+          "hits": 1072,
+          "reference": 3543,
+          "micro": 0.30256844482077333,
+          "macro": 0.2939681784981047
+        },
+        "det_neither": {
+          "hits": 1072,
+          "reference": 3543,
+          "micro": 0.30256844482077333,
+          "macro": 0.2939681784981047
+        },
+        "gt_normal": {
+          "hits": 1292,
+          "reference": 3543,
+          "micro": 0.36466271521309623,
+          "macro": 0.3537057034983018
+        },
+        "gt_no_semantic": {
+          "hits": 1292,
+          "reference": 3543,
+          "micro": 0.36466271521309623,
+          "macro": 0.3537057034983018
+        },
+        "gt_no_height": {
+          "hits": 1293,
+          "reference": 3543,
+          "micro": 0.36494496189669773,
+          "macro": 0.3539856587054688
+        },
+        "gt_neither": {
+          "hits": 1293,
+          "reference": 3543,
+          "micro": 0.36494496189669773,
+          "macro": 0.3539856587054688
+        },
+        "gt_common_pred": {
+          "hits": 1293,
+          "reference": 3543,
+          "micro": 0.36494496189669773,
+          "macro": 0.3539856587054688
+        },
+        "gt_oracle_depth": {
+          "hits": 136,
+          "reference": 3543,
+          "micro": 0.03838554896979961,
+          "macro": 0.037949983402233205
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 136,
+          "reference": 3543,
+          "micro": 0.03838554896979961,
+          "macro": 0.037949983402233205
+        },
+        "lidar_surface": {
+          "hits": 411,
+          "reference": 3543,
+          "micro": 0.11600338696020322,
+          "macro": 0.11317790222360778
+        }
+      }
+    },
+    "vehicle.motorcycle": {
+      "actors": 9,
+      "eligible": 9,
+      "matched": 0,
+      "supported_lidar": 7,
+      "metrics": {
+        "baseline_any": {
+          "hits": 7,
+          "reference": 127,
+          "micro": 0.05511811023622047,
+          "macro": 0.059829059829059825
+        },
+        "selected": {
+          "hits": 7,
+          "reference": 127,
+          "micro": 0.05511811023622047,
+          "macro": 0.059829059829059825
+        },
+        "det_normal": {
+          "hits": 0,
+          "reference": 127,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_semantic": {
+          "hits": 0,
+          "reference": 127,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_height": {
+          "hits": 0,
+          "reference": 127,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_neither": {
+          "hits": 0,
+          "reference": 127,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_normal": {
+          "hits": 37,
+          "reference": 127,
+          "micro": 0.29133858267716534,
+          "macro": 0.27964141122035857
+        },
+        "gt_no_semantic": {
+          "hits": 37,
+          "reference": 127,
+          "micro": 0.29133858267716534,
+          "macro": 0.27964141122035857
+        },
+        "gt_no_height": {
+          "hits": 38,
+          "reference": 127,
+          "micro": 0.2992125984251969,
+          "macro": 0.28818841976736714
+        },
+        "gt_neither": {
+          "hits": 38,
+          "reference": 127,
+          "micro": 0.2992125984251969,
+          "macro": 0.28818841976736714
+        },
+        "gt_common_pred": {
+          "hits": 38,
+          "reference": 127,
+          "micro": 0.2992125984251969,
+          "macro": 0.28818841976736714
+        },
+        "gt_oracle_depth": {
+          "hits": 16,
+          "reference": 127,
+          "micro": 0.12598425196850394,
+          "macro": 0.1313609635978057
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 16,
+          "reference": 127,
+          "micro": 0.12598425196850394,
+          "macro": 0.1313609635978057
+        },
+        "lidar_surface": {
+          "hits": 19,
+          "reference": 127,
+          "micro": 0.14960629921259844,
+          "macro": 0.15631554118396224
+        }
+      }
+    },
+    "vehicle.trailer": {
+      "actors": 16,
+      "eligible": 16,
+      "matched": 0,
+      "supported_lidar": 14,
+      "metrics": {
+        "baseline_any": {
+          "hits": 0,
+          "reference": 374,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "selected": {
+          "hits": 0,
+          "reference": 374,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_normal": {
+          "hits": 0,
+          "reference": 374,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_semantic": {
+          "hits": 0,
+          "reference": 374,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_no_height": {
+          "hits": 0,
+          "reference": 374,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "det_neither": {
+          "hits": 0,
+          "reference": 374,
+          "micro": 0.0,
+          "macro": 0.0
+        },
+        "gt_normal": {
+          "hits": 10,
+          "reference": 374,
+          "micro": 0.026737967914438502,
+          "macro": 0.025487256371814093
+        },
+        "gt_no_semantic": {
+          "hits": 10,
+          "reference": 374,
+          "micro": 0.026737967914438502,
+          "macro": 0.025487256371814093
+        },
+        "gt_no_height": {
+          "hits": 10,
+          "reference": 374,
+          "micro": 0.026737967914438502,
+          "macro": 0.025487256371814093
+        },
+        "gt_neither": {
+          "hits": 10,
+          "reference": 374,
+          "micro": 0.026737967914438502,
+          "macro": 0.025487256371814093
+        },
+        "gt_common_pred": {
+          "hits": 10,
+          "reference": 374,
+          "micro": 0.026737967914438502,
+          "macro": 0.025487256371814093
+        },
+        "gt_oracle_depth": {
+          "hits": 15,
+          "reference": 374,
+          "micro": 0.040106951871657755,
+          "macro": 0.03990232562290283
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 15,
+          "reference": 374,
+          "micro": 0.040106951871657755,
+          "macro": 0.03990232562290283
+        },
+        "lidar_surface": {
+          "hits": 66,
+          "reference": 374,
+          "micro": 0.17647058823529413,
+          "macro": 0.17131222335260943
+        }
+      }
+    },
+    "vehicle.truck": {
+      "actors": 37,
+      "eligible": 36,
+      "matched": 8,
+      "supported_lidar": 19,
+      "metrics": {
+        "baseline_any": {
+          "hits": 590,
+          "reference": 2190,
+          "micro": 0.2694063926940639,
+          "macro": 0.2177121133440212
+        },
+        "selected": {
+          "hits": 582,
+          "reference": 2190,
+          "micro": 0.26575342465753427,
+          "macro": 0.21557907779514407
+        },
+        "det_normal": {
+          "hits": 348,
+          "reference": 2190,
+          "micro": 0.1589041095890411,
+          "macro": 0.11329145614916933
+        },
+        "det_no_semantic": {
+          "hits": 348,
+          "reference": 2190,
+          "micro": 0.1589041095890411,
+          "macro": 0.11329145614916933
+        },
+        "det_no_height": {
+          "hits": 348,
+          "reference": 2190,
+          "micro": 0.1589041095890411,
+          "macro": 0.11329145614916933
+        },
+        "det_neither": {
+          "hits": 348,
+          "reference": 2190,
+          "micro": 0.1589041095890411,
+          "macro": 0.11329145614916933
+        },
+        "gt_normal": {
+          "hits": 731,
+          "reference": 2190,
+          "micro": 0.33378995433789954,
+          "macro": 0.2834820030563246
+        },
+        "gt_no_semantic": {
+          "hits": 731,
+          "reference": 2190,
+          "micro": 0.33378995433789954,
+          "macro": 0.2834820030563246
+        },
+        "gt_no_height": {
+          "hits": 753,
+          "reference": 2190,
+          "micro": 0.34383561643835614,
+          "macro": 0.2935982381725597
+        },
+        "gt_neither": {
+          "hits": 753,
+          "reference": 2190,
+          "micro": 0.34383561643835614,
+          "macro": 0.2935982381725597
+        },
+        "gt_common_pred": {
+          "hits": 751,
+          "reference": 2190,
+          "micro": 0.34292237442922374,
+          "macro": 0.2930784876528092
+        },
+        "gt_oracle_depth": {
+          "hits": 147,
+          "reference": 2190,
+          "micro": 0.06712328767123288,
+          "macro": 0.08554531004206886
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 146,
+          "reference": 2190,
+          "micro": 0.06666666666666667,
+          "macro": 0.08464440914116796
+        },
+        "lidar_surface": {
+          "hits": 157,
+          "reference": 2190,
+          "micro": 0.07168949771689498,
+          "macro": 0.0574560917071297
+        }
+      }
+    }
+  },
+  "by_range": {
+    "0-10": {
+      "actors": 14,
+      "eligible": 11,
+      "matched": 6,
+      "supported_lidar": 12,
+      "metrics": {
+        "baseline_any": {
+          "hits": 179,
+          "reference": 662,
+          "micro": 0.270392749244713,
+          "macro": 0.2482948353911653
+        },
+        "selected": {
+          "hits": 168,
+          "reference": 662,
+          "micro": 0.2537764350453172,
+          "macro": 0.23268368449805957
+        },
+        "det_normal": {
+          "hits": 150,
+          "reference": 662,
+          "micro": 0.22658610271903323,
+          "macro": 0.21253222341568206
+        },
+        "det_no_semantic": {
+          "hits": 150,
+          "reference": 662,
+          "micro": 0.22658610271903323,
+          "macro": 0.21253222341568206
+        },
+        "det_no_height": {
+          "hits": 150,
+          "reference": 662,
+          "micro": 0.22658610271903323,
+          "macro": 0.21253222341568206
+        },
+        "det_neither": {
+          "hits": 150,
+          "reference": 662,
+          "micro": 0.22658610271903323,
+          "macro": 0.21253222341568206
+        },
+        "gt_normal": {
+          "hits": 162,
+          "reference": 662,
+          "micro": 0.24471299093655588,
+          "macro": 0.29476508732147827
+        },
+        "gt_no_semantic": {
+          "hits": 162,
+          "reference": 662,
+          "micro": 0.24471299093655588,
+          "macro": 0.29476508732147827
+        },
+        "gt_no_height": {
+          "hits": 172,
+          "reference": 662,
+          "micro": 0.2598187311178248,
+          "macro": 0.3873017173581083
+        },
+        "gt_neither": {
+          "hits": 174,
+          "reference": 662,
+          "micro": 0.2628398791540785,
+          "macro": 0.388375831214177
+        },
+        "gt_common_pred": {
+          "hits": 168,
+          "reference": 662,
+          "micro": 0.2537764350453172,
+          "macro": 0.37985934769769353
+        },
+        "gt_oracle_depth": {
+          "hits": 42,
+          "reference": 662,
+          "micro": 0.0634441087613293,
+          "macro": 0.11016059685232617
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 42,
+          "reference": 662,
+          "micro": 0.0634441087613293,
+          "macro": 0.11016059685232617
+        },
+        "lidar_surface": {
+          "hits": 130,
+          "reference": 662,
+          "micro": 0.19637462235649547,
+          "macro": 0.2444983726800893
+        }
+      }
+    },
+    "10-20": {
+      "actors": 127,
+      "eligible": 127,
+      "matched": 55,
+      "supported_lidar": 112,
+      "metrics": {
+        "baseline_any": {
+          "hits": 2021,
+          "reference": 4810,
+          "micro": 0.42016632016632016,
+          "macro": 0.27519751625530353
+        },
+        "selected": {
+          "hits": 1954,
+          "reference": 4810,
+          "micro": 0.40623700623700626,
+          "macro": 0.26677366354809307
+        },
+        "det_normal": {
+          "hits": 1653,
+          "reference": 4810,
+          "micro": 0.34365904365904365,
+          "macro": 0.20403292232817477
+        },
+        "det_no_semantic": {
+          "hits": 1653,
+          "reference": 4810,
+          "micro": 0.34365904365904365,
+          "macro": 0.20403292232817477
+        },
+        "det_no_height": {
+          "hits": 1654,
+          "reference": 4810,
+          "micro": 0.3438669438669439,
+          "macro": 0.20409541451665122
+        },
+        "det_neither": {
+          "hits": 1654,
+          "reference": 4810,
+          "micro": 0.3438669438669439,
+          "macro": 0.20409541451665122
+        },
+        "gt_normal": {
+          "hits": 1957,
+          "reference": 4810,
+          "micro": 0.40686070686070686,
+          "macro": 0.27126397935507973
+        },
+        "gt_no_semantic": {
+          "hits": 1959,
+          "reference": 4810,
+          "micro": 0.40727650727650727,
+          "macro": 0.27156111202481686
+        },
+        "gt_no_height": {
+          "hits": 1988,
+          "reference": 4810,
+          "micro": 0.41330561330561333,
+          "macro": 0.3287650663196568
+        },
+        "gt_neither": {
+          "hits": 1998,
+          "reference": 4810,
+          "micro": 0.4153846153846154,
+          "macro": 0.3325042687306762
+        },
+        "gt_common_pred": {
+          "hits": 1988,
+          "reference": 4810,
+          "micro": 0.41330561330561333,
+          "macro": 0.33137362480975097
+        },
+        "gt_oracle_depth": {
+          "hits": 322,
+          "reference": 4810,
+          "micro": 0.06694386694386695,
+          "macro": 0.11777568262253738
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 314,
+          "reference": 4810,
+          "micro": 0.06528066528066528,
+          "macro": 0.11727574511472585
+        },
+        "lidar_surface": {
+          "hits": 850,
+          "reference": 4810,
+          "micro": 0.17671517671517672,
+          "macro": 0.16645533916000402
+        }
+      }
+    },
+    "20-40": {
+      "actors": 319,
+      "eligible": 316,
+      "matched": 123,
+      "supported_lidar": 237,
+      "metrics": {
+        "baseline_any": {
+          "hits": 5451,
+          "reference": 14044,
+          "micro": 0.3881372828254059,
+          "macro": 0.31295391333112527
+        },
+        "selected": {
+          "hits": 5423,
+          "reference": 14044,
+          "micro": 0.3861435488464825,
+          "macro": 0.31148905649972575
+        },
+        "det_normal": {
+          "hits": 3061,
+          "reference": 14044,
+          "micro": 0.21795784676730276,
+          "macro": 0.14780380192262338
+        },
+        "det_no_semantic": {
+          "hits": 3061,
+          "reference": 14044,
+          "micro": 0.21795784676730276,
+          "macro": 0.14780380192262338
+        },
+        "det_no_height": {
+          "hits": 3210,
+          "reference": 14044,
+          "micro": 0.22856735972657363,
+          "macro": 0.15705452744870446
+        },
+        "det_neither": {
+          "hits": 3210,
+          "reference": 14044,
+          "micro": 0.22856735972657363,
+          "macro": 0.15705452744870446
+        },
+        "gt_normal": {
+          "hits": 5400,
+          "reference": 14044,
+          "micro": 0.3845058387923668,
+          "macro": 0.32221049900335885
+        },
+        "gt_no_semantic": {
+          "hits": 5400,
+          "reference": 14044,
+          "micro": 0.3845058387923668,
+          "macro": 0.32221049900335885
+        },
+        "gt_no_height": {
+          "hits": 5748,
+          "reference": 14044,
+          "micro": 0.40928510395898604,
+          "macro": 0.34589164856565163
+        },
+        "gt_neither": {
+          "hits": 5748,
+          "reference": 14044,
+          "micro": 0.40928510395898604,
+          "macro": 0.34589164856565163
+        },
+        "gt_common_pred": {
+          "hits": 5748,
+          "reference": 14044,
+          "micro": 0.40928510395898604,
+          "macro": 0.34589164856565163
+        },
+        "gt_oracle_depth": {
+          "hits": 893,
+          "reference": 14044,
+          "micro": 0.06358587297066363,
+          "macro": 0.09604686361437483
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 886,
+          "reference": 14044,
+          "micro": 0.06308743947593279,
+          "macro": 0.09293403446964003
+        },
+        "lidar_surface": {
+          "hits": 1114,
+          "reference": 14044,
+          "micro": 0.07932213044716604,
+          "macro": 0.09071959262727045
+        }
+      }
+    },
+    "40-80": {
+      "actors": 338,
+      "eligible": 336,
+      "matched": 178,
+      "supported_lidar": 181,
+      "metrics": {
+        "baseline_any": {
+          "hits": 3505,
+          "reference": 18316,
+          "micro": 0.1913627429569775,
+          "macro": 0.16707967599764745
+        },
+        "selected": {
+          "hits": 3505,
+          "reference": 18316,
+          "micro": 0.1913627429569775,
+          "macro": 0.16707967599764745
+        },
+        "det_normal": {
+          "hits": 1925,
+          "reference": 18316,
+          "micro": 0.10509936667394627,
+          "macro": 0.07811104050072373
+        },
+        "det_no_semantic": {
+          "hits": 1925,
+          "reference": 18316,
+          "micro": 0.10509936667394627,
+          "macro": 0.07811104050072373
+        },
+        "det_no_height": {
+          "hits": 1949,
+          "reference": 18316,
+          "micro": 0.1064096964402708,
+          "macro": 0.07962748470053108
+        },
+        "det_neither": {
+          "hits": 1949,
+          "reference": 18316,
+          "micro": 0.1064096964402708,
+          "macro": 0.07962748470053108
+        },
+        "gt_normal": {
+          "hits": 3657,
+          "reference": 18316,
+          "micro": 0.1996614981436995,
+          "macro": 0.1786323276131888
+        },
+        "gt_no_semantic": {
+          "hits": 3657,
+          "reference": 18316,
+          "micro": 0.1996614981436995,
+          "macro": 0.1786323276131888
+        },
+        "gt_no_height": {
+          "hits": 3841,
+          "reference": 18316,
+          "micro": 0.20970735968552084,
+          "macro": 0.18895149936593647
+        },
+        "gt_neither": {
+          "hits": 3841,
+          "reference": 18316,
+          "micro": 0.20970735968552084,
+          "macro": 0.18895149936593647
+        },
+        "gt_common_pred": {
+          "hits": 3841,
+          "reference": 18316,
+          "micro": 0.20970735968552084,
+          "macro": 0.18895149936593647
+        },
+        "gt_oracle_depth": {
+          "hits": 963,
+          "reference": 18316,
+          "micro": 0.052576981873771564,
+          "macro": 0.06102476707931441
+        },
+        "gt_oracle_depth_gated": {
+          "hits": 939,
+          "reference": 18316,
+          "micro": 0.05126665210744704,
+          "macro": 0.05966933178813055
+        },
+        "lidar_surface": {
+          "hits": 508,
+          "reference": 18316,
+          "micro": 0.027735313387202445,
+          "macro": 0.029627447538363706
+        }
+      }
+    }
+  },
+  "limitations": "Oracle projected boxes and ray-cuboid intersections are privileged and ignore occlusion; same-ray oracle depth compares only rays hitting cuboid. LiDAR support is sparse, not dense visible-camera truth. Per-actor footprints may overlap; actor totals not unique grid cells. Ablations interact, not additive causal shares. No independent data accessed or tuning performed."
+}
