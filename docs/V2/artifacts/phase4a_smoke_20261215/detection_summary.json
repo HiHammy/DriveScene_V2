@@ -1,0 +1,18 @@
+{
+  "frames": 81,
+  "reference_count": 462,
+  "detection_count": 983,
+  "matched": 346,
+  "missed": 116,
+  "unmatched_nonignored": 594,
+  "ignored": 43,
+  "reference_recall": 0.7489177489177489,
+  "precision_after_ignore": 0.3680851063829787,
+  "confidence_below_025": 307,
+  "elapsed_seconds": 3.0118738019955344,
+  "scope": "Detector only at cache floor .10; projected cuboid reference, no tracker metrics. Not directly comparable to BDD V1.",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "torch": "2.5.0+cu121",
+  "ultralytics": "8.4.69",
+  "gpu": "NVIDIA GeForce RTX 2080 SUPER"
+}

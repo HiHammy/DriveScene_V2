@@ -1,0 +1,12 @@
+{
+  "projection_analytical_tests": 4,
+  "synthetic_cases": 8,
+  "decoded_frames": 81,
+  "annotation_rows": 713,
+  "detection_rows": 983,
+  "events": 1099,
+  "all_frame_counts_match": true,
+  "source_image_hashes": 81,
+  "review_images": 6,
+  "scope": "Recomputed matching counts from archived records using same diagnostic matcher; not an independent metric-library cross-check. No holdout read or inference rerun."
+}

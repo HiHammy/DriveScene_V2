@@ -1,0 +1,25 @@
+{
+  "frames": 81,
+  "scene_count": 2,
+  "counts": {
+    "annotations_total": 3089,
+    "eligible": 462,
+    "out_of_view": 2037,
+    "low_visibility": 250,
+    "unsupported_class": 339,
+    "small_box": 1
+  },
+  "eligible_unique_instances": 71,
+  "class_counts": {
+    "vehicle.car": 356,
+    "vehicle.truck": 20,
+    "vehicle.bus.bendy": 40,
+    "human.pedestrian.adult": 31,
+    "human.pedestrian.police_officer": 1,
+    "vehicle.motorcycle": 3,
+    "vehicle.bus.rigid": 11
+  },
+  "dt_min": 0.4,
+  "dt_max": 0.6,
+  "scope": "Projected sample-time 3D cuboid bounds in camera-time pose; not tight visible 2D annotations. Visibility token is annotation-level, not camera-specific. Unsupported classes omitted; low visibility and small projected boxes ignored. No holdout opened."
+}

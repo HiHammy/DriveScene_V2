@@ -103,3 +103,6 @@ Purpose: retain user decisions, questions, requests and unresolved items indepen
 
 ## 22. Architecture-selection rationale (2026-12-15)
 - User requires a dedicated architecture selection and justification section in every future phase log and PDF: researched alternatives, reasons for choosing/rejecting, constraints, hypothesis, validation plan, measured final decision. Follow MetaDrive precedent. Hybrid 2D/metric tracker approved as preferred hypothesis, not yet demonstrated. Research/preflight saved in phase4_architecture_selection.md; no installs, downloads or tracker implementation in this turn. Existing six-camera mini and trainval keyframes sufficient to start. Keep closed Phases 1-3 unchanged unless explicitly reopened.
+
+## 23. Phase 4 started (2026-12-15)
+- User authorized start. Separate phase4-work branch and worktree created, split frozen before evaluation. Gate 4A smoke data generated and preserved: 81 frames, 983 raw detections, 713 projected reference rows including 462 eligible, 8 synthetic cases and 4 analytical projection tests passed. All source and archive paths recorded in phase4_project_log.md. Provisional evaluator requires independent standard cross-check; no tracker or holdout evaluation yet.

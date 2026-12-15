@@ -1,0 +1,23 @@
+{
+  "model": "/home/michael/DriveScene/models/v1/yolov8m.pt",
+  "sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "conf": 0.1,
+  "iou": 0.7,
+  "imgsz": 640,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "device": 0,
+  "max_det": 300,
+  "agnostic_nms": false,
+  "half": false,
+  "augment": false,
+  "dataset": "nuScenes mini CAM_FRONT",
+  "split_sha256": "8a57b77df5f3f4f3f6f2a9dbec9d573ec5b307ea39139ff95a3f1d4a7f4ac5de",
+  "reason": "Retain low confidence candidates for ByteTrack; 0.1 cache threshold. All tracker variants must read same detections. No tuning on this cohort."
+}
