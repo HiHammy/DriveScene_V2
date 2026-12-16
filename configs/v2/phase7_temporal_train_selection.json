@@ -1,0 +1,33 @@
+{
+  "candidate": "lstm",
+  "qualified": [],
+  "gates": {
+    "mlp": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": true
+    },
+    "gru": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": false,
+      "absolute_fde": false,
+      "moving": false
+    },
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    }
+  },
+  "model_sha": "a7571168770e8ca560a525c96e9832bfb94f462bc44c170c29106fb87f8cd604",
+  "scope": "Training OOF only, candidate for exploratory development; no promotion.",
+  "protocol_sha": "0a45220754bf8f781d5612bfb8146af559c9e34dbafb2f22e67d47cb28eb16b4",
+  "split_sha": "44c70836e5f5661c7acbea0774805ef8bcd2d592ae7ff47ccf180d3acba9de27",
+  "training_summary_sha": "f3e0d9361839f1193d1fa63bc61005515942d32338681f2cdb60ab30b6f1f183",
+  "feature_schema_sha": "1f579e56bae44e780407ad1d835ac4651beb1e8d02e00e5e7c00933589b3a4de"
+}

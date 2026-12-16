@@ -1,0 +1,8 @@
+{
+  "verified_prediction_rows": 82566,
+  "verified_model_folds": 24,
+  "verified_feature_rows": 4587,
+  "reference_supported": 2733,
+  "maximum_replay_difference_m": 0.0,
+  "scope": "Recomputed saved point errors and replayed every OOF fold from saved features and fit-only normalization; checked target parity against prior kinematic records. Does not independently rerun upstream detections, reference association, or feature extraction. Prior phase model selection not nested. No dev/test."
+}
