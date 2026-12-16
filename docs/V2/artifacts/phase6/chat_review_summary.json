@@ -1,0 +1,18 @@
+{
+  "numbered_figure_groups": 46,
+  "numbered_figure_assets": 53,
+  "tables": 13,
+  "equations": 43,
+  "additional_camera_assets": 12,
+  "additional_visuals": 9,
+  "required_items": 130,
+  "raw_photos": 9,
+  "measured_overlays": 9,
+  "videos": 3,
+  "slider_states": 336,
+  "raw_evidence_verified": 614,
+  "raw_evidence_bytes": 91557275,
+  "pdf_created": false,
+  "limitations": "Static content redraws, not chat screenshots. Slider default plus three explanatory states rendered; all 336 input/output combinations saved in CSV. Tables and measured plots use source values. No experimental modifications.",
+  "qa": "11 contact sheets inspected; targeted visual fixes recorded; every image opened and final hashes checked."
+}
