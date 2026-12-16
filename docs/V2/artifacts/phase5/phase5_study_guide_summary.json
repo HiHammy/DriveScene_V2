@@ -1,0 +1,13 @@
+{
+  "pages": 36,
+  "distinct_visuals": 39,
+  "bytes": 9830775,
+  "sha256": "968897c62b775032f3345c55a6597be4049a18c966b66e764713a559e002985d",
+  "conceptual_diagrams": 5,
+  "measured_plots": 11,
+  "equations": 14,
+  "curated_stills": 9,
+  "scope": "All measured plots, equations and curated corrected stills. Original 75 test stills retained separately due to original lateral display flip. No new test tuning.",
+  "windows": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase5_Review_Graphics/technical_study_guide/DriveScene_V2_Phase5_Technical_Study_Guide.pdf",
+  "qa": "All 36 pages rendered; contact sheets and selected PDF page inspected; per-page text, footer link and layout checks passed."
+}
