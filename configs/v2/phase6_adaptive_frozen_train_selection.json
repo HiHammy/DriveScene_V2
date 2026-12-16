@@ -1,0 +1,14 @@
+{
+  "variants": [
+    "zero",
+    "cv_kf",
+    "fixed_scale_0.25",
+    "learned_gate_0.7"
+  ],
+  "model_sha": "bffeaa892662b0fc29210f2e5be5a1a9b2db0c467ae52d670e33dc1e58d9c829",
+  "train_summary_sha": "9e4b71c3a8de04e7c44fec1e0648247990b0ab824a3f3533957a8ee0134e9f7f",
+  "train_qualified": [],
+  "scope": "Diagnostic only; no training gate passed. Freeze before development evaluation.",
+  "protocol_sha": "aebf1471bcaf7d0985d304a00499b0fe832c7f140e41b8f015d6d5972a163129",
+  "split_sha": "94d17d3faf39afb3872a94d03b08eb3a8e158650a568e20865bd4d64ddcf7b7e"
+}
