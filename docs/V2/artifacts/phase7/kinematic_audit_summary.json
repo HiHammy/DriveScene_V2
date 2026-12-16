@@ -1,0 +1,34 @@
+{
+  "scope": "Independent recomputation of saved kinematic point equations and per-window ADE/FDE, not upstream tracking, reference associations or HGB feature extraction.",
+  "cohorts": [
+    {
+      "cohort": "pilot",
+      "verified_points": 18504,
+      "verified_window_metric_rows": 3978,
+      "counts": {
+        "metric_rows": 670,
+        "no_history": 54,
+        "history_rows": 616,
+        "complete_query_window": 514,
+        "supported": 221,
+        "no_anchor_reference": 293,
+        "no_complete_query_window": 102
+      }
+    },
+    {
+      "cohort": "train",
+      "verified_points": 165132,
+      "verified_window_metric_rows": 49194,
+      "counts": {
+        "metric_rows": 6378,
+        "no_history": 758,
+        "history_rows": 5620,
+        "complete_query_window": 4587,
+        "supported": 2733,
+        "no_anchor_reference": 1739,
+        "no_complete_query_window": 1033,
+        "incomplete_future_reference": 115
+      }
+    }
+  ]
+}

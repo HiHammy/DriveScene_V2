@@ -1,0 +1,35 @@
+{
+  "cohort": "pilot",
+  "scenes": [
+    "scene-0207",
+    "scene-0203"
+  ],
+  "frames": 80,
+  "counts": {
+    "metric_rows": 670,
+    "no_history": 54,
+    "history_rows": 616,
+    "complete_query_window": 514,
+    "supported": 221,
+    "no_anchor_reference": 293,
+    "no_complete_query_window": 102
+  },
+  "methods": [
+    "hold",
+    "finite_difference",
+    "ema",
+    "wls",
+    "cv_kf",
+    "cv_hgb"
+  ],
+  "runtime_s": 0.42469961299502756,
+  "synthetic_checks": 4,
+  "scope": "Training-only natural observations. HGB is Phase6 log-OOF. Query times use actual future sample timestamps for offline scoring, not actor future information; online forecasts can be queried on a fixed grid. All methods share complete six-step references. Absolute center error includes measured surface anchor error. Displacement error evaluates motion relative to reference anchor but does not use it in inference. Motion groups by future 3s net reference displacement divided by actual sample span; diagnostic only. No dev/test or learned forecasting fits.",
+  "sha256": {
+    "comparison.csv": "9eb0f5b84678b782b2e2142a438bf6c5b372ab92c5d871ebf488792885b2f4a4",
+    "source_manifest.csv": "5db3b43a6738438bf2e48638d7b032c163659cec4bde78bea2fcc723a1aa8dce",
+    "eligibility.csv": "564208185f3491f926a5ddea20449fffc0c283669d6a133786ff1f844e831a6a",
+    "trajectory_points.csv": "7e7f71275ec0bef6618f27c1ee85778061fc99afe196073c35d4b268b73c5ae1",
+    "window_metrics.csv": "0ef33ae126e07f795ff8fe1295566dc90f14ac1930a7e755892e50c38d142a5c"
+  }
+}
