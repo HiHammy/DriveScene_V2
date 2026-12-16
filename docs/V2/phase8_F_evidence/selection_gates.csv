@@ -1,0 +1,6 @@
+method,coverage,mean_area_m2,area_ratio,min_supported_subgroup_coverage,supported_subgroups,aggregate_coverage,subgroup_coverage,area_reduction,qualified
+fixed_circle,0.9356223175965666,1513.1497305616072,2.036221847437691,0.8013937282229965,16,True,True,False,False
+fixed_propagated_ellipse,0.9420600858369099,743.1163418984531,1.0,0.8780487804878049,16,True,True,False,False
+conditioned_circle,0.9070100143061517,1290.3486043999949,1.7364018682505586,0.7777777777777778,16,True,False,False,False
+conditioned_propagated_ellipse,0.9320457796852647,603.6804242095535,0.8123632736528441,0.8888888888888888,16,True,True,True,True
+conditioned_empirical_ellipse,0.9306151645207439,610.3473928117282,0.8213349086799281,0.8888888888888888,16,True,True,True,True

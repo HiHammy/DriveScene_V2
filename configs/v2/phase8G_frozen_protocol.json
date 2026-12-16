@@ -1,0 +1,36 @@
+{
+  "status": "8F complete; 8G not executed",
+  "uncertainty_candidate": "conditioned_propagated_ellipse",
+  "qualified_on_dev": true,
+  "conflict_decision": "No affirmative conflict model promoted. Report nominal, exact-region possible, outer-circle ablation, sufficient containment and unknown separately.",
+  "scientific_limit": "Repeated windows and OOF dependence; development selection is not independent confirmation. Proxy label is not physical collision.",
+  "protocol_sha": "fa9a8fc5e4bd8ae22294a4807559dad0fa04274de4bb9c6c277545e5ea28f844",
+  "parameter_sha": "747c5b6bff61d1831a4ae491393f8b00f181af622d23c9cacc7bb3b4df7783f5",
+  "source_code_sha": "c535f3b2e8112566eee2adc20c2d3f2a564b6c7b693cfd33694dfcb1adbcdc00",
+  "baseline": "fixed_propagated_ellipse",
+  "geometry": {
+    "combined_radius_m": 2,
+    "horizon_s": 3,
+    "footprint_sensitivity_m": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "ellipse_test": "exact Euclidean point-to-ellipse distance vs combined radius; outer circle ablation; discrete annotation evaluation times",
+    "unknown": "fresh metric or prediction unavailable => unknown; missing reference excludes scoring; possible is ambiguity, not positive event"
+  },
+  "confirmation_gates": {
+    "aggregate_joint_coverage_min": 0.88,
+    "group_coverage_min": 0.8,
+    "minimum_group_n": 100,
+    "mean_area_ratio_max": 0.9,
+    "minimum_logs": 4,
+    "conflict_positive_unique_track_min": 30,
+    "conflict_positive_log_min": 4
+  },
+  "cohort_audit_sha": "cf774459e0dfb6c25946a73dc2fde895f8bd5cd024a552f275079ae9bbd3a9f2",
+  "eligible_logs": 0,
+  "eligible_scenes": 0,
+  "confirmation_accessed": false
+}

@@ -20,3 +20,5 @@ Assignment boundary: uncertainty/coverage rather than collision probability; Pha
 8A first checkpoint: verified prior train and development archive input hashes and recorded frozen comparator source hashes. Worktree separate from Phase 7; upstream arrays remain read-only in Phase 7. Full eligibility, occlusion contract, feature/schema checks and new log audit remain to be completed.
 
 2026-12-16 A–E execution checkpoint complete; evidence and limitations in phase8_AE_checkpoint.md. No final acceptance or confirmation. Metadata-only candidate inventory needs further exposure audit.
+
+2026-12-16: 8F complete. 8G frozen but blocked pending a genuinely new dataset/log-disjoint cohort or explicitly revised scientific scope. No confirmation accessed; 8H and report pending.
