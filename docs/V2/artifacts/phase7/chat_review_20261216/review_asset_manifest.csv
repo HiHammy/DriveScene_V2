@@ -1,0 +1,95 @@
+id,title,kind,path,source
+F01,Observed motion to future positions,conceptual,figures/F01.png,conceptual road diagram
+F02,Six-step trajectory,conceptual,figures/F02.png,plot_sources/F02.csv
+F03a,Constant velocity versus acceleration,conceptual,figures/F03a.png,plot_sources/interactive_cv_all_states.csv
+F03b,Constant velocity versus acceleration,conceptual,figures/F03b.png,plot_sources/interactive_cv_all_states.csv
+F03c,Constant velocity versus acceleration,conceptual,figures/F03c.png,plot_sources/interactive_cv_all_states.csv
+F03,Quadratic model error,conceptual,figures/F03.png,plot_sources/F03.csv
+F04,Causal forecast pipeline,conceptual,figures/F04.png,Conceptual design; not measured
+F05,Anchor bias,conceptual,figures/F05.png,plot_sources/F05.csv
+F06,"Static MLP, GRU and LSTM architecture",conceptual,figures/F06.png,Conceptual design; not measured
+F07,Original training: six kinematic baselines,measured,figures/F07.png,plot_sources/F07.csv
+F08,Original out-of-fold neural comparison,measured,figures/F08.png,plot_sources/F08.csv
+F09,Original development: model and history stress,measured,figures/F09.png,plot_sources/F09.csv
+F10,Original sealed diagnostic test,measured,figures/F10.png,plot_sources/F10.csv
+F11,Original sealed test: absolute position error,measured,figures/F11.png,plot_sources/F11.csv
+F12,Development learning curves,measured,figures/F12.png,plot_sources/F12.csv
+F13,Fresh confirmation: motion prediction,measured,figures/F13.png,plot_sources/F13.csv
+F14,Fresh confirmation: absolute prediction,measured,figures/F14.png,plot_sources/F14.csv
+F15,Horizon dependence,measured,figures/F15.png,plot_sources/F15.csv
+F16,Motion group dependence,measured,figures/F16.png,plot_sources/F16.csv
+F17,Paired log uncertainty,measured,figures/F17.png,plot_sources/F17.csv
+F18,Paired log uncertainty,measured,figures/F18.png,plot_sources/F18.csv
+F19,Original neural training loss,measured,figures/F19.png,plot_sources/F19.csv
+CAM01_original,Improved original,actual_camera,camera_originals/scene-1108_frame28_track22.jpg,samples/CAM_FRONT/n015-2018-11-21-19-58-31+0800__CAM_FRONT__1542801668162460.jpg
+CAM01_overlay,Improved overlay,measured_overlay,camera_overlays/scene-1108_frame28_track22.png,samples/CAM_FRONT/n015-2018-11-21-19-58-31+0800__CAM_FRONT__1542801668162460.jpg
+F20,Improved measured trajectory,measured,figures/F20.png,plot_sources/camera_case_trajectory_points.csv
+CAM02_original,Near parity original,actual_camera,camera_originals/scene-0369_frame18_track1.jpg,samples/CAM_FRONT/n015-2018-08-03-15-00-36+0800__CAM_FRONT__1533280085662460.jpg
+CAM02_overlay,Near parity overlay,measured_overlay,camera_overlays/scene-0369_frame18_track1.png,samples/CAM_FRONT/n015-2018-08-03-15-00-36+0800__CAM_FRONT__1533280085662460.jpg
+F21,Near parity measured trajectory,measured,figures/F21.png,plot_sources/camera_case_trajectory_points.csv
+CAM03_original,Regressed original,actual_camera,camera_originals/scene-0371_frame17_track19.jpg,samples/CAM_FRONT/n015-2018-08-03-15-00-36+0800__CAM_FRONT__1533280162162460.jpg
+CAM03_overlay,Regressed overlay,measured_overlay,camera_overlays/scene-0371_frame17_track19.png,samples/CAM_FRONT/n015-2018-08-03-15-00-36+0800__CAM_FRONT__1533280162162460.jpg
+F22,Regressed measured trajectory,measured,figures/F22.png,plot_sources/camera_case_trajectory_points.csv
+F23,Anchor error distribution,measured,figures/F23.png,plot_sources/paired_trajectory_errors.csv
+E7_1,Equation 7.1,equation,equations/E7_1.png,equations/equations.tex
+E7_2,Equation 7.2,equation,equations/E7_2.png,equations/equations.tex
+E7_3,Equation 7.3,equation,equations/E7_3.png,equations/equations.tex
+E7_4,Equation 7.4,equation,equations/E7_4.png,equations/equations.tex
+E7_5,Equation 7.5,equation,equations/E7_5.png,equations/equations.tex
+E7_6,Equation 7.6,equation,equations/E7_6.png,equations/equations.tex
+E7_7,Equation 7.7,equation,equations/E7_7.png,equations/equations.tex
+E7_8,Equation 7.8,equation,equations/E7_8.png,equations/equations.tex
+E7_9,Equation 7.9,equation,equations/E7_9.png,equations/equations.tex
+E7_10,Equation 7.10,equation,equations/E7_10.png,equations/equations.tex
+E7_11,Equation 7.11,equation,equations/E7_11.png,equations/equations.tex
+E7_12,Equation 7.12,equation,equations/E7_12.png,equations/equations.tex
+E7_13,Equation 7.13,equation,equations/E7_13.png,equations/equations.tex
+E7_14,Equation 7.14,equation,equations/E7_14.png,equations/equations.tex
+E7_15,Equation 7.15,equation,equations/E7_15.png,equations/equations.tex
+E7_16,Equation 7.16,equation,equations/E7_16.png,equations/equations.tex
+E7_17,Equation 7.17,equation,equations/E7_17.png,equations/equations.tex
+E7_18,Equation 7.18,equation,equations/E7_18.png,equations/equations.tex
+E7_19,Equation 7.19,equation,equations/E7_19.png,equations/equations.tex
+E7_20,Equation 7.20,equation,equations/E7_20.png,equations/equations.tex
+E7_21,Equation 7.21,equation,equations/E7_21.png,equations/equations.tex
+E7_22,Equation 7.22,equation,equations/E7_22.png,equations/equations.tex
+E7_23,Equation 7.23,equation,equations/E7_23.png,equations/equations.tex
+E7_24,Equation 7.24,equation,equations/E7_24.png,equations/equations.tex
+E7_25,Equation 7.25,equation,equations/E7_25.png,equations/equations.tex
+E7_26,Equation 7.26,equation,equations/E7_26.png,equations/equations.tex
+E7_27,Equation 7.27,equation,equations/E7_27.png,equations/equations.tex
+E7_28,Equation 7.28,equation,equations/E7_28.png,equations/equations.tex
+E7_29,Equation 7.29,equation,equations/E7_29.png,equations/equations.tex
+E7_30,Equation 7.30,equation,equations/E7_30.png,equations/equations.tex
+E7_31,Equation 7.31,equation,equations/E7_31.png,equations/equations.tex
+T01,Original training kinematic comparison,table,tables/T01.png,plot_sources/T01.csv
+T02,Original sealed test,table,tables/T02.png,plot_sources/T02.csv
+T03,Expanded confirmation,table,tables/T03.png,plot_sources/T03.csv
+F24,Complete 12-phase roadmap,conceptual,figures/F24.png,DriveScene_v2_Assignment.pdf
+F25,Padded sequence and validity mask,conceptual,figures/F25.png,Conceptual 5 x 5 sequence; feature_schema.json
+F26,Parallel static and recurrent branches,conceptual,figures/F26.png,phase7_temporal_train.py; MLP-only skips sequence branch
+F27,LSTM memory cell,conceptual,figures/F27.png,conceptual LSTM update; not measured
+F28,Trainable parameter counts,measured,figures/F28.png,temporal_train_summary.json
+F29,Trajectory dataset scaling,measured,figures/F29.png,data summaries
+F30,Original training eligibility,measured,figures/F30.png,train_summary.json
+F31,8-fold grouped validation,conceptual,figures/F31.png,conceptual fold layout
+F32,12-fold grouped validation,conceptual,figures/F32.png,conceptual fold layout
+T04,Partition design,table,tables/T04.png,plot_sources/T04.csv
+T05,46 static feature categories,table,tables/T05.png,plot_sources/T05.csv
+T06,Neural training protocol,table,tables/T06.png,plot_sources/T06.csv
+T07,Frozen model promotion criteria,table,tables/T07.png,plot_sources/T07.csv
+T08,Original neural OOF,table,tables/T08.png,plot_sources/T08.csv
+T09,Original development,table,tables/T09.png,plot_sources/T09.csv
+T10,Expanded supported window counts,table,tables/T10.png,plot_sources/T10.csv
+T11,Nested scale subsets,table,tables/T11.png,plot_sources/T11.csv
+T12,Final expanded LSTM promotion gates,table,tables/T12.png,plot_sources/T12.csv
+T13,Measured trajectory examples,table,tables/T13.png,plot_sources/T13.csv
+T14,Complete roadmap,table,tables/T14.png,plot_sources/T14.csv
+T15,Forecast horizons,table,tables/T15.png,plot_sources/T15.csv
+T16,Evaluation metrics,table,tables/T16.png,plot_sources/T16.csv
+E7_S1,Equation 7.S1,equation,equations/E7_S1.png,equations/equations.tex
+E7_S2,Equation 7.S2,equation,equations/E7_S2.png,equations/equations.tex
+E7_S4,Equation 7.S4,equation,equations/E7_S4.png,equations/equations.tex
+E7_S5,Equation 7.S5,equation,equations/E7_S5.png,equations/equations.tex
+E7_S3,Equation 7.S3,equation,equations/E7_S3.png,equations/equations.tex
+CAM_sheet,Actual camera cases contact sheet,measured_overlay,figures/camera_contact_sheet.png,camera_cases.csv + overlays
