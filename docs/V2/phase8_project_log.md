@@ -11,3 +11,5 @@
 8G transfer evaluation finished: 113 scenes, 14 logs, 4538 keyframes. 7892 reference-supported windows. Numeric uncertainty gates pass=True; no strict independent claim or affirmative conflict promotion. Full evidence in phase8_G_checkpoint.md. 8H pending.
 
 2026-12-16: Phase8H in-chat technical review draft and measured/illustrative assets assembled. Four selected transfer scenes, eight videos (paired camera-only and annotated), 159 byte-identical original camera keyframes, 23 figure PNGs and 12 equation PNGs. Full hashes and Windows mirror verified. See phase8_H_review_draft.md. PDF NOT created; awaiting user review/approval. No Phase9 work.
+
+Phase8H supplemental camera-only stills and full formula ledger archived and mirrored. 64 equations PNG+SVG+LaTeX (in addition to original 12 equation panels); original camera JPEG hashes verified. Existing 8 videos and 159 source frames retained. No report PDF.
