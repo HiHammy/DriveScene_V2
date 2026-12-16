@@ -1,0 +1,342 @@
+{
+  "scope": "Development diagnostic only, TTL2 candidate hypotheses with prior velocity history, reference projected support, natural and masked separately. Raw surface anchor plus causal velocity; no updates on missing rows. Does not evaluate candidate relevance or full physical centroids. Covariance is uncalibrated KF proxy, not covariance of raw-anchored point. No learned gate application. No test.",
+  "counts": {
+    "measurement_updates": 14437,
+    "nonmeasurement_rows": 7336,
+    "hypothesis_rows": 7336,
+    "velocity_history": 6178,
+    "supported_with_history": 1656,
+    "no_velocity_history": 1158
+  },
+  "comparison": [
+    {
+      "scenario": "natural",
+      "age_bin": "all",
+      "method": "hold",
+      "n": 199,
+      "mean_error_m": 4.798932457091102,
+      "rmse_m": 6.788491512742178,
+      "median_m": 3.324695612793267
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "all",
+      "method": "cv_raw_anchor",
+      "n": 199,
+      "mean_error_m": 4.92626527650136,
+      "rmse_m": 6.370774100938618,
+      "median_m": 3.799402671557191
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "all",
+      "method": "cv_scaled_025",
+      "n": 199,
+      "mean_error_m": 4.596347537505828,
+      "rmse_m": 6.41912156818227,
+      "median_m": 3.1441245653920546
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "0-0.75",
+      "method": "hold",
+      "n": 135,
+      "mean_error_m": 3.9918513131512943,
+      "rmse_m": 5.5667149920249575,
+      "median_m": 2.901028010708505
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "0-0.75",
+      "method": "cv_raw_anchor",
+      "n": 135,
+      "mean_error_m": 4.292956817461172,
+      "rmse_m": 5.715492749455037,
+      "median_m": 2.930736390192112
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "0-0.75",
+      "method": "cv_scaled_025",
+      "n": 135,
+      "mean_error_m": 3.931558714533143,
+      "rmse_m": 5.486263421203809,
+      "median_m": 2.726996068025093
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "0.75-1.25",
+      "method": "hold",
+      "n": 40,
+      "mean_error_m": 5.225201163026986,
+      "rmse_m": 7.373634223635307,
+      "median_m": 4.137249047392947
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "0.75-1.25",
+      "method": "cv_raw_anchor",
+      "n": 40,
+      "mean_error_m": 5.215053699209402,
+      "rmse_m": 6.466753553260547,
+      "median_m": 4.266344040349159
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "0.75-1.25",
+      "method": "cv_scaled_025",
+      "n": 40,
+      "mean_error_m": 4.877526314473317,
+      "rmse_m": 6.874703434215628,
+      "median_m": 3.5763918136389083
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "1.25-2.05",
+      "method": "hold",
+      "n": 24,
+      "mean_error_m": 8.628316048526045,
+      "rmse_m": 10.825121028593106,
+      "median_m": 5.999268006688619
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "1.25-2.05",
+      "method": "cv_raw_anchor",
+      "n": 24,
+      "mean_error_m": 8.007311320755692,
+      "rmse_m": 9.114969283235132,
+      "median_m": 6.928588840516676
+    },
+    {
+      "scenario": "natural",
+      "age_bin": "1.25-2.05",
+      "method": "cv_scaled_025",
+      "n": 24,
+      "mean_error_m": 7.867153371781353,
+      "rmse_m": 9.67380628564742,
+      "median_m": 6.840098581784724
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "all",
+      "method": "hold",
+      "n": 1457,
+      "mean_error_m": 6.3020229887702275,
+      "rmse_m": 8.571314890879746,
+      "median_m": 4.612652479421152
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "all",
+      "method": "cv_raw_anchor",
+      "n": 1457,
+      "mean_error_m": 6.183606111132428,
+      "rmse_m": 8.312885162487074,
+      "median_m": 4.432785620336074
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "all",
+      "method": "cv_scaled_025",
+      "n": 1457,
+      "mean_error_m": 6.013922254909568,
+      "rmse_m": 8.087404676678522,
+      "median_m": 4.565079805111906
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "0-0.75",
+      "method": "hold",
+      "n": 736,
+      "mean_error_m": 4.8159209978656055,
+      "rmse_m": 6.482491337824733,
+      "median_m": 3.6512714933286325
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "0-0.75",
+      "method": "cv_raw_anchor",
+      "n": 736,
+      "mean_error_m": 5.020790610891269,
+      "rmse_m": 6.74346657995185,
+      "median_m": 3.7519248567198114
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "0-0.75",
+      "method": "cv_scaled_025",
+      "n": 736,
+      "mean_error_m": 4.750587055794068,
+      "rmse_m": 6.438071902845415,
+      "median_m": 3.501895310811846
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "0.75-1.25",
+      "method": "hold",
+      "n": 366,
+      "mean_error_m": 6.398985261746758,
+      "rmse_m": 8.320059228863403,
+      "median_m": 5.311452689314132
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "0.75-1.25",
+      "method": "cv_raw_anchor",
+      "n": 366,
+      "mean_error_m": 6.214575022389188,
+      "rmse_m": 8.166271756825179,
+      "median_m": 4.534508859762431
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "0.75-1.25",
+      "method": "cv_scaled_025",
+      "n": 366,
+      "mean_error_m": 6.072429809776541,
+      "rmse_m": 7.9339224717451895,
+      "median_m": 4.858016013177187
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "1.25-2.05",
+      "method": "hold",
+      "n": 355,
+      "mean_error_m": 9.283101505379785,
+      "rmse_m": 11.95974429750773,
+      "median_m": 6.9670083343078915
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "1.25-2.05",
+      "method": "cv_raw_anchor",
+      "n": 355,
+      "mean_error_m": 8.562472552421218,
+      "rmse_m": 10.981122561357852,
+      "median_m": 6.616357808888137
+    },
+    {
+      "scenario": "masked",
+      "age_bin": "1.25-2.05",
+      "method": "cv_scaled_025",
+      "n": 355,
+      "mean_error_m": 8.572798146367866,
+      "rmse_m": 10.844842488973816,
+      "median_m": 7.272634920246845
+    },
+    {
+      "scenario": "all",
+      "age_bin": "all",
+      "method": "hold",
+      "n": 1656,
+      "mean_error_m": 6.121397979226662,
+      "rmse_m": 8.377156451385565,
+      "median_m": 4.440237855484273
+    },
+    {
+      "scenario": "all",
+      "age_bin": "all",
+      "method": "cv_raw_anchor",
+      "n": 1656,
+      "mean_error_m": 6.032512617115774,
+      "rmse_m": 8.104144761166978,
+      "median_m": 4.2774532057743935
+    },
+    {
+      "scenario": "all",
+      "age_bin": "all",
+      "method": "cv_scaled_025",
+      "n": 1656,
+      "mean_error_m": 5.843573602274699,
+      "rmse_m": 7.905561543964073,
+      "median_m": 4.448646233986624
+    },
+    {
+      "scenario": "all",
+      "age_bin": "0-0.75",
+      "method": "hold",
+      "n": 871,
+      "mean_error_m": 4.688194927330092,
+      "rmse_m": 6.349206932841103,
+      "median_m": 3.589134385639944
+    },
+    {
+      "scenario": "all",
+      "age_bin": "0-0.75",
+      "method": "cv_raw_anchor",
+      "n": 871,
+      "mean_error_m": 4.907980551059968,
+      "rmse_m": 6.59463835202834,
+      "median_m": 3.6219046200443166
+    },
+    {
+      "scenario": "all",
+      "age_bin": "0-0.75",
+      "method": "cv_scaled_025",
+      "n": 871,
+      "mean_error_m": 4.623642364553857,
+      "rmse_m": 6.299970955249145,
+      "median_m": 3.2795628804661807
+    },
+    {
+      "scenario": "all",
+      "age_bin": "0.75-1.25",
+      "method": "hold",
+      "n": 406,
+      "mean_error_m": 6.283341508178307,
+      "rmse_m": 8.231649001585858,
+      "median_m": 5.154415360650126
+    },
+    {
+      "scenario": "all",
+      "age_bin": "0.75-1.25",
+      "method": "cv_raw_anchor",
+      "n": 406,
+      "mean_error_m": 6.116100015179357,
+      "rmse_m": 8.014851057354127,
+      "median_m": 4.534508859762431
+    },
+    {
+      "scenario": "all",
+      "age_bin": "0.75-1.25",
+      "method": "cv_scaled_025",
+      "n": 406,
+      "mean_error_m": 5.954705327480656,
+      "rmse_m": 7.8359267861300035,
+      "median_m": 4.745604058314621
+    },
+    {
+      "scenario": "all",
+      "age_bin": "1.25-2.05",
+      "method": "hold",
+      "n": 379,
+      "mean_error_m": 9.241637518666092,
+      "rmse_m": 11.891106029445963,
+      "median_m": 6.9670083343078915
+    },
+    {
+      "scenario": "all",
+      "age_bin": "1.25-2.05",
+      "method": "cv_raw_anchor",
+      "n": 379,
+      "mean_error_m": 8.527317223766937,
+      "rmse_m": 10.872452866053743,
+      "median_m": 6.616357808888137
+    },
+    {
+      "scenario": "all",
+      "age_bin": "1.25-2.05",
+      "method": "cv_scaled_025",
+      "n": 379,
+      "mean_error_m": 8.5281135168426,
+      "rmse_m": 10.774462469378692,
+      "median_m": 7.20640542860051
+    }
+  ],
+  "sha256": {
+    "comparison.csv": "23760dc2213adde51b5f8f080591bca7d108e3ff3d9cb06f7148862e5247df19",
+    "source_manifest.csv": "685bec5728b2289243eaa67b78908ec1056b8a3e1c8bc5b0af62eff2467a2ae9",
+    "predictions.csv": "f3f2b1ed75839c350a2284ae9dcbe03b6eab84c5bad4a2e414fc65a9b938554b"
+  }
+}

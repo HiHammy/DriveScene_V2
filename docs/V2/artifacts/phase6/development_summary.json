@@ -1,0 +1,81 @@
+{
+  "scope": "Phase6 development diagnostic only. No model selection or development/test scoring. Reference is sample-timestamp finite difference, camera timestamp offset retained. Common valid history subset. Ego rate uses backward pose derivative; reference rate uses same ego velocity, true annotation LOS vs measured surface LOS.",
+  "counts": {
+    "observed": 3456,
+    "current_metric": 3456,
+    "hypothesis_not_update": 1327
+  },
+  "scenes": [
+    "scene-0517",
+    "scene-0518",
+    "scene-0515",
+    "scene-0514",
+    "scene-1020",
+    "scene-1023",
+    "scene-1022",
+    "scene-1021",
+    "scene-1018",
+    "scene-0288",
+    "scene-0305",
+    "scene-0300",
+    "scene-0290",
+    "scene-0303",
+    "scene-0476",
+    "scene-0465",
+    "scene-0462",
+    "scene-0479",
+    "scene-0468"
+  ],
+  "frames": 768,
+  "comparison": [
+    {
+      "method": "zero",
+      "n": 1727,
+      "vector_mae_mps": 3.2289481290200372,
+      "vector_rmse_mps": 5.4727342277388695,
+      "speed_mae_mps": 3.2289481290200372,
+      "closing_mae_mps": 3.0097988307977768
+    },
+    {
+      "method": "fd",
+      "n": 1727,
+      "vector_mae_mps": 4.760829420848938,
+      "vector_rmse_mps": 7.490458905069842,
+      "speed_mae_mps": 4.262077127285222,
+      "closing_mae_mps": 4.590355103962333
+    },
+    {
+      "method": "ema",
+      "n": 1727,
+      "vector_mae_mps": 3.4005887213524018,
+      "vector_rmse_mps": 5.101328257869102,
+      "speed_mae_mps": 2.972841580295031,
+      "closing_mae_mps": 3.2284604445988023
+    },
+    {
+      "method": "wls",
+      "n": 1727,
+      "vector_mae_mps": 3.603391965484704,
+      "vector_rmse_mps": 5.4234244376833205,
+      "speed_mae_mps": 3.1740006046113547,
+      "closing_mae_mps": 3.421560999142814
+    },
+    {
+      "method": "cv_kf",
+      "n": 1727,
+      "vector_mae_mps": 3.00995695505018,
+      "vector_rmse_mps": 4.357742355754984,
+      "speed_mae_mps": 2.6745392839971496,
+      "closing_mae_mps": 2.814045147546535
+    }
+  ],
+  "timing_abs_max_s": 0.040008,
+  "sha256": {
+    "motion_rows.csv": "3eb0e87a087699feafd6677b007b30b7efa2b7325cc4d1a8e7a0a6558f021fb9",
+    "comparison.csv": "0da859d5acfbc02e960e8691d3435128a740291bd882e04b654a11652557925b",
+    "source_manifest.csv": "9e9320926f73dc5c6dfb5e76cc3a35e068bcd3e22a9f79d968519df78828af98",
+    "selftest.json": "4362971d0fb9f880784a90c88798f965b30c275779f96906c42fbac41f703394",
+    "frame_timing.csv": "06a5998efafdb4f52fe2765c266c8d5ac5d23bae8bc1937c784ae59cea2c457a",
+    "measurement_rows.csv": "27ab0d33f7add59a29ea492496a6485625af1c4d4cd034418e42cd07557646c1"
+  }
+}

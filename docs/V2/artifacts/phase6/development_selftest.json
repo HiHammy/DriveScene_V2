@@ -1,0 +1,4 @@
+{
+  "passed": 5,
+  "scope": "first observation, exact constant velocity FD/WLS, irregular time, ego closing, gap reset"
+}
