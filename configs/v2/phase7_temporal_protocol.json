@@ -1,0 +1,21 @@
+{
+  "scope": "Phase7C train-only grouped temporal regression, freeze before model fit.",
+  "split_sha": "44c70836e5f5661c7acbea0774805ef8bcd2d592ae7ff47ccf180d3acba9de27",
+  "baseline_protocol_sha": "245438469b4b20a3b12d79665e664516f1f767a7f8dbadc4bf0851015b45f94c",
+  "source_sha": "b3ef086727f33de24641c70909ed55908a95a18ceea060dc9d51932401433f25",
+  "models": [
+    "MLP static 46->48->32",
+    "GRU 5->32 plus static encoder",
+    "LSTM 5->32 plus static encoder"
+  ],
+  "history": "Up to 5 genuine measurements within 2.05 s, current yaw-aligned displacement from current measured point, relative time, sigma and range; pad and mask. No HGB feature to avoid stacked OOF leakage.",
+  "decoder": "Shared query-conditioned MLP, 48 hidden units, outputs local average velocity times query elapsed time. Six future steps. Reference displacement starts at sample anchor; predictions start at measured surface and camera timestamp; offset retained.",
+  "training": "Eight recording-log held-out folds, fit-only static and valid sequence scaling, fixed 30 epochs AdamW lr .002 wd .001 batch <=128 seed42 CPU single thread, smooth L1 beta1 plus .5 endpoint loss, grad clip 5. Refit all training after OOF. No early stop or dev access.",
+  "gates": [
+    "3s displacement ADE and FDE each >=5% lower than best hold or HGB",
+    "3s absolute ADE/FDE each <=102% HGB",
+    "moving 3s displacement FDE <=105% best HGB or CVKF"
+  ],
+  "selection": "lowest displacement ADE among qualified, or diagnostic candidate if none; no promotion before dev and test.",
+  "caveats": "Phase6 upstream selections are fixed but not nested in Phase7 train folds. HGB OOF comparator only. No learned interaction, map context, calibrated uncertainty, multimodal future or autonomous control."
+}
