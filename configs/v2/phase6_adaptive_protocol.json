@@ -1,0 +1,15 @@
+{
+  "scope": "Train-only grouped adaptive candidate selection. Development untouched until train selection frozen.",
+  "features": "19 causal features; raw position history, baseline velocities, uncertainty/range, class. No reference-derived features.",
+  "candidates": [
+    "zero",
+    "cv_kf",
+    "noise-normalized shrinkage c=.5,1,2",
+    "KF speed gate c=.5,1,2",
+    "fixed shrink .25,.5,.75",
+    "logistic soft and hard .3,.5,.7"
+  ],
+  "learning": "Leave-one-recording-log-out predictions on 8 training logs; binary speed >=2 m/s; fit standardization and logistic C=1 only inside fold. Refit full train for development.",
+  "selection": "Best heuristic and best learned by pooled train OOF vector MAE, freeze both plus zero and CVKF. Development gates: pooled vector AND radial closing error >=5% improvement vs zero; retain >=50% of moving subgroup CVKF gain relative zero; stationary subgroup error <=1.25 m/s. No test selection yet.",
+  "caveats": "Reference speed from sample timestamps, camera offsets retained; score not calibrated. Common current-metric/history rows only. No stale hypotheses as measurements."
+}
