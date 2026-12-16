@@ -1,0 +1,28 @@
+{
+  "frames": 80,
+  "layer_counts": {
+    "observed": {
+      "actor_points": 667,
+      "cells": 664,
+      "observed_free": 7,
+      "observed_occupied": 354,
+      "observed_unknown": 303,
+      "reference_free": 10,
+      "reference_occupied": 198,
+      "reference_unknown": 456
+    },
+    "hypothesis": {
+      "actor_points": 155,
+      "cells": 155,
+      "observed_free": 7,
+      "observed_occupied": 20,
+      "observed_unknown": 128,
+      "reference_free": 9,
+      "reference_occupied": 24,
+      "reference_unknown": 122
+    }
+  },
+  "grid_state_parity": true,
+  "shard_hashes_verified": true,
+  "scope": "Natural gap pilot. Actor point layers remain separate. Observed status means current 2D detection; metric_age_s is separate and point may be filtered or stale. Cell overlap, not dense occupancy truth. No new test."
+}
