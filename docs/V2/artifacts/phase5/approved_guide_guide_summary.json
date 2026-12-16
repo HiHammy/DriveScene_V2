@@ -1,0 +1,32 @@
+{
+  "pages": 87,
+  "original_required": 105,
+  "additional_raw_photos": 9,
+  "verified_items": 114,
+  "distinct_visuals": 114,
+  "bytes": 24147907,
+  "sha256": "a40194479888246ed467720c272a4787155dc5e519065ca4425e5af7897b02a2",
+  "scope": "All saved visual IDs explicitly rendered, page captions and image presence verified. All actual PDF pages rasterized. Prior 105 unchanged; nine additional unmodified source photos. No new experiments or threshold tuning.",
+  "qa": "All 87 actual PDF pages rasterized; all page contact sheets and enlarged equation/camera page samples inspected. All 114 image captions and image-presence checks passed. 105 earlier asset hashes unchanged. No exhaustive new independent factual audit.",
+  "windows_pdf": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase5_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase5_Technical_Study_Guide.pdf",
+  "original_camera_photos": 10,
+  "measured_camera_overlays": 9,
+  "camera_example_pages": [
+    41,
+    42,
+    43,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    59,
+    60,
+    61
+  ],
+  "visual_index_pages": [
+    81,
+    87
+  ]
+}
