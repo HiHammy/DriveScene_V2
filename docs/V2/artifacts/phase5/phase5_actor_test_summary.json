@@ -1,0 +1,58 @@
+{
+  "scenes": 25,
+  "keyframes": 1000,
+  "selected": {
+    "model": "mlp",
+    "threshold": 0.2,
+    "supported": 1753,
+    "retention": 0.9706533776301218,
+    "unsupported": 3001,
+    "unsupported_reduction": 0.20566437268395976,
+    "out_of_projection": 662,
+    "hypotheses": 5416,
+    "qualified": 1
+  },
+  "test_retention": 0.9308970099667774,
+  "test_unsupported_reduction": 0.27677873338545744,
+  "test_auc": 0.9110772162584189,
+  "test_ap": 0.8878755957976074,
+  "labeled_count": 3339,
+  "unknown_count": 2518,
+  "duplicate_outputs": 0,
+  "observed_exact_parity": true,
+  "retention_ci95": [
+    0.8640192539109507,
+    0.9617898441427853
+  ],
+  "unsupported_reduction_ci95": [
+    0.129939718687207,
+    0.3433752559227844
+  ],
+  "log_count": 5,
+  "gate_pass": true,
+  "baseline": {
+    "gap_frames": "all",
+    "variant": "ttl_20",
+    "supported_projected": 1813,
+    "supported_emitted": 1505,
+    "annotation_absent_emitted": 40,
+    "unanchored_hypotheses": 2518,
+    "out_of_projection_emitted": 1794,
+    "hypotheses": 5857,
+    "observed": 9129,
+    "supported_coverage": 0.8301158301158301
+  },
+  "learned": {
+    "gap_frames": "all",
+    "variant": "learned_selected",
+    "supported_projected": 1813,
+    "supported_emitted": 1401,
+    "annotation_absent_emitted": 25,
+    "unanchored_hypotheses": 1825,
+    "out_of_projection_emitted": 672,
+    "hypotheses": 3923,
+    "observed": 9129,
+    "supported_coverage": 0.7727523441809157
+  },
+  "scope": "Phase5-specific test; scene-level new per documented allocation audit, prior project log exposure. Bootstrap 5 clusters; uncertainty limited. Unknowns are not true negatives. No post-test tuning. Metric/association unchanged; no physical extent or calibrated existence claim."
+}

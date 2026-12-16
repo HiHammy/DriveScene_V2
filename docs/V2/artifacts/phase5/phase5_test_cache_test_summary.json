@@ -1,0 +1,13 @@
+{
+  "keyframes": 1000,
+  "camera_frames": 1000,
+  "detections": 5358,
+  "reference_rows": 4231,
+  "valid_metric": 5355,
+  "bytes": 14432117,
+  "elapsed_s": 125.33049880996987,
+  "cohort": "test",
+  "scenes": 25,
+  "peak_torch_allocated_bytes": 618088448,
+  "wall_s": 125.34590441999899
+}

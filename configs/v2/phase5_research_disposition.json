@@ -1,0 +1,23 @@
+{
+  "selected": "Phase5 actor-centric TTL2 + MLP relevance gate",
+  "threshold": 0.2,
+  "selection_sha": "5ce279d3e4a476bc64f5394fee308a0964cb19afe93422032bc21a6d4ab198d0",
+  "test_audit_sha": "690f6c290e4fe99dbe05a62914b705de79598bc65133a9d41f709740185c2096",
+  "point_estimate_gate_pass": true,
+  "qualification": "Promising research integration only; both 5-log bootstrap CIs cross thresholds. No production, calibrated existence, physical centroid, full footprint, independent-project-log or reidentification claims.",
+  "phase6_input": "Keep current observed metric point and metric age/source separate from hypotheses. Never treat memory points as current measurements. DS-A remains frozen, phase3 grid unchanged.",
+  "test_consumed": true,
+  "phase6_started": false,
+  "evidence": {
+    "files": 2399,
+    "bytes": 163516579,
+    "sha256_verified": true,
+    "scope": "Local Windows mirror, not independent off-device backup."
+  },
+  "graphics": {
+    "files": 91,
+    "bytes": 15411229,
+    "sha256_verified": true,
+    "scope": "Local Windows mirror, not independent off-device backup."
+  }
+}

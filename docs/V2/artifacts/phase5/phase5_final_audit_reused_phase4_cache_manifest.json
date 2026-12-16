@@ -1,0 +1,614 @@
+[
+  {
+    "scene": "scene-0207",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0207/summary.json",
+    "summary_sha": "8917bdd01f13d17e01e019b0c8ce2030ef01b1f73fc518e11e61058e6e429fdc",
+    "sha256": {
+      "frames.csv": "65bc008467339a63c0c7990cc513db3a3978bc217a2cf23c767ea7e64ef5d279",
+      "appearance_embeddings.npy": "9d62a8203dde720eaacef00551d99d16d7017a313984be39e5a13fe125cc91c5",
+      "frame_geometry.json": "93db5e79ff7c9a1ab66c405e89d0f81eea57f5ec6f4c0e8a8711daf3af9d619f",
+      "references.csv": "2b4b45e8197381604b500472c8033d815414ac590d22fe9e6c2e3ae851011a92",
+      "detections.csv": "353732c4d4d7801115d2b9de7a510cebd8bbaa42461717e2779b0e1c5c0e0b89"
+    }
+  },
+  {
+    "scene": "scene-0203",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0203/summary.json",
+    "summary_sha": "c97c908a54ea4c3b42a5017f2962bc0f1f2f84708e991441dc2df58a4e775386",
+    "sha256": {
+      "frames.csv": "afa8094c7b1c313ec58e152d2e4c08d7d93a0d4f020832b3574dbb9e56faa554",
+      "appearance_embeddings.npy": "ff681f4bcd62b8123971f5248b1a3bff8a3a21bc982f1b3397882bd8afd0ea3f",
+      "frame_geometry.json": "458aa8cfe07e679faf78d05fda2df93a372a31b2bae4540abea7d6c9ae1255b9",
+      "references.csv": "f0f7773bd15c530bbab080cda07f257d6b3c6db5ed8873fec41bc18966765a38",
+      "detections.csv": "cdee6af0d527870ddbc75bc237139f360c6a5cc26893b296b87c4ef4d60df514"
+    }
+  },
+  {
+    "scene": "scene-0212",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0212/summary.json",
+    "summary_sha": "e57da3ec45d33f119593ea0fce1925a220d4a778a83f0f4c52a520199e01cb2f",
+    "sha256": {
+      "frames.csv": "a817914fe51a9bf34633b32fedf2924acc0dca40e0c9b11126e7779a35545d9a",
+      "appearance_embeddings.npy": "4335f6921afec58fdb9c53386ab44950d127253064828d6ecaab90c1023bc3bd",
+      "frame_geometry.json": "3b73254c0ec7e051df3bd01e07f23e96a908cf51afbcf24442461b4024a05072",
+      "references.csv": "074a812f1fd2cec2141582f395c7def736ecad1e8412917b8004de867df106b4",
+      "detections.csv": "3aff90cc2730113e5c1a30caa652ae8b4ae5c89c20def2c964d37741c0eb8851"
+    }
+  },
+  {
+    "scene": "scene-0199",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0199/summary.json",
+    "summary_sha": "94055e9be623e40b91dab2e585c76efcb8535bb2412c87ca687c74714c1b5691",
+    "sha256": {
+      "frames.csv": "5e38a10d74d3ec2571ad777f3232c5e4166c605f2fbba40e069046b30695734a",
+      "appearance_embeddings.npy": "1e09b76b5369bafcaa25ce0d3554a89a47a76b33a0d5fa919a8500cfc6a30669",
+      "frame_geometry.json": "63e61c81c8c1c75a0161012678cd2858f8fa968a99256cbeb2a672a4213f42e2",
+      "references.csv": "6ef3fffac3f538722e9a4f263df19c619167c538556734f3e2182b9774a7be1c",
+      "detections.csv": "a0f425819d2e8d17988e1330d6a55f4794bed636fc6758a7e7bd16d4f26c2c9f"
+    }
+  },
+  {
+    "scene": "scene-0509",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0509/summary.json",
+    "summary_sha": "d835814a28ef4a28a5f08a9c46556f3b300eba5fd64bcd14c244147ee4e8f67b",
+    "sha256": {
+      "frames.csv": "3e66f66f12a887ca3871f2c9be4e28257707d2c99b4495c236eaafa4e5fef628",
+      "appearance_embeddings.npy": "2a5aa36bfd2f28898862d4848c397761d866635f812e8038d88af593cfa3afd0",
+      "frame_geometry.json": "aa7a5be49eca28c95d625fa0f53ea4ea3a5755392f019a11c6050d8d5d5954a7",
+      "references.csv": "01e8d011d5d1d0f64f7835e322fb5c12ba66538d7c7e5d63321d3e12139f4e59",
+      "detections.csv": "03f4723db5020ff58ba8a745784b0e0de6e6ff5c89545fd9ea872b467e031120"
+    }
+  },
+  {
+    "scene": "scene-0499",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0499/summary.json",
+    "summary_sha": "35e15ad11a21f929cbe64dc9354d19e4b43bf8b5f330585c3005ad4ac7106159",
+    "sha256": {
+      "frames.csv": "d5cd0562507ddab6de373920b8ed7895c73f144f74a8750c2b01469e6af37437",
+      "appearance_embeddings.npy": "5b65f12a207576e1f3bfb123cabebe4292515c03ccf2642d323312a2c664903b",
+      "frame_geometry.json": "d150065dc46a3e5aa45bab5363e22da0d2b5aa8ed7179e26fe8b2d44aa3ec8d1",
+      "references.csv": "1a3f944934fe0c609b4cafa2ac4c58b276085c394994286243d0d0797db81e3a",
+      "detections.csv": "591e678d52c21bb09b3115468604f5058d96238be8f19572661ad74783574eed"
+    }
+  },
+  {
+    "scene": "scene-0504",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0504/summary.json",
+    "summary_sha": "e2a1652faa3fa899688afe0534d2e60536192a3155bafaf62f769996e4c9c828",
+    "sha256": {
+      "frames.csv": "dcf13a8c5555f1612ace9f0e469d2cce8c741c60186ae2e5429bba05ad6ead0e",
+      "appearance_embeddings.npy": "55fd31c0ffc9a04c3787552bc6ecc6aef019006dfed252fd516a8448951164c8",
+      "frame_geometry.json": "b2026b2bc8b1973a122cbabe5a7dbbf17dbcfb16bb22f205f6b8cc08832a2ea6",
+      "references.csv": "eb3ac304dddb5e8d14cbf9d5c93f478478ab678db45cc0db52b4d95b8ea130a3",
+      "detections.csv": "baf30a416908a2d9634752d368cd650d1cdd0f3d519bb364e8a116da019a2624"
+    }
+  },
+  {
+    "scene": "scene-0501",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0501/summary.json",
+    "summary_sha": "3bbf0a9aaf12903e6ab20c675dd7feeab376f85e26452251bc5108c0f89880bf",
+    "sha256": {
+      "frames.csv": "11f8569f255390c64cd53162ab4fa1d2d110fb0aa6978f0d30214dea12f58be9",
+      "appearance_embeddings.npy": "b47cf9de3b1c8a745a94494bbe084754ee7c392a786486a8f5d55ca50c7a8885",
+      "frame_geometry.json": "c31255fbcef6d60a2c188e181f81e3a9dfdf22850f60f5f102c8212df7651d71",
+      "references.csv": "c47380af28cdc2fc5651667783df351d4927a264b6d429162909cb8edc3c5174",
+      "detections.csv": "8f2a4b41c82e05103857e3981a9ff43686abebc8a5896113e5ccc2a809e9652d"
+    }
+  },
+  {
+    "scene": "scene-0152",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0152/summary.json",
+    "summary_sha": "0266721f1bc1b3531382555423d96ce44fd810d05e0291bb762b52afcfc026ae",
+    "sha256": {
+      "frames.csv": "d526aea8c45a1bbc721d35237a9e50bd92e7456a2558a09b003b27fc4f73c6d2",
+      "appearance_embeddings.npy": "1d474d6207beb1fbc21379dd5d192e551c9da888dda2e7ce6f68e4124cf936af",
+      "frame_geometry.json": "53a9c8ac90d670403fb1b96c6d3429e8163ad2639e461e0f08d5b4b1bbc45b5e",
+      "references.csv": "3ec5eda25fb56766bb2a7a7ee9a8a9f1937d09dfa2369d1aa495598aa8354587",
+      "detections.csv": "04106c14c6238737a1e3ac4d205792fd3bfc74588e6591084e4d95267bd40f1f"
+    }
+  },
+  {
+    "scene": "scene-0150",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0150/summary.json",
+    "summary_sha": "8c573642a7bc460ec057295154f6109786923a58136dbba74a1a4cfdc2bd10a4",
+    "sha256": {
+      "frames.csv": "4ae2855ac2b738b1d6d506ae7744682db708c63a5e0f55e22903f3cd35c84b14",
+      "appearance_embeddings.npy": "e96c51ba65736092e3a4a9da7025431fe404ce713871d9fbd386b607e8f0c356",
+      "frame_geometry.json": "fd70a0e7751110427cf668155fc93b957c392301bc9d80fc4566796124f829d9",
+      "references.csv": "4d859bdb0b3f8c1057a5ffba0c71b33fdd24e66b6dd43482d3755adfa8d791ba",
+      "detections.csv": "a106108c4c8ebf15e703078f7773232135555a089bb83037e672111539c1b60f"
+    }
+  },
+  {
+    "scene": "scene-0154",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0154/summary.json",
+    "summary_sha": "94b491f1cf1f4b0816eff5e12d0e5b1e1927efd025af457120ea666fc7c57be7",
+    "sha256": {
+      "frames.csv": "0fe303ad78b38d2c889c6e617389ff1402a769030844394772f04f8120a364d1",
+      "appearance_embeddings.npy": "eb0fad7d1e594b07cc50491b53c551d8ed5f455a0b7cdbeddd8050f925c537b7",
+      "frame_geometry.json": "03186916bfdaddec2eaf81509da89bbfa8a181fa5dc6f19599c331babfb171ff",
+      "references.csv": "5426b997d84c1a4946c6cf722a2bd0a51f89550aa4fb0bb8db9fbe151d159bfb",
+      "detections.csv": "63b20258d2a7136c8a6d356424cab9ceed087cf7bb59fe4647e12561ba0f33ca"
+    }
+  },
+  {
+    "scene": "scene-0149",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0149/summary.json",
+    "summary_sha": "0db147e03d52e79119114c94d3c130f53349407253bb01b84b4cfbc2232d7455",
+    "sha256": {
+      "frames.csv": "cfd1e52ba97fd81d32b72291f6a233ba18f0de10ca4cd35999e4b16471ea76b8",
+      "appearance_embeddings.npy": "cdc4b062419b795006e982ac806f4892d5289d4d0309cbfa7964e9465cd105b6",
+      "frame_geometry.json": "ae1ffdd2e21c48bfb8393af9996ebad1e13c9355337921b95ca9601dee587d3e",
+      "references.csv": "474a073ca20b4790c1d1e48bc4b91f5097afeb150e3edfbfd0de7274691d037d",
+      "detections.csv": "1ef960da627c904c9f04940a2fd85a013677fd203f72fc3cb2f2a10dee4f6b20"
+    }
+  },
+  {
+    "scene": "scene-0670",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0670/summary.json",
+    "summary_sha": "c91a320dfa9f1bbf2b26001f48a230792ce5be147c8358f9b5b9da2b11ff2e3d",
+    "sha256": {
+      "frames.csv": "a6e2906e2b78089b65ee5b7b77a468b7531ef1173d890ff47d5cb44578d6d495",
+      "appearance_embeddings.npy": "769b65e31deafc17baed019263a44bb8c05d3ca6e4ac0e3a40b36cb3e31ad73a",
+      "frame_geometry.json": "7bb757c8cbeb0b060e731dfd00c8f920309b80d5718bd6dd586642cd7db916e8",
+      "references.csv": "3cadca5e37450af253b3734f0817ff3e49a9f45b8420e76744bce34d380a933f",
+      "detections.csv": "c77e2118c388ae18117f859e70eb007c19d32d158d39ce785929db6d9a8e70b9"
+    }
+  },
+  {
+    "scene": "scene-0672",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0672/summary.json",
+    "summary_sha": "12d606a17ec1f2665f6513dc3852e2149c83febebdb1e33b6013c343eaa3a632",
+    "sha256": {
+      "frames.csv": "8b3068d5b86376b6528c6d9c340f3a9400369d5613083c7849d22ddfcf6b72a0",
+      "appearance_embeddings.npy": "9b80ed991cea3d4fce0e3ce9b72a517fa48abbc6d188a4031a13f154298c2af1",
+      "frame_geometry.json": "680b15ac8b29dd89b17f5f31cf2e9ef4bb9d257db76e06989082087837f9ac63",
+      "references.csv": "fd98c5244008e9bdeec5800b4d14f3fedc9d288138e708c48d264298cd049288",
+      "detections.csv": "64b4fd331e6017964dbdc90a01904d09e5eae184d58201444ef1f641e78218ef"
+    }
+  },
+  {
+    "scene": "scene-0674",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0674/summary.json",
+    "summary_sha": "b433ce96a848f63fa7a4c1d5486e22e42e27b93ba44acf5f0eeed5a328a123ce",
+    "sha256": {
+      "frames.csv": "3ef782b1c19a2168e31c25b29848f049c605e9d62097913db3c7e0dffc33ec33",
+      "appearance_embeddings.npy": "464fc605612f3c161c15c89fc63b2d9f8429b986b4b4e23033ab5c160999e8e5",
+      "frame_geometry.json": "7ab9dae7f0cae94bad37a1d9f88fffd555432cf8ce72e44d70383c3e2cef571a",
+      "references.csv": "494871dce75e742c0513e88ca9b100fe969fea3163120d529c112178dd4f3b5c",
+      "detections.csv": "f1a4a52d93c11f912343fc8c1315cd2cd77072836e1f48d83bbaafce72ad450d"
+    }
+  },
+  {
+    "scene": "scene-0671",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0671/summary.json",
+    "summary_sha": "15682b149153ed88ec64b3588864b2494f2bf10e20fa79b20f95ff13557f0e9b",
+    "sha256": {
+      "frames.csv": "7dd849361bf6c1b681d5df0cc87dd40b15305299f70eac67504b2a3e7a16d251",
+      "appearance_embeddings.npy": "8e8c4e8b57aedb70e65c53b475373951a587c6bec3c0859c7a9c5aa0eab41900",
+      "frame_geometry.json": "64c7c8ceb35142d947f4033a7d7253df89e1c8013665a1d2da5e6366933db1aa",
+      "references.csv": "eb862e59475c15a63eabe6acf919f2615114b13593fefd06dda8f8d4a7f6adba",
+      "detections.csv": "802e2513d6ff8807047069291dc3c1e6a456cd03d8ff1097420295b6e4c93c56"
+    }
+  },
+  {
+    "scene": "scene-0020",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0020/summary.json",
+    "summary_sha": "0a090909336a4bdefd78352d9c23cb995c3ae650bb8c6a8148d9d5f1bcaa2646",
+    "sha256": {
+      "frames.csv": "dfb50b541337caef7bfe705bab62d22000b1a9dd72cd86b14a5f88105fb37bf0",
+      "appearance_embeddings.npy": "794b79a08bb88d37785fc039ab06e55aed667295e8ea1db68051a0fa7b2fd6fa",
+      "frame_geometry.json": "b95c9ad3e98b9c6c930f47ead258444139488354256734c8ec216b3281439653",
+      "references.csv": "98f8ac5adad8725d8622951de3ad3fa43db46039514faf760980b157160dacd5",
+      "detections.csv": "8ea2d3be3e84c88e49db620849f71b57b3cbfc2dde3be48465f088c521cbbd79"
+    }
+  },
+  {
+    "scene": "scene-0033",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0033/summary.json",
+    "summary_sha": "b238cef37f5914317b65d5b31efb9d7640584fc935c59ef47c84894423ec1f17",
+    "sha256": {
+      "frames.csv": "232c339f3eebb08c48d0321dcf0c2cfb06b11ed160385f96651e745e6aecb642",
+      "appearance_embeddings.npy": "71ae27bece6c756aa9464686e28f1cc5fa104c05f930293b85ac53faaa996de6",
+      "frame_geometry.json": "54ecfc89fa4276b5683359aabe965cb66ba22556c4aca4105bf081f07a1e45dd",
+      "references.csv": "445a64357af35458fa091808eaed5292c3eca51eb9773b821cbcc858f4a58d6f",
+      "detections.csv": "6f511aaf56fa36197952d86b6d823c680bb074815e8147692a38c663f82f7559"
+    }
+  },
+  {
+    "scene": "scene-0022",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0022/summary.json",
+    "summary_sha": "0e0a256f5f0041fd651b39874f2803be909207e0826953d44d661cfab888c79c",
+    "sha256": {
+      "frames.csv": "7a4ab577923dd93d5b0f1bad52bda8869659c867a07a9d3456f9f0ff6c209d9c",
+      "appearance_embeddings.npy": "ccd94347b8a59124540dff1e6003273ed98380bc9d6bb65341f6538e3170653b",
+      "frame_geometry.json": "ee7275dacb3eeeda2030b8bca40d407e93d518fd787acd088e2d770ce9b533f0",
+      "references.csv": "dd721c2e7371c793a92d51160cc5e332957a5b58bdca7643178cec928d77a9ca",
+      "detections.csv": "b784b1895e3501f8be803c9fee27c08a5479f580f8891fe02f28ac60f5f3d147"
+    }
+  },
+  {
+    "scene": "scene-0028",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0028/summary.json",
+    "summary_sha": "a6667e0580735d1cbc71abaf77dcfd72a7f331f2e9303885076723e358565492",
+    "sha256": {
+      "frames.csv": "09e363c5a752fc6e19d345b7a4c1a2395e44f2e78ef3e37838f728619f2335fa",
+      "appearance_embeddings.npy": "403154adcce8bd314108d51d30ba79f0525a689a2bd1d2508d9e7bc9e568f1a6",
+      "frame_geometry.json": "48003f055725559066ea72fa82d25d01b3f1fba4372713bde027609c0cd17a01",
+      "references.csv": "7e9e285f40ec10c2dff2b2c87fcfcfd8910e40f8056456222dd398b2e944cc91",
+      "detections.csv": "c7743d23575a7605aad6aac750bb598ea70c6eabd2e538a3b3309fa690c51595"
+    }
+  },
+  {
+    "scene": "scene-0897",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0897/summary.json",
+    "summary_sha": "5abac2260b8ba791301873a3e0baf1a8c167e44dea27df7fdc0cb7ccc66e0af9",
+    "sha256": {
+      "frames.csv": "0d944a2a8239a6039e1e18d16621f45f78c13623858494a9215b12ad79f4d9e2",
+      "appearance_embeddings.npy": "a3c8c8d4078dc196e8e012fdc98a643073caf27aff997142eb5d79f5f7a42d54",
+      "frame_geometry.json": "329dcdcd68a902b8511cf52ff796714bd105cc58c044cf1f3333894441ab4ec1",
+      "references.csv": "0d123ea4837989e4d604e00e8547caca3447e281c459d4a62f2acfddaba5c86d",
+      "detections.csv": "9cf4f7db5868a5ac4e94c54c5019ba81d85c8e3a2efa0ca99a1ee1f94220bbd3"
+    }
+  },
+  {
+    "scene": "scene-0896",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0896/summary.json",
+    "summary_sha": "bd41e982793eacec505e89a155edfeb35395d0bd66b15b3c30822d03453b301e",
+    "sha256": {
+      "frames.csv": "98a0c4c2da5c954540d42b4d2878daf208e6a48f248e0f91a84e09fbf65566f1",
+      "appearance_embeddings.npy": "cb74122af905fc762ade9c0d8c94ee2bee1ca4f2cd359e48b2fe94c769a27d60",
+      "frame_geometry.json": "a25678fba39ca38e666d263684d724438e927636ccb70fbae00d60c038f4a742",
+      "references.csv": "38d29375d23debc1150f574fcd56707271bb24226751f89528f7516bc3fa6fed",
+      "detections.csv": "08032aa68f9eac20ceb77a7e8f58e730b6816e48dbe4eac1d8bffdd45993643e"
+    }
+  },
+  {
+    "scene": "scene-0877",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0877/summary.json",
+    "summary_sha": "71fcba59cf5aba8b22102f50a9776d0f990eb2d4c9ac47ca52c3df0711cb3647",
+    "sha256": {
+      "frames.csv": "3d504d9a6bd148463404a678847f4ed7bda1736c4eb611e55cb8556dae503d98",
+      "appearance_embeddings.npy": "785388bd84bf9190b2b1957ae4b0374c4f30a3b48de6b76705b8a79f647b78db",
+      "frame_geometry.json": "02797abaf5813a176703464b3b0c8d6d64f557831c891084eb37c9d835cadd83",
+      "references.csv": "3552faf366d2cfe0f28ad7ffc688f6465e2577c53f4a3ec98fe28355033a0343",
+      "detections.csv": "e017547809e9ad0786d650586d518c542cfd5bf985b3d977a5fee82aeb79c628"
+    }
+  },
+  {
+    "scene": "scene-0891",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0891/summary.json",
+    "summary_sha": "9be82ebfc6fbfc9d7d151eba72438d54fd50238c7687c7442380ad6f4908f95b",
+    "sha256": {
+      "frames.csv": "9fdda82b719c21f574c62e15b3c3aee2df9f68af34b67ebaea392dbbac14afdc",
+      "appearance_embeddings.npy": "c29d11d15c5902a64206fb3896ddf917ff80e7c8de7fc426920ad1be48df2741",
+      "frame_geometry.json": "2a67a7ec38ec7308440d48ee0c052f94dbd1e1940b28a15987f8fb260a9b66ce",
+      "references.csv": "c5ab1abd046479755fdd0ca5cccef645a4114addb3ae2d4861763dd5bf96d218",
+      "detections.csv": "6a8b0cc8f2d069614a8f76b96f35a5e9e5b02be9fc36515064800575c38269d6"
+    }
+  },
+  {
+    "scene": "scene-0405",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0405/summary.json",
+    "summary_sha": "e22d4af5d55b586d27eba34d02c9a82eaebd088f51266f42d3ced664e7787cd0",
+    "sha256": {
+      "frames.csv": "bedfcb0bc9eacc43443bc0afbc52f9b30f07ccfc5a75b829f0ea2ff1721d3a8a",
+      "appearance_embeddings.npy": "1eb3bda0c4c5f5c99ee2c35e7c59b3fc166bf16d528ba2899804d4510ca83842",
+      "frame_geometry.json": "12ef8e4c840060bddffc81175baad5f17537fc566aa7309a1baa908b76f074da",
+      "references.csv": "72a682ef4558a73c85be3d66326faa05a2b50db31aaf2fafe8a74adc94cbce86",
+      "detections.csv": "0580e65bb0875ea2af535e2b288f377fd6b4ee040000901da8859e3fab3a3cd8"
+    }
+  },
+  {
+    "scene": "scene-0411",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0411/summary.json",
+    "summary_sha": "0131b0a2897927050629a7de4f9efe268ea55488f8b04a4046f06090b77b58a3",
+    "sha256": {
+      "frames.csv": "bffde10878db73d0455a012ee06139d2f31b33dc3ab3733514ca99628982cbb2",
+      "appearance_embeddings.npy": "ded5dcbf27fa5928335bd89155878ef166f5e04a287c908d4280d746ac4782d2",
+      "frame_geometry.json": "c35d7b373c9df45c8be8c6bdcc3adf93b211415b2a43d0d6804726f21ce046e4",
+      "references.csv": "96ba31358f949ec3af2f4f9557f9e6574607eff541fa07a84625e8c975c66789",
+      "detections.csv": "5758a1a01c3a5357f1ad17e9e31b1fe77c7e6ba5cdb39c9f2f4e7a8fa026cba6"
+    }
+  },
+  {
+    "scene": "scene-0414",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0414/summary.json",
+    "summary_sha": "993aff0c598bbb08f9ea26ced62fe5483c321377a70293971516e2c977a18caa",
+    "sha256": {
+      "frames.csv": "bd0fe5635f1e2e95d2d64361c9f0900a5288f0a20a1618e394dc969fe04b26a2",
+      "appearance_embeddings.npy": "15066dd68145fc83bc5e08aa8c3698b5cfedc0b6aead6e16962455320875c583",
+      "frame_geometry.json": "64dbdc76f14d31826d8c67d645ae45c6bdc3fddcfa7ebbeff4efd974ddfe4fc4",
+      "references.csv": "267ba794f8224a6b71112f8900d8fb0130a234a94fccebe2021fadc54529f119",
+      "detections.csv": "284a89087e87238a983bdb229667fad84521886094f83a6a8424076a967dc7be"
+    }
+  },
+  {
+    "scene": "scene-0412",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0412/summary.json",
+    "summary_sha": "60c2cd5ffc247aaff5ed9736090c4e8a4301e68f4bebcc319aa6cc7ac1a283eb",
+    "sha256": {
+      "frames.csv": "ccf74babfc952abc63e6562b4ce47894cc8ce0948275e2407697064c3f74dc0a",
+      "appearance_embeddings.npy": "d8ae0312c54a36dc747c8b47766be8818223add6cbbb24d45c666d6a24bbebbe",
+      "frame_geometry.json": "a838d20b4e93c2cb45f2e0db2529e5f46b0bc151a7bc2924bafdf036d7977fc3",
+      "references.csv": "2af50f62c2723e28ac9c19258ce0435ce873679cc3d82dac0650ebdb5322eb72",
+      "detections.csv": "4161ac298e8b7a2d49bbd2284509bbf0c77227e8b98f698752c69266ce7cd3fa"
+    }
+  },
+  {
+    "scene": "scene-0391",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0391/summary.json",
+    "summary_sha": "13b488415f5223f784c0c9aacff7987a8cc49a55a46b5fa188d817e366318bb9",
+    "sha256": {
+      "frames.csv": "352024684714fce9c193e905d1bff249dbcc2e5503073afee05111fd9b1cd39c",
+      "appearance_embeddings.npy": "a3f9c2f251814d1ea689a67b3ce8905729e378334ad0e3117330e395f7a92ae5",
+      "frame_geometry.json": "f766ad2659f6c9cb5fd1c770004fa975faae4240a84f276294d14be52b8a5c2b",
+      "references.csv": "b304945d480ef5827af72eb37ec23189d70a045ca724a36cc2b45a291a07ebee",
+      "detections.csv": "f2cdec9fd6456bfc67cd356e9f26014893b17c5334bfd44ee0986d29f70868cd"
+    }
+  },
+  {
+    "scene": "scene-0389",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0389/summary.json",
+    "summary_sha": "bf224dfc0d1ade639764c4fd8c87d2d83d8cbdcf1b9a71f77e11c6a2773e74a4",
+    "sha256": {
+      "frames.csv": "ce1c2326c837c3215d344f88ce85060e12b6b37fdb019bc8f00b5793cf9efc91",
+      "appearance_embeddings.npy": "df88462aa605c464dbd368b147166ebd46ee70b090935371f93ecf75f9865a68",
+      "frame_geometry.json": "98472a5e7da100386f58e7388ec0d8007139c0cd292c86b94580be9d4da2c42a",
+      "references.csv": "a103d22e66081977484a8142dd76b24fc9bce7cf494d48cc99564f65fbb86310",
+      "detections.csv": "73bbd261e552fca1a0d75c6e8691ef49492ed6d62fbff7f7ea9e608b254b181c"
+    }
+  },
+  {
+    "scene": "scene-0396",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0396/summary.json",
+    "summary_sha": "790b4500a890e5fa361ab21f0ac3fcce23f36ab61d7568bf4af41f0bd66a6dae",
+    "sha256": {
+      "frames.csv": "4f3cd26e127cfccd2d9c0fdcb0bcc615b4b741dc9cf44a47ee09e6bce644c4b1",
+      "appearance_embeddings.npy": "911c8646e1e0c1929ca57c0896c6f7f9601249f91bfbf8968635aa731d96d008",
+      "frame_geometry.json": "12cc038259b0631b6880c4c556a3167166cbb53e5723e46342b31d459acbb893",
+      "references.csv": "33249775fa8dec790aed483581d7fc68b418b610ab7f827e0bf94a6ba6d22ba8",
+      "detections.csv": "7f61c9992b3d350ddb0747bfb486109ab666cbf24a3e111a92a70a362fe84aba"
+    }
+  },
+  {
+    "scene": "scene-0398",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0398/summary.json",
+    "summary_sha": "b157b02ef4b5b1e155a8276bbfd3acdc69994223c7296fee07003ae30ef4004e",
+    "sha256": {
+      "frames.csv": "159b0ff2be92d50e2eef6e2e229b2590a0d8d8d42d2aa29d767a1191329358cc",
+      "appearance_embeddings.npy": "bca8bcc50de55b3d2bb46104f0a2107f3b29a5f7e02bc73b81ed708fc09624b5",
+      "frame_geometry.json": "53a55cd50c0a6928b63be7dc1d3d296420edfbd021ace8a896cbffa077e85cba",
+      "references.csv": "e49a7b204a8d060caf15bfc177088b6c4fb2e22d3596a7d8efa3e9314ec67c16",
+      "detections.csv": "5fe1f678bbbc9fc1fe9f92f167ca34c8c57a1ec744d8ce76cc047df41da41530"
+    }
+  },
+  {
+    "scene": "scene-0517",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0517/summary.json",
+    "summary_sha": "44744287d601db35e556cf2cdf27a81c56d4bcc2cfcd2077a7d0ba763cda1caf",
+    "sha256": {
+      "frames.csv": "42a144b6044d231dfee830629e72a8e8ae100659fb2e8f0569867167e9869fcd",
+      "appearance_embeddings.npy": "db3d2b606c6dfa76ce2132948a983faad35006fe522a18712939afb2955918f0",
+      "frame_geometry.json": "b4f6b41b2ca3e9a95b6a7d9cf214deeedd133137d603d7e77a719fe013632bf9",
+      "references.csv": "79e7fc7b75382e7e93b19bff6064cc165016153714344891372efc6828fbd3b3",
+      "detections.csv": "811997a10de2b69507e732a85329013786007088614ae1b8c493d09442353f07"
+    }
+  },
+  {
+    "scene": "scene-0518",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0518/summary.json",
+    "summary_sha": "719e47d833b4e124476b1b539bc9a847373bfb441ceb0a909fd2227a398327da",
+    "sha256": {
+      "frames.csv": "68da6ddbb4cf3e76c6792b0753e36d8fb8cfcd35e800f7f7d1479d50ffe0d0c0",
+      "appearance_embeddings.npy": "12f355dfabd989846aa88b0daef9457710c459752f94da689ea31e39bf65bbd6",
+      "frame_geometry.json": "b499b7f808bf26cea4903be26308ebd60fdd16139b408322b3789ba36134897d",
+      "references.csv": "732c818604f6e804b1ce0126b0104dcb9c4b66d036c1a07955dc628d02255fe6",
+      "detections.csv": "a15d5f94f176afc3e76aaca602a9c56355efda6e829871b8c2c4ef9fdeaca198"
+    }
+  },
+  {
+    "scene": "scene-0515",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0515/summary.json",
+    "summary_sha": "1db87650ceefb3172b47dfd423a0b7c22ad7582a1dfc22b566e89c2c65b02056",
+    "sha256": {
+      "frames.csv": "b0868402edcb870b9de55a980a39ceb66a3820c8e4a907a2a89b6bf7e6f02e7e",
+      "appearance_embeddings.npy": "5ecdfcf1223655b75b057679a74d13f9f0b2f51c738eb8bb5ec172a1a538700b",
+      "frame_geometry.json": "c88a7d2a2e4fd987673022690b4ad4da83cdb979163f862c5b18d1d5ba5a337d",
+      "references.csv": "54d44d204586c12eb61c40d34eb0fcee3de8fdb97bcea945d583fd215f7d0f4b",
+      "detections.csv": "6ccf9d2207ee8a27907e7edf50abf7a70416bbab2e005716cafa7e8f00776ebe"
+    }
+  },
+  {
+    "scene": "scene-0514",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0514/summary.json",
+    "summary_sha": "87dbaf1ceb6a7dbe37161aad651c924c342c3e3ede0d859ca74cb9bbb3a3817c",
+    "sha256": {
+      "frames.csv": "583c10f327c11bb11335819fc1866fd701685d00aad2c0e713f48614e7a9805b",
+      "appearance_embeddings.npy": "9a3197687b5a2e274a21c3452b65141c7449e6e9aed2a2aa2bd2db910a541466",
+      "frame_geometry.json": "bc18694efd2ef09de2cc7b9fe3bd1d65182a7678b877f1812589912cb8f7fb2e",
+      "references.csv": "84ec055127258d01ebe3912f6af8e74863fcb69b4685438ee3b752ea57537d53",
+      "detections.csv": "091773d2934d30039d00fec6be7f782407376fc458fe6d5be792d4e12b061536"
+    }
+  },
+  {
+    "scene": "scene-1020",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-1020/summary.json",
+    "summary_sha": "92d1cbd3b6e63165b18e31b4d62ddee65f30e05036163278d9415b3b030bb56d",
+    "sha256": {
+      "frames.csv": "3f5be855ac288adf3d4cbc4265e705f20c3e60819e418b9d8fc5c9bf11736265",
+      "appearance_embeddings.npy": "355b715bf1655febb1f2e7c6f5eb3109e33123d8f1b23669898b225cf2b6ecd0",
+      "frame_geometry.json": "58c6f3930fe4e2cc3d0cdd50bfca0456af6c79076729668976885c1a12919f3c",
+      "references.csv": "bb4fec5c575210fe7da155542e88dbb341ac6b6558f7a6790cfda911af7fc36c",
+      "detections.csv": "87dba18167adee4ef09f739806625798a6fe68799e3bbb7976f8c7f366e85f91"
+    }
+  },
+  {
+    "scene": "scene-1023",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-1023/summary.json",
+    "summary_sha": "9181d0bb042e85705fd2630e1fed864bb4010b6159ca0c6c63e9764327cc4b5e",
+    "sha256": {
+      "frames.csv": "8a5ffb6f818be7bc9bc26f8d870e529f3efa990b7a321df414f886b93f13512e",
+      "appearance_embeddings.npy": "4e432b641dbe1c711b9aba3eb4766310eb57c6087b9011d17efa14dbd33c93e8",
+      "frame_geometry.json": "951679fb6019671a63c1f6b9442e7a966ad2f61049f927a6e25aa9e8727131e1",
+      "references.csv": "22a4ce1f85dc6bd8a0295a236663b239417720bcca3d142b59b2183ca52cd6d0",
+      "detections.csv": "d8c8baeb40c9f7c71acb373004a75841db9a9fef72010a45747e51ee4b963bca"
+    }
+  },
+  {
+    "scene": "scene-1022",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-1022/summary.json",
+    "summary_sha": "62a4dc7efad7daba32d6a92dc9c1fdca02d34d98c05f500d8529c591e808e8ae",
+    "sha256": {
+      "frames.csv": "b0393bf541dd5fbf5ea4b81ab5e74bd796fda2e9c0b14776bac1629af04e2863",
+      "appearance_embeddings.npy": "8125e58b1a3515d4dacf10f8db6c65630d5f0df7f97ad37c0349332f2408dc11",
+      "frame_geometry.json": "a9fa4b81d3c4624e52a94d45576424dc464a0388e23b985b5d53e287dfa0567b",
+      "references.csv": "7a51c2591b6be31a2adb5017b9d610026998cf71a08f48713e2b45bc585cc2c6",
+      "detections.csv": "373f0b0572dbcb9dff255db369a72d6faccf3f7d64a0b2fcfda4f1aa3e0bfa27"
+    }
+  },
+  {
+    "scene": "scene-1021",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-1021/summary.json",
+    "summary_sha": "aab48f2b6179436510977c618153cf705db4e35d405d6571d51458f4f2c263cc",
+    "sha256": {
+      "frames.csv": "c9b70a0558426d4d0b3ee3e1eff634c4278cba1eb4809df78b4e75fe0debc41b",
+      "appearance_embeddings.npy": "861e4cfbb12defa9ccb49e7c5a0372b73bf527b3fb18e596411db6fc2f6aa126",
+      "frame_geometry.json": "665a8cb727dd48d0e3364eabc04390c996e4e9e326d234a9b0c24c14cbbd3193",
+      "references.csv": "67e1fc209c48f7c1df64321254c3854da7577d5f631f79fd3238d696849dd149",
+      "detections.csv": "f717540e4c881fe235a05e1ad1038d6abd71bcfce5836f2e334de339b41e969c"
+    }
+  },
+  {
+    "scene": "scene-1018",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-1018/summary.json",
+    "summary_sha": "6271b9eb7bc28349fbd9be094794ad6513ef7d9f71ad259b95974dc5fc09d009",
+    "sha256": {
+      "frames.csv": "051a7e3c3679d39225f50adb06fd125010edf5355ca282950aadf87267ab2a2d",
+      "appearance_embeddings.npy": "3913d2da42d797f1257fb72598c7247a0e66e38226007c0defbd2a8451871beb",
+      "frame_geometry.json": "95d65a57a01d4ea8621011d9bf75c1e6000ccf9df13796d121d175f8512d0d70",
+      "references.csv": "c8446433c1a8b00ba4ee3f492313f452b7e0fa5c6d199da08ab207af5572cb78",
+      "detections.csv": "cd9d843762cfa19bc9924c32299ac1f2672b19ee14f7a506d34ab397fa97bc9c"
+    }
+  },
+  {
+    "scene": "scene-0288",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0288/summary.json",
+    "summary_sha": "b2ba39aa564d89bf9fb8ffe8aa312bb4db486919b86e9aaff26ad54efeadfb8d",
+    "sha256": {
+      "frames.csv": "c625fe62b4823a80f30b75faf81a7cb69989a24931e2ecee83c86121840a86c5",
+      "appearance_embeddings.npy": "c5f0eaa09036fcc3b7b0df0cee4a404d64916bb9223ce9168cd51672b3360ab7",
+      "frame_geometry.json": "e747be7db0dacb1caea3674387982484e0298cda0b39721aab92fdb30627ee2b",
+      "references.csv": "584ad45831690b64fb1029cf863cd72257f22a7e414d2d7544804acc34c99810",
+      "detections.csv": "ad6387d1d0b0b0a5300acc96dab80451c2ed1b8de6e4901f307b344a385538b2"
+    }
+  },
+  {
+    "scene": "scene-0305",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0305/summary.json",
+    "summary_sha": "4c98b89d85ceee1e14f19b9b48c0e117d9098d0258e324378ba8b484ae15fc7b",
+    "sha256": {
+      "frames.csv": "8c5951653e841da4121cd02e8563e01a17abc27da4645265e7586702681babdc",
+      "appearance_embeddings.npy": "804364f59c3a0de9fd719fa3724d3ac4037566f5557915939bd187d3c70beda8",
+      "frame_geometry.json": "17bdee1a8c104d2809207fcad5d1045af149de21f36e3da6426fbb5f405489a4",
+      "references.csv": "9f6b3ad09aae32e113ea8fa8c1597dc8634d66e378972a6aa769640d2f1e6d2e",
+      "detections.csv": "e84b9531ac0e3a853ec8f553f5860d92fb9965c9aaca0124bf735e8541b1c222"
+    }
+  },
+  {
+    "scene": "scene-0300",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0300/summary.json",
+    "summary_sha": "82f07477c906ba052d553a8afacdcbdd16234dab276c6078951bc17a4e6cfe39",
+    "sha256": {
+      "frames.csv": "88f47499da82faf4c8582902dd98776b99323ff4bf4d9f2309a362b3683c2b0c",
+      "appearance_embeddings.npy": "770e88123426a897d8db73edf34fc0fa8f76a5f1e89c416965b0cf9b7fe6fe40",
+      "frame_geometry.json": "5c6bfee6cefb4864ba0a44c9f39d226d55f367adfddad05bd28c5e737599a268",
+      "references.csv": "5cb6780cf2fb0f57344055436f40aa0a5e1433af2139963216e7c39196b730c7",
+      "detections.csv": "95a41ae79ffbd27f4582c7ef85c4429478fbc921825269555392851aca124260"
+    }
+  },
+  {
+    "scene": "scene-0290",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0290/summary.json",
+    "summary_sha": "78a470618e01e4d0de029a27614018ecfd5d677fe19e99621e08ebdcf225b2f0",
+    "sha256": {
+      "frames.csv": "bbe73ada018f8b3fadd75eb9554d87536ea1d03eaf88d5b3158ddcda33f0a342",
+      "appearance_embeddings.npy": "7851af6b85d883902b7b00f5ea33d8afdf6647eb3ce5e49d71f9414d10d6d850",
+      "frame_geometry.json": "365125f9232b361761aa663f26a6d95e2ef7e27614b68071e11376047177863a",
+      "references.csv": "08e441269a335bac098b7c3e89e6c14835ca4b1c2ac066db3104a1ad5e96b42e",
+      "detections.csv": "add9d255d93954a475a09872ccba5abe3c392d706aa12c6f4f312454ab016487"
+    }
+  },
+  {
+    "scene": "scene-0303",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0303/summary.json",
+    "summary_sha": "e92699e36c650ba36ef476621992bd65c74ac6125b9d5a158935944358726f13",
+    "sha256": {
+      "frames.csv": "ad2e83f5e9cbb5785d154e23701523d8f0b46867c569910a8fdd705c95c1d8ef",
+      "appearance_embeddings.npy": "b325c381c9770face988eb43d92d0be6ad067a63d2d3743d18c862e059b58387",
+      "frame_geometry.json": "b93b08f19c2f0cb5408ea210d69d5d2e4a8315f10b02208af00771413ef3dd17",
+      "references.csv": "3f518fb3c4f0575cc9dbad86b2f6cbec52c324f636810ed2be568a509405fb20",
+      "detections.csv": "4bd1b6cd0e0a7da67e7348478668fa8ec7272a6c169c1e50c2d6c3d5a4339a2b"
+    }
+  },
+  {
+    "scene": "scene-0476",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0476/summary.json",
+    "summary_sha": "55c3cff9778caf554e50957ccbb6aa45fa97141251b914eda2acfe7af72adbb5",
+    "sha256": {
+      "frames.csv": "b97b197c0c82b75ab4ff95f62cc6481bbc62a367deed12578dd93a29f0496012",
+      "appearance_embeddings.npy": "55f01b1a8c32e5008cec56f1fe4cd82656ca2566e730da0489d465b761e55524",
+      "frame_geometry.json": "89b7c3b1c127c3ea7910df56a81f9b0f9b2c5e75af4226694dea1eb8572240d0",
+      "references.csv": "e3e5394e04a98fe11d79685da75ce6bee50b1ee1fd60b2f6a789d18319b460b7",
+      "detections.csv": "18b435cc5189004c9b00c8ce64f887452d560c1758fee828bfd853bcc90db7b5"
+    }
+  },
+  {
+    "scene": "scene-0465",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0465/summary.json",
+    "summary_sha": "ec99b791e50c14568916080efbb455e55fcff6fce2d8fba4d7f9149111867580",
+    "sha256": {
+      "frames.csv": "aa0296dad861cea654b0b2528b0530d1d96338189604ae8aa82be814e1ce1132",
+      "appearance_embeddings.npy": "f6ccb8745eb6a26dd6a5937f0b5ad2905c30d657672571f795137a76932d25a1",
+      "frame_geometry.json": "bf7f5ea978d6d771b00f615c21b2f4eae4da89107890f63adfd3bf0b17dbd21c",
+      "references.csv": "98335af768281de94185418a65eafe6e4110cbe278abd3b2035f927fb365e6d8",
+      "detections.csv": "60512ac350a173fe73a790ce8bfa1bf0289b3719d40afa80ca47203ea522076a"
+    }
+  },
+  {
+    "scene": "scene-0462",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0462/summary.json",
+    "summary_sha": "7661338cb6b398ee9929ac58ff1958c11403c357ad7de459017bbef336b1d478",
+    "sha256": {
+      "frames.csv": "b6d3b693ba0d4fe62a9471c3ade6c1f0b4ef69ee64bbe3b2b6f3530a2d438f92",
+      "appearance_embeddings.npy": "16b763e512bc1c9be4ed45f286e59e01ffc4e9002ac16419e6dc39fdc5926678",
+      "frame_geometry.json": "385adb65f8ac49c4165d6f1630df052b7a003f3ab558a249bf4e3af7e56bd75f",
+      "references.csv": "1ce6aabdb9f47b362a0ff42bb3e436800d9c41a29a23fbd22ff3defe5b6d2300",
+      "detections.csv": "69e195d542ac9851ec96ad0be71cf816e44b3d4ee922d5b5feb944047f458caf"
+    }
+  },
+  {
+    "scene": "scene-0479",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0479/summary.json",
+    "summary_sha": "410cdb9d64423950478e3219edb69954901af2d7bc8e0a069a3d877e434e8db7",
+    "sha256": {
+      "frames.csv": "dd47bac41921df7c80424cdd2af7b901030b181a07f1b9fc1d2b7c54e1533b5d",
+      "appearance_embeddings.npy": "bdfa594276b95dab93c9053c7259bb41fc3c042f87fe081f680e6c958369a795",
+      "frame_geometry.json": "71c9e643a5be12a79ee22073010b5d7d1c6e37a6316b90c748da1593e1f6f74c",
+      "references.csv": "a686675047a0845166c2a54a41bfea177e0e81823d6fa145452daa353431f347",
+      "detections.csv": "c32d142dcf732e444de24229a5a51065c4955f5101859d36b4135559b6d54c9f"
+    }
+  },
+  {
+    "scene": "scene-0468",
+    "path": "/home/michael/DriveScene-phase4/results/v2/phase4p_compact_cache/scene-0468/summary.json",
+    "summary_sha": "236f4d68c856ab9430d8ebd13a336f13b866d35e7c9974383335f6abbeb8f74e",
+    "sha256": {
+      "frames.csv": "acded1916c934eb25790acaa24caa772937022b7d8e60df6c6b807aec85d675e",
+      "appearance_embeddings.npy": "40065b995e02c410493bfc2c33088b7b39db5b4244dbc4f257f83ff63d7a96f5",
+      "frame_geometry.json": "e7295b5fca21629077c860cc5eae097a8bd668b54ce917cae01f748915ab5f8b",
+      "references.csv": "83cbb14bde1136b8a63dc7f91b0f5b6c5571ef72626a56f6ef1ef464837de648",
+      "detections.csv": "71ef7ee9f1c1b3ef8f95f291087bf1c21112409f19d74ee798e844353a9f8bc4"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e",
+  "seg_sha": "6d83858a79d58052ee045165d0308faa69cf6c50517fa4579a1ebdbdc99f9f79",
+  "depth_sha": "f628a4e5bd5edb033f7ca1c9649b0710015d45c7c4609122b193b058e177de83",
+  "detector_sha": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "phase3_frozen_source": {
+    "evaluate_phase3_expanded_mini.py": "b1bb9552137be99ab39c1895b17dd04e7c4170b056108c486a64412cec3eee28",
+    "evaluate_phase3_integrated_evidence.py": "5bb511486ec68bbcc8d90e8b95a02f7057898b8636a9d1a56e93c2f351aad82a",
+    "evaluate_phase3_semantic_gated_free_space.py": "e3b71a41620cd862e04341e64828f6f82ef29cf8aeae8a3f0f1d41c50c034f98",
+    "evaluate_phase3_depth_only_free_space.py": "ded5c9a9f41bfc26e8f4dc587ffe91e9769996cca072ed6ba606ccd12543d074"
+  },
+  "scope": "Sealed test. Observed FREE/OCC/UNKNOWN grid retained separately; per-actor point hypotheses are overlay, not dense footprint or occupancy. Exact dataset pose. Phase3 own detector threshold, P4 tracking detector cache separately."
+}
