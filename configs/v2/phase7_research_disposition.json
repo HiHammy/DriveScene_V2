@@ -1,0 +1,40 @@
+{
+  "scope": "Phase7 experimental closure, no learned promotion. Phase7F technical review and PDF pending.",
+  "selected": "cv_hgb",
+  "selection_status": "Retain Phase6 constant-velocity HGB as provisional research kinematic default, not a learned trajectory predictor; diagnostic final test does not override predeclared promotion rule.",
+  "test_consumed": true,
+  "test_promotion_allowed": false,
+  "learned_candidates": [
+    "lstm",
+    "blend"
+  ],
+  "gates": {
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": true
+    },
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": true
+    }
+  },
+  "test_audit_sha": "255e7014bb29f2f763e51a5460d547bd205a33d550df9af6d530beea047134ff",
+  "frozen_selection_sha": "fdba896d66e767631e7a8f0589c03d70d4f462673579cec4d88c741c23a95d41",
+  "limitations": "Current observed valid metric point and sufficient genuine measurement history only; no missing-actor forecasting, multimodal or map/interaction conditioning, calibrated uncertainty or collision probability. Absolute forecast inherits surface anchor bias. Common complete future label cohort conditional on support. Five logs, earlier project recording-log exposure. Test cannot be used to retune. Phase8 must calibrate uncertainty on appropriate data separately.",
+  "archive": {
+    "new_files": 289,
+    "new_bytes": 89113400,
+    "previous_files": 88,
+    "previous_bytes": 120429265,
+    "total_files": 377,
+    "total_bytes": 209542665,
+    "inventory_sha": "bfddfba7cc4feb43e941d24d5e791766d733ec596d2ad5b2168bc58bf7bf3b16",
+    "scope": "SHA-verified WSL/Windows local mirror; no full off-device raw evidence backup."
+  }
+}

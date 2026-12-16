@@ -1,0 +1,249 @@
+{
+  "scope": "Sealed diagnostic test. No learned promotion allowed irrespective of test performance. Replayed frozen HGB velocity, LSTM and direct model; independently reconstructed future annotation chains, query timestamps and metrics from saved inputs. Not independent detector/tracker inference or feature extraction.",
+  "scenes": 25,
+  "frames": 997,
+  "verified_source_files": 225,
+  "query_windows": 3433,
+  "supported": 1642,
+  "verified_kinematic_points": 123588,
+  "verified_learned_points": 41196,
+  "max_replay_difference_m": 0.0,
+  "anchor_mae_m": 4.780727109385142,
+  "counts": {
+    "metric_rows": 4765,
+    "no_history": 563,
+    "history_rows": 4202,
+    "complete_query_window": 3433,
+    "no_anchor_reference": 1728,
+    "supported": 1642,
+    "incomplete_future_reference": 63,
+    "no_complete_query_window": 769
+  },
+  "gates": {
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": true
+    },
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": true
+    }
+  },
+  "three_second_metrics": [
+    {
+      "method": "hold",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 6.398811382569412,
+      "absolute_fde_m": 8.25162314640124,
+      "displacement_ade_m": 3.2852240872038694,
+      "displacement_fde_m": 5.664098229832202
+    },
+    {
+      "method": "finite_difference",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 11.126114084024675,
+      "absolute_fde_m": 17.027658642257474,
+      "displacement_ade_m": 9.303699205271707,
+      "displacement_fde_m": 15.91067922974339
+    },
+    {
+      "method": "ema",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 9.216676213376218,
+      "absolute_fde_m": 13.514075872442934,
+      "displacement_ade_m": 6.866404772630851,
+      "displacement_fde_m": 11.82577706662806
+    },
+    {
+      "method": "wls",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 9.515048244770968,
+      "absolute_fde_m": 14.087472887909165,
+      "displacement_ade_m": 7.306938929888208,
+      "displacement_fde_m": 12.571556349976056
+    },
+    {
+      "method": "cv_kf",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 8.57506158789442,
+      "absolute_fde_m": 12.275476574706541,
+      "displacement_ade_m": 6.023025059479242,
+      "displacement_fde_m": 10.425900744690887
+    },
+    {
+      "method": "cv_hgb",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 5.856720136318153,
+      "absolute_fde_m": 7.20960911372948,
+      "displacement_ade_m": 2.876698962658766,
+      "displacement_fde_m": 4.999464127867801
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 5.83451378625054,
+      "absolute_fde_m": 7.192330459361846,
+      "displacement_ade_m": 2.861530338592926,
+      "displacement_fde_m": 4.976627073080704
+    },
+    {
+      "method": "blend",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 5.791066544309109,
+      "absolute_fde_m": 7.088576910669279,
+      "displacement_ade_m": 2.827200637744556,
+      "displacement_fde_m": 4.9067041359955725
+    }
+  ],
+  "bootstrap": [
+    {
+      "baseline": "hold",
+      "candidate": "cv_hgb",
+      "metric": "absolute_ade",
+      "relative_improvement": 0.0847174910840367,
+      "ci_low": 0.013480681525204763,
+      "ci_high": 0.12445099739955567,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "hold",
+      "candidate": "cv_hgb",
+      "metric": "absolute_fde",
+      "relative_improvement": 0.1262798862943969,
+      "ci_low": 0.02507968488610901,
+      "ci_high": 0.18339604914537622,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "hold",
+      "candidate": "cv_hgb",
+      "metric": "displacement_ade",
+      "relative_improvement": 0.12435228578054214,
+      "ci_low": -0.1798255611091355,
+      "ci_high": 0.22186909044281256,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "hold",
+      "candidate": "cv_hgb",
+      "metric": "displacement_fde",
+      "relative_improvement": 0.11734155641296107,
+      "ci_low": -0.18916135642305232,
+      "ci_high": 0.21372611005479436,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "lstm",
+      "metric": "absolute_ade",
+      "relative_improvement": 0.003791601707228698,
+      "ci_low": -0.0304012587955933,
+      "ci_high": 0.03067978550360051,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "lstm",
+      "metric": "absolute_fde",
+      "relative_improvement": 0.00239661458687368,
+      "ci_low": -0.048107921721056046,
+      "ci_high": 0.0372993886191787,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "lstm",
+      "metric": "displacement_ade",
+      "relative_improvement": 0.005272927151134921,
+      "ci_low": -0.08653177684203284,
+      "ci_high": 0.07363034428708692,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "lstm",
+      "metric": "displacement_fde",
+      "relative_improvement": 0.004567900519537926,
+      "ci_low": -0.086315554613009,
+      "ci_high": 0.07156538228740716,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "blend",
+      "metric": "absolute_ade",
+      "relative_improvement": 0.011209958898653172,
+      "ci_low": -0.0055773347411967045,
+      "ci_high": 0.02471959318780137,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "blend",
+      "metric": "absolute_fde",
+      "relative_improvement": 0.01678762345516238,
+      "ci_low": -0.004684755783117556,
+      "ci_high": 0.033148173505986644,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "blend",
+      "metric": "displacement_ade",
+      "relative_improvement": 0.01720664051287024,
+      "ci_low": -0.03462537893458295,
+      "ci_high": 0.05180425564859947,
+      "clusters": 5,
+      "draws": 10000
+    },
+    {
+      "baseline": "cv_hgb",
+      "candidate": "blend",
+      "metric": "displacement_fde",
+      "relative_improvement": 0.01855398688734744,
+      "ci_low": -0.031385699490888985,
+      "ci_high": 0.05218806806978438,
+      "clusters": 5,
+      "draws": 10000
+    }
+  ],
+  "sha256": {
+    "paired_log_bootstrap.csv": "a87f1574852c9e2cf822c14fbe53d637b63f17a408216807b236d875a228d135",
+    "subgroups.csv": "36764c0d8e20ff0a54dd676103a9ac317fa80f722d8f1d47bb56ba2694ffa3ee",
+    "verified_metrics.csv": "e3d5ccf47b4ca8068fc5ce7c741df16e11389a7ab16a4a1875db2e0c4e082317",
+    "log_paired_counts.csv": "5843155cbb2256aaeeed270170e5441f53fcbddf4d45a9e908c63c5195224673",
+    "window_metrics.csv": "f7d232fb0f01e377bb441ad7a1ee55c67f35f90e56d1998ea6e02da4c6e1692f"
+  }
+}

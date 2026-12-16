@@ -1,0 +1,59 @@
+{
+  "cohort": "test",
+  "scenes": [
+    "scene-0355",
+    "scene-0350",
+    "scene-0354",
+    "scene-0349",
+    "scene-0351",
+    "scene-0238",
+    "scene-0218",
+    "scene-0228",
+    "scene-0222",
+    "scene-0226",
+    "scene-0170",
+    "scene-0174",
+    "scene-0168",
+    "scene-0162",
+    "scene-0166",
+    "scene-0738",
+    "scene-0697",
+    "scene-0731",
+    "scene-0733",
+    "scene-0712",
+    "scene-0123",
+    "scene-0127",
+    "scene-0120",
+    "scene-0125",
+    "scene-0126"
+  ],
+  "frames": 997,
+  "counts": {
+    "metric_rows": 4765,
+    "no_history": 563,
+    "history_rows": 4202,
+    "complete_query_window": 3433,
+    "no_anchor_reference": 1728,
+    "supported": 1642,
+    "incomplete_future_reference": 63,
+    "no_complete_query_window": 769
+  },
+  "methods": [
+    "hold",
+    "finite_difference",
+    "ema",
+    "wls",
+    "cv_kf",
+    "cv_hgb"
+  ],
+  "runtime_s": 2.8789304639940383,
+  "synthetic_checks": 4,
+  "scope": "Sealed test natural observations. HGB frozen Phase6 full-training model. Query times use actual future sample timestamps for offline scoring, not actor future information; online forecasts can be queried on a fixed grid. All methods share complete six-step references. Absolute center error includes measured surface anchor error. Displacement error evaluates motion relative to reference anchor but does not use it in inference. Motion groups by future 3s net reference displacement divided by actual sample span; diagnostic only. No fitting or tuning.",
+  "sha256": {
+    "comparison.csv": "99f2cd2cf6f69afdd54ae26c9922386d4bff606f952f315ec69dad7e21d5e81d",
+    "source_manifest.csv": "efccf136be61a6e030830cb1fbdbca8311bfbe2049e104e5c1201310ec78467e",
+    "eligibility.csv": "8042ec0f142304dcac123005da74a73a3a442ca3260f6c07a30e9bd09b62adfb",
+    "trajectory_points.csv": "521cbaeaf5b98b0739c9e9dc2a22f130c00e0b58975fbea30325ced0aae225d9",
+    "window_metrics.csv": "32e8a7fda538bd026298a9615eb19ec1a3f775f418bc463482c359135fb655d5"
+  }
+}

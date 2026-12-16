@@ -1,0 +1,87 @@
+{
+  "scope": "Phase7 sealed test; fixed estimators only. No model selection or development/test scoring. Reference is sample-timestamp finite difference, camera timestamp offset retained. Common valid history subset. Ego rate uses backward pose derivative; reference rate uses same ego velocity, true annotation LOS vs measured surface LOS.",
+  "counts": {
+    "observed": 4765,
+    "current_metric": 4765,
+    "hypothesis_not_update": 2023
+  },
+  "scenes": [
+    "scene-0355",
+    "scene-0350",
+    "scene-0354",
+    "scene-0349",
+    "scene-0351",
+    "scene-0238",
+    "scene-0218",
+    "scene-0228",
+    "scene-0222",
+    "scene-0226",
+    "scene-0170",
+    "scene-0174",
+    "scene-0168",
+    "scene-0162",
+    "scene-0166",
+    "scene-0738",
+    "scene-0697",
+    "scene-0731",
+    "scene-0733",
+    "scene-0712",
+    "scene-0123",
+    "scene-0127",
+    "scene-0120",
+    "scene-0125",
+    "scene-0126"
+  ],
+  "frames": 997,
+  "comparison": [
+    {
+      "method": "zero",
+      "n": 2038,
+      "vector_mae_mps": 1.9755599989615988,
+      "vector_rmse_mps": 3.6323070561949944,
+      "speed_mae_mps": 1.9755599989615988,
+      "closing_mae_mps": 1.6496881241837091
+    },
+    {
+      "method": "fd",
+      "n": 2038,
+      "vector_mae_mps": 5.1648629824731715,
+      "vector_rmse_mps": 8.3262770125593,
+      "speed_mae_mps": 4.401896751624637,
+      "closing_mae_mps": 4.888324594996804
+    },
+    {
+      "method": "ema",
+      "n": 2038,
+      "vector_mae_mps": 3.75875948556873,
+      "vector_rmse_mps": 5.551041627919525,
+      "speed_mae_mps": 2.999653854789927,
+      "closing_mae_mps": 3.493899658962577
+    },
+    {
+      "method": "wls",
+      "n": 2038,
+      "vector_mae_mps": 4.021746291317251,
+      "vector_rmse_mps": 5.9820490028475986,
+      "speed_mae_mps": 3.245612006098383,
+      "closing_mae_mps": 3.7581445031079257
+    },
+    {
+      "method": "cv_kf",
+      "n": 2038,
+      "vector_mae_mps": 3.2688587872723014,
+      "vector_rmse_mps": 4.698029489417371,
+      "speed_mae_mps": 2.5806824507348014,
+      "closing_mae_mps": 2.9465803341961387
+    }
+  ],
+  "timing_abs_max_s": 0.039519,
+  "sha256": {
+    "motion_rows.csv": "a7fc3b39d5b5fed5f2717f63482ea086764acb6002f27b5ba0ffd111915989a1",
+    "comparison.csv": "b46d1098cb572e11a975c42e23aa810f8291490b10633a73176e752106dc864e",
+    "source_manifest.csv": "5b3ff082def3412291f16d61fcb9291a0365854f235af7efd2d9ff8fadb9a24f",
+    "selftest.json": "4362971d0fb9f880784a90c88798f965b30c275779f96906c42fbac41f703394",
+    "frame_timing.csv": "bce1b84d1ac167e746646275de1dcbe1227b90d6f0493332e1119c75885027ee",
+    "measurement_rows.csv": "3d0054f84bf903c205f7f36ad08a568029abcc986fb028c0916e7b6d3ecfab45"
+  }
+}

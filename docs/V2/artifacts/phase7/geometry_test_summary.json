@@ -1,0 +1,116 @@
+{
+  "cohort": "test",
+  "common_labeled": 2038,
+  "history_rows": 4202,
+  "features": 46,
+  "qualified": [
+    "hgb_l1"
+  ],
+  "metrics": [
+    {
+      "method": "zero",
+      "group": "all",
+      "n": 2038,
+      "vector_mae_mps": 1.9755599989615988,
+      "vector_rmse_mps": 3.6323070561949944,
+      "closing_mae_mps": 1.6496881241837091
+    },
+    {
+      "method": "zero",
+      "group": "stationary",
+      "n": 1164,
+      "vector_mae_mps": 0.06593364127124923,
+      "vector_rmse_mps": 0.11312709141631179,
+      "closing_mae_mps": 0.07004143752855586
+    },
+    {
+      "method": "zero",
+      "group": "slow",
+      "n": 301,
+      "vector_mae_mps": 1.2036986986934022,
+      "vector_rmse_mps": 1.2485864967314682,
+      "closing_mae_mps": 0.8951875039710813
+    },
+    {
+      "method": "zero",
+      "group": "moving",
+      "n": 573,
+      "vector_mae_mps": 6.260263893782357,
+      "vector_rmse_mps": 6.788312762907704,
+      "closing_mae_mps": 5.2549471642371115
+    },
+    {
+      "method": "cv_kf",
+      "group": "all",
+      "n": 2038,
+      "vector_mae_mps": 3.2688587872723014,
+      "vector_rmse_mps": 4.698029489417371,
+      "closing_mae_mps": 2.9465803341961387
+    },
+    {
+      "method": "cv_kf",
+      "group": "stationary",
+      "n": 1164,
+      "vector_mae_mps": 2.7549139993512832,
+      "vector_rmse_mps": 3.9623593298666826,
+      "closing_mae_mps": 2.465211257818706
+    },
+    {
+      "method": "cv_kf",
+      "group": "slow",
+      "n": 301,
+      "vector_mae_mps": 1.9467128355856167,
+      "vector_rmse_mps": 2.768758847115577,
+      "closing_mae_mps": 1.8234763744671652
+    },
+    {
+      "method": "cv_kf",
+      "group": "moving",
+      "n": 573,
+      "vector_mae_mps": 5.007423646954253,
+      "vector_rmse_mps": 6.525432256942486,
+      "closing_mae_mps": 4.514412614792566
+    },
+    {
+      "method": "hgb_l1",
+      "group": "all",
+      "n": 2038,
+      "vector_mae_mps": 1.7040805454989327,
+      "vector_rmse_mps": 2.9589513366220648,
+      "closing_mae_mps": 1.4582675144580348
+    },
+    {
+      "method": "hgb_l1",
+      "group": "stationary",
+      "n": 1164,
+      "vector_mae_mps": 0.5597178891175308,
+      "vector_rmse_mps": 1.0246175834227622,
+      "closing_mae_mps": 0.5039155426297921
+    },
+    {
+      "method": "hgb_l1",
+      "group": "slow",
+      "n": 301,
+      "vector_mae_mps": 1.1015720000472302,
+      "vector_rmse_mps": 1.5156228708181556,
+      "closing_mae_mps": 0.9261536065265759
+    },
+    {
+      "method": "hgb_l1",
+      "group": "moving",
+      "n": 573,
+      "vector_mae_mps": 4.34525542195428,
+      "vector_rmse_mps": 5.272677258069712,
+      "closing_mae_mps": 3.676473415846244
+    }
+  ],
+  "scope": "Causal box scale/bearing, static-projection residual and metric history; local XY regression transformed to global. Train OOF by log, dev/test frozen model. Reference center finite-difference proxy. No calibrated uncertainty.",
+  "sha256": {
+    "feature_schema.json": "0451c8aaaf7ffd0cc997197061ea2fc0bbf22905be2e776a784dbf53a0be2868",
+    "source_manifest.csv": "075567298c5c77fdb21c4feccd7617a45e0c7850cd1310df620d4a16c24118cb",
+    "predictions.csv": "173029e3e119f7bffc50d2d5c4117f753a3ca9f2a48c2783a8d729fd25ee0d29",
+    "feature_index.csv": "b45879c2b350ace8495c679e0b981de1fff65926692fb0e5dcb67f63dfcc50e9",
+    "features.npz": "7bfeef4f552bf96b93384e93f03f401671f976d516cc94f18499f905fff140d3",
+    "metrics.csv": "b344fceace355ae6d8347c4a0bcc6e305d5a2db619e7951e8696614569cd2a15"
+  }
+}

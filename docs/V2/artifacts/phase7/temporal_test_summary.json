@@ -1,0 +1,134 @@
+{
+  "rows": 3433,
+  "labeled": 1642,
+  "scope": "Frozen LSTM test diagnostic, no promotion or tuning.",
+  "metrics": [
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 4.944099464326009,
+      "absolute_fde_m": 5.061737201378404,
+      "displacement_ade_m": 1.203891283100063,
+      "displacement_fde_m": 1.6053112469127084
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "stationary",
+      "n": 968,
+      "absolute_ade_m": 4.094290476102413,
+      "absolute_fde_m": 4.111348084684963,
+      "displacement_ade_m": 0.37411433768461455,
+      "displacement_fde_m": 0.49051583066479737
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "slow",
+      "n": 227,
+      "absolute_ade_m": 5.659695229273443,
+      "absolute_fde_m": 5.608233443031624,
+      "displacement_ade_m": 0.8710628596240869,
+      "displacement_fde_m": 1.159149139006319
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "moving",
+      "n": 447,
+      "absolute_ade_m": 6.421000721501343,
+      "absolute_fde_m": 6.842323371633371,
+      "displacement_ade_m": 3.1698334202168423,
+      "displacement_fde_m": 4.246028833988163
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 5.321417463303973,
+      "absolute_fde_m": 5.947656889180052,
+      "displacement_ade_m": 2.0217950955488404,
+      "displacement_fde_m": 3.2552881277986474
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "stationary",
+      "n": 968,
+      "absolute_ade_m": 4.151534979078253,
+      "absolute_fde_m": 4.247651748014742,
+      "displacement_ade_m": 0.606805352462332,
+      "displacement_fde_m": 0.9559520568881732
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "slow",
+      "n": 227,
+      "absolute_ade_m": 5.60117102504789,
+      "absolute_fde_m": 5.5422889347951845,
+      "displacement_ade_m": 1.4537977242947533,
+      "displacement_fde_m": 2.334247894693653
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "moving",
+      "n": 447,
+      "absolute_ade_m": 7.712787007408285,
+      "absolute_fde_m": 9.834957789165255,
+      "displacement_ade_m": 5.374469535330537,
+      "displacement_fde_m": 8.702342824792325
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1642,
+      "absolute_ade_m": 5.834513786250529,
+      "absolute_fde_m": 7.192330459361857,
+      "displacement_ade_m": 2.861530341522976,
+      "displacement_fde_m": 4.976627075921116
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "stationary",
+      "n": 968,
+      "absolute_ade_m": 4.234035077038928,
+      "absolute_fde_m": 4.456660605329919,
+      "displacement_ade_m": 0.8399492418859972,
+      "displacement_fde_m": 1.4239840571550013
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "slow",
+      "n": 227,
+      "absolute_ade_m": 5.641608996567813,
+      "absolute_fde_m": 5.816020959874668,
+      "displacement_ade_m": 2.059002853689744,
+      "displacement_fde_m": 3.5899533897493243
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "moving",
+      "n": 447,
+      "absolute_ade_m": 9.398390246596852,
+      "absolute_fde_m": 13.815486332038606,
+      "displacement_ade_m": 7.646908963864674,
+      "displacement_fde_m": 13.374240876651758
+    }
+  ],
+  "sha256": {
+    "feature_schema.json": "1f579e56bae44e780407ad1d835ac4651beb1e8d02e00e5e7c00933589b3a4de",
+    "predictions.csv": "aedd1171e9ba2c76ab8189e259300cb04136534384211731bbddb484ffbba09e",
+    "feature_index.csv": "d6bb79e7dfe0c36bf711338347db7d0275ca7ab75383005f5c90932b03b2fd12",
+    "features.npz": "147037cada536b9ee98b12370e59e00480c2f9ad5b0b4d3d10be6d7b00a99cd7",
+    "metrics.csv": "9dd75d51cf3c1dce6cf2ccea9f80027137f471beca3ab51137c07aa1adda90e7"
+  }
+}

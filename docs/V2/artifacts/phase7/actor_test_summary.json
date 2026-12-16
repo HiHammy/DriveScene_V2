@@ -1,0 +1,8 @@
+{
+  "scenes": 25,
+  "frames": 997,
+  "scope": "Frozen DS-A and TTL2 candidate pool; observed motion rows unchanged by Phase5 learned relevance gate. Natural observations only, no artificial gaps. No test tuning.",
+  "sha256": {
+    "scene_counts.csv": "9f78ade6b8de442859c6af1edd462bd27cfaeab504a1981dbb811bfeed476c06"
+  }
+}
