@@ -1,0 +1,300 @@
+{
+  "scope": "Train OOF and development only. Full 194 training candidate; test never overrides failed prior gates.",
+  "velocity_qualified": true,
+  "velocity_gates": {
+    "train_oof": {
+      "vector": true,
+      "closing": true,
+      "moving": true,
+      "stationary": true
+    },
+    "development": {
+      "vector": true,
+      "closing": true,
+      "moving": true,
+      "stationary": true
+    }
+  },
+  "trajectory_qualified": [
+    "gru",
+    "lstm"
+  ],
+  "trajectory_candidate": "lstm",
+  "trajectory_gates": {
+    "mlp": {
+      "train_oof": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": false,
+        "moving": true
+      },
+      "development": {
+        "displacement_ade": true,
+        "displacement_fde": true,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      }
+    },
+    "gru": {
+      "train_oof": {
+        "displacement_ade": true,
+        "displacement_fde": true,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      },
+      "development": {
+        "displacement_ade": true,
+        "displacement_fde": true,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      }
+    },
+    "lstm": {
+      "train_oof": {
+        "displacement_ade": true,
+        "displacement_fde": true,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      },
+      "development": {
+        "displacement_ade": true,
+        "displacement_fde": true,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      }
+    },
+    "direct": {
+      "train_oof": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      },
+      "development": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      }
+    },
+    "residual": {
+      "train_oof": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": false,
+        "moving": true
+      },
+      "development": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      }
+    },
+    "blend": {
+      "train_oof": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      },
+      "development": {
+        "displacement_ade": false,
+        "displacement_fde": false,
+        "absolute_ade": true,
+        "absolute_fde": true,
+        "moving": true
+      }
+    }
+  },
+  "counts": [
+    {
+      "size": 32,
+      "velocity_labeled": 3454,
+      "trajectory_labeled": 2733,
+      "logs": 8
+    },
+    {
+      "size": 64,
+      "velocity_labeled": 6554,
+      "trajectory_labeled": 5249,
+      "logs": 11
+    },
+    {
+      "size": 128,
+      "velocity_labeled": 12748,
+      "trajectory_labeled": 10319,
+      "logs": 12
+    },
+    {
+      "size": 194,
+      "velocity_labeled": 18846,
+      "trajectory_labeled": 15238,
+      "logs": 12
+    }
+  ],
+  "old_velocity_dev": {
+    "partition": "development",
+    "size": 32,
+    "method": "old_hgb",
+    "group": "all",
+    "n": 1727,
+    "vector_mae_mps": 1.9398544760664553,
+    "closing_mae_mps": 1.8207450928357036
+  },
+  "new_velocity_dev": {
+    "partition": "development",
+    "size": 194,
+    "method": "hgb",
+    "group": "all",
+    "n": 1727,
+    "vector_mae_mps": 1.554914890653184,
+    "closing_mae_mps": 1.4370343398228536
+  },
+  "old_trajectory_dev": {
+    "partition": "development",
+    "size": 32,
+    "method": "old_cv_hgb",
+    "horizon_s": 3.0,
+    "group": "all",
+    "n": 1398,
+    "absolute_ade_m": 6.966079098585373,
+    "absolute_fde_m": 9.040138715015507,
+    "displacement_ade_m": 3.3863964917106784,
+    "displacement_fde_m": 5.991111711632303
+  },
+  "new_trajectory_baseline_dev": {
+    "partition": "development",
+    "size": 194,
+    "method": "cv_hgb",
+    "horizon_s": 3.0,
+    "group": "all",
+    "n": 1398,
+    "absolute_ade_m": 6.4086970547950335,
+    "absolute_fde_m": 7.975976983681746,
+    "displacement_ade_m": 2.7488822184755497,
+    "displacement_fde_m": 4.905970728854738
+  },
+  "candidate_dev": {
+    "partition": "development",
+    "size": 194,
+    "method": "lstm",
+    "horizon_s": 3.0,
+    "group": "all",
+    "n": 1398,
+    "absolute_ade_m": 6.288591969251062,
+    "absolute_fde_m": 7.68583388699435,
+    "displacement_ade_m": 2.344748202607728,
+    "displacement_fde_m": 4.204147227349782
+  },
+  "model_hashes": {
+    "direct_fold10.joblib": "7455a9592ad746b4e125d0d6fada328e3abd132a7c5ae3664e75cbe5ad995564",
+    "lstm_64.pt": "d131734337ed000467483c331046d5928eda318d954776be02f64825ec97c33e",
+    "mlp_fold5.pt": "04d10af065e84c6d9fcb98d720ba9c15a0e62f235bf528a3ee211762de00c568",
+    "direct_fold7.joblib": "6a7cb889ed07a03d75b728c714914432abab4bd2f65ee6612073f0819b5f5b58",
+    "velocity_fold5.joblib": "216c5cb09b202bc26051304f5296d585344fc4e479b9d85997571ba4b39ea2f5",
+    "residual_fold3.joblib": "026ffb9f13b5fa9ef59001c4c6df4bbed85adf2aac783e3b1e0d8d5bdc4df343",
+    "direct_fold9.joblib": "39612ecf4d8c28ec8337a42307afd5191de97094c55bdff7891fca74753fd8a2",
+    "mlp_194.pt": "06c5dd5e56bf2ffa76bff50ac1a34053789ef15428b3d5adbffc986f0751bd5a",
+    "velocity_32.joblib": "516bbf89e737838df2dcbd9397c1197aa4e4ea55f0904885218a9cc8f64585c6",
+    "residual_fold1.joblib": "a9b19c9915a38803d25e8a6014271381bb21fad2fb29fdbc1b1efd59ba239a02",
+    "residual_fold2.joblib": "2dcad93e5c2a2670743ec86221e9664e2138a8024f24750ad4fb95741833cf77",
+    "residual_fold0.joblib": "1f0c8b8add966a7a4d2b9e18f416062c0765ec509bb81eb33df6e414698f394e",
+    "velocity_64.joblib": "d024807c929e61fc8622c6f878d0a1a236c168ac76b28a8e34d2ce15fc8fef07",
+    "mlp_fold4.pt": "f055399c7898947d9ea2b8a7143ea134ea0b07f35e12d6f3521b1eaec4fc5823",
+    "direct_fold8.joblib": "ee6745356acb9fe49a9b5aaa1e252a646a75c33ed12eaf54c1bdd54768c37fde",
+    "mlp_fold2.pt": "047fd1c3e6f54948527ad9152dd40804feb8c653e41361634f0f44c89ff716ee",
+    "residual_fold9.joblib": "7c56e52ebdbad14b7d241c2ad5952ba58e338676cbe6116dea42addebd0d9124",
+    "gru_fold0.pt": "cb9ba9b4b7dd87df72e5caf72eb37feda0781f048004e059613aa01fca1e6cc0",
+    "velocity_fold2.joblib": "fc3fbed7436529d150e69941bd9530befa96769587a218f1aba1212d82348205",
+    "mlp_128.pt": "8f91604eb0d3a532c79d34b55cbed6588fe25adaa3e60186f58912f4a754e05e",
+    "lstm_fold0.pt": "ebb5ded9a416208839223965e098a1711810c22745120c1b267c781292751766",
+    "residual_fold7.joblib": "ef78ceb25ea014183888520e192990389ee974241c11d722eb0fcebcce716058",
+    "gru_fold6.pt": "99e55ed055bcc116aba72991e5115abe88f07a24bffeca10d38ac29f51433db5",
+    "lstm_fold2.pt": "72365c6d42eb5f9459c40be123499f1159fa4bf0be037accd340b10d17cb2a3a",
+    "velocity_128.joblib": "3dfeff350d68c468535e3e67a8143cff3e0e7b741eae3852d5244d1d681b15dd",
+    "direct_fold5.joblib": "ab37dbfabc5205677a29ee286c713807da27d7a88890f0a56e04b3b2be4d4f7f",
+    "residual_64.joblib": "b15ad8804603a3c3a6ec886eab87b4af93733184329e601c20de14381e786961",
+    "lstm_fold1.pt": "8f248ca26f5e0bdf118c9fc9968b2a8f09e82f89e3da3b2f75b4cfc5e85c7ba3",
+    "gru_fold4.pt": "bd130b1d1bd71274880dbc2994e8deef3503c9890c2d0a08d1f91d39cbdcef06",
+    "lstm_194.pt": "bcc31bd164ffc6d0f62234e1cebfef25b25e43f89f7549cb8ce0c977451e1ebf",
+    "lstm_fold5.pt": "bb47b8c7cc2c25673e64aa8031645b0735b62ec70d42408cb6d4370e66546ff9",
+    "velocity_fold11.joblib": "9c5cfd5a17280fbf56534ea924568c2f67d47bbb8bdabf50339eea34d326f417",
+    "gru_194.pt": "0c6dfbe950ec765190cba7c2dcc085abab6c4cce7ec794b20f3692f9da3e9110",
+    "direct_64.joblib": "892e8e2f8981d925e3496fe21a6bffc18e080deb5951c36b8b2c9954a9907ac1",
+    "mlp_fold8.pt": "7f330f1c2a6f714274b959047ff18c16c0565ad27190f6e539e31e1493a6bedf",
+    "direct_fold6.joblib": "7578bcc5328bdbd998ddd1bc2a9d786bf9dd40a97aa0cd6b1637f6af2e9538ea",
+    "gru_32.pt": "c5f9940d19d60dd87063663262a18cb52bc29f7a25eedffe5b2b8b80f8e241b3",
+    "velocity_fold1.joblib": "4f8dd2137d0ca601da3564b335dd0ca37c786e9691b0c085913a7f6e4f65e898",
+    "lstm_fold11.pt": "0c48401f2130847ebb4e0fd0f6be5c9c40b23049dbb0bd5ef02ac67ff6b58894",
+    "velocity_fold10.joblib": "f52a4befbd7f328b905caf38a64446f4782d6f85942a912f9c6c1d23b49f98ff",
+    "gru_fold11.pt": "7d18d7274a35b14310d238ed78b836fff22e2ccc45ff2bb652c654bf97a65e51",
+    "gru_fold10.pt": "b6cbf2c844e903502c91c3bc327a1fb24753c70ade7762115e254b1c731152ad",
+    "mlp_64.pt": "9e78e1b03912864876133352a38226b3e03404b34f2d3dd92fab974ae0750143",
+    "direct_128.joblib": "dd28de8fd348e339f165ea8baeb4941ccd7c1d294072b2b1646ac9ba140608c8",
+    "gru_fold8.pt": "3c3e65bb968943285bf8f2f7f061acea2b545b2296dff1dc7ce094ee38e7b00c",
+    "mlp_fold10.pt": "9a9ea74cd53b8d7848a4421885b1b1c017966c54e12327d1a2fb3c70abb3a284",
+    "velocity_fold4.joblib": "73131cab5dd974b4620ad7d56e1a3b252f8c2006f7809e88325b98bbe6875775",
+    "direct_32.joblib": "7bc0616ea780901cf81f1c695803d0f84da28ca0dc06617a2b32241f24e8991f",
+    "residual_128.joblib": "546205feeac4fd8545b57b7a972b0756c0bd88f5bde148728b549fe711aef754",
+    "residual_32.joblib": "82f157c9424f7d532ca7be207d1383564f7bdac5e69361ae29147756a454ea18",
+    "velocity_fold8.joblib": "eeb91fdf5ae698cb3e159cd64aa0f17051bd411b6e7e64370e9ff50a8cd09dfb",
+    "mlp_fold9.pt": "ff3af60853f3756eaf1ca089c4f1958ed0893b330c59438eef7243ca573f621c",
+    "gru_64.pt": "b8ff96dcdbf2a95baf99b746528668a314aeea22297e1741df1d225d7c38b314",
+    "gru_fold3.pt": "8b86f39420c179a2eed3ca84a19050f7705a890bcf111b98d03b01ab6641d37a",
+    "lstm_fold4.pt": "34a596a08f1a5daf648c57e2db0f4e1d55eb1785be9fb4ba9e682d9735456940",
+    "mlp_fold11.pt": "ff550c985c3101a0ff27ab611d7d0614ee60365ee6cee5a154aa04f7e432d1f4",
+    "gru_fold9.pt": "cb2a71ccafa582806ab6367cfd6492f11767b11ef6ce8d73a148c47413fa1e21",
+    "lstm_fold6.pt": "cafaa41faaf255006f1a54ea8f99d5f928816884c970ab639df0b832ee351534",
+    "mlp_fold1.pt": "33b284d0d3ad92ca91f6bfc9dd6000581cffecd64f322bf4403d5595d9a8054b",
+    "lstm_fold8.pt": "39a9b962326f1c4b52f0bc092c377f2d882f4594edf39d80c4a55432f995fd94",
+    "mlp_fold7.pt": "a1e064afc13fabe2a1f67f266c0872c36e4dc3fb312cb7542d6fe70fd9827d2f",
+    "direct_fold1.joblib": "681c80bb6a11b0a1214e20dfa6e01d5aa096854ba078ee830ea5dd2b90854bac",
+    "mlp_fold0.pt": "7cdf5d599e70b2803a4fbea60d9abe404059ec5bd0f9cb3809f9e060617c73fd",
+    "gru_fold1.pt": "00db0a7a6df8db62588fb0034aaef9d8597ccdfa2c34d23a346f7b48e628fb05",
+    "velocity_fold0.joblib": "073ab78f9d9e2aed2e59c9094d2a9fa45f9ffd41cd38f3b5cd272a4a1ad3bf2b",
+    "gru_fold2.pt": "c696161c23c77aeeb7c259f333740f27544ea0c0d240b9fc8248a30c866066f8",
+    "gru_fold5.pt": "2b4ba98575545615d6d32e5892e346034d57b6cacab1070317b66c200f603f64",
+    "mlp_fold3.pt": "45a8fdcee68a8204a100f3b6a1a140d19edddc8765ea42d52f0ef2011d243788",
+    "residual_194.joblib": "96be60b329018ee106daae6c80e46d6f8447f9ac2804db488bb893eceaf8a09c",
+    "residual_fold10.joblib": "c4960e3681866a2d8380497b4099874ead77558bb5efc495804308f23602f729",
+    "velocity_194.joblib": "ebe86b15c292220e38d3e0d09bd58c8fac6a273d4431f2e5fa510ab2357b40dd",
+    "residual_fold6.joblib": "cc0e0b51a1b92cf00fad842685d3b4db23e976141058a407e7e3288ad2e1529c",
+    "direct_fold2.joblib": "02b89342d2b0d8edd974315226ef63d958d2821c9e0463e749d335c02aa75f32",
+    "residual_fold4.joblib": "7037099dba4322f3904ce409436e5181cedbf4a38c84ef1d78ee83587005168b",
+    "direct_fold11.joblib": "3b05d9eef95c80491c2a7b43bc3bc0f480d2c932bb2f27505ff3aa373b2497dd",
+    "direct_fold0.joblib": "4524def6cd15572c59138a92d49813101218ba5c5b0a4dceeb44cff613b1ab8a",
+    "mlp_32.pt": "069ae25c05a74ec92017814318bd828aaa28d72440ebe2e17bb1e29365d3bdd6",
+    "lstm_fold10.pt": "521c8c3c5dae7217d79e4c682d0049f7cdb97c15fe002d482700148c65ec80c1",
+    "direct_fold4.joblib": "8f9f5f1186fc7b4f4c245a746cad3798de3a3ee2f20df93c67fd837053ce5122",
+    "lstm_fold7.pt": "74e3a1e009363a66898216acb6bda3b567fc3a7f32ea0a8d80e4901bdfbfa123",
+    "lstm_32.pt": "24cb1411e35f0c6d54d0966237ba9239cdc35777dd869e8fc9205d15c43eb237",
+    "residual_fold11.joblib": "7c9e7f09c666010774f3a81ad22d021562c23c91523a3ac4859a0780fa22552f",
+    "gru_fold7.pt": "0ba3ca7ac6825759332ac9507f049a44bc19535b147a07619ac9645055ed6638",
+    "velocity_fold6.joblib": "a7562a9cf0917f8318ff5be992fc7b54b49a63aee25b0d44c7e518f7d8808eb2",
+    "velocity_fold3.joblib": "7b67785ae7907a008078620dbb2f737823e090f0fd9cb0ad23851584a67a6d24",
+    "direct_fold3.joblib": "66399bec7e0c57768a1c91f1fb7a3443d60b6dc656b592af3c3946745273c39d",
+    "mlp_fold6.pt": "d00f4d49a6911f5bf2b1deb51045e3a70099a7d6a51976068561e9009ac8ac26",
+    "velocity_fold9.joblib": "bbd6df321db3a9db487abd30458e4392509378712e1c1db08eb95dc6aeada90d",
+    "gru_128.pt": "e456113d66d559389b9d4178317797627a1482a799b6e4d0e1c56e385c0416a0",
+    "lstm_128.pt": "0c391eb24efa8ac0c4851c67f07b98d4c01f38e8b31e3c4c8ca2923b1af2c154",
+    "residual_fold5.joblib": "6c8631a54ffe3e17f804e728fc4c1a0ace719fc414d253f4a5ad59b3296c7a1c",
+    "direct_194.joblib": "749276ff91891cedfdf87ec2686455bb7589074527f003ce0aa6f9392d0a2c6d",
+    "residual_fold8.joblib": "50d503d332cc8716e29675c82014c0c356e960221ac0b4ef631b2e703b7d9e6f",
+    "velocity_fold7.joblib": "d77bf1185a86b5cea58482cab8d40341a49ff2a037c937468c69360e12510451",
+    "lstm_fold9.pt": "5bed9ea11dce8c96e704f16b8c4a95cd958bc8a7daed8ffd3cc45fce04ac4c15",
+    "lstm_fold3.pt": "a82c2f5704210d2ca02667c69031300221d5a31252a73bb27e36c59147c50501"
+  },
+  "runtime_s": 596.728834708003
+}
