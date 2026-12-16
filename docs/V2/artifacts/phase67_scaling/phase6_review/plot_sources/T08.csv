@@ -1,0 +1,5 @@
+Method,Vector MAE,Closing MAE
+Zero velocity,1.511,1.382
+CV Kalman,2.325,2.155
+Original HGB,1.367,1.248
+Expanded HGB,1.076,0.974

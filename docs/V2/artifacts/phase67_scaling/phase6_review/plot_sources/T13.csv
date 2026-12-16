@@ -1,0 +1,4 @@
+Case,Scene/frame,Old error,New error
+Improved,scene-0366/20,9.03,4.06
+Nearly unchanged,scene-0454/24,0.57,0.57
+Regressed,scene-1108/39,18.17,22.71

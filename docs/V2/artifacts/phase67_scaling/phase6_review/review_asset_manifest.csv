@@ -1,0 +1,47 @@
+id,title,path,source
+S6-01,Labeled velocity training samples,figures/S6-01.png,sample_counts.csv
+S6-02,Expanded experimental split,figures/S6-02.png,train/development/test_summary.json
+S6-03,Controlled scaling pipeline,figures/S6-03.png,phase67_scaling_model_protocol.json
+S6-04,Measured development learning curves,figures/S6-04.png,learning_curve_velocity.csv
+S6-05,All 12 conceptual log folds (chat slider states),figures/S6-05.png,phase67_scaling_split.json
+S6-05-state-01,Conceptual slider state,figures/S6-05-state-01.png,phase67_scaling_split.json
+S6-05-state-02,Conceptual slider state,figures/S6-05-state-02.png,phase67_scaling_split.json
+S6-05-state-03,Conceptual slider state,figures/S6-05-state-03.png,phase67_scaling_split.json
+S6-05-state-04,Conceptual slider state,figures/S6-05-state-04.png,phase67_scaling_split.json
+S6-05-state-05,Conceptual slider state,figures/S6-05-state-05.png,phase67_scaling_split.json
+S6-05-state-06,Conceptual slider state,figures/S6-05-state-06.png,phase67_scaling_split.json
+S6-05-state-07,Conceptual slider state,figures/S6-05-state-07.png,phase67_scaling_split.json
+S6-05-state-08,Conceptual slider state,figures/S6-05-state-08.png,phase67_scaling_split.json
+S6-05-state-09,Conceptual slider state,figures/S6-05-state-09.png,phase67_scaling_split.json
+S6-05-state-10,Conceptual slider state,figures/S6-05-state-10.png,phase67_scaling_split.json
+S6-05-state-11,Conceptual slider state,figures/S6-05-state-11.png,phase67_scaling_split.json
+S6-05-state-12,Conceptual slider state,figures/S6-05-state-12.png,phase67_scaling_split.json
+S6-06,Fresh confirmation: velocity and closing error,figures/S6-06.png,velocity_metrics.csv
+S6-07,Error by motion category,figures/S6-07.png,velocity_metrics.csv
+S6-08,Vector error versus measured ego range,figures/S6-08.png,range_metrics.csv
+S6-09,Confirmation velocity error percentiles,figures/S6-09.png,error_percentiles.csv
+S6-10,Paired improvement across all seven confirmation logs,figures/S6-10.png,log_metrics.csv
+S6-11,Confirmation uncertainty intervals,figures/S6-11.png,paired_log_bootstrap.csv
+S6-12-1-original,Improved source photo,camera_originals/scene-0366_frame20_original.jpg,samples/CAM_FRONT/n015-2018-08-03-15-00-36+0800__CAM_FRONT__1533279866662460.jpg
+S6-12-1-overlay,Improved camera box overlay,camera_overlays/scene-0366_frame20_overlay.png,camera original + actor CSV
+S6-12-2-original,Nearly unchanged source photo,camera_originals/scene-0454_frame24_original.jpg,samples/CAM_FRONT/n008-2018-09-18-12-07-26-0400__CAM_FRONT__1537287317662404.jpg
+S6-12-2-overlay,Nearly unchanged camera box overlay,camera_overlays/scene-0454_frame24_overlay.png,camera original + actor CSV
+S6-12-3-original,Regressed source photo,camera_originals/scene-1108_frame39_original.jpg,samples/CAM_FRONT/n015-2018-11-21-19-58-31+0800__CAM_FRONT__1542801673662474.jpg
+S6-12-3-overlay,Regressed camera box overlay,camera_overlays/scene-1108_frame39_overlay.png,camera original + actor CSV
+S6-12,Actual held-out camera cases and local velocity vectors,figures/S6-12.png,camera_cases.csv + original photos
+T01,Training data expansion,tables/T01.png,plot_sources/T01.csv
+T02,Labeled partitions,tables/T02.png,plot_sources/T02.csv
+T03,Observation eligibility,tables/T03.png,plot_sources/T03.csv
+T04,Fixed HGB hyperparameters,tables/T04.png,plot_sources/T04.csv
+T05,Nested training subsets,tables/T05.png,plot_sources/T05.csv
+T06,Development learning curves,tables/T06.png,plot_sources/T06.csv
+T07,Training out-of-fold metrics,tables/T07.png,plot_sources/T07.csv
+T08,Fresh confirmation metrics,tables/T08.png,plot_sources/T08.csv
+T09,Motion categories,tables/T09.png,plot_sources/T09.csv
+T10,Measured range,tables/T10.png,plot_sources/T10.csv
+T11,Paired log results,tables/T11.png,plot_sources/T11.csv
+T12,Acceptance gates,tables/T12.png,plot_sources/T12.csv
+T13,Representative cases,tables/T13.png,plot_sources/T13.csv
+E01,Equation,equations/E01.png,equations/equations.tex
+E02,Equation,equations/E02.png,equations/equations.tex
+E03,Equation,equations/E03.png,equations/equations.tex

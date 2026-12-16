@@ -1,0 +1,7 @@
+Parameter,Value
+Iterations,100
+Leaf nodes,15
+Min leaf samples,30
+L2,3.0
+Loss,Absolute error
+Seed,42

@@ -1,0 +1,7 @@
+Criterion,Required,Measured,Result
+Vector vs zero,<= 1.435,1.076,PASS
+Closing vs zero,<= 1.313,0.974,PASS
+Moving vector,<= 5.721,3.975,PASS
+Stationary vector,<= 1.250,0.322,PASS
+Vector vs old,>= 5%,21.30%,PASS
+Closing vs old,>= 5%,22.01%,PASS
