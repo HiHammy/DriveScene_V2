@@ -1,0 +1,25 @@
+{
+  "scope": "Scaling evidence complete, research decision pending in-chat review. No modification to frozen Phase6/7 original results or PDFs.",
+  "velocity_point_gates_pass": true,
+  "trajectory_point_gates_pass": false,
+  "trajectory_candidate": "lstm",
+  "old_baseline_gates": {
+    "displacement_ade": true,
+    "displacement_fde": true,
+    "absolute_ade": true,
+    "absolute_fde": true,
+    "moving": true
+  },
+  "trajectory_qualified_prior": [
+    "gru",
+    "lstm"
+  ],
+  "confirmation_consumed": true,
+  "audit_sha": "10964470938cad4b24fad748674216f26b5d762798cbf5ed69849db24b56d15d",
+  "archive": {
+    "files": 1520,
+    "bytes": 225063759,
+    "inventory_sha256": "86321c751289bf5671f4c8dba09482aff08b755e45365f29d33b5c6e6a494c3f",
+    "scope": "SHA-verified WSL and Windows copies, independent external backup pending"
+  }
+}

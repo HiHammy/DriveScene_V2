@@ -1,0 +1,27 @@
+{
+  "cohort": "development",
+  "scenes": 19,
+  "frames": 768,
+  "logs": 4,
+  "velocity_history_rows": 3073,
+  "velocity_labeled": 1727,
+  "trajectory_counts": {
+    "metric_rows": 3456,
+    "no_history": 383,
+    "history_rows": 3073,
+    "complete_query_window": 2568,
+    "supported": 1398,
+    "no_anchor_reference": 1118,
+    "incomplete_future_reference": 52,
+    "no_complete_query_window": 505
+  },
+  "scope": "Same Phase6 feature schema and Phase7 complete six-step future reference eligibility. No reference as input. Raw surface anchor. No learned fit.",
+  "sha256": {
+    "source_manifest.csv": "04247f7241755665f7113af4f8219b5a0107e3f146053aae68b6b948157b0608",
+    "eligibility.csv": "134453dd7dd48ccfbf650455bf8161795c78b499efabbbed040bb616ff971811",
+    "trajectory.npz": "ece12d1205c7d8f78cac93acb0d0314c51ed69cf2df27cb156c5ce0d5f533a8f",
+    "trajectory_index.csv": "1b49929b4af2a32c841a6a5c45e946f4f292c343e60600e9f908da2b797a4a33",
+    "velocity_index.csv": "47667e8404b096a3b2dfc163d56882b548b077c038e7130f0a5d2da12ec8deb3",
+    "velocity.npz": "018dab1e5eb0d4194f86064a57fe21eefad4537a1d3959868ffc7e1b0b7a85c6"
+  }
+}
