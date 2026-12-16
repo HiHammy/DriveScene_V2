@@ -1,0 +1,64 @@
+{
+  "scope": "Two training scenes only. No model selection or development/test scoring. Reference is sample-timestamp finite difference, camera timestamp offset retained. Common valid history subset. Ego rate uses backward pose derivative; reference rate uses same ego velocity, true annotation LOS vs measured surface LOS.",
+  "counts": {
+    "observed": 670,
+    "current_metric": 670,
+    "hypothesis_not_update": 197
+  },
+  "scenes": [
+    "scene-0207",
+    "scene-0203"
+  ],
+  "frames": 80,
+  "comparison": [
+    {
+      "method": "zero",
+      "n": 265,
+      "vector_mae_mps": 2.662885275630398,
+      "vector_rmse_mps": 3.7350640757126463,
+      "speed_mae_mps": 2.662885275630398,
+      "closing_mae_mps": 2.477638243707102
+    },
+    {
+      "method": "fd",
+      "n": 265,
+      "vector_mae_mps": 5.756405466081838,
+      "vector_rmse_mps": 9.040364937613713,
+      "speed_mae_mps": 4.6980991817149,
+      "closing_mae_mps": 5.57300399648176
+    },
+    {
+      "method": "ema",
+      "n": 265,
+      "vector_mae_mps": 3.1040699979861848,
+      "vector_rmse_mps": 4.569618143144808,
+      "speed_mae_mps": 2.4100383487108226,
+      "closing_mae_mps": 2.9559921822879516
+    },
+    {
+      "method": "wls",
+      "n": 265,
+      "vector_mae_mps": 3.4477934899210645,
+      "vector_rmse_mps": 4.955201428452932,
+      "speed_mae_mps": 2.7855604559510443,
+      "closing_mae_mps": 3.276357182913418
+    },
+    {
+      "method": "cv_kf",
+      "n": 265,
+      "vector_mae_mps": 2.516379710591366,
+      "vector_rmse_mps": 3.4980138360911313,
+      "speed_mae_mps": 2.1291404107615968,
+      "closing_mae_mps": 2.333195740020269
+    }
+  ],
+  "timing_abs_max_s": 0.039883,
+  "sha256": {
+    "motion_rows.csv": "37dfbacf3ca819043a66871fcf69fbf2ae0432720cc1a64b4bca5335f65662a9",
+    "comparison.csv": "b3a6a8ed9506d334c7aa38cdf4fe97c69d12d1898b1e8b808439f067c6ff6c07",
+    "source_manifest.csv": "7e8378ed528d90d8184dc6beaa35178849a98f8869a2e3ca49e532575d763f73",
+    "selftest.json": "4362971d0fb9f880784a90c88798f965b30c275779f96906c42fbac41f703394",
+    "frame_timing.csv": "a965acf45942ec0397af7e4d02a3baf02a8a65dd599431abfc4b69cb75882ced",
+    "measurement_rows.csv": "101461bc88b2f99a90c42017581d5b8937f0d5bcdc1def9174a248a289a865c3"
+  }
+}

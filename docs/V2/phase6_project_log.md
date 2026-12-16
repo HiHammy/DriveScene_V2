@@ -1,3 +1,5 @@
 # Phase 6 project log
 
 Started from frozen Phase5 commit 319b685 in a separate worktree. User authorized Phase6 start and compact evidence retention. Initial pilot will use Phase5 training observations only. No final test accessed or Phase5 artifacts changed. See phase6_pilot_protocol.json.
+
+Train-only pilot completed: 2 scenes, 80 keyframes, 670 current metric observations, 197 hypotheses excluded from measurement updates, 265 common reference-supported velocity comparisons. Five sanity tests passed. Camera/sample timestamp offset max 0.039883 s. Vector MAE stationary 2.6629, FD 5.7564, EMA 3.1041, WLS 3.4478, CV KF 2.5164 m/s; radial closing MAE 2.4776/5.5730/2.9560/3.2764/2.3332 m/s. Small train pilot only, no claim of generalization. Reference is sample-time annotation center derivative, not exact instantaneous velocity. Frozen new exact-scene test split: 25 scenes across five logs disjoint from Phase6 train/dev, prior documented candidate count parity 232, no test scoring. Phase5 remains unchanged.
