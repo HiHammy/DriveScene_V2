@@ -1,0 +1,165 @@
+{
+  "scope": "Four resumed-frame complete-followup subset. Reappearance by same prior id separate from detection recovery. Extent is image-plane span at the same noisy predicted visible-surface depth, not physical dimensions or BEV footprint; do not promote physical extent.",
+  "delayed_recovery": [
+    {
+      "gap_frames": 1,
+      "resumed_delay_frames": 0,
+      "n": 87,
+      "matched": 75,
+      "same_id": 61
+    },
+    {
+      "gap_frames": 1,
+      "resumed_delay_frames": 1,
+      "n": 87,
+      "matched": 76,
+      "same_id": 61
+    },
+    {
+      "gap_frames": 1,
+      "resumed_delay_frames": 2,
+      "n": 87,
+      "matched": 77,
+      "same_id": 61
+    },
+    {
+      "gap_frames": 1,
+      "resumed_delay_frames": 3,
+      "n": 87,
+      "matched": 77,
+      "same_id": 61
+    },
+    {
+      "gap_frames": 2,
+      "resumed_delay_frames": 0,
+      "n": 75,
+      "matched": 66,
+      "same_id": 52
+    },
+    {
+      "gap_frames": 2,
+      "resumed_delay_frames": 1,
+      "n": 75,
+      "matched": 69,
+      "same_id": 52
+    },
+    {
+      "gap_frames": 2,
+      "resumed_delay_frames": 2,
+      "n": 75,
+      "matched": 69,
+      "same_id": 52
+    },
+    {
+      "gap_frames": 2,
+      "resumed_delay_frames": 3,
+      "n": 75,
+      "matched": 69,
+      "same_id": 52
+    },
+    {
+      "gap_frames": 4,
+      "resumed_delay_frames": 0,
+      "n": 55,
+      "matched": 0,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 4,
+      "resumed_delay_frames": 1,
+      "n": 55,
+      "matched": 39,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 4,
+      "resumed_delay_frames": 2,
+      "n": 55,
+      "matched": 40,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 4,
+      "resumed_delay_frames": 3,
+      "n": 55,
+      "matched": 41,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 6,
+      "resumed_delay_frames": 0,
+      "n": 43,
+      "matched": 0,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 6,
+      "resumed_delay_frames": 1,
+      "n": 43,
+      "matched": 33,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 6,
+      "resumed_delay_frames": 2,
+      "n": 43,
+      "matched": 34,
+      "same_id": 0
+    },
+    {
+      "gap_frames": 6,
+      "resumed_delay_frames": 3,
+      "n": 43,
+      "matched": 34,
+      "same_id": 0
+    }
+  ],
+  "extent": [
+    {
+      "class_id": "0",
+      "n": 134,
+      "median_width_proxy_m": 0.7294868309843454,
+      "median_height_proxy_m": 2.026135114113078,
+      "median_width_ratio": 0.7726010606662753,
+      "median_height_ratio": 0.9007087795181019
+    },
+    {
+      "class_id": "2",
+      "n": 1606,
+      "median_width_proxy_m": 2.284838985374816,
+      "median_height_proxy_m": 1.6904797400993865,
+      "median_width_ratio": 0.8914461864598344,
+      "median_height_ratio": 0.9162389152659343
+    },
+    {
+      "class_id": "3",
+      "n": 1,
+      "median_width_proxy_m": 1.6627602208224976,
+      "median_height_proxy_m": 1.158394385853112,
+      "median_width_ratio": 0.9450312186283756,
+      "median_height_ratio": 0.88152478168986
+    },
+    {
+      "class_id": "5",
+      "n": 13,
+      "median_width_proxy_m": 4.620078639661078,
+      "median_height_proxy_m": 1.8634503736668069,
+      "median_width_ratio": 0.798028451351699,
+      "median_height_ratio": 0.8448612471828455
+    },
+    {
+      "class_id": "7",
+      "n": 155,
+      "median_width_proxy_m": 4.419063256192851,
+      "median_height_proxy_m": 3.9542451396017895,
+      "median_width_ratio": 0.9071573978924845,
+      "median_height_ratio": 0.862873796939942
+    }
+  ],
+  "sha256": {
+    "extent_class_summary.csv": "914ffea1425282d819e0ce59b065176e43e04afe85e803226c73a3b71351d706",
+    "delayed_reacquisition.csv": "125e89901f3d0e67f47e093bfd511dee5a472d31603cd409cf2538675667156f",
+    "image_plane_extent_proxy.csv": "e688bdb7bf2237429c88e57a0fa0f31512c88bd39c1d69cf6016030ea6d81bb6",
+    "reacquisition_summary.csv": "d6d5c73aafca23daf2ebc1021fa8c8446c3d206a92aea727514378c920fe72a2"
+  }
+}
