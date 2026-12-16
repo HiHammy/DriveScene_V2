@@ -1,0 +1,94 @@
+{
+  "scope": "Training partition only, pilot or full train cohort as selected. No model selection or development/test scoring. Reference is sample-timestamp finite difference, camera timestamp offset retained. Common valid history subset. Ego rate uses backward pose derivative; reference rate uses same ego velocity, true annotation LOS vs measured surface LOS.",
+  "counts": {
+    "observed": 6378,
+    "current_metric": 6378,
+    "hypothesis_not_update": 2629
+  },
+  "scenes": [
+    "scene-0207",
+    "scene-0203",
+    "scene-0212",
+    "scene-0199",
+    "scene-0509",
+    "scene-0499",
+    "scene-0504",
+    "scene-0501",
+    "scene-0152",
+    "scene-0150",
+    "scene-0154",
+    "scene-0149",
+    "scene-0670",
+    "scene-0672",
+    "scene-0674",
+    "scene-0671",
+    "scene-0020",
+    "scene-0033",
+    "scene-0022",
+    "scene-0028",
+    "scene-0897",
+    "scene-0896",
+    "scene-0877",
+    "scene-0891",
+    "scene-0405",
+    "scene-0411",
+    "scene-0414",
+    "scene-0412",
+    "scene-0391",
+    "scene-0389",
+    "scene-0396",
+    "scene-0398"
+  ],
+  "frames": 1281,
+  "comparison": [
+    {
+      "method": "zero",
+      "n": 3454,
+      "vector_mae_mps": 2.1170415834064764,
+      "vector_rmse_mps": 4.172345873377667,
+      "speed_mae_mps": 2.1170415834064764,
+      "closing_mae_mps": 1.9662361894023666
+    },
+    {
+      "method": "fd",
+      "n": 3454,
+      "vector_mae_mps": 5.156901367646802,
+      "vector_rmse_mps": 7.849692768049989,
+      "speed_mae_mps": 4.629636931496373,
+      "closing_mae_mps": 4.952034102975287
+    },
+    {
+      "method": "ema",
+      "n": 3454,
+      "vector_mae_mps": 3.770674088194244,
+      "vector_rmse_mps": 5.621705566723661,
+      "speed_mae_mps": 3.334250590871556,
+      "closing_mae_mps": 3.5993484192937406
+    },
+    {
+      "method": "wls",
+      "n": 3454,
+      "vector_mae_mps": 3.9896663886814934,
+      "vector_rmse_mps": 5.922762362111295,
+      "speed_mae_mps": 3.520632726572518,
+      "closing_mae_mps": 3.8023336201638127
+    },
+    {
+      "method": "cv_kf",
+      "n": 3454,
+      "vector_mae_mps": 3.188503210930439,
+      "vector_rmse_mps": 4.502707544576584,
+      "speed_mae_mps": 2.866174978615511,
+      "closing_mae_mps": 3.0015903806668103
+    }
+  ],
+  "timing_abs_max_s": 0.040989,
+  "sha256": {
+    "motion_rows.csv": "91b70369ec756fff5197c63f2caca1a79b48cfcbbf4db58776b93d90121a0ad3",
+    "comparison.csv": "69778c033272391140a53343d9f1a5cb272424f81762ad0bde2d6ab48b001fd6",
+    "source_manifest.csv": "6955cbdcf01c7504c00bc39b979464cb40baaf6756b96fbfa93ac2ae42f1e097",
+    "selftest.json": "4362971d0fb9f880784a90c88798f965b30c275779f96906c42fbac41f703394",
+    "frame_timing.csv": "f10a4b7cd77f9de1fe68a07521bc068d215ccc2f488e9f15ab175f6c3736bf7a",
+    "measurement_rows.csv": "e8fdfd8d757dade121061d99f161d374226910330c4c16d0648755c127164e61"
+  }
+}
