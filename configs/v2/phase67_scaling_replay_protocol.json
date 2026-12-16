@@ -1,0 +1,9 @@
+{
+  "scope": "Replay fixed DS-A/TTL2 natural observed rows on cached training scenes. No confirmation cache access. Current observed rows unchanged by Phase5 relevance gate.",
+  "split_sha": "515adff2a6086f6bcafe2780287ded98ef374fc35e719fa12cdbe94b60aab1bd",
+  "source_sha": {
+    "src/v2/phase67_scaling_replay.py": "caca50adaafdc59d02c6cf1955d92b6f6d63027aa4171ad3d58ee8a67e0e84e7"
+  },
+  "radial_proxy_sha": "fb3785090f26d7af66af348e47df08a7ba8d5de69134d481b0e0c8d0db13bfaf",
+  "previous_phase7_test_selection_sha": "fdba896d66e767631e7a8f0589c03d70d4f462673579cec4d88c741c23a95d41"
+}
