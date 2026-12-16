@@ -1,0 +1,5 @@
+case,scene,frame,id,row_index,reference_proxy,nominal,potential,covered,min_nominal_distance_m,min_region_distance_m,area_m2
+nominal_true_positive,scene-0221,23,3,935,1,True,True,1,0.8576811513930428,0.0,222.6970917728589
+nominal_miss_region_positive,scene-0928,28,33,11220,1,False,True,1,4.108918713073124,0.0,496.2088177565344
+potential_only_false_flag,scene-1073,17,1,12868,0,False,True,1,9.53287659938844,0.0,225.6299651509185
+clear_within_envelope_reference_negative,scene-0969,10,14,11972,0,False,False,1,35.570702406470296,11.651085101468542,842.4506041311606

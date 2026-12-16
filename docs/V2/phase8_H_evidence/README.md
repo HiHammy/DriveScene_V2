@@ -1,0 +1,1 @@
+Phase8H review visuals: frozen plots, conceptual diagrams, equations, four descriptive real-data examples and eight paired videos. Real source keyframes retain original bytes; videos re-encoded at 2 FPS, not native continuous video. Prior Phase3 exposure, no actual collision claim. No PDF.
