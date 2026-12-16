@@ -1,0 +1,36 @@
+{
+  "candidate": "blend",
+  "qualified": [],
+  "gates": {
+    "direct": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "residual": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": false,
+      "moving": true
+    },
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    }
+  },
+  "model_sha": "766b886fbbeea63efd3c7cd6101e823bf76878e643fe2a2d6afdc9cbfcd50b29",
+  "scope": "Refinement candidate selected by train OOF only. No promotion."
+}

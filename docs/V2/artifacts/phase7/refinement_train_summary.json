@@ -1,0 +1,61 @@
+{
+  "cohort": "train",
+  "rows": 4587,
+  "labeled": 2733,
+  "qualified": [],
+  "gates": {
+    "direct": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "residual": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": false,
+      "moving": true
+    },
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    }
+  },
+  "runtime_s": 19.34559256499051,
+  "scope": "Time-conditioned direct and CVKF-residual HGB absolute loss, plus fixed direct/CVHGB blend. Training OOF, dev selected frozen candidate only. HGB blend not fitted stacking; phase6 OOF upstream selection not nested. No test.",
+  "sha256": {
+    "direct_fold7.joblib": "621ef36dc962c6705efd2b150221ccac2be0516412ae87316b016ee9003f0188",
+    "residual_fold3.joblib": "0a1f297bfcf3a3c970812949a7ddef179d37ab1164625ec3b42465a44105741f",
+    "residual_fold1.joblib": "8b947e2ae32779967adee926acc8246ba1d51014ddff5249bb6d6497b2dd2e57",
+    "residual_fold2.joblib": "a61dbe158a686470d15903aa9bde326fe5c2f5370178d34f0512fdee46f239a0",
+    "residual_fold0.joblib": "68b146080efbca7b31978f4efad6e59f3093a99d1f6fb940395a842bf9f666e6",
+    "residual_fold7.joblib": "12e0442248586fe7edddc316ade973015130ac46b6756c844c1c75cbddbae049",
+    "direct_fold5.joblib": "690d844f949b59bcdf4f80448c231b8612495864bda12b02454a02f746a9be36",
+    "residual_full.joblib": "fe97f8645e31eb95b059d530eaa74479cff2839d507c6f945b13da5ee4ff5b0a",
+    "direct_full.joblib": "766b886fbbeea63efd3c7cd6101e823bf76878e643fe2a2d6afdc9cbfcd50b29",
+    "direct_fold6.joblib": "4929b94f29b841983ddc056a9a4462dcae4c233ce107e9ac24b3d674e5e6549e",
+    "proposed_selection.json": "552e30bc0e15f46f2dd8635fd39b0df103d8701e53fce4fff7cc83076c10465c",
+    "predictions.csv": "fb40d9b88edb28c68a9cf79dbd3d995f0f8ebff92011afc81749e998f60e39eb",
+    "direct_fold1.joblib": "e9ed717069695628ff6ef0c5693361ee03455a185f503fdb5f1cb7af72f88e91",
+    "residual_fold6.joblib": "2ff721396c2605793cd24b0a0e42cb646dbff54c9f8d715fa2770488b22f31ab",
+    "direct_fold2.joblib": "736e24053d311f563db2c113b0019bfb002e7a43550b493cf1ef1016a063d96c",
+    "residual_fold4.joblib": "5a31dc29520823eb63702dc5cd3b75d36440072ac3bf275f3a621bed241a76c6",
+    "direct_fold0.joblib": "137851be4a6de8f6122e7b67aeeaf5bc0ada4b5677507358738a4a2e6d698172",
+    "direct_fold4.joblib": "765d6c9efc94c5c9705c45aa5248ae1ab4cb8e492d29b23d545e42a718b4f2c6",
+    "direct_fold3.joblib": "0ac999b683d757f8c8d552c3c19e8dcab3ebfa461da7d818e4c3e3d1fd0ef5a8",
+    "residual_fold5.joblib": "a585b1a4bfa1beca6571e8c285e109ff98a265ec0b4521491ff1ef3130d6e254",
+    "metrics.csv": "d8a10e981b398f6fc565d351338864814509186d95991e6ace4dd042ff28cfd6"
+  }
+}

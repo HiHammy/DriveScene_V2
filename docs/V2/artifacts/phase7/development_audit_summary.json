@@ -1,0 +1,27 @@
+{
+  "reports": [
+    {
+      "cohort": "train",
+      "rows": 82566,
+      "model_replay_max_difference_m": 0.0,
+      "methods": {
+        "direct": 27522,
+        "residual": 27522,
+        "blend": 27522
+      }
+    },
+    {
+      "cohort": "development",
+      "rows": 46224,
+      "model_replay_max_difference_m": 0.0,
+      "methods": {
+        "blend": 15408,
+        "lstm": 15408,
+        "lstm_last2_stress": 15408
+      },
+      "verified_kinematic_points": 92448
+    }
+  ],
+  "verified_source_files": 33,
+  "scope": "Saved-output error recalculation, replayed all 16 refinement OOF models plus frozen direct and LSTM models, development baseline formula parity. Not independent upstream feature extraction or association. History-last2 stress retains original static history. No test access."
+}

@@ -1,0 +1,53 @@
+{
+  "cohort": "development",
+  "scenes": [
+    "scene-0517",
+    "scene-0518",
+    "scene-0515",
+    "scene-0514",
+    "scene-1020",
+    "scene-1023",
+    "scene-1022",
+    "scene-1021",
+    "scene-1018",
+    "scene-0288",
+    "scene-0305",
+    "scene-0300",
+    "scene-0290",
+    "scene-0303",
+    "scene-0476",
+    "scene-0465",
+    "scene-0462",
+    "scene-0479",
+    "scene-0468"
+  ],
+  "frames": 768,
+  "counts": {
+    "metric_rows": 3456,
+    "no_history": 383,
+    "history_rows": 3073,
+    "complete_query_window": 2568,
+    "supported": 1398,
+    "no_anchor_reference": 1118,
+    "incomplete_future_reference": 52,
+    "no_complete_query_window": 505
+  },
+  "methods": [
+    "hold",
+    "finite_difference",
+    "ema",
+    "wls",
+    "cv_kf",
+    "cv_hgb"
+  ],
+  "runtime_s": 2.339073481009109,
+  "synthetic_checks": 4,
+  "scope": "Exploratory development natural observations. HGB frozen Phase6 full-training model. Query times use actual future sample timestamps for offline scoring, not actor future information; online forecasts can be queried on a fixed grid. All methods share complete six-step references. Absolute center error includes measured surface anchor error. Displacement error evaluates motion relative to reference anchor but does not use it in inference. Motion groups by future 3s net reference displacement divided by actual sample span; diagnostic only. No test or learned forecasting fits.",
+  "sha256": {
+    "comparison.csv": "a73155fb7467a3728d5ffe6f80bdd44e02a14a85fc4f379d00bc74c1418c0697",
+    "source_manifest.csv": "dd749d481fe22559499b4f567fc65bb8ad897aec73aa229335f70d16da75d4dc",
+    "eligibility.csv": "d904b35245fc1fdca2c4aaf3691a3b98effb6c9c591259cafacbf0dcda731ca2",
+    "trajectory_points.csv": "cdc1d0c9b10c485637d7701ee2ea18ceb61325d73dc7084d0f1805fe7ec02090",
+    "window_metrics.csv": "50f59a840f316371853f91020ee617d6fa176798a9781dc35f4c14620ae5a13f"
+  }
+}

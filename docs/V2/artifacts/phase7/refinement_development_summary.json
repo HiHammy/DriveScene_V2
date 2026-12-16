@@ -1,0 +1,28 @@
+{
+  "cohort": "development",
+  "rows": 2568,
+  "labeled": 1398,
+  "qualified": [],
+  "gates": {
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    }
+  },
+  "runtime_s": 0.30515041400212795,
+  "scope": "Time-conditioned direct and CVKF-residual HGB absolute loss, plus fixed direct/CVHGB blend. Training OOF, dev selected frozen candidate only. HGB blend not fitted stacking; phase6 OOF upstream selection not nested. No test.",
+  "sha256": {
+    "predictions.csv": "af3502127126d7284fcb398fd7ab2a0cb642916cfb7e64d74ced0bfb1d8b6dfc",
+    "metrics.csv": "c1d3dacc530a034183c9561479cc232bc5f009bc1136e56f485229b723a4b4e3"
+  }
+}

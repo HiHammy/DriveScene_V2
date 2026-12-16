@@ -1,0 +1,26 @@
+{
+  "scope": "7D complete; no learned forecast passes training/development gates. Reserve final test for diagnostic comparison without promotion. Keep Phase6 CVHGB as provisional kinematic reference, not a validated Phase7 final selection.",
+  "learned_candidates": [
+    "lstm",
+    "blend"
+  ],
+  "gates": {
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    }
+  },
+  "development_summary_sha": "ba3863d5adc2dcb9bca010085fd20e035f4874c1a5a1c98a9aadda9305542496",
+  "audit_sha": "a56a02a8080f5341baf2d3a3a28640c5134714c5a71188b199b9db3455e282a7",
+  "test_accessed": false
+}

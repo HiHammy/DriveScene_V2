@@ -1,0 +1,254 @@
+{
+  "rows": 2568,
+  "labeled": 1398,
+  "scope": "Frozen LSTM development diagnostic; last2 recurrent history stress test retains full static history features, not retrained ablation. No test.",
+  "metrics": [
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "all",
+      "n": 1398,
+      "absolute_ade_m": 5.456923787136245,
+      "absolute_fde_m": 5.670725991860991,
+      "displacement_ade_m": 1.4550456427816658,
+      "displacement_fde_m": 1.9487134542542424
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "stationary",
+      "n": 844,
+      "absolute_ade_m": 4.799112489647416,
+      "absolute_fde_m": 4.8015890831237495,
+      "displacement_ade_m": 0.26681103595945604,
+      "displacement_fde_m": 0.3441634505831597
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "slow",
+      "n": 61,
+      "absolute_ade_m": 5.261810688290233,
+      "absolute_fde_m": 5.417266971268861,
+      "displacement_ade_m": 0.9804583245491822,
+      "displacement_fde_m": 1.2956527929944461
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 1.0,
+      "group": "moving",
+      "n": 493,
+      "absolute_ade_m": 6.607217162613277,
+      "absolute_fde_m": 7.190021227622356,
+      "displacement_ade_m": 3.5479864836947015,
+      "displacement_fde_m": 4.776455651891648
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "all",
+      "n": 1398,
+      "absolute_ade_m": 6.052064705217905,
+      "absolute_fde_m": 7.014091579429733,
+      "displacement_ade_m": 2.467638297660427,
+      "displacement_fde_m": 4.001502490905039
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "stationary",
+      "n": 844,
+      "absolute_ade_m": 4.814216638563439,
+      "absolute_fde_m": 4.8430671876859215,
+      "displacement_ade_m": 0.41856212271493365,
+      "displacement_fde_m": 0.6464974925926443
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "slow",
+      "n": 61,
+      "absolute_ade_m": 5.584574212173149,
+      "absolute_fde_m": 6.063022656059493,
+      "displacement_ade_m": 1.6104313442663254,
+      "displacement_fde_m": 2.5495613643392825
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 2.0,
+      "group": "moving",
+      "n": 493,
+      "absolute_ade_m": 8.229064073031497,
+      "absolute_fde_m": 10.848492778126205,
+      "displacement_ade_m": 6.081654354072266,
+      "displacement_fde_m": 9.924814108138655
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1398,
+      "absolute_ade_m": 6.798140538534169,
+      "absolute_fde_m": 8.738772816852158,
+      "displacement_ade_m": 3.511915023986632,
+      "displacement_fde_m": 6.143038447017259
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "stationary",
+      "n": 844,
+      "absolute_ade_m": 4.842808514439085,
+      "absolute_fde_m": 4.918662628797422,
+      "displacement_ade_m": 0.5678683640102955,
+      "displacement_fde_m": 0.9404022192097129
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "slow",
+      "n": 61,
+      "absolute_ade_m": 5.937547916589188,
+      "absolute_fde_m": 6.870874147801286,
+      "displacement_ade_m": 2.2776475861601395,
+      "displacement_fde_m": 4.003872669012266
+    },
+    {
+      "method": "lstm",
+      "horizon_s": 3.0,
+      "group": "moving",
+      "n": 493,
+      "absolute_ade_m": 10.25208856748933,
+      "absolute_fde_m": 15.509796787501855,
+      "displacement_ade_m": 8.70474604777455,
+      "displacement_fde_m": 15.314466618879067
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 1.0,
+      "group": "all",
+      "n": 1398,
+      "absolute_ade_m": 5.475597479495862,
+      "absolute_fde_m": 5.699180255341245,
+      "displacement_ade_m": 1.4936870954438908,
+      "displacement_fde_m": 2.001043109202407
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 1.0,
+      "group": "stationary",
+      "n": 844,
+      "absolute_ade_m": 4.806215660205237,
+      "absolute_fde_m": 4.8108267277172745,
+      "displacement_ade_m": 0.25215993082650767,
+      "displacement_fde_m": 0.32451500188235677
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 1.0,
+      "group": "slow",
+      "n": 61,
+      "absolute_ade_m": 5.217541039514031,
+      "absolute_fde_m": 5.358038068678332,
+      "displacement_ade_m": 0.9618743866089445,
+      "displacement_fde_m": 1.2709560720339947
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 1.0,
+      "group": "moving",
+      "n": 493,
+      "absolute_ade_m": 6.653487334100688,
+      "absolute_fde_m": 7.262222954532056,
+      "displacement_ade_m": 3.6849436921497793,
+      "displacement_fde_m": 4.961540131201181
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 2.0,
+      "group": "all",
+      "n": 1398,
+      "absolute_ade_m": 6.095840284399092,
+      "absolute_fde_m": 7.095629487267273,
+      "displacement_ade_m": 2.533874079026213,
+      "displacement_fde_m": 4.109531531921513
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 2.0,
+      "group": "stationary",
+      "n": 844,
+      "absolute_ade_m": 4.823130727798804,
+      "absolute_fde_m": 4.854882985150184,
+      "displacement_ade_m": 0.3933534726716645,
+      "displacement_fde_m": 0.6057638592086857
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 2.0,
+      "group": "slow",
+      "n": 61,
+      "absolute_ade_m": 5.508112939397747,
+      "absolute_fde_m": 5.936898831788216,
+      "displacement_ade_m": 1.5759299480750761,
+      "displacement_fde_m": 2.490026823011439
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 2.0,
+      "group": "moving",
+      "n": 493,
+      "absolute_ade_m": 8.347398568000969,
+      "absolute_fde_m": 11.075087129804889,
+      "displacement_ade_m": 6.316904472030793,
+      "displacement_fde_m": 10.308253039047559
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 3.0,
+      "group": "all",
+      "n": 1398,
+      "absolute_ade_m": 6.867491164436785,
+      "absolute_fde_m": 8.871624867208938,
+      "displacement_ade_m": 3.6060041349385568,
+      "displacement_fde_m": 6.305543211446112
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 3.0,
+      "group": "stationary",
+      "n": 844,
+      "absolute_ade_m": 4.853790811215282,
+      "absolute_fde_m": 4.934745565104181,
+      "displacement_ade_m": 0.5330007273448294,
+      "displacement_fde_m": 0.881284248720825
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 3.0,
+      "group": "slow",
+      "n": 61,
+      "absolute_ade_m": 5.829135631704991,
+      "absolute_fde_m": 6.684327131490008,
+      "displacement_ade_m": 2.2247519282311687,
+      "displacement_fde_m": 3.901138793244214
+    },
+    {
+      "method": "lstm_last2_stress",
+      "horizon_s": 3.0,
+      "group": "moving",
+      "n": 493,
+      "absolute_ade_m": 10.443358883738181,
+      "absolute_fde_m": 15.88207373709792,
+      "displacement_ade_m": 9.037791681831573,
+      "displacement_fde_m": 15.889200887004852
+    }
+  ],
+  "sha256": {
+    "feature_schema.json": "1f579e56bae44e780407ad1d835ac4651beb1e8d02e00e5e7c00933589b3a4de",
+    "predictions.csv": "5b0ddbc6608d114d3faf721d9c8a38aeec76a64f73b5353873f84261c3d612b2",
+    "feature_index.csv": "998919b98eb4701cea4bae3c4d62db75f988ca4fc0e4bf44fe5d091fe94a9d0d",
+    "features.npz": "0bcb5c019c69eee46e6653bdf18b003194831d61bdcec6743b87a0c67eb2e7b5",
+    "metrics.csv": "7c6065d075bccac0f8cbf043dbdfb615dcc69e61da6f9633652fd94163202dfb"
+  }
+}
