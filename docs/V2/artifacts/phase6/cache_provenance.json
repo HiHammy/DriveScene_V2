@@ -1,0 +1,8 @@
+{
+  "split_sha": "94d17d3faf39afb3872a94d03b08eb3a8e158650a568e20865bd4d64ddcf7b7e",
+  "source_sha": "b5340cfb2e06e37a7d811daa875bea137ced5331659ce86328ea487cfde6ffd8",
+  "detector_sha": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+  "depth_sha": "f628a4e5bd5edb033f7ca1c9649b0710015d45c7c4609122b193b058e177de83",
+  "appearance_sha": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "storage": "float32 embeddings and per-detection metric points; no dense arrays, no image duplication"
+}

@@ -1,0 +1,8 @@
+{
+  "scenes": 25,
+  "frames": 1009,
+  "scope": "Frozen DS-A and TTL2 candidate pool; observed motion rows unchanged by Phase5 learned relevance gate. Gap diagnostic uses TTL2 pool, not deployed gate. No test tuning.",
+  "sha256": {
+    "scene_counts.csv": "d39112afea9971f4f3b56cd414de5a95d68fa57369d9b2e2fb3e7c215985b80b"
+  }
+}

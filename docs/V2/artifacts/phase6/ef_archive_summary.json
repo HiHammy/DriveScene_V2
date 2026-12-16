@@ -1,0 +1,7 @@
+{
+  "files": 614,
+  "bytes": 91557275,
+  "sha256_verified": true,
+  "inventory_sha256": "7fd2ba47d38fae2c7215b2650981185fd475205460b7201a7e5d6715a9bd6d30",
+  "scope": "Local WSL and Windows copies. Compact cache and raw outputs, model checkpoints, feature arrays, scripts, configs, summaries and source hashes. Upstream models/shared dataset and raw Phase5 cache referenced rather than duplicated. Not independent off-device backup. Phase6G review and representative images/videos pending."
+}
