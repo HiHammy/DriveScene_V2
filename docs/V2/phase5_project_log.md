@@ -1,0 +1,3 @@
+# Phase 5  persistent world-state research log
+
+2026-12-15: Michael authorized 5A through 5H dependent work. V3 research direction recorded separately. Started new phase5-work worktree from frozen Phase4 a946bdd. No Phase4 changes. Phase5-specific split frozen before implementation: {"train": {"scenes": 32, "logs": 8, "keyframes": 1281}, "development": {"scenes": 19, "logs": 4, "keyframes": 768}, "test": {"scenes": 25, "logs": 5, "keyframes": 1000}, "pilot": {"scenes": 2, "logs": 1, "keyframes": 80}}. No new project-wide recording log available; fresh scene-level test drawn from prior-exposed logs, phase5 log-disjoint, no reuse of prior exact scenes per documented manifests. Do not claim full project independence.
