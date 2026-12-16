@@ -1,0 +1,14 @@
+{
+  "scope": "7D exploratory development. First frozen LSTM diagnostic, then train-only refinement before new candidate selection. Test remains sealed.",
+  "split_sha": "44c70836e5f5661c7acbea0774805ef8bcd2d592ae7ff47ccf180d3acba9de27",
+  "initial_selection_sha": "fe3b808614994e4b8049cbafffac4b7948167f6c6a688f566b8410fe30fc6926",
+  "refinements": [
+    "Direct histogram gradient boosting of local average velocity at query time",
+    "Residual histogram gradient boosting correcting causal CVKF local average velocity",
+    "Fixed 50/50 blend of direct HGB forecast and Phase6 CVHGB (OOF comparator, no fitted stacking)"
+  ],
+  "training": "Same 8 log OOF folds and 2733 complete labeled windows. Query conditioned regressors, 100 iterations, 15 leaves, min leaf30, L2=3, absolute loss; no dev tuning. Fit on actual query times, target displacement/time. Residual subtracts classical CVKF, not learned HGB. Choose best qualified by displacement ADE or best diagnostic if none. Fit on all train. Evaluate only selected refinement on dev.",
+  "gates": "Unchanged from Phase7 temporal protocol. If no train-qualified or dev-qualified candidate, no learned promotion; frozen final test can be diagnostic.",
+  "ablations": "Descriptive dev slices by history 2 vs >=3, range, motion group and prior reference continuity; fixed LSTM history-only truncation to last 2 as stress test, no retuning. Report conditional support.",
+  "caveat": "Dev previously used upstream in Phase6. New refinement exploratory. Prior Phase6 CVHGB OOF fits not nested for Phase7; no learned stacking. No final test access."
+}
