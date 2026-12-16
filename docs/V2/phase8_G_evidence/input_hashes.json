@@ -1,0 +1,15 @@
+{
+  "/home/michael/DriveScene-phase8/configs/v2/phase8G_transfer_selection.json": "bd1c0c65737866f98717b221c52cf80a5e29d1359035f89e165d8e19b59a3775",
+  "/home/michael/DriveScene-phase8/configs/v2/phase8G_transfer_split.json": "2924b7b834627352e439fda49c4e43e2408bb91bcd6f9eb2024ce64d8eab1c5f",
+  "/home/michael/DriveScene-phase8/configs/v2/phase8G_frozen_protocol.json": "9bf37df22f940d940fcaf219fc9d07a669df282b4de4ae3bec20524d79bfc3fd",
+  "/home/michael/DriveScene-phase8/results/v2/phase8_F/fitted_uncertainty_parameters.json": "747c5b6bff61d1831a4ae491393f8b00f181af622d23c9cacc7bb3b4df7783f5",
+  "/home/michael/DriveScene-phase8/results/v2/phase8_AE/8B_parameters.json": "8b43dabf061564253adf589c87493f4d16f219ef292656a744bd33e93577b87e",
+  "/home/michael/DriveScene-phase7/results/v2/phase67_scaling_models/velocity_194.joblib": "ebe86b15c292220e38d3e0d09bd58c8fac6a273d4431f2e5fa510ab2357b40dd",
+  "/home/michael/DriveScene-phase8/src/v2/phase8G_predict.py": "585d5022f924d55913770962f7e4fcdcce142f1399ba800669ee4e4d28d4e6b8",
+  "/home/michael/DriveScene-phase8/src/v2/phase8G_score.py": "48d779ed911e1613a8ab5be9dc75e28dec2d1a3415e029e1fe1164684109f6ab",
+  "/home/michael/DriveScene-phase8/results/v2/phase8G_transfer_data_test/summary.json": "db3dae977806adabfa6854aca8cfafd74cecc938ff21712f864a9a1305f905ba",
+  "/home/michael/DriveScene-phase8/results/v2/phase8G_transfer_motion_test/summary.json": "65dfcb5eadd781c8f721cace02e6c1ced1eb28f210de347f3c98e30d0974d1a2",
+  "/home/michael/DriveScene-phase8/results/v2/phase8G_transfer_test_cache/test_summary.json": "d9b7b678b5d4b759d29167cb9435680761c5b7301be1ba6997a1a8b09fc836c7",
+  "/home/michael/DriveScene-phase8/results/v2/phase8G_transfer_actor_test/summary.json": "1942cace68f693f8f5a3e179b9114e3cbe96fd663a982f1e8897557773aaa3ed",
+  "/home/michael/DriveScene-phase8/results/v2/phase8G_transfer_geometry_test/summary.json": "27ca1bcb121c15de4d91162acdff1e6884f91c53c6ef171041507a73a6b9f508"
+}

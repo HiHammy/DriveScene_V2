@@ -1,0 +1,22 @@
+{
+  "frozen_predictions.npz": "ac5b63ad7b15ee64bd2b01c4c3981bde7411efbef6661ae59565ed9c6de4c397",
+  "input_hashes.json": "c230f16e006123ca03104765aaee938ff82ec7937fc2b4146b9f2e916d223fae",
+  "8G_geometry_conflicts.csv": "c64b12ce6b35403ab38d8a0ad1e3f7a4d492d328cceb4ed7110cd3cb69362940",
+  "8G_conflicts_by_log.csv": "850ddf9766d3d341f68f567216886db694b874fa00a2dfc108369727ddecb4ea",
+  "fixed_circle_geometry.npz": "c1080fa09a3a05285364f48b1679d26a9b8a9591d64818646e19ffdb7580a840",
+  "conditioned_propagated_ellipse_geometry.npz": "1bb12b55759d868d7b2336eff9e8507b5085962e8611a3ddb51c9e1e64e2685f",
+  "8G_TTC_proxy.png": "11a2a9f361cc6f3a367cc0cd530e508865d05453fe659172f691350597f69537",
+  "fixed_propagated_ellipse_geometry.npz": "8f7b12c0521c8617d89d6dccce34494e1a2c807bf8b7684561774073e4642ba4",
+  "8G_log_coverage.png": "887107ecbb89e3966b25a4cbff35786281edc6e682c1c29e9e24b325f5ac2930",
+  "fixed_propagated_ellipse_rows.csv": "9bc8757257d3e71d1fc909ebde8ba741b921ff9f806ad67e6cda2f530d4218a1",
+  "summary.json": "fe85e3323faa91d9ab9c0144490d7a64b36f0eb964287e53220f3520d9035cb6",
+  "conditioned_propagated_ellipse_rows.csv": "596ba0f668f274ae208d8bb4362989c966b673526a1f582d1e0855fc401c4671",
+  "8G_TTC_metrics.csv": "be52033bb45876a0029b1caa1452a404a73390817e95955b38690bffeaf19847",
+  "8G_future_coverage.csv": "24afff057330aba9d9b42dfd7022f23deebdd0df33c891c1f35aae11ac8ed9a6",
+  "8G_current_TTC_rows.csv": "9e1e06252d9d28874121138e8ffcb2db2ab6e42aa56232f2cc240ba67b709a36",
+  "8G_current_coverage.csv": "77904aa8deab3c01a36684a93535c44066b9351239f020ed00c0d2df672b3aff",
+  "8G_conflict_confusion.png": "e869d13e521f0c78bac2a6e4dabdfad1e5a43f4ad010f07273d01319290866e4",
+  "8G_reliability_area.png": "39996add4410604bd50b13708c5968797a7d206b7e2735e59d19dff060a1480b",
+  "8G_log_cluster_coverage.csv": "84c36af64332088eb23255267e7f72f6803d6aeacbccf4f9b6ad548db404fa6f",
+  "fixed_circle_rows.csv": "71e3143c2700e7678aeeb71389751b8b864d95f367d90318b5ddf2c5fab9b0bc"
+}

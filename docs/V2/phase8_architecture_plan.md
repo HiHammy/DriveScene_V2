@@ -22,3 +22,5 @@ Assignment boundary: uncertainty/coverage rather than collision probability; Pha
 2026-12-16 A–E execution checkpoint complete; evidence and limitations in phase8_AE_checkpoint.md. No final acceptance or confirmation. Metadata-only candidate inventory needs further exposure audit.
 
 2026-12-16: 8F complete. 8G frozen but blocked pending a genuinely new dataset/log-disjoint cohort or explicitly revised scientific scope. No confirmation accessed; 8H and report pending.
+
+8G revised transfer diagnostic executed on all 113 scenes/14 logs; strict independence remains blocked. See phase8_G_checkpoint.md. 8H pending.
