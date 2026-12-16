@@ -1,0 +1,70 @@
+{
+  "status": "8F development-only methodology precommitted before execution; no 8G labels",
+  "data": {
+    "source": "frozen Phase8 A-E archives and Phase7 training OOF + reused development only",
+    "fit_logs": 8,
+    "calibration_logs": 4,
+    "development_logs": 4,
+    "confirmation": "none"
+  },
+  "candidates": [
+    "fixed_circle",
+    "fixed_propagated_ellipse",
+    "conditioned_circle",
+    "conditioned_propagated_ellipse",
+    "conditioned_empirical_ellipse"
+  ],
+  "features": {
+    "range_edges_m": [
+      15,
+      30,
+      50
+    ],
+    "history_split": 4,
+    "shrinkage_rows": 100,
+    "minimum_scale": 0.01,
+    "nominal": 0.9,
+    "interval_levels": [
+      0.5,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "joint": "maximum normalized score across six query points",
+    "no_bias_correction": true
+  },
+  "geometry": {
+    "combined_radius_m": 2,
+    "horizon_s": 3,
+    "footprint_sensitivity_m": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "ellipse_test": "exact Euclidean point-to-ellipse distance vs combined radius; outer circle ablation; discrete annotation evaluation times",
+    "unknown": "fresh metric or prediction unavailable => unknown; missing reference excludes scoring; possible is ambiguity, not positive event"
+  },
+  "selection": {
+    "purpose": "research uncertainty comparator only; not deployed conflict rule",
+    "development_joint_min": 0.88,
+    "development_group_min": 0.8,
+    "minimum_group_support": 100,
+    "area_reduction_min": 0.1,
+    "reference": "fixed_propagated_ellipse",
+    "tie": "minimum mean region area among qualifying methods; if none passes retain baseline for diagnostic only, no promotion",
+    "candidate_gate": "coverage, support, width; conflict metrics report only with rare positives; do not optimize geometry against these events"
+  },
+  "confirmation": {
+    "preregistered_gates": {
+      "aggregate_joint_coverage_min": 0.88,
+      "group_coverage_min": 0.8,
+      "minimum_group_n": 100,
+      "mean_area_ratio_max": 0.9,
+      "minimum_logs": 4,
+      "conflict_positive_unique_track_min": 30,
+      "conflict_positive_log_min": 4
+    },
+    "notes": "n is repeated windows; require log-grouped results; if insufficient support report descriptive only, no sensitivity or precision promotion; no threshold retuning; official val, historical holdouts, mini and prior train/dev/test logs protected; no confirmation if fresh cohort unavailable"
+  }
+}
