@@ -1,0 +1,75 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=7.4in,paperheight=3.2in,margin=.3in]{geometry}
+\usepackage{amsmath,amssymb,bm}\pagestyle{empty}\begin{document}
+\begin{equation*}\operatorname{ADE}=\frac{1}{T}\sum_{k=1}^{T}\|\hat{\mathbf{p}}_k-\mathbf{p}_k\|_2\tag{7.1}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{p}(t)=\begin{bmatrix}x(t)\\y(t)\end{bmatrix}\in\mathbb{R}^2\tag{7.2}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{v}(t)=\frac{d\mathbf{p}(t)}{dt}=\begin{bmatrix}v_x(t)\\v_y(t)\end{bmatrix}\tag{7.3}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{a}(t)=\frac{d\mathbf{v}(t)}{dt}=\frac{d^2\mathbf{p}(t)}{dt^2}\tag{7.4}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathcal{T}}_t=(\hat{\mathbf{p}}_{t+\tau_1},\ldots,\hat{\mathbf{p}}_{t+\tau_6})\tag{7.5}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{T}}=\begin{bmatrix}\hat x_1&\hat y_1\\\hat x_2&\hat y_2\\\hat x_3&\hat y_3\\\hat x_4&\hat y_4\\\hat x_5&\hat y_5\\\hat x_6&\hat y_6\end{bmatrix}\in\mathbb{R}^{6\times2}\tag{7.6}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{p}}(t+\tau)=\tilde{\mathbf{p}}(t)\tag{7.7}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{p}}(t+\tau)=\tilde{\mathbf{p}}(t)+\hat{\mathbf{v}}(t)\tau\tag{7.8}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{p}(t+\tau)=\mathbf{p}(t)+\mathbf{v}(t)\tau+\frac{1}{2}\mathbf{a}(t)\tau^2\tag{7.9}\end{equation*}
+\newpage
+\begin{equation*}\|\mathbf{e}(\tau)\|_2=\frac{\tau^2}{2}\|\mathbf{a}\|_2\tag{7.10}\end{equation*}
+\newpage
+\begin{equation*}\begin{aligned}\hat{\mathbf p}_k&=\tilde{\mathbf p}_0+\hat{\mathbf d}_k\\\mathbf p_k&=\mathbf p_0+\mathbf d_k\end{aligned}\tag{7.11}\end{equation*}
+\newpage
+\begin{equation*}\mathbf e_k^{\mathrm{abs}}=\underbrace{\tilde{\mathbf p}_0-\mathbf p_0}_{\text{initial position error}}+\underbrace{\hat{\mathbf d}_k-\mathbf d_k}_{\text{motion prediction error}}\tag{7.12}\end{equation*}
+\newpage
+\begin{equation*}\operatorname{FDE}_{\mathrm{abs}}=\|\hat{\mathbf{p}}_T-\mathbf{p}_T\|_2\tag{7.13}\end{equation*}
+\newpage
+\begin{equation*}\operatorname{ADE}_{\mathrm{disp}}=\frac{1}{T}\sum_{k=1}^T\|\hat{\mathbf{d}}_k-\mathbf{d}_k\|_2\tag{7.14}\end{equation*}
+\newpage
+\begin{equation*}\operatorname{FDE}_{\mathrm{disp}}=\|\hat{\mathbf{d}}_T-\mathbf{d}_T\|_2\tag{7.15}\end{equation*}
+\newpage
+\begin{equation*}\tau_k=t_k^{\mathrm{sample}}-t_0^{\mathrm{camera}}\tag{7.16}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{d}_k^{\mathrm{local}}=Q_0^\mathsf{T}(\mathbf{p}_k-\mathbf{p}_0)\tag{7.17}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{s}_j=(Q_0^\mathsf{T}(\tilde{\mathbf{p}}_j-\tilde{\mathbf{p}}_0),\,t_j-t_0,\,\sigma_j,\,r_j)\tag{7.18}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{d}}_k^{\mathrm{local}}=\tau_k f_\theta(\mathbf{h},\tau_k/3)\tag{7.19}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{p}}_k=\tilde{\mathbf{p}}_0+Q_0\hat{\mathbf{d}}_k^{\mathrm{local}}\tag{7.20}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{h}_{\mathrm{MLP}}=\mathrm{ReLU}(W_2\mathrm{ReLU}(W_1\mathbf{x}+b_1)+b_2)\tag{7.21}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{h}_j=(1-\mathbf{z}_j)\odot\mathbf{n}_j+\mathbf{z}_j\odot\mathbf{h}_{j-1}\tag{7.22}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{c}_j=\mathbf{f}_j\odot\mathbf{c}_{j-1}+\mathbf{i}_j\odot\mathbf{g}_j\tag{7.23}\end{equation*}
+\newpage
+\begin{equation*}\mathbf{h}_j=\mathbf{o}_j\odot\tanh(\mathbf{c}_j)\tag{7.24}\end{equation*}
+\newpage
+\begin{equation*}\rho(e)=\begin{cases}\frac{1}{2}e^2,&|e|<1\\|e|-\frac{1}{2},&|e|\geq1\end{cases}\tag{7.25}\end{equation*}
+\newpage
+\begin{equation*}\begin{aligned}\mathcal L={}&\operatorname{SmoothL1}(\hat{\mathbf D},\mathbf D)\\&+\frac{1}{2}\operatorname{SmoothL1}(\hat{\mathbf d}_T,\mathbf d_T)\end{aligned}\tag{7.26}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{d}}^{\mathrm{direct}}_k=\tau_k\,g_\theta(\mathbf{x},\tau_k)\tag{7.27}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{d}}^{\mathrm{res}}_k=\tau_k(\hat{\mathbf{v}}_{\mathrm{KF}}^{\mathrm{local}}+r_\theta(\mathbf{x},\tau_k))\tag{7.28}\end{equation*}
+\newpage
+\begin{equation*}\hat{\mathbf{d}}^{\mathrm{blend}}_k=\frac{1}{2}\hat{\mathbf{d}}^{\mathrm{direct}}_k+\frac{1}{2}\hat{\mathbf{d}}^{\mathrm{CVHGB}}_k\tag{7.29}\end{equation*}
+\newpage
+\begin{equation*}I=100\left(1-\frac{E_{\mathrm{candidate}}}{E_{\mathrm{baseline}}}\right)\%\tag{7.30}\end{equation*}
+\newpage
+\begin{equation*}I_B=1-\frac{\sum_{\ell\in B}\sum_{i\in\ell}e_{\mathrm{new},i}}{\sum_{\ell\in B}\sum_{i\in\ell}e_{\mathrm{old},i}}\tag{7.31}\end{equation*}
+\newpage
+\begin{equation*}\begin{aligned}\mathbf p(t+\tau)-\mathbf p(t)&=\int_t^{t+\tau}\mathbf v_0\,ds\\&=\mathbf v_0\tau\end{aligned}\tag{7.S1}\end{equation*}
+\newpage
+\begin{equation*}\operatorname{ADE}_{\mathrm{abs}}=\frac{1}{T}\sum_{k=1}^{T}\sqrt{(\hat x_k-x_k)^2+(\hat y_k-y_k)^2}\tag{7.S2}\end{equation*}
+\newpage
+\begin{equation*}\mathbf s_j=\begin{bmatrix}\Delta x_j^{\mathrm{local}}\\\Delta y_j^{\mathrm{local}}\\\Delta t_j\\\sigma_j\\r_j\end{bmatrix}\tag{7.S3}\end{equation*}
+\newpage
+\begin{equation*}\mathbf x\in\mathbb R^{46}\tag{7.S4}\end{equation*}
+\newpage
+\begin{equation*}\frac{3.273385-3.187905}{3.273385}\times100\approx2.61\%\tag{7.S5}\end{equation*}
+\end{document}

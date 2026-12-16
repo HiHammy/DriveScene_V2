@@ -1,0 +1,18 @@
+{
+  "pages": 81,
+  "verified_items": 111,
+  "archived_assets": 112,
+  "excluded_superseded": [
+    "F06"
+  ],
+  "vector_latex_equations": 36,
+  "source_images": 75,
+  "review_inventory_verified": 658,
+  "sha256": "6cb9a67a0ab03dacb8af51920fa3a94a71f5f78edaa0ade833f2f6ecd706e475",
+  "bytes": 28872972,
+  "scope": "Approved guide complete; no new inference, training, integration or Phase 8. All original and scaling results preserved.",
+  "visual_qa": "All 81 pages rendered; all-page contact sheets inspected; full-size sample pages reviewed for mathematical layouts and camera panels. Automated page-level asset and caption check passed.",
+  "math_rendering": "All 36 equations compiled in isolated pdfLaTeX environment; vector outlines transferred via SHA-verified compressed data with 1/256-em glyph and 0.02-pt position quantization. No raster equation substitutes. Exact LaTeX source preserved.",
+  "video_renderings": 17,
+  "unique_source_scenes": 4
+}

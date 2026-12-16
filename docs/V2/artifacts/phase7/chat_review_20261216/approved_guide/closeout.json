@@ -1,0 +1,12 @@
+{
+  "status": "APPROVED_GUIDE_COMPLETE",
+  "pages": 81,
+  "visuals": 111,
+  "equations": 36,
+  "videos": 17,
+  "pdf_sha256": "6cb9a67a0ab03dacb8af51920fa3a94a71f5f78edaa0ade833f2f6ecd706e475",
+  "windows_path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase7_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase7_Technical_Study_Guide.pdf",
+  "wsl_path": "/home/michael/DriveScene-phase7/results/v2/phase7_chat_review_20261216/09_technical_study_guide/DriveScene_V2_Phase7_Technical_Study_Guide.pdf",
+  "phase8_started": false,
+  "scope": "Phase 7 research and documentation complete; retrospective media audit remains next before Phase 8."
+}
