@@ -1,0 +1,69 @@
+{
+  "checkpoint": "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth",
+  "starting_checkpoint": "official VKITTI metric ViT-S",
+  "encoder_frozen": true,
+  "loss": "100% equal-depth-bin SiLog",
+  "epochs_trained": 1,
+  "overall": {
+    "count": 244639,
+    "mae_m": 3.7015476451319036,
+    "median_ae_m": 0.6741342544555664,
+    "rmse_m": 7.4783206014133485,
+    "mean_relative_error": 0.19037013266737807,
+    "delta1": 0.8036535466544582
+  },
+  "depth_bins": [
+    {
+      "min_depth_m": 1.0,
+      "max_depth_m": 10.0,
+      "count": 107496,
+      "mae_m": 0.9270729531136938,
+      "median_ae_m": 0.24408483505249023,
+      "rmse_m": 2.8817613212073123,
+      "mean_relative_error": 0.12880123045205788,
+      "delta1": 0.9224157177941504
+    },
+    {
+      "min_depth_m": 10.0,
+      "max_depth_m": 20.0,
+      "count": 67638,
+      "mae_m": 3.5458311130746796,
+      "median_ae_m": 1.0821504592895508,
+      "rmse_m": 7.131621032292581,
+      "mean_relative_error": 0.24724784864698543,
+      "delta1": 0.7679854519648718
+    },
+    {
+      "min_depth_m": 20.0,
+      "max_depth_m": 40.0,
+      "count": 45904,
+      "mae_m": 6.920908576698825,
+      "median_ae_m": 3.753755569458008,
+      "rmse_m": 10.514924172868737,
+      "mean_relative_error": 0.2473558233356839,
+      "delta1": 0.6704208783548274
+    },
+    {
+      "min_depth_m": 40.0,
+      "max_depth_m": 60.0,
+      "count": 17708,
+      "mae_m": 9.364601139508496,
+      "median_ae_m": 7.473419189453125,
+      "rmse_m": 11.859363627151152,
+      "mean_relative_error": 0.1946390916357883,
+      "delta1": 0.6474474813643551
+    },
+    {
+      "min_depth_m": 60.0,
+      "max_depth_m": 80.0,
+      "count": 5893,
+      "mae_m": 14.004346017337465,
+      "median_ae_m": 11.992538452148438,
+      "rmse_m": 17.3937485216103,
+      "mean_relative_error": 0.20392008842146872,
+      "delta1": 0.553877481758018
+    }
+  ],
+  "macro_depth_bin_mae_m": 6.952551959946632,
+  "final_holdout_scenes_touched": 0
+}

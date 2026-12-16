@@ -1,0 +1,70 @@
+{
+  "selection_policy": "five deterministic frame-median distance targets plus one highest-error internal-validation frame",
+  "fixed_depth_visualization_range_m": [
+    0,
+    80
+  ],
+  "consumed_final_holdout_reused": false,
+  "examples": [
+    {
+      "example": 1,
+      "scene": "scene-0655",
+      "sample_token": "21342b260f964064855aa8ad1e741a22",
+      "selection_reason": "near: frame median closest to 10 m",
+      "object_count": 3,
+      "median_true_z_m": 13.128659150204847,
+      "mean_abs_z_error_m": 4.712254473045899,
+      "file": "/home/michael/DriveScene/results/v2/phase2_visual_validation/example_01.jpg"
+    },
+    {
+      "example": 2,
+      "scene": "scene-0655",
+      "sample_token": "2e024439286d469f8f743fe9266c0e56",
+      "selection_reason": "near_mid: frame median closest to 20 m",
+      "object_count": 4,
+      "median_true_z_m": 21.05581144804026,
+      "mean_abs_z_error_m": 3.572193665655913,
+      "file": "/home/michael/DriveScene/results/v2/phase2_visual_validation/example_02.jpg"
+    },
+    {
+      "example": 3,
+      "scene": "scene-0655",
+      "sample_token": "8057958576034e51bac9bdc5740128d5",
+      "selection_reason": "mid: frame median closest to 30 m",
+      "object_count": 7,
+      "median_true_z_m": 30.125097999228885,
+      "mean_abs_z_error_m": 2.0739942223794894,
+      "file": "/home/michael/DriveScene/results/v2/phase2_visual_validation/example_03.jpg"
+    },
+    {
+      "example": 4,
+      "scene": "scene-0655",
+      "sample_token": "0d7263a5b8264cad996582d6219ef1f2",
+      "selection_reason": "mid_far: frame median closest to 45 m",
+      "object_count": 4,
+      "median_true_z_m": 44.927486086884464,
+      "mean_abs_z_error_m": 2.865507319561928,
+      "file": "/home/michael/DriveScene/results/v2/phase2_visual_validation/example_04.jpg"
+    },
+    {
+      "example": 5,
+      "scene": "scene-0796",
+      "sample_token": "4aaaf68b9f9f45968a4e862eb03e17ea",
+      "selection_reason": "far: frame median closest to 65 m",
+      "object_count": 4,
+      "median_true_z_m": 64.24812906209057,
+      "mean_abs_z_error_m": 6.542283975531577,
+      "file": "/home/michael/DriveScene/results/v2/phase2_visual_validation/example_05.jpg"
+    },
+    {
+      "example": 6,
+      "scene": "scene-0655",
+      "sample_token": "c5a8f6d7a0fe4858b318aeac2524098f",
+      "selection_reason": "difficult case: highest frame mean object Z error",
+      "object_count": 3,
+      "median_true_z_m": 42.84266488491423,
+      "mean_abs_z_error_m": 15.653611424352222,
+      "file": "/home/michael/DriveScene/results/v2/phase2_visual_validation/example_06.jpg"
+    }
+  ]
+}

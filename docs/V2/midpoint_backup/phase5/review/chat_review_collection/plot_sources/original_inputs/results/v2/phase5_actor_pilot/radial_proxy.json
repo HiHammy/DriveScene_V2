@@ -1,0 +1,17 @@
+{
+  "sigma_per_axis_m": [
+    2.0791201927321112,
+    3.5035723650469723,
+    5.156048596801122,
+    7.94782278918475,
+    14.264661408659528
+  ],
+  "counts": {
+    "0": 376,
+    "1": 951,
+    "2": 1596,
+    "3": 1070,
+    "4": 676
+  },
+  "scope": "Matched predicted surface vs projected annotation centroid residuals; isotropic heuristic, not calibrated covariance."
+}

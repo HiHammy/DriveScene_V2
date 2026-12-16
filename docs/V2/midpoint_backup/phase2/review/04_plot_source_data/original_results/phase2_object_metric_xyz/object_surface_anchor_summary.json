@@ -1,0 +1,33 @@
+{
+  "matched_object_count": 275,
+  "prediction_vs_box_center": {
+    "count": 275,
+    "mae_m": 4.957527024520572,
+    "median_ae_m": 3.4690616314806597,
+    "mean_signed_error_m": 1.078663129594242
+  },
+  "prediction_vs_median_lidar_surface": {
+    "count": 275,
+    "mae_m": 5.04730606323913,
+    "median_ae_m": 3.228035642697776,
+    "mean_signed_error_m": 2.6425360024826223
+  },
+  "prediction_vs_local_lidar_surface": {
+    "count": 275,
+    "mae_m": 4.739667969347387,
+    "median_ae_m": 2.817708651661828,
+    "mean_signed_error_m": 2.5563287552570326
+  },
+  "local_surface_vs_box_center": {
+    "count": 275,
+    "mae_m": 1.779720095814069,
+    "median_ae_m": 1.8531509577788787,
+    "mean_signed_error_m": -1.477665625662791
+  },
+  "nearest_surface_projection": {
+    "mean_pixel_distance": 17.554996568758817,
+    "median_pixel_distance": 14.396906725024358
+  },
+  "evaluation_split": "internal validation only",
+  "consumed_final_holdout_reused": false
+}

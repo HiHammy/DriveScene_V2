@@ -1,0 +1,8 @@
+Persistence method,Supported emissions,Unsupported emissions
+Observed only,0,0
+Fixed 0.5 s,869,1199
+Fixed 1 s,1361,2231
+Fixed 2 s,1806,3778
+Fixed 3 s,2111,5185
+Adaptive gate only,1359,1670
+Adaptive smoothing,1443,1939

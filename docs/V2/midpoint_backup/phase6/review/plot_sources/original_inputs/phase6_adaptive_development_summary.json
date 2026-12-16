@@ -1,0 +1,138 @@
+{
+  "cohort": "development",
+  "common_labeled": 1727,
+  "all_history_rows": 3073,
+  "auc": 0.8377133315958449,
+  "qualified": [],
+  "metrics": [
+    {
+      "method": "zero",
+      "group": "all",
+      "n": 1727,
+      "vector_mae_mps": 3.2289481290200372,
+      "vector_rmse_mps": 5.4727342277388695,
+      "closing_mae_mps": 3.0097988307977768
+    },
+    {
+      "method": "zero",
+      "group": "stationary",
+      "n": 986,
+      "vector_mae_mps": 0.07961538373523963,
+      "vector_rmse_mps": 0.11829521108537466,
+      "closing_mae_mps": 0.08283743006770644
+    },
+    {
+      "method": "zero",
+      "group": "slow",
+      "n": 95,
+      "vector_mae_mps": 1.1654263681240131,
+      "vector_rmse_mps": 1.2299262517863372,
+      "closing_mae_mps": 1.0043234394817315
+    },
+    {
+      "method": "zero",
+      "group": "moving",
+      "n": 646,
+      "vector_mae_mps": 8.339283506939436,
+      "vector_rmse_mps": 8.934536592632181,
+      "closing_mae_mps": 7.772189083576219
+    },
+    {
+      "method": "cv_kf",
+      "group": "all",
+      "n": 1727,
+      "vector_mae_mps": 3.00995695505018,
+      "vector_rmse_mps": 4.357742355754984,
+      "closing_mae_mps": 2.814045147546535
+    },
+    {
+      "method": "cv_kf",
+      "group": "stationary",
+      "n": 986,
+      "vector_mae_mps": 2.6626575271603388,
+      "vector_rmse_mps": 3.9072233027227354,
+      "closing_mae_mps": 2.523458281285873
+    },
+    {
+      "method": "cv_kf",
+      "group": "slow",
+      "n": 95,
+      "vector_mae_mps": 2.3346241910143606,
+      "vector_rmse_mps": 3.095818595813992,
+      "closing_mae_mps": 2.1124020633523184
+    },
+    {
+      "method": "cv_kf",
+      "group": "moving",
+      "n": 646,
+      "vector_mae_mps": 3.639359197283595,
+      "vector_rmse_mps": 5.104547221326805,
+      "closing_mae_mps": 3.360755276233012
+    },
+    {
+      "method": "fixed_scale_0.25",
+      "group": "all",
+      "n": 1727,
+      "vector_mae_mps": 2.997451623448802,
+      "vector_rmse_mps": 4.604377807101863,
+      "closing_mae_mps": 2.791349345112549
+    },
+    {
+      "method": "fixed_scale_0.25",
+      "group": "stationary",
+      "n": 986,
+      "vector_mae_mps": 0.6717680382295858,
+      "vector_rmse_mps": 0.973819353032137,
+      "closing_mae_mps": 0.614585089578286
+    },
+    {
+      "method": "fixed_scale_0.25",
+      "group": "slow",
+      "n": 95,
+      "vector_mae_mps": 1.0235050303872404,
+      "vector_rmse_mps": 1.1548150448782968,
+      "closing_mae_mps": 0.8664685630692087
+    },
+    {
+      "method": "fixed_scale_0.25",
+      "group": "moving",
+      "n": 646,
+      "vector_mae_mps": 6.837465464574182,
+      "vector_rmse_mps": 7.418407578273749,
+      "closing_mae_mps": 6.396849701538091
+    },
+    {
+      "method": "learned_gate_0.7",
+      "group": "all",
+      "n": 1727,
+      "vector_mae_mps": 2.654681156783657,
+      "vector_rmse_mps": 4.639320288461309,
+      "closing_mae_mps": 2.43502205673386
+    },
+    {
+      "method": "learned_gate_0.7",
+      "group": "stationary",
+      "n": 986,
+      "vector_mae_mps": 0.17866952409601783,
+      "vector_rmse_mps": 0.9447372801386641,
+      "closing_mae_mps": 0.1784403100278852
+    },
+    {
+      "method": "learned_gate_0.7",
+      "group": "slow",
+      "n": 95,
+      "vector_mae_mps": 1.1654263681240131,
+      "vector_rmse_mps": 1.2299262517863372,
+      "closing_mae_mps": 1.0043234394817315
+    },
+    {
+      "method": "learned_gate_0.7",
+      "group": "moving",
+      "n": 646,
+      "vector_mae_mps": 6.652864863831146,
+      "vector_rmse_mps": 7.480313188328997,
+      "closing_mae_mps": 6.08967526244755
+    }
+  ],
+  "scope": "Training uses log-out-of-fold learned scores. Development uses model refit on all training logs only. No reference at inference. Same common valid history rows; no test. Motion probability is uncalibrated relevance to speed >=2 m/s."
+}

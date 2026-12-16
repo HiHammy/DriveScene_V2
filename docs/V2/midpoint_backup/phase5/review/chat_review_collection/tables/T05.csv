@@ -1,0 +1,7 @@
+Feature category,Number,Information
+Age and reliability,6,"Observation age, metric age, validity, hit count, confidence, uncertainty"
+Metric geometry,4,Ego-relative XYZ and grid validity
+Image geometry,4,"Normalized box center, width and height"
+Class,6,One-hot class encoding
+History,10,History count and three sets of XY displacements and elapsed times
+Total,30,Causal static features

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="528.12pt" height="550.08pt" viewBox="0 0 528.12 550.08" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T01:31:47.910822</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 550.08 
+L 528.12 550.08 
+L 528.12 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 59.1624 167.9616 
+L 468.9576 167.9616 
+Q 474.984 167.9616 474.984 162.57024 
+L 474.984 120.71232 
+Q 474.984 115.32096 468.9576 115.32096 
+L 59.1624 115.32096 
+Q 53.136 115.32096 53.136 120.71232 
+L 53.136 162.57024 
+Q 53.136 167.9616 59.1624 167.9616 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #e8edf3; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 264.06 169.961953 
+Q 264.06 177.208722 264.06 182.443029 
+" clip-path="url(#pbc47da7937)" style="fill: none; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 266.86 176.843029 
+L 264.06 182.443029 
+L 261.26 176.843029 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #0d9488; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 59.1624 239.0976 
+L 468.9576 239.0976 
+Q 474.984 239.0976 474.984 233.70624 
+L 474.984 191.84832 
+Q 474.984 186.45696 468.9576 186.45696 
+L 59.1624 186.45696 
+Q 53.136 186.45696 53.136 191.84832 
+L 53.136 233.70624 
+Q 53.136 239.0976 59.1624 239.0976 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #e8edf3; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 264.06 241.097953 
+Q 264.06 248.344722 264.06 253.579029 
+" clip-path="url(#pbc47da7937)" style="fill: none; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 266.86 247.979029 
+L 264.06 253.579029 
+L 261.26 247.979029 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #0d9488; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 59.1624 310.2336 
+L 468.9576 310.2336 
+Q 474.984 310.2336 474.984 304.84224 
+L 474.984 262.98432 
+Q 474.984 257.59296 468.9576 257.59296 
+L 59.1624 257.59296 
+Q 53.136 257.59296 53.136 262.98432 
+L 53.136 304.84224 
+Q 53.136 310.2336 59.1624 310.2336 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #e8edf3; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 264.06 312.233953 
+Q 264.06 319.480722 264.06 324.715029 
+" clip-path="url(#pbc47da7937)" style="fill: none; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 266.86 319.115029 
+L 264.06 324.715029 
+L 261.26 319.115029 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #0d9488; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 59.1624 381.3696 
+L 468.9576 381.3696 
+Q 474.984 381.3696 474.984 375.97824 
+L 474.984 334.12032 
+Q 474.984 328.72896 468.9576 328.72896 
+L 59.1624 328.72896 
+Q 53.136 328.72896 53.136 334.12032 
+L 53.136 375.97824 
+Q 53.136 381.3696 59.1624 381.3696 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #e8edf3; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 264.06 383.369953 
+Q 264.06 390.616722 264.06 395.851029 
+" clip-path="url(#pbc47da7937)" style="fill: none; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 266.86 390.251029 
+L 264.06 395.851029 
+L 261.26 390.251029 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #0d9488; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 59.1624 452.5056 
+L 468.9576 452.5056 
+Q 474.984 452.5056 474.984 447.11424 
+L 474.984 405.25632 
+Q 474.984 399.86496 468.9576 399.86496 
+L 59.1624 399.86496 
+Q 53.136 399.86496 53.136 405.25632 
+L 53.136 447.11424 
+Q 53.136 452.5056 59.1624 452.5056 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #e8edf3; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 264.06 454.505953 
+Q 264.06 461.752722 264.06 466.987029 
+" clip-path="url(#pbc47da7937)" style="fill: none; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 266.86 461.387029 
+L 264.06 466.987029 
+L 261.26 461.387029 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #0d9488; stroke: #0d9488; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 59.1624 523.6416 
+L 468.9576 523.6416 
+Q 474.984 523.6416 474.984 518.25024 
+L 474.984 476.39232 
+Q 474.984 471.00096 468.9576 471.00096 
+L 59.1624 471.00096 
+Q 53.136 471.00096 53.136 476.39232 
+L 53.136 518.25024 
+Q 53.136 523.6416 59.1624 523.6416 
+z
+" clip-path="url(#pbc47da7937)" style="fill: #e8edf3; stroke: #0d9488; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="264.06" y="137.056434" transform="rotate(-0 264.06 137.056434)">LiDAR sensor</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="157.284877" transform="rotate(-0 264.06 157.284877)">Raw 3D returns</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="264.06" y="208.145559" transform="rotate(-0 264.06 208.145559)">Ego at LiDAR time</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="228.420877" transform="rotate(-0 264.06 228.420877)">LiDAR extrinsics</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="264.06" y="279.328434" transform="rotate(-0 264.06 279.328434)">Global</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="299.556877" transform="rotate(-0 264.06 299.556877)">Ego pose at LiDAR time</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="264.06" y="350.417559" transform="rotate(-0 264.06 350.417559)">Ego at camera time</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="370.692877" transform="rotate(-0 264.06 370.692877)">Inverse camera-time ego pose</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="264.06" y="421.600434" transform="rotate(-0 264.06 421.600434)">Camera optical frame</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="441.828877" transform="rotate(-0 264.06 441.828877)">Inverse camera extrinsics</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0d9488" x="264.06" y="492.689559" transform="rotate(-0 264.06 492.689559)">Image pixel and metric Z</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="512.964877" transform="rotate(-0 264.06 512.964877)">Intrinsics; retain valid projections</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="255.96" y="25.877344" transform="rotate(-0 255.96 25.877344)">Time aware lidar projection</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbc47da7937">
+   <rect x="12.96" y="87.84" width="502.2" height="449.28"/>
+  </clipPath>
+ </defs>
+</svg>

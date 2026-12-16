@@ -1,0 +1,4 @@
+cohort,baseline,candidate,source
+Known development,0.4364065335939799,0.44916294314357463,results/v2/phase4_gmc_development/comparison.csv
+New confirmation,0.3513021473017746,0.36605252136532296,results/v2/phase4_gmc_confirmation/comparison.csv
+Final holdout,0.35374871336472563,0.3769169681777158,results/v2/phase4_iteration3_final_holdout/comparison.csv

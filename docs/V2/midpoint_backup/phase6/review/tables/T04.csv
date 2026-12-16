@@ -1,0 +1,16 @@
+Estimator,Vector MAE (m/s)
+Stationary,2.117
+CV Kalman,3.189
+shrink_0.5,2.545
+shrink_1.0,2.458
+Noise shrinkage 2,2.318
+speed_gate_0.5,3.167
+speed_gate_1.0,3.126
+speed_gate_2.0,2.982
+Fixed 0.25,2.214
+fixed_scale_0.5,2.407
+fixed_scale_0.75,2.710
+Learned soft,2.232
+learned_gate_0.3,2.516
+learned_gate_0.5,2.266
+Learned hard 0.7,2.106

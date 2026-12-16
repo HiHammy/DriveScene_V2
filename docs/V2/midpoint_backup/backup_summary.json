@@ -1,0 +1,15 @@
+{
+  "files": 1287,
+  "bytes": 151412754,
+  "categories": {
+    "study_guide": 6,
+    "review_support": 1180,
+    "review_metadata": 32,
+    "guide_metadata": 6,
+    "model_or_metadata": 61,
+    "camera_provenance": 2
+  },
+  "guide_count": 6,
+  "large_checkpoint_bytes": 318397204,
+  "base_commit": "8e57244"
+}

@@ -1,0 +1,1 @@
+near = [0,10) m; mid = [10,30) m; far = >=30 m. class_0 pedestrian, class_1 bicycle, class_2 car, class_3 motorcycle, class_5 bus, class_7 truck. same_prior_ref = previous valid metric observation matched same reference; other_prior_ref includes unmatched or different. F30/F46 summary counts from test cache, final audit and evidence archive.\n

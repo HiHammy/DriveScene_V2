@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="583.92pt" height="343.062682pt" viewBox="0 0 583.92 343.062682" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T01:31:55.117127</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 343.062682 
+L 583.92 343.062682 
+L 583.92 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.63907 301.378605 
+L 260.815814 301.378605 
+Q 264.708837 301.378605 264.708837 297.485581 
+L 264.708837 105.429767 
+Q 264.708837 101.536744 260.815814 101.536744 
+L 24.63907 101.536744 
+Q 20.746047 101.536744 20.746047 105.429767 
+L 20.746047 297.485581 
+Q 20.746047 301.378605 24.63907 301.378605 
+z
+" clip-path="url(#pdf990253bf)" style="fill: #b7d9e8; stroke: #b7d9e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.746047 252.066977 
+L 20.746047 200.16 
+L 67.462326 137.871628 
+L 119.369302 184.587907 
+L 189.443721 124.894884 
+L 264.708837 187.183256 
+L 264.708837 252.066977 
+z
+" clip-path="url(#pdf990253bf)" style="fill: #809b78"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.341395 301.378605 
+L 119.369302 169.015814 
+L 166.085581 169.015814 
+L 262.113488 301.378605 
+z
+" clip-path="url(#pdf990253bf)" style="fill: #475569"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 172.573953 246.876279 
+L 203.71814 246.876279 
+Q 207.611163 246.876279 207.611163 242.983256 
+L 207.611163 223.51814 
+Q 207.611163 219.625116 203.71814 219.625116 
+L 172.573953 219.625116 
+Q 168.68093 219.625116 168.68093 223.51814 
+L 168.68093 242.983256 
+Q 168.68093 246.876279 172.573953 246.876279 
+z
+" clip-path="url(#pdf990253bf)" style="fill: #b4533f; stroke: #b4533f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 174.650233 231.304186 
+L 201.64186 231.304186 
+Q 203.71814 231.304186 203.71814 229.227907 
+L 203.71814 225.594419 
+Q 203.71814 223.51814 201.64186 223.51814 
+L 174.650233 223.51814 
+Q 172.573953 223.51814 172.573953 225.594419 
+L 172.573953 229.227907 
+Q 172.573953 231.304186 174.650233 231.304186 
+z
+" clip-path="url(#pdf990253bf)" style="fill: #bfd9e4; stroke: #bfd9e4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 142.727442 298.783256 
+L 142.727442 170.313488 
+" clip-path="url(#pdf990253bf)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #ffffff; stroke-width: 1.5"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="142.727442" y="327.729088" transform="rotate(-0 142.727442 327.729088)">Similar image projections</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="C0_0_24aa83ed2b" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 -0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+"/>
+    </defs>
+    <g clip-path="url(#pdf990253bf)">
+     <use xlink:href="#C0_0_24aa83ed2b" x="186.848372" y="232.60186" style="fill: #2563eb; stroke: #2563eb"/>
+    </g>
+    <g clip-path="url(#pdf990253bf)">
+     <use xlink:href="#C0_0_24aa83ed2b" x="192.03907" y="231.304186" style="fill: #eab308; stroke: #eab308"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 441.192558 290.997209 
+L 432.108837 311.76 
+L 450.276279 311.76 
+z
+" clip-path="url(#peb2cc3c32e)" style="fill: #2563eb; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 337.378605 303.973953 
+L 545.006512 303.973953 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 337.378605 278.020465 
+L 545.006512 278.020465 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 337.378605 252.066977 
+L 545.006512 252.066977 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 337.378605 226.113488 
+L 545.006512 226.113488 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 337.378605 200.16 
+L 545.006512 200.16 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 337.378605 174.206512 
+L 545.006512 174.206512 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 337.378605 148.253023 
+L 545.006512 148.253023 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 337.378605 122.299535 
+L 545.006512 122.299535 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 0.6,0.99; stroke-dashoffset: 0; stroke: #9ca3af; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 441.192558 303.973953 
+L 519.053023 122.299535 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 480.122791 213.136744 
+L 519.053023 122.299535 
+" clip-path="url(#peb2cc3c32e)" style="fill: none; stroke: #dc2626; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="441.192558" y="327.729088" transform="rotate(-0 441.192558 327.729088)">Large top-down displacement</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="C1_0_fe692c3051" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 -0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+"/>
+    </defs>
+    <g clip-path="url(#peb2cc3c32e)">
+     <use xlink:href="#C1_0_fe692c3051" x="480.122791" y="213.136744" style="fill: #2563eb; stroke: #2563eb"/>
+    </g>
+    <g clip-path="url(#peb2cc3c32e)">
+     <use xlink:href="#C1_0_fe692c3051" x="519.053023" y="122.299535" style="fill: #eab308; stroke: #eab308"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="282.96" y="25.877344" transform="rotate(-0 282.96 25.877344)">Camera overlay can conceal metric error</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdf990253bf">
+   <rect x="12.96" y="70.392558" width="259.534884" height="259.534884"/>
+  </clipPath>
+  <clipPath id="peb2cc3c32e">
+   <rect x="311.425116" y="70.392558" width="259.534884" height="259.534884"/>
+  </clipPath>
+ </defs>
+</svg>

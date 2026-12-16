@@ -1,0 +1,12 @@
+Research objective,Disposition
+Persistent actor representation,Implemented
+Integration of phases 1–4,Verified
+Classical persistence baselines,Evaluated
+Stationary Kalman smoothing,Rejected
+Learned persistence gate,Selected for research integration
+Held-out point-estimate gates,Passed
+Robust generalization,Not conclusively established
+Long-gap reidentification,Unresolved
+Physical actor footprints,Not validated
+Calibrated existence probability,Not established
+Generative predictive world model,Outside Phase 5 scope

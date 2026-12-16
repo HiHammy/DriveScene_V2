@@ -1,0 +1,42 @@
+path_or_stem,title,type,provenance_and_limits
+01_conceptual_diagrams/01_project_progression,Project progression,conceptual,Four conceptual panels from the review.
+01_conceptual_diagrams/02_bev_occupancy_grid,BEV occupancy grid,conceptual,"160 x 100 actual cells; schematic reduced grid, 0.5 m real resolution."
+01_conceptual_diagrams/03_camera_backprojection,Camera backprojection,conceptual,"Optical-axis depth Z, not ray length."
+01_conceptual_diagrams/04_coordinate_frames,Camera and ego frames,conceptual,Coordinate convention and extrinsic transform.
+01_conceptual_diagrams/05_position_to_grid,Position-to-grid example,conceptual,"Static default state of the interactive sliders: X=18.4 m, Y=2.3 m."
+01_conceptual_diagrams/06_ground_height_filter,Ground-height filtering,conceptual,Near-ground points are not necessarily traversable.
+01_conceptual_diagrams/07_semantic_geometry_fusion,Semantic + geometry fusion,conceptual,"F = ground-height gate AND road semantic gate, before actor veto."
+01_conceptual_diagrams/08_single_point_occupancy,Single Point Occupancy,conceptual,Schematic sampling and grid evidence.
+01_conceptual_diagrams/09_multi_pixel_surface,Multi Pixel Surface,conceptual,Schematic sampling and grid evidence.
+01_conceptual_diagrams/10_point_surface_footprint,Point vs surface vs footprint,conceptual,Physical extent is not directly observed by a camera.
+01_conceptual_diagrams/11_noisy_depth_metric_trap,Depth noise and footprint recall,conceptual,"Hypothetical example, not experimental data."
+01_conceptual_diagrams/12_evidence_arbitration,Evidence arbitration,conceptual,Separate conflict mask; conflicting cell state remains UNKNOWN.
+01_conceptual_diagrams/13_ego_motion_compensation,Ego-motion compensation,conceptual,Relative coordinates change even for stationary objects.
+01_conceptual_diagrams/14_temporal_policies,Temporal policy comparison,conceptual,Four conceptual variants; no actual grid displayed.
+01_conceptual_diagrams/15_dataset_roles,Dataset roles,conceptual,"Illustrative, not dataset sample imagery."
+01_conceptual_diagrams/16_sparse_reference,Sparse versus dense reference,conceptual,"Revised vector redraw of approved chat design; explicit borders, aligned footprint and legend; illustrative only. Exact generated PNG is a separate chat attachment."
+01_conceptual_diagrams/17_metric_examples,Metric examples,conceptual,"Example labels for free recall, false-free and occupied recall."
+01_conceptual_diagrams/18_persistent_tracking,Persistent tracking,conceptual,Hypothetical track; no Phase 4 implementation implied.
+01_conceptual_diagrams/19_future_actor_state,Future actor state,conceptual,All values hypothetical; no Phase 4/5 results.
+01_conceptual_diagrams/20_experimental_progression,Experimental progression,conceptual,Measured sample counts; flow diagram is schematic.
+02_measured_plots/21_ground_threshold_sweep,Ground-height threshold sweep,measured,Original 81-frame development set; frame-macro percentages.
+02_measured_plots/22_semantic_fusion_ablation,Free-space evidence fusion,measured,Original 81-frame development set; frame-macro percentages.
+02_measured_plots/23_occupied_surface_ablation,Independent occupied-space recall,measured,"5,857 independent keyframes; frame-macro recall."
+02_measured_plots/24_root_cause_diagnostic,Occupied-evidence root-cause diagnostic,measured,"Original 81-frame development set; frame-macro percentages. Oracle/ LiDAR comparisons are diagnostic, not deployable predictors or theoretical bounds."
+02_measured_plots/25_temporal_tradeoff,Temporal trade-off,measured,"5,857 independent frames; frame-macro values."
+02_measured_plots/26_reference_distribution,Sparse reference state distribution,measured,"Independent benchmark: 93,712,000 cell observations."
+02_measured_plots/27_final_benchmark_metrics,Final independent benchmark,measured,"5,857 frames; frame-macro averages. Known precision excludes UNKNOWN reference cells."
+02_measured_plots/28_free_recall_by_distance,Free-space recall by forward distance,measured,Independent frame-macro range bins.
+02_measured_plots/29_false_free_by_distance,False-free rate by forward distance,measured,Independent frame-macro range bins.
+02_measured_plots/30_occupied_recall_by_distance,Occupied-space recall by forward distance,measured,Independent frame-macro range bins.
+02_measured_plots/31_depth_error_cell_widths,Depth error in cell widths,measured,Phase 2 separate holdout MAE / 0.5 m; not actual BEV displacement.
+02_measured_plots/32_detection_by_class,Detection match by class,measured,81 development frames; class-compatible IoU >= 0.5. Small classes and repeat observations limit inference.
+02_measured_plots/33_missed_occupied_breakdown,Why reference-occupied cells were missed,measured,"1,422,681 misses on independent benchmark; evidence-level audit, not upstream causal shares."
+02_measured_plots/34_detection_coverage,Overall detector coverage,measured,"373/802, class-compatible matching, 81 frames."
+02_measured_plots/35_development_vs_independent,Expanded development vs. independent results,measured,"323 development diagnostic frames vs. 5,857 independent keyframes; frame-macro."
+02_measured_plots/36_phase1_lane_comparison,Lane perception context,measured,IoU values on differing development subsets; not a matched head-to-head.
+03_original_measured_examples/phase3_independent_range.png,phase3_independent_range,original measured,Unmodified copy from docs/V2/final_report/figures/phase3_independent_range.png
+03_original_measured_examples/scene-0274_001_near_false_free.jpg,scene-0274_001_near_false_free,original measured,Unmodified copy from results/v2/phase3_closeout/scene-0274_001_near_false_free.jpg
+03_original_measured_examples/scene-0274_020_near_false_free.jpg,scene-0274_020_near_false_free,original measured,Unmodified copy from results/v2/phase3_closeout/scene-0274_020_near_false_free.jpg
+03_original_measured_examples/scene-0927_020_low_occupied_recall.jpg,scene-0927_020_low_occupied_recall,original measured,Unmodified copy from results/v2/phase3_closeout/scene-0927_020_low_occupied_recall.jpg
+03_original_measured_examples/scene-1073_020_typical_occupied_recall.jpg,scene-1073_020_typical_occupied_recall,original measured,Unmodified copy from results/v2/phase3_closeout/scene-1073_020_typical_occupied_recall.jpg

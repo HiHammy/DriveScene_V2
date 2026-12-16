@@ -1,0 +1,8 @@
+{
+  "measurement_rows": 3850,
+  "centered_valid": 2142,
+  "backward_valid": 2059,
+  "frame_timing_rows": 1009,
+  "camera_sample_offset_abs_max_s": 0.040065,
+  "scope": "Recomputed annotation finite-difference velocity targets and backward ego derivative from exact saved reference identities and sample/camera timing. Does not independently regenerate detector, tracker or association; annotation centroid derivative is not exact instantaneous ground truth."
+}

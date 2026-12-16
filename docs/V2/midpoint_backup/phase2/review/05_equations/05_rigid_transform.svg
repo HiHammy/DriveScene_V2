@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="177.57pt" height="156.453656pt" viewBox="0 0 177.57 156.453656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T01:31:55.836482</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 156.453656 
+L 177.57 156.453656 
+L 177.57 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="88.785" y="25.797656" transform="rotate(-0 88.785 25.797656)">Rigid Transform</text>
+  </g>
+  <g id="text_2">
+   <!-- $\mathbf{p}_g=R_{ge}\mathbf{p}_e+\mathbf{t}_{ge}$ -->
+   <g style="fill: #1e293b" transform="translate(14.4 77.205656)">
+    <text>
+     <tspan x="0" y="-0.15625" style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; fill: #1e293b">p</tspan>
+     <tspan x="76.41377" y="-0.15625" style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; fill: #1e293b">p</tspan>
+     <tspan x="122.221582" y="-0.15625" style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; fill: #1e293b">t</tspan>
+     <tspan x="13.782422" y="2.960938" style="font-style: oblique; font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #1e293b">g</tspan>
+     <tspan x="59.269238" y="2.960938" style="font-style: oblique; font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #1e293b">g</tspan>
+     <tspan x="67.711621" y="2.960938" style="font-style: oblique; font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #1e293b">e</tspan>
+     <tspan x="90.196191" y="2.960938" style="font-style: oblique; font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #1e293b">e</tspan>
+     <tspan x="131.485938" y="2.960938" style="font-style: oblique; font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #1e293b">g</tspan>
+     <tspan x="139.92832" y="2.960938" style="font-style: oblique; font-size: 13.3px; font-family: 'DejaVu Sans'; fill: #1e293b">e</tspan>
+     <tspan x="26.445996" y="-0.15625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #1e293b">=</tspan>
+     <tspan x="102.6" y="-0.15625" style="font-size: 19px; font-family: 'DejaVu Sans'; fill: #1e293b">+</tspan>
+     <tspan x="46.067578" y="-0.15625" style="font-style: oblique; font-size: 19px; font-family: 'DejaVu Sans'; fill: #1e293b">R</tspan>
+    </text>
+   </g>
+  </g>
+  <g id="text_3">
+   <!-- $\mathbf{p}_e=R_{ge}^T(\mathbf{p}_g-\mathbf{t}_{ge})$ -->
+   <g style="fill: #1e293b" transform="translate(28.515 136.173656)">
+    <text>
+     <tspan x="0" y="-0.498438" style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">p</tspan>
+     <tspan x="61.575391" y="-0.498438" style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">p</tspan>
+     <tspan x="95.519922" y="-0.498438" style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">t</tspan>
+     <tspan x="10.155469" y="1.798437" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">e</tspan>
+     <tspan x="43.480664" y="3.329687" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">g</tspan>
+     <tspan x="44.462487" y="-5.857813" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">T</tspan>
+     <tspan x="49.701367" y="3.329687" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">e</tspan>
+     <tspan x="71.730859" y="1.798437" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">g</tspan>
+     <tspan x="102.346289" y="1.798437" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">g</tspan>
+     <tspan x="108.566992" y="1.798437" style="font-style: oblique; font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #1e293b">e</tspan>
+     <tspan x="19.295117" y="-0.498438" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">=</tspan>
+     <tspan x="56.113477" y="-0.498438" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">(</tspan>
+     <tspan x="81.061914" y="-0.498438" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">−</tspan>
+     <tspan x="114.979102" y="-0.498438" style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">)</tspan>
+     <tspan x="33.753125" y="-0.498438" style="font-style: oblique; font-size: 14px; font-family: 'DejaVu Sans'; fill: #1e293b">R</tspan>
+    </text>
+   </g>
+  </g>
+ </g>
+</svg>

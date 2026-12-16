@@ -1,0 +1,202 @@
+{
+  "dataset": "nuScenes v1.0-mini",
+  "model": "Depth Anything V2 Metric VKITTI Small",
+  "inference_input": "CAM_FRONT RGB only",
+  "ground_truth": "projected LIDAR_TOP surface depth",
+  "calibration_scene_count": 6,
+  "calibration_frame_count": 242,
+  "calibration_pair_count": 761165,
+  "internal_validation_scene_count": 2,
+  "internal_validation_frame_count": 81,
+  "internal_validation_pair_count": 244639,
+  "final_holdout_scenes_touched": 0,
+  "fitted_parameters": {
+    "scale_only_a": 1.0323030452957287,
+    "affine_a": 0.8636757824754473,
+    "affine_b_m": 3.9683767547475486
+  },
+  "internal_validation": {
+    "raw": {
+      "count": 244639,
+      "mae_m": 6.015164119257013,
+      "median_ae_m": 3.76802470740218,
+      "rmse_m": 8.438964086110271,
+      "mean_relative_error": 0.42377552207451064,
+      "delta1": 0.1986886800551016
+    },
+    "scale_only": {
+      "count": 244639,
+      "mae_m": 6.5183724678384865,
+      "median_ae_m": 4.266476694618646,
+      "rmse_m": 8.923746933926923,
+      "mean_relative_error": 0.464628382433248,
+      "delta1": 0.1604486610883792
+    },
+    "scale_plus_offset": {
+      "count": 244639,
+      "mae_m": 7.287480259112556,
+      "median_ae_m": 5.662145432060537,
+      "rmse_m": 8.8079734480197,
+      "mean_relative_error": 0.6268042606350889,
+      "delta1": 0.16708292627095434
+    }
+  },
+  "depth_bins": {
+    "raw": [
+      {
+        "min_depth_m": 1.0,
+        "max_depth_m": 10.0,
+        "count": 107496,
+        "mae_m": 3.2158825631968884,
+        "median_ae_m": 2.7724419551768498,
+        "rmse_m": 3.81506695081047,
+        "mean_relative_error": 0.4784914295409701,
+        "delta1": 0.016233162164173552
+      },
+      {
+        "min_depth_m": 10.0,
+        "max_depth_m": 20.0,
+        "count": 67638,
+        "mae_m": 6.700527550155742,
+        "median_ae_m": 4.877483142424254,
+        "rmse_m": 8.52168354055807,
+        "mean_relative_error": 0.476948079157744,
+        "delta1": 0.1487773145273367
+      },
+      {
+        "min_depth_m": 20.0,
+        "max_depth_m": 40.0,
+        "count": 45904,
+        "mae_m": 8.87540228988114,
+        "median_ae_m": 6.410249983769537,
+        "rmse_m": 11.435353122878265,
+        "mean_relative_error": 0.3270045585250472,
+        "delta1": 0.4966233879400488
+      },
+      {
+        "min_depth_m": 40.0,
+        "max_depth_m": 60.0,
+        "count": 17708,
+        "mae_m": 10.082153636684827,
+        "median_ae_m": 8.295871535028706,
+        "rmse_m": 12.878776867346103,
+        "mean_relative_error": 0.20877655038078818,
+        "delta1": 0.6109667946690761
+      },
+      {
+        "min_depth_m": 60.0,
+        "max_depth_m": 80.0,
+        "count": 5893,
+        "mae_m": 14.710282913108914,
+        "median_ae_m": 12.582855936686073,
+        "rmse_m": 18.450087203312656,
+        "mean_relative_error": 0.21524837062648028,
+        "delta1": 0.540132360427626
+      }
+    ],
+    "scale_only": [
+      {
+        "min_depth_m": 1.0,
+        "max_depth_m": 10.0,
+        "count": 107496,
+        "mae_m": 3.5367735346904476,
+        "median_ae_m": 3.077717298545553,
+        "rmse_m": 4.132651595794053,
+        "mean_relative_error": 0.5262323103251408,
+        "delta1": 0.007163057230036467
+      },
+      {
+        "min_depth_m": 10.0,
+        "max_depth_m": 20.0,
+        "count": 67638,
+        "mae_m": 7.365830399414322,
+        "median_ae_m": 5.483555231609885,
+        "rmse_m": 9.170149601327976,
+        "mean_relative_error": 0.5241135108939866,
+        "delta1": 0.07705727549602294
+      },
+      {
+        "min_depth_m": 20.0,
+        "max_depth_m": 40.0,
+        "count": 45904,
+        "mae_m": 9.834119036959947,
+        "median_ae_m": 7.274395007390044,
+        "rmse_m": 12.398015297654585,
+        "mean_relative_error": 0.36254693678771294,
+        "delta1": 0.41199024050191707
+      },
+      {
+        "min_depth_m": 40.0,
+        "max_depth_m": 60.0,
+        "count": 17708,
+        "mae_m": 10.362294134798038,
+        "median_ae_m": 8.232317710114334,
+        "rmse_m": 13.201213809116474,
+        "mean_relative_error": 0.2154014566656659,
+        "delta1": 0.6170657330020329
+      },
+      {
+        "min_depth_m": 60.0,
+        "max_depth_m": 80.0,
+        "count": 5893,
+        "mae_m": 13.800809928263337,
+        "median_ae_m": 11.562801605001553,
+        "rmse_m": 17.55337776296752,
+        "mean_relative_error": 0.2022197842507696,
+        "delta1": 0.5822161886984558
+      }
+    ],
+    "scale_plus_offset": [
+      {
+        "min_depth_m": 1.0,
+        "max_depth_m": 10.0,
+        "count": 107496,
+        "mae_m": 5.828745769913856,
+        "median_ae_m": 5.473354488958535,
+        "rmse_m": 6.073908160700981,
+        "mean_relative_error": 0.898959882401042,
+        "delta1": 0.00023256679318300216
+      },
+      {
+        "min_depth_m": 10.0,
+        "max_depth_m": 20.0,
+        "count": 67638,
+        "mae_m": 7.803508025830974,
+        "median_ae_m": 6.30131070486584,
+        "rmse_m": 9.010977092322497,
+        "mean_relative_error": 0.5660751689492526,
+        "delta1": 0.045418256009935244
+      },
+      {
+        "min_depth_m": 20.0,
+        "max_depth_m": 40.0,
+        "count": 45904,
+        "mae_m": 7.917404285318319,
+        "median_ae_m": 5.958943456201737,
+        "rmse_m": 10.05853521160317,
+        "mean_relative_error": 0.2956441315547917,
+        "delta1": 0.5254444057162775
+      },
+      {
+        "min_depth_m": 40.0,
+        "max_depth_m": 60.0,
+        "count": 17708,
+        "mae_m": 9.331332198828935,
+        "median_ae_m": 7.869589903084293,
+        "rmse_m": 11.863876674780721,
+        "mean_relative_error": 0.19157543904370788,
+        "delta1": 0.6267788570137791
+      },
+      {
+        "min_depth_m": 60.0,
+        "max_depth_m": 80.0,
+        "count": 5893,
+        "mae_m": 16.92543612508168,
+        "median_ae_m": 15.686978759761466,
+        "rmse_m": 20.116041774701138,
+        "mean_relative_error": 0.24678731241446575,
+        "delta1": 0.43424401832682846
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "checkpoint": "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune/best_head_finetuned.pth",
+  "checkpoint_source": "best epoch 2 head-only nuScenes fine-tune",
+  "model_input": "CAM_FRONT RGB only",
+  "ground_truth": "projected LIDAR_TOP surface depth",
+  "signed_error_definition": "prediction_minus_true_depth_m",
+  "internal_validation_scene_count": 2,
+  "internal_validation_frame_count": 81,
+  "final_holdout_scenes_touched": 0,
+  "overall": {
+    "count": 244639,
+    "mean_true_m": 17.266444476558117,
+    "mean_pred_m": 17.345370624774684,
+    "mean_signed_error_m": 0.07892614821656382,
+    "median_signed_error_m": 0.08618004804405999,
+    "median_pred_over_true": 1.011550960174402,
+    "mae_m": 3.3115702318454443
+  },
+  "depth_bins": [
+    {
+      "min_depth_m": 1.0,
+      "max_depth_m": 10.0,
+      "count": 107496,
+      "mean_true_m": 6.7234325051333625,
+      "mean_pred_m": 7.249694265988005,
+      "mean_signed_error_m": 0.5262617608546417,
+      "median_signed_error_m": 0.07327171768040364,
+      "median_pred_over_true": 1.011801943953681,
+      "mae_m": 0.6320037402170451
+    },
+    {
+      "min_depth_m": 10.0,
+      "max_depth_m": 20.0,
+      "count": 67638,
+      "mean_true_m": 14.152533696354723,
+      "mean_pred_m": 16.214448767335245,
+      "mean_signed_error_m": 2.061915070980525,
+      "median_signed_error_m": 0.5641842772821093,
+      "median_pred_over_true": 1.0421857068012725,
+      "mae_m": 2.5699844318176583
+    },
+    {
+      "min_depth_m": 20.0,
+      "max_depth_m": 40.0,
+      "count": 45904,
+      "mean_true_m": 27.977910647397398,
+      "mean_pred_m": 29.249960702682632,
+      "mean_signed_error_m": 1.2720500552852347,
+      "median_signed_error_m": -0.2844744367599379,
+      "median_pred_over_true": 0.9889756218050676,
+      "mae_m": 5.810514305443402
+    },
+    {
+      "min_depth_m": 40.0,
+      "max_depth_m": 60.0,
+      "count": 17708,
+      "mean_true_m": 48.51009649161994,
+      "mean_pred_m": 41.56639692964849,
+      "mean_signed_error_m": -6.943699561971458,
+      "median_signed_error_m": -6.612022914182063,
+      "median_pred_over_true": 0.8638849279092757,
+      "mae_m": 10.64771808768274
+    },
+    {
+      "min_depth_m": 60.0,
+      "max_depth_m": 80.0,
+      "count": 5893,
+      "mean_true_m": 68.00267037894268,
+      "mean_pred_m": 48.96998995527355,
+      "mean_signed_error_m": -19.03268042366914,
+      "median_signed_error_m": -17.362126467746016,
+      "median_pred_over_true": 0.7468714625340044,
+      "mae_m": 19.191771307826848
+    }
+  ],
+  "scenes": {
+    "scene-0655": {
+      "count": 119668,
+      "mean_true_m": 16.765939074364763,
+      "mean_pred_m": 17.56309117533153,
+      "mean_signed_error_m": 0.7971521009667628,
+      "median_signed_error_m": 0.05003094456512347,
+      "median_pred_over_true": 1.0070231053181038,
+      "mae_m": 2.7412363958893295
+    },
+    "scene-0796": {
+      "count": 124971,
+      "mean_true_m": 17.745711510267338,
+      "mean_pred_m": 17.13688879423771,
+      "mean_signed_error_m": -0.6088227160296281,
+      "median_signed_error_m": 0.1474107558895641,
+      "median_pred_over_true": 1.0189101347098461,
+      "mae_m": 3.8577026104068417
+    }
+  }
+}

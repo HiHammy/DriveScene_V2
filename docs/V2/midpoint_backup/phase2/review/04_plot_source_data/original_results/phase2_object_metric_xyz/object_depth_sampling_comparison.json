@@ -1,0 +1,44 @@
+{
+  "object_count": 336,
+  "results": {
+    "center_pixel": {
+      "count": 336,
+      "mae_m": 5.098884314136046,
+      "median_ae_m": 3.739808617049855,
+      "mean_signed_error_m": 1.3447286591794316
+    },
+    "central_median": {
+      "count": 336,
+      "mae_m": 5.083208474448872,
+      "median_ae_m": 3.6923026566778088,
+      "mean_signed_error_m": 1.3400271015658771
+    },
+    "central_p25": {
+      "count": 336,
+      "mae_m": 5.030114813793119,
+      "median_ae_m": 3.904331547053294,
+      "mean_signed_error_m": 0.7061995756209404
+    },
+    "central_p75": {
+      "count": 336,
+      "mae_m": 5.215488178440715,
+      "median_ae_m": 3.4412505113021545,
+      "mean_signed_error_m": 2.0484816565551016
+    },
+    "inner_box_median": {
+      "count": 336,
+      "mae_m": 5.012837015641102,
+      "median_ae_m": 3.5490800908584994,
+      "mean_signed_error_m": 1.752521663067789
+    },
+    "lower_center_median": {
+      "count": 336,
+      "mae_m": 4.859823853081569,
+      "median_ae_m": 3.925303864549692,
+      "mean_signed_error_m": -0.4442823509224317
+    }
+  },
+  "frozen_checkpoint": "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth",
+  "evaluation_split": "internal validation",
+  "consumed_final_holdout_reused": false
+}

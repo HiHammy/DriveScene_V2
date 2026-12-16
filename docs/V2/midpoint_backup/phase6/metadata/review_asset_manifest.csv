@@ -1,0 +1,131 @@
+id,title,kind,png,svg,source,plot_csv,table_csv,note,pdf_required
+CAM_scene-0376_40_A,scene-0376 frame 40 raw,actual_camera,camera/raw_camera/lower_error_scene-0376_frame40.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533280939412460.jpg,,,Unmodified source photo,True
+CAM_scene-0376_40_B,scene-0376 frame 40 overlay,measured_overlay,camera/measured_overlays/lower_error_scene-0376_frame40.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/lower_error_scene-0376_frame40.jpg,,,Measured velocity arrows; not forecast,True
+CAM_scene-0376_6_A,scene-0376 frame 6 raw,actual_camera,camera/raw_camera/lower_error_scene-0376_frame06.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533280922762460.jpg,,,Unmodified source photo,True
+CAM_scene-0376_6_B,scene-0376 frame 6 overlay,measured_overlay,camera/measured_overlays/lower_error_scene-0376_frame06.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/lower_error_scene-0376_frame06.jpg,,,Measured velocity arrows; not forecast,True
+CAM_scene-0377_10_A,scene-0377 frame 10 raw,actual_camera,camera/raw_camera/higher_error_scene-0377_frame10.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533281013912460.jpg,,,Unmodified source photo,True
+CAM_scene-0377_10_B,scene-0377 frame 10 overlay,measured_overlay,camera/measured_overlays/higher_error_scene-0377_frame10.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/higher_error_scene-0377_frame10.jpg,,,Measured velocity arrows; not forecast,True
+CAM_scene-0377_36_A,scene-0377 frame 36 raw,actual_camera,camera/raw_camera/higher_error_scene-0377_frame36.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533281026912460.jpg,,,Unmodified source photo,True
+CAM_scene-0377_36_B,scene-0377 frame 36 overlay,measured_overlay,camera/measured_overlays/higher_error_scene-0377_frame36.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/higher_error_scene-0377_frame36.jpg,,,Measured velocity arrows; not forecast,True
+CAM_scene-1045_1_A,scene-1045 frame 1 raw,actual_camera,camera/raw_camera/middle_error_scene-1045_frame01.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-11-21-19-11-29+0800__CAM_FRONT__1542798712112460.jpg,,,Unmodified source photo,True
+CAM_scene-1045_1_B,scene-1045 frame 1 overlay,measured_overlay,camera/measured_overlays/middle_error_scene-1045_frame01.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/middle_error_scene-1045_frame01.jpg,,,Measured velocity arrows; not forecast,True
+CAM_scene-1045_40_A,scene-1045 frame 40 raw,actual_camera,camera/raw_camera/middle_error_scene-1045_frame40.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-11-21-19-11-29+0800__CAM_FRONT__1542798731412460.jpg,,,Unmodified source photo,True
+CAM_scene-1045_40_B,scene-1045 frame 40 overlay,measured_overlay,camera/measured_overlays/middle_error_scene-1045_frame40.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/middle_error_scene-1045_frame40.jpg,,,Measured velocity arrows; not forecast,True
+E01,Backprojection,equation,equations/E01.png,equations/E01.svg,Chat equation 1,,,,True
+E02,Camera to ego,equation,equations/E02.png,equations/E02.svg,Chat equation 2,,,,True
+E03,Ego to global,equation,equations/E03.png,equations/E03.svg,Chat equation 3,,,,True
+E04,Finite difference,equation,equations/E04.png,equations/E04.svg,Chat equation 4,,,,True
+E05,Noise example,equation,equations/E05.png,equations/E05.svg,Chat equation 5,,,,True
+E06,Independent noise amplification,equation,equations/E06.png,equations/E06.svg,Chat equation 6,,,,True
+E07,Relative velocity,equation,equations/E07.png,equations/E07.svg,Chat equation 7,,,,True
+E08,Line-of-sight unit vector,equation,equations/E08.png,equations/E08.svg,Chat equation 8,,,,True
+E09,Radial closing rate,equation,equations/E09.png,equations/E09.svg,Chat equation 9,,,,True
+E10,Centered reference,equation,equations/E10.png,equations/E10.svg,Chat equation 10,,,,True
+E11,Stationary baseline,equation,equations/E11.png,equations/E11.svg,Chat equation 11,,,,True
+E12,Exponential smoothing,equation,equations/E12.png,equations/E12.svg,Chat equation 12,,,,True
+E13,Weighted least squares,equation,equations/E13.png,equations/E13.svg,Chat equation 13,,,,True
+E14,Weights,equation,equations/E14.png,equations/E14.svg,Chat equation 14,,,,True
+E15,Kalman state,equation,equations/E15.png,equations/E15.svg,Chat equation 15,,,,True
+E16,State transition,equation,equations/E16.png,equations/E16.svg,Chat equation 16,,,,True
+E17,Observation matrix,equation,equations/E17.png,equations/E17.svg,Chat equation 17,,,,True
+E18,State prediction,equation,equations/E18.png,equations/E18.svg,Chat equation 18,,,,True
+E19,Covariance prediction,equation,equations/E19.png,equations/E19.svg,Chat equation 19,,,,True
+E20,Process noise,equation,equations/E20.png,equations/E20.svg,Chat equation 20,,,,True
+E21,Kalman gain,equation,equations/E21.png,equations/E21.svg,Chat equation 21,,,,True
+E22,State correction,equation,equations/E22.png,equations/E22.svg,Chat equation 22,,,,True
+E23,Joseph covariance,equation,equations/E23.png,equations/E23.svg,Chat equation 23,,,,True
+E24,Adaptive scaling,equation,equations/E24.png,equations/E24.svg,Chat equation 24,,,,True
+E25,Logistic score,equation,equations/E25.png,equations/E25.svg,Chat equation 25,,,,True
+E26,Soft gate,equation,equations/E26.png,equations/E26.svg,Chat equation 26,,,,True
+E27,Hard gate,equation,equations/E27.png,equations/E27.svg,Chat equation 27,,,,True
+E28,Stationary gap,equation,equations/E28.png,equations/E28.svg,Chat equation 28,,,,True
+E29,Full CV gap,equation,equations/E29.png,equations/E29.svg,Chat equation 29,,,,True
+E30,Scaled gap,equation,equations/E30.png,equations/E30.svg,Chat equation 30,,,,True
+E31,Pinhole height,equation,equations/E31.png,equations/E31.svg,Chat equation 31,,,,True
+E32,Logarithmic height,equation,equations/E32.png,equations/E32.svg,Chat equation 32,,,,True
+E33,Log scale rate,equation,equations/E33.png,equations/E33.svg,Chat equation 33,,,,True
+E34,Bearing residual,equation,equations/E34.png,equations/E34.svg,Chat equation 34,,,,True
+E35,Local velocity,equation,equations/E35.png,equations/E35.svg,Chat equation 35,,,,True
+E36,Yaw rotation,equation,equations/E36.png,equations/E36.svg,Chat equation 36,,,,True
+E37,Global velocity,equation,equations/E37.png,equations/E37.svg,Chat equation 37,,,,True
+E38,Ridge objective,equation,equations/E38.png,equations/E38.svg,Chat equation 38,,,,True
+E39,Boosting additive model,equation,equations/E39.png,equations/E39.svg,Chat equation 39,,,,True
+E40,Componentwise absolute loss,equation,equations/E40.png,equations/E40.svg,Chat equation 40,,,,True
+E41,Velocity vector MAE,equation,equations/E41.png,equations/E41.svg,Chat equation 41,,,,True
+E42,Speed MAE,equation,equations/E42.png,equations/E42.svg,Chat equation 42,,,,True
+E43,Moving actor gate,equation,equations/E43.png,equations/E43.svg,Chat equation 43,,,,True
+F01,DriveScene progression,conceptual,figures/F01.png,figures/F01.svg,Chat F01,,,,True
+F02,Ego motion and stationary actor,conceptual,figures/F02.png,figures/F02.svg,Chat F02,,,,True
+F03,Interactive motion illustration,conceptual,figures/F03.png,figures/F03.svg,Chat F03; same-lane example,,,"ego=10, actor=4",True
+F04,Backprojection,conceptual,figures/F04.png,figures/F04.svg,Chat F04,,,,True
+F05,Coordinate frames,conceptual,figures/F05.png,figures/F05.svg,Chat F05,,,,True
+F06A,Illustrative noisy position,conceptual,figures/F06A.png,figures/F06A.svg,Illustrative values from chat,plot_sources/F06A.csv,,,True
+F06B,Illustrative finite-difference velocity,conceptual,figures/F06B.png,figures/F06B.svg,Illustrative values from chat,plot_sources/F06B.csv,,,True
+F07,Relative vector geometry,conceptual,figures/F07.png,figures/F07.svg,Chat F07,,,,True
+F08,Data allocation,measured,figures/F08.png,figures/F08.svg,configs/v2/phase6_frozen_split.json,plot_sources/F08.csv,,,True
+F09,Reference construction,conceptual,figures/F09.png,figures/F09.svg,Chat F09,,,,True
+F10,Weighted regression concept,conceptual,figures/F10.png,figures/F10.svg,Chat F10,,,,True
+F11,Constant-velocity Kalman pipeline,conceptual,figures/F11.png,figures/F11.svg,Chat F11,,,,True
+F12,80-frame pilot,measured,figures/F12.png,figures/F12.svg,results/v2/phase6_motion_pilot/comparison.csv,plot_sources/F12.csv,,,True
+F13,Full training classical comparison,measured,figures/F13.png,figures/F13.svg,results/v2/phase6_motion_train/comparison.csv,plot_sources/F13.csv,,,True
+F14,Training speed subgroups,measured,figures/F14.png,figures/F14.svg,results/v2/phase6_geometry_train/metrics.csv,plot_sources/F14.csv,,,True
+F15,Adaptive motion gating,conceptual,figures/F15.png,figures/F15.svg,Chat F15,,,,True
+F16,Adaptive scaling,conceptual,figures/F16.png,figures/F16.svg,Chat F16,,,,True
+F17,Representative adaptive training points,measured,figures/F17.png,figures/F17.svg,phase6_adaptive_train/metrics.csv,plot_sources/F17.csv,,,True
+F18,Adaptive development results,measured,figures/F18.png,figures/F18.svg,phase6_adaptive_development/metrics.csv,plot_sources/F18.csv,,,True
+F19,Missing actor propagation,conceptual,figures/F19.png,figures/F19.svg,Chat F19,,,,True
+F20,Gap propagation error,measured,figures/F20.png,figures/F20.svg,phase6_gap_development/comparison.csv + phase6_final_audit/verified_gap_comparison.csv,plot_sources/F20.csv,,,True
+F21,Natural vs artificial gaps,measured,figures/F21.png,figures/F21.svg,phase6_final_audit/verified_gap_comparison.csv,plot_sources/F21.csv,,,True
+F22,Image geometry evidence,conceptual,figures/F22.png,figures/F22.svg,Chat F22,,,,True
+F23,Feature allocation,conceptual,figures/F23.png,figures/F23.svg,phase6_geometry_train/feature_schema.json,,,,True
+F24A,Ridge,conceptual,figures/F24A.png,figures/F24A.svg,Chat F24A,,,,True
+F24B,Extra Trees,conceptual,figures/F24B.png,figures/F24B.svg,Chat F24B,,,,True
+F24C,Gradient boosting,conceptual,figures/F24C.png,figures/F24C.svg,Chat F24C,,,,True
+F24D,MLP architecture,conceptual,figures/F24D.png,figures/F24D.svg,Chat F24D,,,,True
+F25,HGB two-component architecture,conceptual,figures/F25.png,figures/F25.svg,Chat F25,,,,True
+F26,Grouped cross-validation,conceptual,figures/F26.png,figures/F26.svg,Chat F26,,,,True
+F27,Direct regression training OOF,measured,figures/F27.png,figures/F27.svg,phase6_geometry_train/metrics.csv,plot_sources/F27.csv,,,True
+F28,Training motion subgroup trade-offs,measured,figures/F28.png,figures/F28.svg,phase6_geometry_train/metrics.csv,plot_sources/F28.csv,,,True
+F29,Direct regression development,measured,figures/F29.png,figures/F29.svg,phase6_geometry_development/metrics.csv,plot_sources/F29.csv,,,True
+F30,Held-out cache inventory,summary,figures/F30.png,figures/F30.svg,Chat F30,,,,True
+F31,Evaluation population,measured,figures/F31.png,figures/F31.svg,phase6_motion_test/summary.json + phase6_final_audit/summary.json,plot_sources/F31.csv,,,True
+F32,Final held-out comparison,measured,figures/F32.png,figures/F32.svg,phase6_motion_test/comparison.csv + phase6_final_audit/verified_comparison.csv,plot_sources/F32.csv,,,True
+F33,Motion composition,measured,figures/F33.png,figures/F33.svg,phase6_final_audit/verified_comparison.csv,plot_sources/F33.csv,,,True
+F34,Held-out motion subgroups,measured,figures/F34.png,figures/F34.svg,results/v2/phase6_final_audit/verified_comparison.csv,plot_sources/F34.csv,,,True
+F35,Paired cluster bootstrap,measured,figures/F35.png,figures/F35.svg,phase6_final_audit/summary.json,plot_sources/F35.csv,,,True
+F36,Per-log improvement,measured,figures/F36.png,figures/F36.svg,phase6_final_audit/log_paired_counts.csv,plot_sources/F36.csv,,,True
+F37,Range subgroups,measured,figures/F37.png,figures/F37.svg,results/v2/phase6_final_audit/verified_comparison.csv,plot_sources/F37.csv,,,True
+F38,Class subgroups,measured,figures/F38.png,figures/F38.svg,results/v2/phase6_final_audit/verified_comparison.csv,plot_sources/F38.csv,,,True
+F39,Prior reference continuity,measured,figures/F39.png,figures/F39.svg,results/v2/phase6_final_audit/verified_comparison.csv,plot_sources/F39.csv,,,True
+F40,Representative scene error,measured,figures/F40.png,figures/F40.svg,phase6_review_draft_v2/plot_sources/selected_scenes.csv,plot_sources/F40.csv,,,True
+F41A,scene-0376 frame 21 raw,actual_camera,camera/raw_camera/lower_error_scene-0376_frame21.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533280930112460.jpg,,,Unmodified source photo,True
+F41B,scene-0376 frame 21 overlay,measured_overlay,camera/measured_overlays/lower_error_scene-0376_frame21.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/lower_error_scene-0376_frame21.jpg,,,Measured velocity arrows; not forecast,True
+F42A,scene-1045 frame 21 raw,actual_camera,camera/raw_camera/middle_error_scene-1045_frame21.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-11-21-19-11-29+0800__CAM_FRONT__1542798722012460.jpg,,,Unmodified source photo,True
+F42B,scene-1045 frame 21 overlay,measured_overlay,camera/measured_overlays/middle_error_scene-1045_frame21.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/middle_error_scene-1045_frame21.jpg,,,Measured velocity arrows; not forecast,True
+F43A,scene-0377 frame 23 raw,actual_camera,camera/raw_camera/higher_error_scene-0377_frame23.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-03-15-21-40+0800__CAM_FRONT__1533281020412460.jpg,,,Unmodified source photo,True
+F43B,scene-0377 frame 23 overlay,measured_overlay,camera/measured_overlays/higher_error_scene-0377_frame23.jpg,,results/v2/phase6_review_draft_v2/measured_overlays/higher_error_scene-0377_frame23.jpg,,,Measured velocity arrows; not forecast,True
+F44,Measured vector failure,measured,figures/F44.png,figures/F44.svg,phase6_geometry_test/predictions.csv + phase6_motion_test/measurement_rows.csv,plot_sources/F44.csv,,,True
+F45,Final selected Phase 6 architecture,conceptual,figures/F45.png,figures/F45.svg,Chat F45,,,,True
+F46,Saved-output audit,summary,figures/F46.png,figures/F46.svg,Chat F46,,,,True
+T01,DriveScene V2 roadmap,table,tables/T01.png,tables/T01.svg,Chat Table 1,,tables/T01.csv,,True
+T02,Experimental allocation,table,tables/T02.png,tables/T02.svg,configs/v2/phase6_frozen_split.json,,tables/T02.csv,,True
+T03,Training motion composition,table,tables/T03.png,tables/T03.svg,phase6_geometry_train/metrics.csv,,tables/T03.csv,,True
+T04,All adaptive training configurations,table,tables/T04.png,tables/T04.svg,phase6_adaptive_train/metrics.csv,,tables/T04.csv,,True
+T05,Missing-observation test,table,tables/T05.png,tables/T05.svg,phase6_final_audit/verified_gap_comparison.csv,,tables/T05.csv,,True
+T06,Final input feature structure,table,tables/T06.png,tables/T06.svg,phase6_geometry_train/feature_schema.json,,tables/T06.csv,,True
+T07,Evaluated models,table,tables/T07.png,tables/T07.svg,src/v2/phase6_geometry_motion.py,,tables/T07.csv,,True
+T08,Final held-out metrics (m/s),table,tables/T08.png,tables/T08.svg,phase6_final_audit/verified_comparison.csv,,tables/T08.csv,,True
+T09,Frozen promotion gates,table,tables/T09.png,tables/T09.svg,phase6_final_audit/summary.json,,tables/T09.csv,,True
+T10,Held-out class support,table,tables/T10.png,tables/T10.svg,phase6_final_audit/verified_comparison.csv,,tables/T10.csv,,True
+T11,"scene-1045 frame 21, track 17",table,tables/T11.png,tables/T11.svg,phase6_geometry_test/predictions.csv + phase6_motion_test/measurement_rows.csv,,tables/T11.csv,,True
+T12,"scene-0377 frame 23, track 2",table,tables/T12.png,tables/T12.svg,phase6_geometry_test/predictions.csv + phase6_motion_test/measurement_rows.csv,,tables/T12.csv,,True
+T13,Final engineering disposition,table,tables/T13.png,tables/T13.svg,configs/v2/phase6_research_disposition.json,,tables/T13.csv,,True
+X01,Phase 6 headline results,summary,additional_visuals/X01.png,additional_visuals/X01.svg,Chat X01,,,,True
+X03_away,Interactive motion illustration,conceptual,additional_visuals/X03_away.png,additional_visuals/X03_away.svg,Chat F03; same-lane example,,,"ego=4, actor=10",True
+X03_equal,Interactive motion illustration,conceptual,additional_visuals/X03_equal.png,additional_visuals/X03_equal.svg,Chat F03; same-lane example,,,"ego=10, actor=10",True
+X03_stopped,Interactive motion illustration,conceptual,additional_visuals/X03_stopped.png,additional_visuals/X03_stopped.svg,Chat F03; same-lane example,,,"ego=10, actor=0",True
+X13_1,Representative lower error scene,summary,additional_visuals/X13_1.png,additional_visuals/X13_1.svg,Chat X13_1,,,,True
+X13_2,Representative middle error scene,summary,additional_visuals/X13_2.png,additional_visuals/X13_2.svg,Chat X13_2,,,,True
+X13_3,Representative higher error scene,summary,additional_visuals/X13_3.png,additional_visuals/X13_3.svg,Chat X13_3,,,,True
+X14,Actual camera evidence,summary,additional_visuals/X14.png,additional_visuals/X14.svg,Chat X14,,,,True
+X15,Review checkpoint,summary,additional_visuals/X15.png,additional_visuals/X15.svg,Chat X15,,,,True

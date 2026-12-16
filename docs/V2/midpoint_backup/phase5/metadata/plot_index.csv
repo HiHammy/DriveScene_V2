@@ -1,0 +1,12 @@
+figure,source,description
+01_dev_gap_coverage,plot_sources/01_dev_gap_coverage.csv,"Paired scenarios; supported projected references, not dense actor existence truth."
+02_test_gap_coverage,plot_sources/02_test_gap_coverage.csv,"Paired scenarios; supported projected references, not dense actor existence truth."
+03_learning_gate_tradeoff,plot_sources/03_learning_gate_tradeoff.csv,Model and threshold chosen on development only; dashed lines are frozen gates.
+04_learning_curves,plot_sources/04_learning_curves.csv,Log-disjoint fit/internal validation; checkpoint minimum validation BCE.
+05_test_gates_and_uncertainty,plot_sources/05_test_gates_and_uncertainty.csv,Five-log paired bootstrap: both intervals cross the thresholds.
+06_test_hypothesis_composition,plot_sources/06_test_hypothesis_composition.csv,"Annotation absent/unanchored are unsupported, not verified false positives."
+07_dev_delayed_recovery,plot_sources/07_dev_delayed_recovery.csv,"Full four-frame follow-up only; frozen DS-A, not an MLP reassociation gain."
+08_test_delayed_recovery,plot_sources/08_test_delayed_recovery.csv,"Full four-frame follow-up only; frozen DS-A, not an MLP reassociation gain."
+09_extent_proxy,plot_sources/09_extent_proxy.csv,"Width and height are projected spans at predicted surface depth, not true dimensions."
+10_bev_layer_support,plot_sources/10_bev_layer_support.csv,No reference UNKNOWN treated as negative; hypotheses do not alter occupancy.
+11_scene_variation,plot_sources/11_scene_variation.csv,Scene points descriptive; clustered confidence intervals use logs.

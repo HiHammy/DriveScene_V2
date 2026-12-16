@@ -1,0 +1,18 @@
+{
+  "selected": {
+    "model": "mlp",
+    "threshold": 0.2,
+    "supported": 1753,
+    "retention": 0.9706533776301218,
+    "unsupported": 3001,
+    "unsupported_reduction": 0.20566437268395976,
+    "out_of_projection": 662,
+    "hypotheses": 5416,
+    "qualified": 1
+  },
+  "qualified_count": 6,
+  "fallback": null,
+  "base_support": 1806,
+  "base_unsupported": 3778,
+  "scope": "Selection on development only. Scores uncalibrated; not physical existence probability. Only filters TTL2 hypotheses, preserves observed outputs by construction. Test remains sealed."
+}

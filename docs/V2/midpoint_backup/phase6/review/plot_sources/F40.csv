@@ -1,0 +1,4 @@
+cohort,scene,n,vector_mae_mps
+lower_error,scene-0376,60,0.5159343994762854
+middle_error,scene-1045,231,1.2399628797319489
+higher_error,scene-0377,30,5.84730750718542

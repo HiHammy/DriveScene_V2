@@ -1,0 +1,96 @@
+{
+  "scope": "Development only; repeated gap scenarios are paired, not independent examples. Annotation absence and unanchored are not proof of false existence.",
+  "variants": {
+    "observed_only": {
+      "supported_projected": 2115,
+      "supported_emitted": 0,
+      "annotation_absent_emitted": 0,
+      "unanchored_hypotheses": 0,
+      "out_of_projection_emitted": 0,
+      "hypotheses": 0,
+      "observed": 14437,
+      "coverage": 0.0,
+      "retention": 0.0,
+      "unsupported_reduction": 1.0
+    },
+    "ttl_05": {
+      "supported_projected": 2115,
+      "supported_emitted": 869,
+      "annotation_absent_emitted": 19,
+      "unanchored_hypotheses": 1180,
+      "out_of_projection_emitted": 256,
+      "hypotheses": 2324,
+      "observed": 14437,
+      "coverage": 0.41087470449172575,
+      "retention": 0.48117386489479513,
+      "unsupported_reduction": 0.6826363155108524
+    },
+    "ttl_10": {
+      "supported_projected": 2115,
+      "supported_emitted": 1361,
+      "annotation_absent_emitted": 33,
+      "unanchored_hypotheses": 2198,
+      "out_of_projection_emitted": 701,
+      "hypotheses": 4293,
+      "observed": 14437,
+      "coverage": 0.6434988179669031,
+      "retention": 0.7535991140642303,
+      "unsupported_reduction": 0.4094759131815775
+    },
+    "ttl_20": {
+      "supported_projected": 2115,
+      "supported_emitted": 1806,
+      "annotation_absent_emitted": 70,
+      "unanchored_hypotheses": 3708,
+      "out_of_projection_emitted": 1752,
+      "hypotheses": 7336,
+      "observed": 14437,
+      "coverage": 0.8539007092198582,
+      "retention": 1.0,
+      "unsupported_reduction": 0.0
+    },
+    "ttl_30": {
+      "supported_projected": 2115,
+      "supported_emitted": 2111,
+      "annotation_absent_emitted": 113,
+      "unanchored_hypotheses": 5072,
+      "out_of_projection_emitted": 2828,
+      "hypotheses": 10124,
+      "observed": 14437,
+      "coverage": 0.9981087470449173,
+      "retention": 1.1688815060908084,
+      "unsupported_reduction": -0.3724192694547379
+    },
+    "adaptive_gate_only": {
+      "supported_projected": 2115,
+      "supported_emitted": 1359,
+      "annotation_absent_emitted": 12,
+      "unanchored_hypotheses": 1658,
+      "out_of_projection_emitted": 1316,
+      "hypotheses": 4345,
+      "observed": 14437,
+      "coverage": 0.6425531914893617,
+      "retention": 0.7524916943521595,
+      "unsupported_reduction": 0.5579671784012705
+    },
+    "adaptive_smooth": {
+      "supported_projected": 2115,
+      "supported_emitted": 1443,
+      "annotation_absent_emitted": 20,
+      "unanchored_hypotheses": 1919,
+      "out_of_projection_emitted": 1318,
+      "hypotheses": 4700,
+      "observed": 14437,
+      "coverage": 0.6822695035460993,
+      "retention": 0.7990033222591362,
+      "unsupported_reduction": 0.4867654843832716
+    }
+  },
+  "observed_output_parity_differences": 0,
+  "duplicate_outputs": 0,
+  "common_matched_metric_points": 8104,
+  "ttl2_mean_surface_to_centroid_m": 5.244782717512422,
+  "adaptive_smooth_mean_surface_to_centroid_m": 7.730441873984312,
+  "predeclared_gate_pass": [],
+  "disposition": "No promotion; fixed TTL1 conservative fallback per protocol. 5G justified as bounded supervised persistence gating, not a generative world model; train only, compare against fixed baseline on dev, reserve test. Reacquisition after 4/6-frame outage must assess later endpoint separately; no immediate matched output may be due to tracker confirmation delay, not evidence of permanent loss."
+}

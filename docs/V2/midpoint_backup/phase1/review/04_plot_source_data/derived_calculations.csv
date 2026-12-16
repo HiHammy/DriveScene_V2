@@ -1,0 +1,7 @@
+calculation,baseline_ratio,new_ratio,formula,result,source
+V1 to 8k DeepLab lane relative improvement,0.1387,0.212,(new-old)/old*100,52.8478731074261,"docs/V2/final_report/main.tex, Phase 1 semantic progression table"
+8k DeepLab to SegFormer lane relative improvement,0.212,0.3524,(new-old)/old*100,66.22641509433961,"docs/V2/final_report/main.tex, Phase 1 semantic progression table"
+V1 to SegFormer lane ratio,0.1387,0.3524,new/old,2.540735400144196,"docs/V2/final_report/main.tex, Phase 1 semantic progression table"
+V1 to 8k DeepLab foreground gain,0.3298,0.4904,(new-old)*100,16.060000000000002,"docs/V2/final_report/main.tex, Phase 1 semantic progression table"
+Recovered lane_iou,,0.3501154559003834,ratio*100,35.01154559003834,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv
+Recovered foreground_mean_iou,,0.6010281406974269,ratio*100,60.10281406974269,results/v2/segformer_b2_8k_recovery_verified_dev/summary.csv

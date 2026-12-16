@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="528.12pt" height="333.864pt" viewBox="0 0 528.12 333.864" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T01:31:54.650187</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 333.864 
+L 528.12 333.864 
+L 528.12 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 228.906 241.7184 
+L 469.962 241.7184 
+L 469.962 141.41664 
+L 228.906 141.41664 
+z
+" clip-path="url(#pa875dbffd6)" style="fill: #2563eb; opacity: 0.12; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 256.527 236.43936 
+L 442.341 236.43936 
+Q 462.429 236.43936 462.429 225.88128 
+L 462.429 157.25376 
+Q 462.429 146.69568 442.341 146.69568 
+L 256.527 146.69568 
+Q 236.439 146.69568 236.439 157.25376 
+L 236.439 225.88128 
+Q 236.439 236.43936 256.527 236.43936 
+z
+" clip-path="url(#pa875dbffd6)" style="fill: #64748b; opacity: 0.6; stroke: #64748b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 299.214 224.56152 
+L 344.412 224.56152 
+Q 354.456 224.56152 354.456 219.28248 
+L 354.456 163.85256 
+Q 354.456 158.57352 344.412 158.57352 
+L 299.214 158.57352 
+Q 289.17 158.57352 289.17 163.85256 
+L 289.17 219.28248 
+Q 289.17 224.56152 299.214 224.56152 
+z
+" clip-path="url(#pa875dbffd6)" style="fill: #b5d7e7; stroke: #b5d7e7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 63.18 191.56752 
+L 228.906 241.7184 
+" clip-path="url(#pa875dbffd6)" style="fill: none; stroke: #0d9488; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 63.18 191.56752 
+L 228.906 141.41664 
+" clip-path="url(#pa875dbffd6)" style="fill: none; stroke: #0d9488; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 228.906 241.7184 
+L 228.906 141.41664 
+" clip-path="url(#pa875dbffd6)" style="fill: none; stroke: #0d9488; stroke-width: 4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="63.18" y="215.718992" transform="rotate(-0 63.18 215.718992)">Camera</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #0d9488" x="228.906" y="123.61173" transform="rotate(-0 228.906 123.61173)">Visible surface</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="349.434" y="266.098935" transform="rotate(-0 349.434 266.098935)">Physical cuboid center</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="264.06" y="303.09909" transform="rotate(-0 264.06 303.09909)">Surface measurement is not the latent actor center</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="C0_0_4bfb11b3fb" d="M 0 4.609772 
+C 1.222526 4.609772 2.395145 4.124058 3.259601 3.259601 
+C 4.124058 2.395145 4.609772 1.222526 4.609772 -0 
+C 4.609772 -1.222526 4.124058 -2.395145 3.259601 -3.259601 
+C 2.395145 -4.124058 1.222526 -4.609772 0 -4.609772 
+C -1.222526 -4.609772 -2.395145 -4.124058 -3.259601 -3.259601 
+C -4.124058 -2.395145 -4.609772 -1.222526 -4.609772 0 
+C -4.609772 1.222526 -4.124058 2.395145 -3.259601 3.259601 
+C -2.395145 4.124058 -1.222526 4.609772 0 4.609772 
+z
+"/>
+    </defs>
+    <g clip-path="url(#pa875dbffd6)">
+     <use xlink:href="#C0_0_4bfb11b3fb" x="63.18" y="191.56752" style="fill: #2563eb; stroke: #2563eb"/>
+    </g>
+    <g clip-path="url(#pa875dbffd6)">
+     <use xlink:href="#C0_0_4bfb11b3fb" x="349.434" y="191.56752" style="fill: #eab308; stroke: #eab308"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="255.96" y="25.877344" transform="rotate(-0 255.96 25.877344)">Visible surface versus physical center</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa875dbffd6">
+   <rect x="12.96" y="56.952" width="502.2" height="263.952"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,4 @@
+partition,scenes,frames,logs
+train,32,1281,8
+development,19,768,4
+test,25,1009,5

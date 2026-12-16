@@ -1,0 +1,6 @@
+group,value,n,raw_matches,track_matches,missed_despite_raw_match,switches
+range,0-10,266,176,142,38,15
+range,10-20,549,384,309,83,54
+range,20-40,1262,806,600,221,49
+range,40-60,967,566,391,179,10
+range,60+,724,419,255,165,9

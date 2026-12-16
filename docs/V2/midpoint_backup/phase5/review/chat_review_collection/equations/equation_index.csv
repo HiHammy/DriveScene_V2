@@ -1,0 +1,27 @@
+id,title,latex
+E01,Actor state,"\mathcal{S}_i(t)=\{I_i,c_i,\mathbf{p}_i^g,P_i,b_i,h_i,a_i,a_i^m,s_i\}"
+E02,Backprojection,"\mathbf{p}_c=z[(u-c_x)/f_x,\ (v-c_y)/f_y,\ 1]^T"
+E03,Camera to ego,\mathbf{p}_e=R_{ec}\mathbf{p}_c+\mathbf{t}_{ec}
+E04,Ego to global,\mathbf{p}_g=R_{ge}\mathbf{p}_e+\mathbf{t}_{ge}
+E05,Current ego frame,\mathbf{p}_e(t)=R_{ge}(t)^T[\mathbf{p}_g-\mathbf{t}_{ge}(t)]
+E06,Actor age,"a_i(t)=t-t_{i,\mathrm{last}}"
+E07,TTL emission,\mathrm{emit}_i(t)=1\ \mathrm{if}\ a_i(t)\leq\tau;\quad 0\ \mathrm{otherwise}
+E08,Stationary prediction,\mathbf{p}_{t|t-1}=\mathbf{p}_{t-1}
+E09,Covariance growth,P_{t|t-1}=P_{t-1}+q\Delta t I
+E10,Kalman gain,K_t=P_{t|t-1}(P_{t|t-1}+R_t)^{-1}
+E11,Corrected position,\hat{\mathbf{p}}_t=\hat{\mathbf{p}}_{t|t-1}+K_t(\mathbf{z}_t-\hat{\mathbf{p}}_{t|t-1})
+E12,Joseph covariance,P_t=(I-K_t)P^-(I-K_t)^T+K_tR_tK_t^T
+E13,Supervised labels,y_i=1\ (\mathrm{supported});\quad 0\ (\mathrm{outside/absent});\quad -1\ (\mathrm{unanchored})
+E14,Logistic regression,\hat{y}=\sigma(\mathbf{w}^T\mathbf{x}+b)
+E15,Sigmoid,\sigma(z)=\frac{1}{1+e^{-z}}
+E16,MLP hidden 1,\mathbf{h}_1=\mathrm{ReLU}(W_1\mathbf{x}+b_1)
+E17,MLP hidden 2,\mathbf{h}_2=\mathrm{ReLU}(W_2\mathbf{h}_1+b_2)
+E18,MLP output,\hat{y}=\sigma(W_3\mathbf{h}_2+b_3)
+E19,Weighted BCE,\mathcal{L}=-\frac{1}{N}\sum_{i=1}^{N}[w_+y_i\log(p_i)+(1-y_i)\log(1-p_i)]
+E20,Supported retention,"R=\frac{N_{\mathrm{supported,learned}}}{N_{\mathrm{supported,TTL2}}}"
+E21,Retention gate,R\geq0.90
+E22,Unsupported reduction,"D=1-\frac{N_{\mathrm{unsupported,learned}}}{N_{\mathrm{unsupported,TTL2}}}"
+E23,Reduction gate,D\geq0.20
+E24,Width proxy,w_{\mathrm{proxy}}=\frac{(u_2-u_1)z}{f_x}
+E25,Height proxy,h_{\mathrm{proxy}}=\frac{(v_2-v_1)z}{f_y}
+E26,Future motion interface,\mathbf{v}_i(t)\approx\frac{\mathbf{p}_i(t)-\mathbf{p}_i(t-\Delta t)}{\Delta t}

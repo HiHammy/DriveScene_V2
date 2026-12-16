@@ -1,0 +1,4 @@
+variant,proposals,accepted,same,different,unverified,verified_precision,shared,opportunities,handoff_correct,handoff_opportunities,same_view_duplicates
+metric_only,55,34,13,5,16,0.7222222222222222,13,45,2,8,0
+metric_appearance,53,39,24,0,15,1.0,36,45,2,8,0
+learned_070,53,49,37,0,12,1.0,43,45,1,8,0

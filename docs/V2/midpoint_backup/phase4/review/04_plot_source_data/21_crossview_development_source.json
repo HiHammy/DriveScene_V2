@@ -1,0 +1,93 @@
+{
+  "frames": 481,
+  "side_detections": 3330,
+  "train_pairs": 613,
+  "train_positives": 70,
+  "dev_pairs": 355,
+  "dev_positives": 45,
+  "pair_auc": 0.9749820788530466,
+  "variants": {
+    "metric_only": {
+      "proposals": 82,
+      "accepted": 55,
+      "same": 7,
+      "different": 7,
+      "unverified": 41,
+      "verified_precision": 0.5,
+      "shared": 7,
+      "opportunities": 45,
+      "handoff_correct": 1,
+      "handoff_opportunities": 5,
+      "same_view_duplicates": 6
+    },
+    "metric_appearance": {
+      "proposals": 50,
+      "accepted": 22,
+      "same": 7,
+      "different": 5,
+      "unverified": 10,
+      "verified_precision": 0.5833333333333334,
+      "shared": 7,
+      "opportunities": 45,
+      "handoff_correct": 1,
+      "handoff_opportunities": 5,
+      "same_view_duplicates": 0
+    },
+    "learned_050": {
+      "proposals": 87,
+      "accepted": 62,
+      "same": 41,
+      "different": 2,
+      "unverified": 19,
+      "verified_precision": 0.9534883720930233,
+      "shared": 41,
+      "opportunities": 45,
+      "handoff_correct": 1,
+      "handoff_opportunities": 5,
+      "same_view_duplicates": 0
+    },
+    "learned_070": {
+      "proposals": 84,
+      "accepted": 61,
+      "same": 41,
+      "different": 1,
+      "unverified": 19,
+      "verified_precision": 0.9761904761904762,
+      "shared": 41,
+      "opportunities": 45,
+      "handoff_correct": 1,
+      "handoff_opportunities": 5,
+      "same_view_duplicates": 0
+    },
+    "learned_two_hit": {
+      "proposals": 87,
+      "accepted": 47,
+      "same": 33,
+      "different": 2,
+      "unverified": 12,
+      "verified_precision": 0.9428571428571428,
+      "shared": 33,
+      "opportunities": 45,
+      "handoff_correct": 1,
+      "handoff_opportunities": 5,
+      "same_view_duplicates": 0
+    }
+  },
+  "features": [
+    "cosine",
+    "log_distance",
+    "log_mahalanobis2",
+    "log_height_delta",
+    "front_projection",
+    "right_projection",
+    "front_conf",
+    "right_conf",
+    "log_front_depth",
+    "log_right_depth",
+    "log_width_ratio",
+    "log_height_ratio",
+    "time_delta"
+  ],
+  "elapsed_s": 207.5186305459938,
+  "scope": "12-scene front/front-right learned cross-view pilot; 8 training,4 log-disjoint development. No final holdout. Projection reference incomplete; unverified links not false or correct. Fixed 30 epochs, no dev selection. Same local 2D tracks across variants. Not full surround or official benchmark."
+}

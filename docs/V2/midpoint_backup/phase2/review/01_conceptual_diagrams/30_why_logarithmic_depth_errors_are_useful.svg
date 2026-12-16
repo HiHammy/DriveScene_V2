@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="583.92pt" height="353.52pt" viewBox="0 0 583.92 353.52" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T01:31:51.860101</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 353.52 
+L 583.92 353.52 
+L 583.92 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.56 129.96 
+L 160.069091 129.96 
+L 160.069091 115.92 
+L 124.56 115.92 
+z
+" clip-path="url(#p438c5c1fcf)" style="fill: #2563eb; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 124.56 153.828 
+L 195.578182 153.828 
+L 195.578182 139.788 
+L 124.56 139.788 
+z
+" clip-path="url(#p438c5c1fcf)" style="fill: #eab308; stroke: #eab308; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 124.56 247.896 
+L 479.650909 247.896 
+L 479.650909 233.856 
+L 124.56 233.856 
+z
+" clip-path="url(#p438c5c1fcf)" style="fill: #2563eb; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 124.56 271.764 
+L 515.16 271.764 
+L 515.16 257.724 
+L 124.56 257.724 
+z
+" clip-path="url(#p438c5c1fcf)" style="fill: #eab308; stroke: #eab308; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="29.7" y="105.144375" transform="rotate(-0 29.7 105.144375)">Near object</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="29.7" y="125.699375" transform="rotate(-0 29.7 125.699375)">True</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="168.439091" y="125.699375" transform="rotate(-0 168.439091 125.699375)">5 m</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="29.7" y="149.567375" transform="rotate(-0 29.7 149.567375)">Predicted</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="203.948182" y="149.567375" transform="rotate(-0 203.948182 149.567375)">10 m</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="124.56" y="189.155312" transform="rotate(-0 124.56 189.155312)">Absolute error: 5 m   Relative error: 100%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="29.7" y="223.080375" transform="rotate(-0 29.7 223.080375)">Far object</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="29.7" y="243.635375" transform="rotate(-0 29.7 243.635375)">True</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="488.020909" y="243.635375" transform="rotate(-0 488.020909 243.635375)">50 m</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="29.7" y="267.503375" transform="rotate(-0 29.7 267.503375)">Predicted</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="523.53" y="267.503375" transform="rotate(-0 523.53 267.503375)">55 m</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e293b" x="124.56" y="307.091312" transform="rotate(-0 124.56 307.091312)">Absolute error: 5 m   Relative error: 10%</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e293b" x="282.96" y="25.877344" transform="rotate(-0 282.96 25.877344)">Why logarithmic depth errors are useful</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p438c5c1fcf">
+   <rect x="12.96" y="59.76" width="558" height="280.8"/>
+  </clipPath>
+ </defs>
+</svg>

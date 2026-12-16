@@ -1,0 +1,44 @@
+id,title,latex
+E01,Backprojection,"\mathbf p_c=[(u-c_x)z/f_x,\ (v-c_y)z/f_y,\ z]^T"
+E02,Camera to ego,\mathbf p_e=R_{ec}\mathbf p_c+\mathbf t_{ec}
+E03,Ego to global,\mathbf p_g=R_{ge}\mathbf p_e+\mathbf t_{ge}
+E04,Finite difference,\hat{\mathbf v}_t=(\mathbf p_t-\mathbf p_{t-1})/(t_t-t_{t-1})
+E05,Noise example,\hat v=(32-28)/0.5=8\ \mathrm{m/s}
+E06,Independent noise amplification,\sigma_v^2=2\sigma_p^2/\Delta t^2
+E07,Relative velocity,\mathbf v_{\rm rel}=\mathbf v_{\rm actor}-\mathbf v_{\rm ego}
+E08,Line-of-sight unit vector,\hat{\mathbf r}=(\mathbf p_{\rm actor}-\mathbf p_{\rm ego})/\|\mathbf p_{\rm actor}-\mathbf p_{\rm ego}\|
+E09,Radial closing rate,v_{\rm closing}=-\mathbf v_{\rm rel}\cdot\hat{\mathbf r}
+E10,Centered reference,\mathbf v_t^{\rm ref}=(\mathbf c_{t+1}-\mathbf c_{t-1})/(t_{t+1}-t_{t-1})
+E11,Stationary baseline,"\hat{\mathbf v}=[0,\ 0]^T"
+E12,Exponential smoothing,\bar{\mathbf v}_t=\alpha\hat{\mathbf v}_t+(1-\alpha)\bar{\mathbf v}_{t-1}
+E13,Weighted least squares,"\min_{\mathbf b,\mathbf v}\sum_jw_j\|\mathbf p_j-(\mathbf b+\mathbf v t_j)\|^2"
+E14,Weights,"w_j=1/\max(\sigma_j^2,1)"
+E15,Kalman state,"\mathbf x_t=[p_x,\ p_y,\ v_x,\ v_y]^T"
+E16,State transition,F_t=\begin{bmatrix}1&0&\Delta t&0\\0&1&0&\Delta t\\0&0&1&0\\0&0&0&1\end{bmatrix}
+E17,Observation matrix,H=\begin{bmatrix}1&0&0&0\\0&1&0&0\end{bmatrix}
+E18,State prediction,\mathbf x_t^-=F_t\mathbf x_{t-1}
+E19,Covariance prediction,P_t^-=F_tP_{t-1}F_t^T+Q_t
+E20,Process noise,"G_t=\begin{bmatrix}(\Delta t^2/2)I_2\\\Delta t I_2\end{bmatrix},\quad Q_t=4G_tG_t^T"
+E21,Kalman gain,K_t=P_t^-H^T(HP_t^-H^T+R_t)^{-1}
+E22,State correction,\hat{\mathbf x}_t=\mathbf x_t^-+K_t(\mathbf z_t-H\mathbf x_t^-)
+E23,Joseph covariance,P_t=(I-K_tH)P_t^-(I-K_tH)^T+K_tR_tK_t^T
+E24,Adaptive scaling,\hat{\mathbf v}_{\rm adaptive}=w\hat{\mathbf v}_{\rm KF}
+E25,Logistic score,s=1/(1+\exp[-(\mathbf w^T\mathbf f+b)])
+E26,Soft gate,\hat{\mathbf v}_{\rm soft}=s\hat{\mathbf v}_{\rm KF}
+E27,Hard gate,\hat{\mathbf v}_{\rm hard}=\begin{cases}\hat{\mathbf v}_{\rm KF}&s\geq\tau\\0&s<\tau\end{cases}
+E28,Stationary gap,\hat{\mathbf p}(t)=\mathbf p(t_0)
+E29,Full CV gap,\hat{\mathbf p}(t)=\mathbf p(t_0)+\hat{\mathbf v}(t-t_0)
+E30,Scaled gap,\hat{\mathbf p}(t)=\mathbf p(t_0)+0.25\hat{\mathbf v}(t-t_0)
+E31,Pinhole height,h_{\rm px}\approx f_yH/z
+E32,Logarithmic height,\log h_{\rm px}\approx\log(f_yH)-\log z
+E33,Log scale rate,\dot h_{\log}\approx(\log h_t-\log h_{t-1})/\Delta t
+E34,Bearing residual,\mathbf r_b=(\mathbf b_t-\mathbf b_t^{\rm static})/(t-t_{\rm previous})
+E35,Local velocity,\mathbf v_{\rm local}=R_\psi^T\mathbf v_{\rm global}
+E36,Yaw rotation,R_\psi=\begin{bmatrix}\cos\psi&-\sin\psi\\\sin\psi&\cos\psi\end{bmatrix}
+E37,Global velocity,\hat{\mathbf v}_{\rm global}=R_\psi\hat{\mathbf v}_{\rm local}
+E38,Ridge objective,\mathcal L=\sum_i\|\mathbf y_i-W\mathbf f_i\|^2+\lambda\|W\|_F^2
+E39,Boosting additive model,f_M(\mathbf x)=f_0(\mathbf x)+\eta\sum_{m=1}^M h_m(\mathbf x)
+E40,Componentwise absolute loss,"\mathcal L=\sum_i(|v_{x,i}-\hat v_{x,i}|+|v_{y,i}-\hat v_{y,i}|)"
+E41,Velocity vector MAE,\mathrm{MAE}_v=\frac1N\sum_i\|\hat{\mathbf v}_i-\mathbf v_i^{\rm ref}\|_2
+E42,Speed MAE,\mathrm{MAE}_{\rm speed}=\frac1N\sum_i|\|\hat{\mathbf v}_i\|_2-\|\mathbf v_i^{\rm ref}\|_2|
+E43,Moving actor gate,E_{\rm moving}\leq E_{\rm zero}-0.5(E_{\rm zero}-E_{\rm KF})

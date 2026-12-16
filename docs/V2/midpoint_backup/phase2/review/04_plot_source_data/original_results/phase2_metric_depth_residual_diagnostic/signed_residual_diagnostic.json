@@ -1,0 +1,220 @@
+{
+  "dataset": "nuScenes v1.0-mini",
+  "model": "Depth Anything V2 Metric VKITTI Small",
+  "model_input": "CAM_FRONT RGB only",
+  "ground_truth": "projected LIDAR_TOP surface depth",
+  "final_holdout_scenes_touched": 0,
+  "signed_error_definition": "prediction_minus_true_depth_m",
+  "calibration": {
+    "overall": {
+      "count": 761165,
+      "mean_true_m": 18.00933694040869,
+      "mean_pred_m": 16.257211873438518,
+      "mean_signed_error_m": -1.7521250669701804,
+      "median_signed_error_m": 1.7991341484123264,
+      "median_pred_over_true": 1.2039855223024134,
+      "mae_m": 6.689692116973836
+    },
+    "depth_bins": [
+      {
+        "min_depth_m": 1.0,
+        "max_depth_m": 10.0,
+        "count": 312939,
+        "mean_true_m": 6.666540033907966,
+        "mean_pred_m": 8.647859531805056,
+        "mean_signed_error_m": 1.9813194978970905,
+        "median_signed_error_m": 1.975105909713526,
+        "median_pred_over_true": 1.3270507884727838,
+        "mae_m": 2.216448739851999
+      },
+      {
+        "min_depth_m": 10.0,
+        "max_depth_m": 20.0,
+        "count": 187913,
+        "mean_true_m": 14.32577212513616,
+        "mean_pred_m": 16.17534494720643,
+        "mean_signed_error_m": 1.8495728220702665,
+        "median_signed_error_m": 2.348468048004033,
+        "median_pred_over_true": 1.180768862944037,
+        "mae_m": 4.372394049443985
+      },
+      {
+        "min_depth_m": 20.0,
+        "max_depth_m": 40.0,
+        "count": 194153,
+        "mean_true_m": 28.186980852160087,
+        "mean_pred_m": 23.909297449432465,
+        "mean_signed_error_m": -4.277683402727623,
+        "median_signed_error_m": -4.818071310034448,
+        "median_pred_over_true": 0.8121188076569078,
+        "mae_m": 10.254547172717103
+      },
+      {
+        "min_depth_m": 40.0,
+        "max_depth_m": 60.0,
+        "count": 51589,
+        "mean_true_m": 48.02489464910663,
+        "mean_pred_m": 29.304769137018944,
+        "mean_signed_error_m": -18.72012551208768,
+        "median_signed_error_m": -22.137872845743154,
+        "median_pred_over_true": 0.5301853040637926,
+        "mae_m": 20.924728881918814
+      },
+      {
+        "min_depth_m": 60.0,
+        "max_depth_m": 80.0,
+        "count": 14571,
+        "mean_true_m": 67.23729186618286,
+        "mean_pred_m": 32.58149775914849,
+        "mean_signed_error_m": -34.65579410703436,
+        "median_signed_error_m": -34.345724541476024,
+        "median_pred_over_true": 0.49144783736239006,
+        "mae_m": 34.74570238753857
+      }
+    ],
+    "scenes": {
+      "scene-0061": {
+        "count": 119162,
+        "mean_true_m": 16.705554994126196,
+        "mean_pred_m": 19.896536066993878,
+        "mean_signed_error_m": 3.1909810728676797,
+        "median_signed_error_m": 3.0044344926379836,
+        "median_pred_over_true": 1.368726853428953,
+        "mae_m": 5.24870876778687
+      },
+      "scene-0757": {
+        "count": 128068,
+        "mean_true_m": 15.899734441691391,
+        "mean_pred_m": 19.20430040525557,
+        "mean_signed_error_m": 3.304565963564177,
+        "median_signed_error_m": 2.341859869608278,
+        "median_pred_over_true": 1.2478615362257874,
+        "mae_m": 3.8212088315660835
+      },
+      "scene-0916": {
+        "count": 134803,
+        "mean_true_m": 19.610067173574947,
+        "mean_pred_m": 21.990052540132503,
+        "mean_signed_error_m": 2.3799853665575577,
+        "median_signed_error_m": 3.0178047217058968,
+        "median_pred_over_true": 1.3539579831525632,
+        "mae_m": 6.497260778150747
+      },
+      "scene-1077": {
+        "count": 120815,
+        "mean_true_m": 17.30803034064118,
+        "mean_pred_m": 10.477611292011911,
+        "mean_signed_error_m": -6.830419048629268,
+        "median_signed_error_m": -1.4877446859377628,
+        "median_pred_over_true": 0.8492548490374546,
+        "mae_m": 8.343808935321318
+      },
+      "scene-1094": {
+        "count": 123990,
+        "mean_true_m": 19.676898094987635,
+        "mean_pred_m": 12.242198053505433,
+        "mean_signed_error_m": -7.434700041482198,
+        "median_signed_error_m": -1.3863732243285591,
+        "median_pred_over_true": 0.8818509299793873,
+        "mae_m": 9.380178265480257
+      },
+      "scene-1100": {
+        "count": 134327,
+        "mean_true_m": 18.662355683936088,
+        "mean_pred_m": 13.370100598274316,
+        "mean_signed_error_m": -5.292255085661772,
+        "median_signed_error_m": 0.16225669918283891,
+        "median_pred_over_true": 1.0117762759511018,
+        "mae_m": 6.924761731100734
+      }
+    }
+  },
+  "internal_validation": {
+    "overall": {
+      "count": 244639,
+      "mean_true_m": 17.266444476558117,
+      "mean_pred_m": 21.513400600118867,
+      "mean_signed_error_m": 4.246956123560746,
+      "median_signed_error_m": 3.4449711885285073,
+      "median_pred_over_true": 1.396151859448902,
+      "mae_m": 6.015164119257013
+    },
+    "depth_bins": [
+      {
+        "min_depth_m": 1.0,
+        "max_depth_m": 10.0,
+        "count": 107496,
+        "mean_true_m": 6.7234325051333625,
+        "mean_pred_m": 9.938684972382784,
+        "mean_signed_error_m": 3.21525246724942,
+        "median_signed_error_m": 2.7724419551768498,
+        "median_pred_over_true": 1.4405158218429204,
+        "mae_m": 3.2158825631968884
+      },
+      {
+        "min_depth_m": 10.0,
+        "max_depth_m": 20.0,
+        "count": 67638,
+        "mean_true_m": 14.152533696354723,
+        "mean_pred_m": 20.808003717193674,
+        "mean_signed_error_m": 6.655470020838956,
+        "median_signed_error_m": 4.871246030257168,
+        "median_pred_over_true": 1.36296899902154,
+        "mae_m": 6.700527550155742
+      },
+      {
+        "min_depth_m": 20.0,
+        "max_depth_m": 40.0,
+        "count": 45904,
+        "mean_true_m": 27.977910647397398,
+        "mean_pred_m": 35.37867033727787,
+        "mean_signed_error_m": 7.400759689880469,
+        "median_signed_error_m": 5.818159294668016,
+        "median_pred_over_true": 1.2274921729114754,
+        "mae_m": 8.87540228988114
+      },
+      {
+        "min_depth_m": 40.0,
+        "max_depth_m": 60.0,
+        "count": 17708,
+        "mean_true_m": 48.51009649161994,
+        "mean_pred_m": 47.33002391635954,
+        "mean_signed_error_m": -1.1800725752604049,
+        "median_signed_error_m": -0.8173165822304433,
+        "median_pred_over_true": 0.982975394165911,
+        "mae_m": 10.082153636684827
+      },
+      {
+        "min_depth_m": 60.0,
+        "max_depth_m": 80.0,
+        "count": 5893,
+        "mean_true_m": 68.00267037894268,
+        "mean_pred_m": 55.1660660995038,
+        "mean_signed_error_m": -12.836604279438884,
+        "median_signed_error_m": -12.122718736571315,
+        "median_pred_over_true": 0.8232293734509709,
+        "mae_m": 14.710282913108914
+      }
+    ],
+    "scenes": {
+      "scene-0655": {
+        "count": 119668,
+        "mean_true_m": 16.765939074364763,
+        "mean_pred_m": 21.425615960034225,
+        "mean_signed_error_m": 4.65967688566946,
+        "median_signed_error_m": 3.353795056345298,
+        "median_pred_over_true": 1.3732563380402871,
+        "mae_m": 5.527746955536844
+      },
+      "scene-0796": {
+        "count": 124971,
+        "mean_true_m": 17.745711510267338,
+        "mean_pred_m": 21.597460200423328,
+        "mean_signed_error_m": 3.8517486901559916,
+        "median_signed_error_m": 3.5786528304755265,
+        "median_pred_over_true": 1.4237142695101703,
+        "mae_m": 6.481898298771183
+      }
+    }
+  }
+}
