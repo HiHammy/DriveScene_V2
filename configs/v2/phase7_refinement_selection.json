@@ -1,0 +1,40 @@
+{
+  "candidate": "blend",
+  "qualified": [],
+  "gates": {
+    "direct": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "residual": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": false,
+      "moving": true
+    },
+    "blend": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    },
+    "lstm": {
+      "displacement_ade": false,
+      "displacement_fde": false,
+      "absolute_ade": true,
+      "absolute_fde": true,
+      "moving": false
+    }
+  },
+  "model_sha": "766b886fbbeea63efd3c7cd6101e823bf76878e643fe2a2d6afdc9cbfcd50b29",
+  "scope": "Refinement candidate selected by train OOF only. No promotion.",
+  "protocol_sha": "1c3f1d4603515a9f5b602180d28f9a429569cd1e611b089dbdac81f279de2c55",
+  "train_summary_sha": "f9d29f5f5103483e306bfd7a52f3cd599b42fd4dfb3f66e64993fdb314587e57",
+  "source_sha": "a1cb4877ce5c97f9638797d1b459b16877a188dba64e375aee1231853206ea49",
+  "split_sha": "44c70836e5f5661c7acbea0774805ef8bcd2d592ae7ff47ccf180d3acba9de27"
+}
