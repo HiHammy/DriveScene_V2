@@ -1,0 +1,19 @@
+{
+  "scope": "Joint Phase6/7 dataset scaling. Fixed hyperparameters; same original features, reference definitions, and causal architectures. Nested 32/64/128/194 scene subsets, common original dev; original frozen models as controls. Full 12 log OOF only; no HGB input to neural or direct tree models. No selection from confirmation data.",
+  "split_sha": "515adff2a6086f6bcafe2780287ded98ef374fc35e719fa12cdbe94b60aab1bd",
+  "source_sha": "45ba04dcbd2ec90ea761756b954c5bea7e81ff021d2f81435c801983ce254bf5",
+  "data_source_sha": "0c43bf134a6477185628f4ff6fa09398e55b34e05a5c468d7c01032d4c818843",
+  "original_temporal_source_sha": "b3ef086727f33de24641c70909ed55908a95a18ceea060dc9d51932401433f25",
+  "original_hgb_sha": "81643db7199bea096bf56aa5a6c7d5d61c871da64c44725a0faa560e2935d72a",
+  "original_lstm_sha": "a7571168770e8ca560a525c96e9832bfb94f462bc44c170c29106fb87f8cd604",
+  "original_direct_sha": "766b886fbbeea63efd3c7cd6101e823bf76878e643fe2a2d6afdc9cbfcd50b29",
+  "phase6_gate": "Original four Phase6 gates on full OOF and dev, plus >=5% improvement in vector and closing MAE against frozen old HGB on dev and confirmation. No post-test tuning.",
+  "phase7_gate": "Original five Phase7 gates versus expanded CVHGB and hold on full OOF/dev/test; retain diagnostic candidate if none qualify. Learned candidate must also be checked against original frozen baseline if expanded velocity is not promoted; no integration pending review.",
+  "selection": "Full 194 models only; lowest dev motion ADE among train/dev-qualified candidates, else diagnostic lowest dev motion ADE. All full-fit models evaluated diagnostically on one new frozen confirmation. Earlier phase test outputs untouched. Training and development data may have historical upstream exposure; no claim of independence from prior project logs/pretraining.",
+  "confirmation_source_sha": {
+    "src/v2/cache_phase67_scaling_confirmation.py": "8665aba1f8d8257afa72d35be7e1f906e1f41aebb1c415bd89f00d43b21e78b6",
+    "src/v2/phase67_scaling_replay_test.py": "14aa706beeb432706b9d7a350a1c793ec92bd3c36b6c9224bbf6e12e31e81c17",
+    "src/v2/phase67_scaling_motion_test.py": "2c848f3607c08b041c6c6b5119649ef7d9811a4097fa7c442d085a8d1839b347",
+    "src/v2/phase67_scaling_geometry_test.py": "df7a64a9cf36155ab9ed3b54b9dc787872a7117790bce43be2638c347ce6218a"
+  }
+}
