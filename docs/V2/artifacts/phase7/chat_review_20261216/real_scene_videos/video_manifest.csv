@@ -1,0 +1,9 @@
+case,case_label,scene,track_id,kind,path,frames,playback_fps,playback_duration_s,forecast_frames,reference_supported_frames,sha256
+1,Improved,scene-1108,22,raw_camera_keyframe_video,real_scene_videos/01_scene-1108_track22/camera_only.mp4,40,2,20.0,6,6,6c0f05e8cdcd2dad7933338c50285fdd02608203a845e61bb9330713afd4b277
+1,Improved,scene-1108,22,annotated_comparison_video,real_scene_videos/01_scene-1108_track22/camera_and_forecasts.mp4,40,2,20.0,6,6,c8ece00664e8b67eac8d7b73c137fb2e2c9d3f327cc9d5480930f2d55420dc0e
+2,Near parity,scene-0369,1,raw_camera_keyframe_video,real_scene_videos/02_scene-0369_track1/camera_only.mp4,40,2,20.0,19,19,d02ef751f4ba4f08ac583b83888cd0a344703f20913c5437375981369abe906c
+2,Near parity,scene-0369,1,annotated_comparison_video,real_scene_videos/02_scene-0369_track1/camera_and_forecasts.mp4,40,2,20.0,19,19,1afcb6aa99e72e521e8371c7c0363a76d5ac0ba549cc87874834df69e51f8ecb
+3,Regressed,scene-0371,19,raw_camera_keyframe_video,real_scene_videos/03_scene-0371_track19/camera_only.mp4,40,2,20.0,3,1,98274e5578096c522ea1f5154465565b7fe49fa92c24fe3c79dca439a8f8310b
+3,Regressed,scene-0371,19,annotated_comparison_video,real_scene_videos/03_scene-0371_track19/camera_and_forecasts.mp4,40,2,20.0,3,1,3ecebf5c5d437d4c298bec8f04f00d7834e2e39a033805d994e0ec93ef94a78a
+4,Multi-actor coverage,scene-0360,ALL,raw_camera_keyframe_video,real_scene_videos/04_scene-0360_all_actors/camera_only.mp4,40,2,20.0,33,33,766f678f6f8a29aef6853eb21aad912ce6ecd73f2cd012d45fe8e47b57f8b3dc
+4,Multi-actor coverage,scene-0360,ALL,annotated_multi_actor_video,real_scene_videos/04_scene-0360_all_actors/camera_and_forecasts.mp4,40,2,20.0,33,33,2fa95eb94bcbe86f0ae1af51a4d0cc27f0ebef1ccee56f5b52379d8753d348ec

@@ -6,4 +6,5 @@
 - 36 numbered AMS LaTeX formulas compiled in isolated QA. Final guide must use true math typesetting, visually inspect all equation pages; no final guide PDF authorized yet.
 - Preserve original camera photos, overlays, full precision plot CSVs, static conceptual redraws, source scripts, split and model protocols, raw experimental archives. F06 is an earlier sketch, superseded by F26.
 - Full original Phase 7 evidence and joint scaling evidence remain in their separate Windows/WSL archives. No independent off-device backup has been verified.
-- User must review narrative and visuals in this chat before authorizing PDF. Video export not completed in this draft; no claim it exists.
+- User must review narrative and visuals in this chat before authorizing PDF. Six full-scene camera/annotated videos saved in real_scene_videos with original frames, per-frame plots and manifests; local only.
+\nAdditional audit: all published confirmation motion and absolute metrics recalculated; original final test aggregated from saved window metrics. New support, range, history, class, log, tail and paired-difference plots. Eight camera/overlay videos across four real scenes, original keyframes and trajectory CSVs retained.\n

@@ -1,0 +1,4 @@
+partition,metric_rows,no_history,history_rows,complete_query_window,supported,no_anchor_reference,no_complete_query_window,incomplete_future_reference
+train,33866,4102,29764,24812,15238,9004,4952,570
+development,3456,383,3073,2568,1398,1118,505,52
+test,7835,957,6878,5889,3370,2414,989,105

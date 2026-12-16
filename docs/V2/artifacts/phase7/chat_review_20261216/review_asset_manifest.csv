@@ -93,3 +93,14 @@ E7_S4,Equation 7.S4,equation,equations/E7_S4.png,equations/equations.tex
 E7_S5,Equation 7.S5,equation,equations/E7_S5.png,equations/equations.tex
 E7_S3,Equation 7.S3,equation,equations/E7_S3.png,equations/equations.tex
 CAM_sheet,Actual camera cases contact sheet,measured_overlay,figures/camera_contact_sheet.png,camera_cases.csv + overlays
+REAL01,Actual camera and forecast panel: Improved,measured_overlay,figures/real_scene_case_01_panel.png,real_scene_videos/frame_manifest.csv + trajectory_points.csv
+REAL02,Actual camera and forecast panel: Near parity,measured_overlay,figures/real_scene_case_02_panel.png,real_scene_videos/frame_manifest.csv + trajectory_points.csv
+REAL03,Actual camera and forecast panel: Regressed,measured_overlay,figures/real_scene_case_03_panel.png,real_scene_videos/frame_manifest.csv + trajectory_points.csv
+F33,Expanded reference support,measured,figures/F33.png,plot_sources/F33.csv
+F34,Error by measured range,measured,figures/F34.png,plot_sources/F34.csv
+F35,History and prior reference continuity,measured,figures/F35.png,plot_sources/F35.csv
+F36,Actor class and support,measured,figures/F36.png,plot_sources/F36.csv
+F37,Per-recording-log error,measured,figures/F37.png,plot_sources/F37.csv
+F38,Upper-tail errors,measured,figures/F38.png,plot_sources/F38.csv
+F39,Paired error difference,measured,figures/F39.png,plot_sources/paired_trajectory_errors.csv
+REAL04,Actual multi-actor camera and BEV prediction panel,measured_overlay,figures/real_scene_multi_actor_panel.png,real_scene_videos/multi_actor_trajectory_points.csv
