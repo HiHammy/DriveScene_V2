@@ -1,0 +1,106 @@
+id,title,kind,png,svg,source,plot_csv,table_csv,note,pdf_required
+F01,Temporary occlusion and permanence,conceptual,figures/F01.png,figures/F01.svg,Chat Figure 1,,,"Illustrative, not measured recovery.",True
+X01,Memory too short,conceptual,additional_visuals/X01.png,additional_visuals/X01.svg,Unnumbered two-panel failure illustration,,,,True
+X02,Memory too long,conceptual,additional_visuals/X02.png,additional_visuals/X02.svg,Unnumbered two-panel failure illustration,,,,True
+F02,Upstream integration,conceptual,figures/F02.png,figures/F02.svg,Chat Figure 2,,,"Dependencies, not end-to-end joint training.",True
+F03,Actor record,conceptual,figures/F03.png,figures/F03.svg,Chat Figure 3,,,"Illustrative numbers, not measurements.",True
+F04,Ego-motion geometry,conceptual,figures/F04.png,figures/F04.svg,Chat Figure 4,,,,True
+F05,Uncertainty growth,conceptual,figures/F05.png,figures/F05.svg,Chat Figure 5,,,,True
+F06,Training-derived uncertainty proxy,measured,figures/F06.png,figures/F06.svg,phase5_actor_pilot/radial_proxy.json,plot_sources/F06.csv,,,True
+F07,Smoothing lag,conceptual,figures/F07.png,figures/F07.svg,Chat Figure 7,,,,True
+F08,Observed surface-to-centroid error,measured,figures/F08.png,figures/F08.svg,docs/V2/artifacts/phase5/development_gate_audit.json,plot_sources/F08.csv,,,True
+F09,Controlled outage scenarios,conceptual,figures/F09.png,figures/F09.svg,Chat Figure 9,,,"Actual mask starts 10,26; imagery remains available.",True
+F10,Development supported-gap coverage,measured,figures/F10.png,figures/F10.svg,phase5_actor_development/comparison.csv,plot_sources/F10.csv,,,True
+F11,Learned relevance gate,conceptual,figures/F11.png,figures/F11.svg,Chat Figure 11,,,"Illustrative scores, threshold 0.2.",True
+F12,Feature vector,conceptual,figures/F12.png,figures/F12.svg,Chat Figure 12; phase5_learned_models/feature_schema.json,,,,True
+F13,Candidate label distribution,measured,figures/F13.png,figures/F13.svg,phase5_learned_models/split_summary.json + phase5_actor_test/learned_scores.csv,plot_sources/F13.csv,,,True
+F14,MLP architecture,conceptual,figures/F14.png,figures/F14.svg,Chat Figure 14; phase5_train_learned_gate.py,,,Representative neurons; 1537 trainable parameters.,True
+F15,GRU architecture,conceptual,figures/F15.png,figures/F15.svg,Chat Figure 15; phase5_train_learned_gate.py,,,,True
+F16,MLP training and internal validation BCE,measured,figures/F16.png,figures/F16.svg,phase5_learned_models/mlp_history.csv,plot_sources/F16.csv,,,True
+F17,Model validation curves,measured,figures/F17.png,figures/F17.svg,"phase5_learned_models/{logistic,mlp,gru}_history.csv",plot_sources/F17.csv,,,True
+F18,Threshold trade-off,measured,figures/F18.png,figures/F18.svg,phase5_learned_models/comparison.csv,plot_sources/F18.csv,,,True
+F19,Held-out supported-gap coverage,measured,figures/F19.png,figures/F19.svg,phase5_final_audit/verified_comparison.csv,plot_sources/F19.csv,,,True
+F20,Test hypothesis composition,measured,figures/F20.png,figures/F20.svg,phase5_final_audit/verified_comparison.csv,plot_sources/F20.csv,,,True
+F21,Point-estimate gates and 95% intervals,measured,figures/F21.png,figures/F21.svg,phase5_final_audit/summary.json,plot_sources/F21.csv,,,True
+F22,Distinct BEV layers,conceptual,figures/F22.png,figures/F22.svg,Chat Figure 22,,,,True
+F23,Measured scene-0132 frame 34,measured,figures/F23.png,figures/F23.svg,phase5_bev_test/scene-0132/034.npz + phase5_actor_test/scene-0132/actors_gap0.csv,plot_sources/F23.csv,,"1m presence pooling, actor markers enlarged; source NPZ retained.",True
+F24,BEV layer agreement with sparse reference,measured,figures/F24.png,figures/F24.svg,phase5_final_audit/summary.json,plot_sources/F24.csv,,,True
+F25,Held-out delayed reacquisition,measured,figures/F25.png,figures/F25.svg,phase5_final_audit/delayed_recovery.csv,plot_sources/F25.csv,,,True
+F26,Long-gap identity failure,conceptual,figures/F26.png,figures/F26.svg,Chat review conceptual redraw,,,"Same physical actor, different tracker ID; conceptual.",True
+F27,Image-plane extent geometry,conceptual,figures/F27.png,figures/F27.svg,Chat Figure 27,,,,True
+F28,Median image-plane span proxies,measured,figures/F28.png,figures/F28.svg,phase5_extent_and_recovery_dev/extent_class_summary.csv,plot_sources/F28.csv,,,True
+F29,Final pipeline,conceptual,figures/F29.png,figures/F29.svg,Chat Figure 29,,,,True
+X03_01,TTL slider state 0.0s,conceptual,additional_visuals/X03_01.png,additional_visuals/X03_01.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X03_02,TTL slider state 0.5s,conceptual,additional_visuals/X03_02.png,additional_visuals/X03_02.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X03_03,TTL slider state 1.0s,conceptual,additional_visuals/X03_03.png,additional_visuals/X03_03.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X03_04,TTL slider state 1.5s,conceptual,additional_visuals/X03_04.png,additional_visuals/X03_04.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X03_05,TTL slider state 2.0s,conceptual,additional_visuals/X03_05.png,additional_visuals/X03_05.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X03_06,TTL slider state 2.5s,conceptual,additional_visuals/X03_06.png,additional_visuals/X03_06.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X03_07,TTL slider state 3.0s,conceptual,additional_visuals/X03_07.png,additional_visuals/X03_07.svg,Unnumbered interactive TTL; seven permitted slider values,,,,True
+X04,Dataset allocation,measured,additional_visuals/X04.png,additional_visuals/X04.svg,docs/V2/artifacts/phase5_split_summary.json,plot_sources/X04.csv,,,True
+X05,Evaluation categories,conceptual,additional_visuals/X05.png,additional_visuals/X05.svg,Chat review conceptual redraw,,,Categories are not verified existence truth.,True
+X06,MLP checkpoint comparison,measured,additional_visuals/X06.png,additional_visuals/X06.svg,phase5_learned_models/mlp_history.csv,plot_sources/X06.csv,,,True
+X07_01,Poor retention example card,measured,additional_visuals/X07_01.png,additional_visuals/X07_01.svg,phase5_review_graphics/selected_scenes.csv,plot_sources/X07_01.csv,,,True
+X07_02,Typical retention example card,measured,additional_visuals/X07_02.png,additional_visuals/X07_02.svg,phase5_review_graphics/selected_scenes.csv,plot_sources/X07_02.csv,,,True
+X07_03,Better retention example card,measured,additional_visuals/X07_03.png,additional_visuals/X07_03.svg,phase5_review_graphics/selected_scenes.csv,plot_sources/X07_03.csv,,,True
+X08,Audit verification cards,measured,additional_visuals/X08.png,additional_visuals/X08.svg,phase5_final_audit/summary.json,plot_sources/X08.csv,,,True
+T01,Phases and questions,table,tables/T01.png,tables/T01.svg,Chat Section 2,,tables/T01.csv,,True
+T02,Actor state variables,table,tables/T02.png,tables/T02.svg,Chat Section 3.1; phase5_actor_pilot.py,,tables/T02.csv,,True
+T03,Training depth-bin matched counts,table,tables/T03.png,tables/T03.svg,phase5_actor_pilot/radial_proxy.json,,tables/T03.csv,,True
+T04,Classical development comparison,table,tables/T04.png,tables/T04.svg,phase5_actor_development/comparison.csv,,tables/T04.csv,,True
+T05,Neural network input families,table,tables/T05.png,tables/T05.svg,phase5_learned_models/feature_schema.json,,tables/T05.csv,,True
+T06,MLP parameter count,table,tables/T06.png,tables/T06.svg,phase5_train_learned_gate.py + classification_metrics.json,,tables/T06.csv,,True
+T07,Training hyperparameters,table,tables/T07.png,tables/T07.svg,phase5_train_learned_gate.py; split_summary.json,,tables/T07.csv,,True
+T08,Learned model comparison,table,tables/T08.png,tables/T08.svg,phase5_learned_models/classification_metrics.json,,tables/T08.csv,,True
+T09,Qualified configurations,table,tables/T09.png,tables/T09.svg,phase5_learned_models/comparison.csv,,tables/T09.csv,,True
+T10,Test hypothesis counts,table,tables/T10.png,tables/T10.svg,phase5_final_audit/verified_comparison.csv,,tables/T10.csv,,True
+T11,Seven actual missing-actor hypotheses,table,tables/T11.png,tables/T11.svg,phase5_actor_test/scene-0132/actors_gap0.csv frame 34,,tables/T11.csv,,True
+T12,Delayed identity recovery,table,tables/T12.png,tables/T12.svg,phase5_final_audit/delayed_recovery.csv,,tables/T12.csv,,True
+T13,Research disposition,table,tables/T13.png,tables/T13.svg,Chat Section 14; phase5_research_disposition.json,,tables/T13.csv,,True
+E01,Actor state,equation,equations/E01.png,equations/E01.svg,Chat displayed equation,,,,True
+E02,Backprojection,equation,equations/E02.png,equations/E02.svg,Chat displayed equation,,,,True
+E03,Camera to ego,equation,equations/E03.png,equations/E03.svg,Chat displayed equation,,,,True
+E04,Ego to global,equation,equations/E04.png,equations/E04.svg,Chat displayed equation,,,,True
+E05,Current ego frame,equation,equations/E05.png,equations/E05.svg,Chat displayed equation,,,,True
+E06,Actor age,equation,equations/E06.png,equations/E06.svg,Chat displayed equation,,,,True
+E07,TTL emission,equation,equations/E07.png,equations/E07.svg,Chat displayed equation,,,,True
+E08,Stationary prediction,equation,equations/E08.png,equations/E08.svg,Chat displayed equation,,,,True
+E09,Covariance growth,equation,equations/E09.png,equations/E09.svg,Chat displayed equation,,,,True
+E10,Kalman gain,equation,equations/E10.png,equations/E10.svg,Chat displayed equation,,,,True
+E11,Corrected position,equation,equations/E11.png,equations/E11.svg,Chat displayed equation,,,,True
+E12,Joseph covariance,equation,equations/E12.png,equations/E12.svg,Chat displayed equation,,,,True
+E13,Supervised labels,equation,equations/E13.png,equations/E13.svg,Chat displayed equation,,,,True
+E14,Logistic regression,equation,equations/E14.png,equations/E14.svg,Chat displayed equation,,,,True
+E15,Sigmoid,equation,equations/E15.png,equations/E15.svg,Chat displayed equation,,,,True
+E16,MLP hidden 1,equation,equations/E16.png,equations/E16.svg,Chat displayed equation,,,,True
+E17,MLP hidden 2,equation,equations/E17.png,equations/E17.svg,Chat displayed equation,,,,True
+E18,MLP output,equation,equations/E18.png,equations/E18.svg,Chat displayed equation,,,,True
+E19,Weighted BCE,equation,equations/E19.png,equations/E19.svg,Chat displayed equation,,,,True
+E20,Supported retention,equation,equations/E20.png,equations/E20.svg,Chat displayed equation,,,,True
+E21,Retention gate,equation,equations/E21.png,equations/E21.svg,Chat displayed equation,,,,True
+E22,Unsupported reduction,equation,equations/E22.png,equations/E22.svg,Chat displayed equation,,,,True
+E23,Reduction gate,equation,equations/E23.png,equations/E23.svg,Chat displayed equation,,,,True
+E24,Width proxy,equation,equations/E24.png,equations/E24.svg,Chat displayed equation,,,,True
+E25,Height proxy,equation,equations/E25.png,equations/E25.svg,Chat displayed equation,,,,True
+E26,Future motion interface,equation,equations/E26.png,equations/E26.svg,Chat displayed equation,,,,True
+CAM_better_scene-1010_000,better_scene-1010_000,measured_camera,actual_camera_evidence/better_scene-1010_000.jpg,,results/v2/phase5_review_graphics/measured_examples/better_scene-1010_000.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_better_scene-1010_020,better_scene-1010_020,measured_camera,actual_camera_evidence/better_scene-1010_020.jpg,,results/v2/phase5_review_graphics/measured_examples/better_scene-1010_020.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_better_scene-1010_039,better_scene-1010_039,measured_camera,actual_camera_evidence/better_scene-1010_039.jpg,,results/v2/phase5_review_graphics/measured_examples/better_scene-1010_039.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_poor_scene-0047_000,poor_scene-0047_000,measured_camera,actual_camera_evidence/poor_scene-0047_000.jpg,,results/v2/phase5_review_graphics/measured_examples/poor_scene-0047_000.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_poor_scene-0047_020,poor_scene-0047_020,measured_camera,actual_camera_evidence/poor_scene-0047_020.jpg,,results/v2/phase5_review_graphics/measured_examples/poor_scene-0047_020.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_poor_scene-0047_039,poor_scene-0047_039,measured_camera,actual_camera_evidence/poor_scene-0047_039.jpg,,results/v2/phase5_review_graphics/measured_examples/poor_scene-0047_039.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_typical_scene-0132_000,typical_scene-0132_000,measured_camera,actual_camera_evidence/typical_scene-0132_000.jpg,,results/v2/phase5_review_graphics/measured_examples/typical_scene-0132_000.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_typical_scene-0132_020,typical_scene-0132_020,measured_camera,actual_camera_evidence/typical_scene-0132_020.jpg,,results/v2/phase5_review_graphics/measured_examples/typical_scene-0132_020.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_typical_scene-0132_039,typical_scene-0132_039,measured_camera,actual_camera_evidence/typical_scene-0132_039.jpg,,results/v2/phase5_review_graphics/measured_examples/typical_scene-0132_039.jpg,,,Original measured corrected overlay. Include in PDF.,True
+CAM_F23,Actual source camera for figure 23,measured_camera,actual_camera_evidence/scene-0132_frame34_original.jpg,,/home/michael/datasets/nuscenes_trainval/samples/CAM_FRONT/n015-2018-08-01-16-41-59+0800__CAM_FRONT__1533112984412460.jpg,,,Source image hash verified; not a synthetic camera image.,True
+SUP_01_dev_gap_coverage,01_dev_gap_coverage,supplemental_measured,../plots/01_dev_gap_coverage.png,../plots/01_dev_gap_coverage.svg,results/v2/phase5_review_graphics/plots/01_dev_gap_coverage.png,../plot_sources/01_dev_gap_coverage.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_02_test_gap_coverage,02_test_gap_coverage,supplemental_measured,../plots/02_test_gap_coverage.png,../plots/02_test_gap_coverage.svg,results/v2/phase5_review_graphics/plots/02_test_gap_coverage.png,../plot_sources/02_test_gap_coverage.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_03_learning_gate_tradeoff,03_learning_gate_tradeoff,supplemental_measured,../plots/03_learning_gate_tradeoff.png,../plots/03_learning_gate_tradeoff.svg,results/v2/phase5_review_graphics/plots/03_learning_gate_tradeoff.png,../plot_sources/03_learning_gate_tradeoff.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_04_learning_curves,04_learning_curves,supplemental_measured,../plots/04_learning_curves.png,../plots/04_learning_curves.svg,results/v2/phase5_review_graphics/plots/04_learning_curves.png,../plot_sources/04_learning_curves.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_05_test_gates_and_uncertainty,05_test_gates_and_uncertainty,supplemental_measured,../plots/05_test_gates_and_uncertainty.png,../plots/05_test_gates_and_uncertainty.svg,results/v2/phase5_review_graphics/plots/05_test_gates_and_uncertainty.png,../plot_sources/05_test_gates_and_uncertainty.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_06_test_hypothesis_composition,06_test_hypothesis_composition,supplemental_measured,../plots/06_test_hypothesis_composition.png,../plots/06_test_hypothesis_composition.svg,results/v2/phase5_review_graphics/plots/06_test_hypothesis_composition.png,../plot_sources/06_test_hypothesis_composition.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_07_dev_delayed_recovery,07_dev_delayed_recovery,supplemental_measured,../plots/07_dev_delayed_recovery.png,../plots/07_dev_delayed_recovery.svg,results/v2/phase5_review_graphics/plots/07_dev_delayed_recovery.png,../plot_sources/07_dev_delayed_recovery.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_08_test_delayed_recovery,08_test_delayed_recovery,supplemental_measured,../plots/08_test_delayed_recovery.png,../plots/08_test_delayed_recovery.svg,results/v2/phase5_review_graphics/plots/08_test_delayed_recovery.png,../plot_sources/08_test_delayed_recovery.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_09_extent_proxy,09_extent_proxy,supplemental_measured,../plots/09_extent_proxy.png,../plots/09_extent_proxy.svg,results/v2/phase5_review_graphics/plots/09_extent_proxy.png,../plot_sources/09_extent_proxy.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_10_bev_layer_support,10_bev_layer_support,supplemental_measured,../plots/10_bev_layer_support.png,../plots/10_bev_layer_support.svg,results/v2/phase5_review_graphics/plots/10_bev_layer_support.png,../plot_sources/10_bev_layer_support.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True
+SUP_11_scene_variation,11_scene_variation,supplemental_measured,../plots/11_scene_variation.png,../plots/11_scene_variation.svg,results/v2/phase5_review_graphics/plots/11_scene_variation.png,../plot_sources/11_scene_variation.csv,,Original measured plot already preserved. Include if not identical to numbered figure; can reference same page only when content equivalent.,True

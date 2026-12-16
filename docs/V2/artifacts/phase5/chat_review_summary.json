@@ -1,0 +1,33 @@
+{
+  "numbered_figures": 29,
+  "additional_visuals": 16,
+  "tables": 13,
+  "equations": 26,
+  "actual_camera_assets": 10,
+  "supplemental_measured_plots": 11,
+  "required_manifest_items": 105,
+  "original_archives": [
+    {
+      "folder": "DriveScene_Phase5_Evidence",
+      "verified_files": 2399,
+      "bytes": 163516579,
+      "sha256_verified": true
+    },
+    {
+      "folder": "DriveScene_Phase5_Review_Graphics",
+      "verified_files": 91,
+      "bytes": 15411229,
+      "sha256_verified": true
+    }
+  ],
+  "prior_guides": [
+    31,
+    45,
+    29,
+    96
+  ],
+  "original_inputs_copied": 28,
+  "scope": "Static content-matched redraws, not byte-identical screenshots of dynamic chat. All seven TTL states. All 29 numbered figures, all 13 tables, all 26 equations, and unnumbered cards. Measured data regenerated directly from source. Original raw artifacts verified and retained. No PDF generated.",
+  "pdf_created": false,
+  "qa": "105 unique IDs; source paths checked on both WSL and Windows; all images opened; corrected visual QA issues; PDF page checklist pending."
+}
