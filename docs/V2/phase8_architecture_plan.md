@@ -18,3 +18,5 @@ Baseline: expanded Phase 6 HGB propagated as CV-HGB is preferred research candid
 Assignment boundary: uncertainty/coverage rather than collision probability; Phase 9 evaluates exact simulator ground truth, false alarms, missed conflicts and alert timing. No safety-certified outputs or closed-loop controls.
 
 8A first checkpoint: verified prior train and development archive input hashes and recorded frozen comparator source hashes. Worktree separate from Phase 7; upstream arrays remain read-only in Phase 7. Full eligibility, occlusion contract, feature/schema checks and new log audit remain to be completed.
+
+2026-12-16 A–E execution checkpoint complete; evidence and limitations in phase8_AE_checkpoint.md. No final acceptance or confirmation. Metadata-only candidate inventory needs further exposure audit.

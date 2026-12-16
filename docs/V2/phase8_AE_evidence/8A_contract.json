@@ -1,0 +1,88 @@
+{
+  "status": "exploratory only",
+  "frozen_inputs_verified": 19,
+  "fit_logs": [
+    "20db5722b62c4c17bbff2d7b265a3c51",
+    "2f3c08142bc04ac3af6a8cf6c721b816",
+    "89a56a5dc3aa4e56a2e57b52de738da5",
+    "8aa38e0d963f48ba84708bc8eb1a07c2",
+    "bc41a49366734ebf978d6a71981537dc",
+    "d7fd2bb9696d43af901326664e42340b",
+    "da04ae0b72024818a6219d8dd138ea4b",
+    "efa31cf3cd2f452789ca7f3e7541ea69"
+  ],
+  "calibration_logs": [
+    "169c1773af08486c80ed3e9540528290",
+    "65629cfc47fe489fabc497ead466a313",
+    "75f5ca2350b346d19a39aa7439f61755",
+    "ab1e1b004548466f86b31f879a2d9e50"
+  ],
+  "development_logs": [
+    "6434493562e64d9aa36774bf8d98870e",
+    "6577357788b24c35a3b0419c138f50db",
+    "69271ec7af1f446ca16820ac46d2047a",
+    "c9b039c47ec54cc7b5c0fcc7a5730e38"
+  ],
+  "known_config_log_count": 68,
+  "allocated_log_count": 54,
+  "unallocated_diagnostic_logs": 14,
+  "unallocated_diagnostic_scenes": 113,
+  "metadata_candidate_logs": 0,
+  "metadata_candidate_scenes": 0,
+  "config_log_counts": {
+    "phase3_occupancy.json": 4,
+    "phase4_crossview_confirmation_split.json": 4,
+    "phase4_iteration2_crossview_split.json": 10,
+    "phase4_iteration2_expanded_split.json": 40,
+    "phase4_iteration2_split.json": 36,
+    "phase4_iteration3_final_selection.json": 13,
+    "phase4_split.json": 28,
+    "phase4p_frozen_split.json": 68,
+    "phase4p_frozen_test_selection.json": 5,
+    "phase5_frozen_split.json": 17,
+    "phase5_frozen_test_selection.json": 5,
+    "phase67_scaling_confirmation_selection.json": 7,
+    "phase67_scaling_split.json": 23,
+    "phase6_frozen_split.json": 33,
+    "phase6_frozen_test_selection.json": 5,
+    "phase6_pilot_protocol.json": 12,
+    "phase7_baseline_protocol.json": 1,
+    "phase7_frozen_split.json": 26,
+    "phase7_frozen_test_selection.json": 5
+  },
+  "metadata_pool_limitation": "All mentions conservatively include excluded/protected inventories; separate unallocated diagnostic ignores those inventories but is NOT a fresh cohort. Historical Phase 2/3 exposure not exhaustively certified. No confirmation cohort selected or labels accessed.",
+  "cohorts": {
+    "train": {
+      "velocity_rows": 29764,
+      "position_labeled": 18887,
+      "velocity_labeled": 18846,
+      "trajectory_rows": 24812,
+      "trajectory_labeled": 15238,
+      "full_eligibility": {
+        "supported": 15238,
+        "no_anchor_reference": 9004,
+        "no_complete_query_window": 4952,
+        "incomplete_future_reference": 570
+      },
+      "metric_rows": 33866,
+      "max_query_jitter_s": 0.2160090208053589,
+      "max_camera_sample_skew_s": 0.041111
+    },
+    "development": {
+      "velocity_rows": 3073,
+      "position_labeled": 1732,
+      "velocity_labeled": 1727,
+      "trajectory_rows": 2568,
+      "trajectory_labeled": 1398,
+      "full_eligibility": {
+        "supported": 1398,
+        "no_anchor_reference": 1118,
+        "no_complete_query_window": 505,
+        "incomplete_future_reference": 52
+      },
+      "metric_rows": 3456,
+      "max_query_jitter_s": 0.2148590087890625,
+      "max_camera_sample_skew_s": 0.040008
+    }
+  }
+}

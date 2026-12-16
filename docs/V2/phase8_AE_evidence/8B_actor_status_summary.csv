@@ -1,0 +1,5 @@
+cohort,status,rows,finite_metric,metric_eligible,max_age_s
+development,hypothesis,1327,1327,0,2.0000000000000018
+development,observed,3456,3456,3456,0.0
+train,hypothesis,14613,14613,0,3.5
+train,observed,33870,33870,33865,1.5

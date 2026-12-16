@@ -1,0 +1,17 @@
+partition,method,decision,unlabeled,n,positive,predicted_positive,tp,fp,fn,tn
+calibration,empirical_circle,nominal_time_matched,6009,8770,14,36,11,25,3,8731
+calibration,empirical_circle,potential_time_matched,6009,8770,14,5173,14,5159,0,3597
+calibration,empirical_circle,contained_time_matched,6009,8770,14,0,0,0,14,8756
+calibration,empirical_circle,nominal_spatial_corridor,6009,8770,25,67,25,42,0,8703
+calibration,propagated_ellipse,nominal_time_matched,6009,8770,14,36,11,25,3,8731
+calibration,propagated_ellipse,potential_time_matched,6009,8770,14,6055,14,6041,0,2715
+calibration,propagated_ellipse,contained_time_matched,6009,8770,14,0,0,0,14,8756
+calibration,propagated_ellipse,nominal_spatial_corridor,6009,8770,25,67,25,42,0,8703
+development,empirical_circle,nominal_time_matched,1170,1398,1,3,1,2,0,1395
+development,empirical_circle,potential_time_matched,1170,1398,1,917,1,916,0,481
+development,empirical_circle,contained_time_matched,1170,1398,1,0,0,0,1,1397
+development,empirical_circle,nominal_spatial_corridor,1170,1398,1,16,1,15,0,1382
+development,propagated_ellipse,nominal_time_matched,1170,1398,1,3,1,2,0,1395
+development,propagated_ellipse,potential_time_matched,1170,1398,1,1057,1,1056,0,341
+development,propagated_ellipse,contained_time_matched,1170,1398,1,0,0,0,1,1397
+development,propagated_ellipse,nominal_spatial_corridor,1170,1398,1,16,1,15,0,1382

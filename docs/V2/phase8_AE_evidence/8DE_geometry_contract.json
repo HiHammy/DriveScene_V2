@@ -1,0 +1,11 @@
+{
+  "combined_disk_radius_m": 2,
+  "horizon_s": 3,
+  "ego_projection": "constant causal backward ego velocity; actual future poses not read",
+  "actor_geometry": "observed surface anchor treated as proxy disk center; reference annotation center for scoring",
+  "TTC": "continuous constant relative velocity disk entry; radial clearance approximation separate; infinity no entry under model, NaN unknown",
+  "corridor": "distance to swept ego center segment vs time-matched distance at six archived annotation offsets; no continuous guarantee",
+  "uncertainty": "90 percent empirical simultaneous calibrated envelope; ellipse outer circle conservative geometry; potential not probability; contained not physical certainty",
+  "unknown": "unavailable metric or motion outside archive remains unknown, no fabricated center; missing reference affects scoring only",
+  "tests_passed": 10
+}
