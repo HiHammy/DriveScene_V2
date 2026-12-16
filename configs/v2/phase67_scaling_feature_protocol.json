@@ -1,0 +1,10 @@
+{
+  "scope": "Phase6/7 scaling feature extraction; frozen original measurement, reference and geometry feature algorithms; no confirmation access.",
+  "split_sha": "515adff2a6086f6bcafe2780287ded98ef374fc35e719fa12cdbe94b60aab1bd",
+  "source_sha": {
+    "src/v2/phase67_scaling_motion_train.py": "ba397cdb4ce76608ac99d349c673cecc78cf0040232650b2481a0744cae4cb1b",
+    "src/v2/phase67_scaling_geometry_train.py": "6c85906e24a8345729fc75105aaa12db62abdf27584684a3ec566525c6b1c46b"
+  },
+  "old_phase6_geometry_sha": "4e6304c57fc8cb70404d41f4bf7e38eadadf22891eba11262e7ae25308550fef",
+  "old_phase7_baseline_sha": "e3cc0cd4f9105a66e34b109098c2b6ca7ccf63d155a82b8c4618522be229516a"
+}
