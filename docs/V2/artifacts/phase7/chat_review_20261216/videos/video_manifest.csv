@@ -1,0 +1,10 @@
+case,scene,track_id,kind,path,codec,width,height,fps,frames,duration_s,source_keyframes,forecast_keyframes,reference_supported_keyframes,bytes,sha256
+Improved,scene-1108,22,raw_camera_keyframes,videos/raw_camera/improved_scene-1108_CAM_FRONT.mp4,mp4v,1600,900,10,199,19.9,40,6,6,7190236,ba06f5bd11788637606c9304da81f7bb01590b8c90b6fc1d58c6af71df004d0d
+Improved,scene-1108,22,annotated_frozen_forecast,videos/annotated/improved_scene-1108_forecast_review.mp4,mp4v,1920,1080,10,199,19.9,40,6,6,6501819,5a455a8dfa3c3a579b4de073bdd35e03bb880e15c487bb29bc4de687589a6263
+Near parity,scene-0369,1,raw_camera_keyframes,videos/raw_camera/near_parity_scene-0369_CAM_FRONT.mp4,mp4v,1600,900,10,202,20.2,40,19,19,3339483,fb0cdaeca888503b93fdeb2ada7f8ba797e98d52968c1058223ddf773b167f17
+Near parity,scene-0369,1,annotated_frozen_forecast,videos/annotated/near_parity_scene-0369_forecast_review.mp4,mp4v,1920,1080,10,202,20.2,40,19,19,4357519,3e83916d6dfb3b26ef60f4040d3edc5e758046c9f933233384526e29b499d266
+Regressed,scene-0371,19,raw_camera_keyframes,videos/raw_camera/regressed_scene-0371_CAM_FRONT.mp4,mp4v,1600,900,10,200,20.0,40,3,1,5432725,12e69c7cb42ee1623dd1be40eaa8a7f0ce1d74d7a09a30beda52cb146a585ae2
+Regressed,scene-0371,19,annotated_frozen_forecast,videos/annotated/regressed_scene-0371_forecast_review.mp4,mp4v,1920,1080,10,200,20.0,40,3,1,5804210,0a4df970e0501398a538984326937bf30f6f38436eab9aa8482cfbce95ab6a23
+Improved,scene-1108,all,scene_wide_frozen_forecasts,videos/scene_overview/scene-1108_all_actor_CV_HGB.mp4,mp4v,1920,1080,10,199,19.9,40,28,,6848151,764999c13691e3688c3b024e55d6381813a192d3e035a3d52706f7a34d238920
+Near parity,scene-0369,all,scene_wide_frozen_forecasts,videos/scene_overview/scene-0369_all_actor_CV_HGB.mp4,mp4v,1920,1080,10,202,20.2,40,27,,4574240,8a618830e5633078f236d994c27ef3c428fe89c3a38b9cec58c8babc281db1e6
+Regressed,scene-0371,all,scene_wide_frozen_forecasts,videos/scene_overview/scene-0371_all_actor_CV_HGB.mp4,mp4v,1920,1080,10,200,20.0,40,22,,6103725,4b95a96d47244912b68977b0249355da63f4ce001dd2a0478cb8f20121bb5c27

@@ -2,15 +2,16 @@
   "status": "DRAFT_AWAITING_USER_REVIEW",
   "no_phase7_pdf": true,
   "no_new_training_or_inference": true,
-  "assets": 105,
+  "assets": 112,
   "math_standard": "Full AMS LaTeX display equations with numbered tags, fractions, aligned derivations, matrices and cases. PNG/SVG mathtext previews are approximations where indicated; compile true LaTeX for final guide, visually inspect actual page layout. No PDF authorized by chat review.",
   "notes": "Conceptual static redraws not pixel-identical chat graphics. Actual measured plots from frozen sources; camera originals hash verified. Supplement retains all slider inputs in CSV; three representative render states. Full upstream/raw archives retained separately. External backup outstanding.",
   "latex_qa": "Exact source SHA256 88375c0b2e5dbe193de262dc82ef426ce1c7428a655348dfe6152dc596b1be12 compiled successfully with pdfLaTeX in isolated QA environment, 36 tagged formulas; no overfull warnings in compiler output. This is equation-only QA, not a Phase 7 guide PDF.",
   "superseded_asset": "F06 sequential sketch is superseded by F26 accurate parallel architecture; retain original for history, exclude F06 from final guide.",
   "photo_preview": "Reduced-resolution actual camera contact sheet shown in chat; untouched full-resolution originals and overlays retained locally.",
   "case_selection": "Three moving supported windows at 5\u201350 m: extreme improvement, near parity, extreme regression, distinct scenes. Descriptive post-freeze selection, not representative prevalence.",
-  "real_scene_videos": 8,
+  "real_scene_videos": 17,
   "raw_camera_frames": 160,
-  "video_scope": "Four full CAM_FRONT keyframe sequences, each raw and annotated; three individual cases and one high-coverage all-actor scene. Local only. No new inference.",
-  "additional_review_audit": "additional_review_audit.json"
+  "video_scope": "Four unique source CAM_FRONT scenes, 8 nominal 2 fps renderings plus 9 timestamp-aware 10 fps renderings (held original keyframes, not interpolation). Includes raw, focused and multi-actor forecast views. No new inference. No PDF. See video_review_index.csv.",
+  "additional_review_audit": "additional_review_audit.json",
+  "unique_real_scenes": 4
 }

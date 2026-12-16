@@ -104,3 +104,10 @@ F37,Per-recording-log error,measured,figures/F37.png,plot_sources/F37.csv
 F38,Upper-tail errors,measured,figures/F38.png,plot_sources/F38.csv
 F39,Paired error difference,measured,figures/F39.png,plot_sources/paired_trajectory_errors.csv
 REAL04,Actual multi-actor camera and BEV prediction panel,measured_overlay,figures/real_scene_multi_actor_panel.png,real_scene_videos/multi_actor_trajectory_points.csv
+VID_STILL_01,improved scene-1108 forecast,measured_overlay,videos/stills/improved_scene-1108_forecast.png,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
+VID_STILL_02,near parity scene-0369 forecast,measured_overlay,videos/stills/near_parity_scene-0369_forecast.png,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
+VID_STILL_03,real scene contact sheet,measured_overlay,videos/stills/real_scene_contact_sheet.jpg,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
+VID_STILL_04,regressed scene-0371 forecast,measured_overlay,videos/stills/regressed_scene-0371_forecast.png,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
+VID_STILL_05,scene-0369 all actor CV HGB,measured_overlay,videos/stills/scene-0369_all_actor_CV_HGB.png,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
+VID_STILL_06,scene-0371 all actor CV HGB,measured_overlay,videos/stills/scene-0371_all_actor_CV_HGB.png,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
+VID_STILL_07,scene-1108 all actor CV HGB,measured_overlay,videos/stills/scene-1108_all_actor_CV_HGB.png,videos/sources/frame_timeline_and_errors.csv + forecast_points_local.csv + scene_wide_forecast_points.csv
