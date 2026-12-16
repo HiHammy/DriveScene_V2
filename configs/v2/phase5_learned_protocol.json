@@ -1,0 +1,28 @@
+{
+  "scope": "Phase5G bounded causal hypothesis gate. Do not modify DS-A, raw observed metric points, or observed boxes. No test until final freeze. Train on 32 Phase5 fit scenes only; 6 logs for fit, 2 for internal validation by hash; dev19 scenes only for model/threshold selection.",
+  "labels": {
+    "positive": "previously reference-matched actor, current annotation projects into front camera (eligible, small or low visibility)",
+    "negative": "previously reference-matched actor, currently annotation outside projection or absent; proxy for front-view relevance, not proof of nonexistence",
+    "unknown": "unanchored hypotheses excluded from supervised loss; scored in deployment diagnostics"
+  },
+  "features": "Causal TTL2 candidate fields only: elapsed time, hit count, last detector confidence reconstructed from survival score, age of metric, uncertainty proxy, last box normalized, current ego-relative point and availability, class one-hot, last three observed surface-point changes and times. No annotation features, reference IDs, gap scenario IDs or future observations. No phase6 velocity estimate adopted.",
+  "models": [
+    "logistic regression",
+    "small MLP 32/16",
+    "GRU 16 hidden with last four observations and current features"
+  ],
+  "thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "train": "Fixed seed42, training-only standardization, class-weighted BCE, AdamW, 30 epochs, internal log-disjoint minimum BCE checkpoint. Report AUC/AP on labeled subset and deployment counts on all candidates.",
+  "gate": "Same development criterion frozen earlier: retain >=90% of TTL2 supported emissions, reduce annotation-absent + unanchored hypothesis emissions >=20%, exact observed parity and zero duplicates. Observed point unchanged; choose qualified highest support then lower unsupported. No qualified candidate -> TTL1 diagnostic fallback, no learned promotion. Report out-of-view emissions separately. No tuning from test.",
+  "additional": "Separate delayed reacquisition at up to three resumed frames, not a new association method. Evaluate width/height image-plane proxy on matched observed boxes; not physical footprint. Persistent actor point overlay remains separate from Phase3 observed evidence."
+}
