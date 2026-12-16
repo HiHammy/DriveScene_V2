@@ -1,0 +1,28 @@
+{
+  "scope": "Pilot/train-only initial kinematic comparison. No test inference or scoring. Development untouched for Phase7.",
+  "base_commit": "205026f",
+  "split_sha": "44c70836e5f5661c7acbea0774805ef8bcd2d592ae7ff47ccf180d3acba9de27",
+  "phase6_disposition_sha": "b439f160aab809b59ae4ecbaaeea1466d38ef1f62e1a8e55b8b9b1ede6c46f85",
+  "phase6_hgb_sha": "81643db7199bea096bf56aa5a6c7d5d61c871da64c44725a0faa560e2935d72a",
+  "pilot_scenes": [
+    "scene-0207",
+    "scene-0203"
+  ],
+  "input": "Natural current metric observations with valid causal motion history, Phase6 train HGB out-of-fold predictions only; never future reference features. All baselines same current anchor and origin.",
+  "horizons": "Next 2,4,6 annotation samples (nominal 1,2,3 s). Use actual future sample timestamps minus current camera timestamp for prediction, current sample timestamp for reference displacement. Require contiguous same-instance annotation chain and all six steps for the main common 3s cohort. Save actual elapsed times, eligibility and coverage. No interpolation.",
+  "methods": [
+    "hold",
+    "finite_difference",
+    "ema",
+    "wls",
+    "cv_kf",
+    "cv_hgb"
+  ],
+  "metrics": [
+    "absolute center ADE/FDE at 1,2,3s",
+    "reference-displacement ADE/FDE (subtract current annotation center only for evaluation, not inference)",
+    "initial surface-to-center error",
+    "stationary/moving, class, range, scene/log slices"
+  ],
+  "limits": "Absolute position error includes visible-surface anchor bias. Future reference availability conditions scoring and does not imply forecast inference availability. No multimodal or uncertainty claims; no Phase6 test reuse; no test tuning. Compact CSV and source hashes. Runs over 30 minutes require explicit approval. Review before PDF."
+}
