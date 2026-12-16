@@ -1,0 +1,7 @@
+scene,case,path,frames,fps,duration_s,bytes,sha256
+scene-0366,Improved,A6/01_scene-0366_track1/camera_only.mp4,199,10.0,19.9,2221783,ce70100dacb09e713240b52bf78fc49d5646814c428ef1e4b3edf6956a8e47c5
+scene-0366,Improved,A6/01_scene-0366_track1/velocity_comparison.mp4,199,10.0,19.9,2664667,830dcd2af34f7203465aa39d4430dd6b677a19385aabc87b7362bf2451531567
+scene-0454,Nearly unchanged,A6/02_scene-0454_track33/camera_only.mp4,201,10.0,20.1,2939826,a2c793866f938623e561aaf1498d65c4ca6bdcf4d241836eb35c120d81f5a8fc
+scene-0454,Nearly unchanged,A6/02_scene-0454_track33/velocity_comparison.mp4,201,10.0,20.1,3111031,8f605dfc8339ae361534a654c147b5cbc2992abc89d10111df6055434a7cbfcc
+scene-1108,Regressed,A6/03_scene-1108_track24/camera_only.mp4,199,10.0,19.9,4321390,ebe42040145a38d9024548a2dd05fdf7b6de3251bae0e5920593e49c48ba83c6
+scene-1108,Regressed,A6/03_scene-1108_track24/velocity_comparison.mp4,199,10.0,19.9,3595651,d7eb81c99968bbcef1c4ce6950ac3fb334cce734ff3c731d9f45f2256aaca9ab

@@ -1,0 +1,22 @@
+{
+  "checkpoint": "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth",
+  "sha256": "f628a4e5bd5edb033f7ca1c9649b0710015d45c7c4609122b193b058e177de83",
+  "device": "cuda",
+  "selections": [
+    [
+      "scene-0107",
+      "day_intersection"
+    ],
+    [
+      "scene-0637",
+      "rain_reflections"
+    ],
+    [
+      "scene-1062",
+      "night_lighting"
+    ]
+  ],
+  "selection_basis": "scene metadata diversity, no error-based selection",
+  "source": "existing Phase 3 independent validation cohort",
+  "training_or_tuning": false
+}

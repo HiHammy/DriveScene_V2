@@ -1,0 +1,7 @@
+scene,context,path,frames,fps,duration_s,bytes,sha256
+scene-0107,day_intersection,scene-0107_day_intersection/camera_only.mp4,199,10.0,19.9,3483389,ae006932df8ae4da0bb0d9ac894553f89cbd1fc89b1e19bb9b3270f84fbda092
+scene-0107,day_intersection,scene-0107_day_intersection/metric_depth_geometry.mp4,199,10.0,19.9,3544688,1f5fa96ee5d743da4876717f235ed901aca068f238c79c7904acedeb66db328f
+scene-0637,rain_reflections,scene-0637_rain_reflections/camera_only.mp4,200,10.0,20.0,2278625,8486adea94fb814a886b3083847b59a6190bfce17d8031505375be5bfd04474a
+scene-0637,rain_reflections,scene-0637_rain_reflections/metric_depth_geometry.mp4,200,10.0,20.0,3032935,c529b978b8655a2797a983fcbef921ed61e7b606ac8cf9aa5255331fcfcb44c1
+scene-1062,night_lighting,scene-1062_night_lighting/camera_only.mp4,203,10.0,20.3,6895867,0a2b188fc30304381c051d60be1fe824bb4b980b3934868b118cdbe9cbf8ca45
+scene-1062,night_lighting,scene-1062_night_lighting/metric_depth_geometry.mp4,203,10.0,20.3,4549540,b31750fe0cdc402cb2eda52c05d96512ecba51fa92d9b39fc406a8b607ddcf2f

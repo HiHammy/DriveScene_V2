@@ -1,0 +1,32 @@
+{
+  "existing_sample_checked": 72,
+  "new_full_decode_verified": 18,
+  "total_video_files": 90,
+  "unique_video_sha256": 87,
+  "new_archive_files": 772,
+  "new_archive_bytes": 727099818,
+  "phases": {
+    "Phase1": {
+      "files": 259,
+      "bytes": 54096171,
+      "videos": 6,
+      "video_seconds": 120.39999999999999,
+      "windows": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase1_Review_Graphics/real_scene_media_20261216"
+    },
+    "Phase2": {
+      "files": 381,
+      "bytes": 635060675,
+      "videos": 6,
+      "video_seconds": 120.39999999999999,
+      "windows": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase2_Review_Graphics/real_scene_media_20261216"
+    },
+    "A6": {
+      "files": 132,
+      "bytes": 37942972,
+      "videos": 6,
+      "video_seconds": 119.80000000000001,
+      "windows": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase6_Scaling_Review/real_scene_media_20261216"
+    }
+  },
+  "scope": "Post-freeze media only. No training, tuning, report modification or Phase8. P1 recovered checkpoint on nuScenes; P2 frozen depth replay, annotation box scaffolding; A6 frozen arrays. New 10 FPS timestamp-aware held keyframes, no interpolation."
+}

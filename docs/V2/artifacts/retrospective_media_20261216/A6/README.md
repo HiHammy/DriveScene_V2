@@ -1,0 +1,1 @@
+A6 post-freeze media export only. Three selected real scenes with original JPEGs and old/expanded/reference velocity vectors. Reference only when supported. Selected frame errors checked against published camera_cases.csv. No model inference or fitting. Keyframes held at 10 FPS using actual timestamps; no interpolated footage or runtime claim. See frame_velocity_values.csv.

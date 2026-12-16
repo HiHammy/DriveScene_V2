@@ -1,0 +1,7 @@
+scene,context,path,frames,fps,duration_s,bytes,sha256
+scene-0107,day_intersection,scene-0107_day_intersection/camera_only.mp4,199,10.0,19.9,3483389,ae006932df8ae4da0bb0d9ac894553f89cbd1fc89b1e19bb9b3270f84fbda092
+scene-0107,day_intersection,scene-0107_day_intersection/road_lane_overlay.mp4,199,10.0,19.9,4267984,b42aa6afa7f039ceeb3c7b017df1c0a1f1f1c9bb468889da26ee014a8dfac19e
+scene-0637,rain_reflections,scene-0637_rain_reflections/camera_only.mp4,200,10.0,20.0,2278625,8486adea94fb814a886b3083847b59a6190bfce17d8031505375be5bfd04474a
+scene-0637,rain_reflections,scene-0637_rain_reflections/road_lane_overlay.mp4,200,10.0,20.0,3147267,e2954bcb2a929c903aff4247f80bacc8432498af91570bb333baee1472440998
+scene-1062,night_lighting,scene-1062_night_lighting/camera_only.mp4,203,10.0,20.3,6895867,0a2b188fc30304381c051d60be1fe824bb4b980b3934868b118cdbe9cbf8ca45
+scene-1062,night_lighting,scene-1062_night_lighting/road_lane_overlay.mp4,203,10.0,20.3,5764401,d48952785398f1a73c1d2a9e44751bdedcce96f09c2d95185b93496800a7b6a4

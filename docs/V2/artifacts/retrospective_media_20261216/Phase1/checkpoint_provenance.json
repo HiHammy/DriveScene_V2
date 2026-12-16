@@ -1,0 +1,22 @@
+{
+  "checkpoint": "/home/michael/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best.pt",
+  "sha256": "6d83858a79d58052ee045165d0308faa69cf6c50517fa4579a1ebdbdc99f9f79",
+  "device": "cuda",
+  "selections": [
+    [
+      "scene-0107",
+      "day_intersection"
+    ],
+    [
+      "scene-0637",
+      "rain_reflections"
+    ],
+    [
+      "scene-1062",
+      "night_lighting"
+    ]
+  ],
+  "selection_basis": "scene metadata diversity, no error-based selection",
+  "source": "existing Phase 3 independent validation cohort",
+  "training_or_tuning": false
+}
