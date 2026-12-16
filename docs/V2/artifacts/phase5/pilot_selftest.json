@@ -1,0 +1,8 @@
+{
+  "observed_label": true,
+  "missing_uncertainty_growth": true,
+  "ttl_expiry": true,
+  "adaptive_hit_gate": true,
+  "observed_only": true,
+  "missing_metric": true
+}

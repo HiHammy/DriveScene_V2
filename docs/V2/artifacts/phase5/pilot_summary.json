@@ -1,0 +1,7 @@
+{
+  "cohort": "pilot",
+  "scenes": 2,
+  "variants": 6,
+  "scenarios": 5,
+  "scope": "Natural and deterministic whole-front-detection outage (GMC imagery stays available), reference-anchored gap opportunities, no dense truth, no test access. Stationary global surface proxy only."
+}
