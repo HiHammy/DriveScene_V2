@@ -1,0 +1,27 @@
+{
+  "status": "8A_initial_hash_check_only",
+  "source_worktree": "/home/michael/DriveScene-phase7",
+  "source_commit": "cb6e2123292ffc2c1d5d22ccf0bc9d79f20c84c8",
+  "inputs": {
+    "results/v2/phase67_scaling_data_train/source_manifest.csv": "49fe2f736888689784a88fa40a910a68b214230249621c1a9c0d6b39c4702254",
+    "results/v2/phase67_scaling_data_train/eligibility.csv": "4aa052fb9f1de4ca35a09f702f7ed58d545c745a53d6727c8704007fbe2aca4f",
+    "results/v2/phase67_scaling_data_train/trajectory.npz": "1cb593b080a2ff28a64958e070bc60ab924e384e2455a3615f2e9ed6cd30c19f",
+    "results/v2/phase67_scaling_data_train/trajectory_index.csv": "ada068aa023134ed805c30cdb067cdeee09dd8937e62b32b5523ab4ae3fec91a",
+    "results/v2/phase67_scaling_data_train/velocity_index.csv": "58a3463a5ec86412f55846624d56858f501c27c88a1ceb03dad2c5dff292438c",
+    "results/v2/phase67_scaling_data_train/velocity.npz": "95a64711ee41f7c5d42dbf956d2984f30242cc3dd3aa5ebdee55d040dbe0d731",
+    "results/v2/phase67_scaling_data_development/source_manifest.csv": "04247f7241755665f7113af4f8219b5a0107e3f146053aae68b6b948157b0608",
+    "results/v2/phase67_scaling_data_development/eligibility.csv": "134453dd7dd48ccfbf650455bf8161795c78b499efabbbed040bb616ff971811",
+    "results/v2/phase67_scaling_data_development/trajectory.npz": "ece12d1205c7d8f78cac93acb0d0314c51ed69cf2df27cb156c5ce0d5f533a8f",
+    "results/v2/phase67_scaling_data_development/trajectory_index.csv": "1b49929b4af2a32c841a6a5c45e946f4f292c343e60600e9f908da2b797a4a33",
+    "results/v2/phase67_scaling_data_development/velocity_index.csv": "47667e8404b096a3b2dfc163d56882b548b077c038e7130f0a5d2da12ec8deb3",
+    "results/v2/phase67_scaling_data_development/velocity.npz": "018dab1e5eb0d4194f86064a57fe21eefad4537a1d3959868ffc7e1b0b7a85c6",
+    "results/v2/phase67_scaling_models/train_oof_predictions.npz": "7cea70575f1e3cd0b7ee13cbee6b0a4ed8e82d2d9a50fd76eb377ea76a463c02",
+    "results/v2/phase67_scaling_models/development_predictions_194.npz": "256ca991556ea79a045566d67d2cf50045636c6b0080fe364a90ee0539a39f59",
+    "results/v2/phase67_scaling_models/velocity_194.joblib": "ebe86b15c292220e38d3e0d09bd58c8fac6a273d4431f2e5fa510ab2357b40dd",
+    "configs/v2/phase67_scaling_split.json": "515adff2a6086f6bcafe2780287ded98ef374fc35e719fa12cdbe94b60aab1bd",
+    "configs/v2/phase67_scaling_disposition.json": "47290efe3c6c3c50a8ba8403a525504fb76efdc8e57f76e33ad7ae8dd234370b",
+    "configs/v2/phase67_scaling_model_protocol.json": "8c66dd2862a796d70c2aed9b5b2871106964ff2181f6b63583aa89b21b188e58",
+    "configs/v2/phase7_research_disposition.json": "e4d678278a44dc95fcd9ba99e8f4f69ec45d188b007d35e571d6333309654ac5"
+  },
+  "phase8_confirmation_accessed": false
+}
