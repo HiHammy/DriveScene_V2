@@ -26,3 +26,5 @@ Assignment boundary: uncertainty/coverage rather than collision probability; Pha
 8G revised transfer diagnostic executed on all 113 scenes/14 logs; strict independence remains blocked. See phase8_G_checkpoint.md. 8H pending.
 
 8H review draft/assets assembled; PDF and closure await user approval.
+
+2026-12-16: 8H final study guide approved and archived; Phase 8 research milestone/documentation closed. Scientific restrictions from 8G remain unchanged; strict independent validation and affirmative physical-conflict use are not approved. Phase 9 not started.

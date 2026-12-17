@@ -1,0 +1,594 @@
+[
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Uncertainty propagation and predicted path conflicts",
+    "assets": [
+      "F:8H_architecture",
+      "T:headline"
+    ],
+    "body": "DriveScene V2 is a staged autonomous-driving perception research project. Phase 8 asks how reliable the position and velocity measurements are, how their errors propagate into future predictions, and how predicted actor motion overlaps a projected ego path. This standalone guide is a research milestone, not an operational collision warning system. The selected conditional ellipse reduces region area while retaining high empirical simultaneous coverage; conflict flags remain too broad for promotion."
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Twelve-phase research roadmap",
+    "assets": [
+      "T:roadmap"
+    ],
+    "body": "Phase 0 was the V1 freeze. The twelve V2 research phases build from semantic perception to metric state, forecasts, uncertainty and independent validation. Phase 8 consumes frozen outputs from Phases 2–7; no new model training or runtime integration is implied."
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Why this architecture was chosen",
+    "assets": [],
+    "body": "The expanded Phase 6 HGB velocity and Phase 7 constant-velocity forecast were the preferred frozen research candidate. A new learned predictor would confound uncertainty with model changes; the Phase 7 LSTM did not meet its frozen promotion gates. Empirical circles provide a simple interpretable baseline, propagated ellipses preserve directional error and cross terms, and range/history conditioning targets heteroscedasticity. Causal ego projection plus assumed disks separates a checkable geometric proxy from real physical collisions. The design intentionally tests calibration, efficiency and failure modes before any operational decision."
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Reading map and research disposition",
+    "assets": [
+      "T:stages"
+    ],
+    "body": "The guide proceeds from provenance (8A), current-state calibration (8B), horizon-dependent uncertainty (8C), relative geometry (8D), synchronized ego corridor (8E), development ablations (8F), frozen transfer (8G), then actual camera evidence (8H). The scientific outcome is mixed: uncertainty coverage/area gates pass on transfer, strict independence is unavailable, and no affirmative conflict decision qualifies."
+  },
+  {
+    "section": "02 / 8A — DATA AND CAUSALITY",
+    "title": "Frozen source interface and eligibility",
+    "assets": [],
+    "body": "19 source hashes were verified at the initial checkpoint. Metric actor observations, valid causal history, frozen HGB velocity, current ego state and the six query times define the forecast interface. Same-instance future references are required for scoring, never inference. Missing reference is excluded from scored support; missing history or metric state is unknown. Observed camera surface points and reference centers are distinct. Archive timestamps provide the evaluation grid; online fixed-time queries are possible. Maximum observed timing jitter was approximately 0.216 s."
+  },
+  {
+    "section": "02 / 8A — DATA AND CAUSALITY",
+    "title": "Recording-log allocation and exposure",
+    "assets": [
+      "F:8H_recording_log_allocation",
+      "T:allocation"
+    ],
+    "body": "The 194-scene training archive is divided into eight fit logs and four calibration logs. Four previously used development logs are held apart for selection. Fourteen transfer logs have no Phase 6/7 fit, dev or test overlap, but all overlap Phase 3 validation by recording log. Allocation totals 30 logs; the transfer cohort cannot be called independent end-to-end."
+  },
+  {
+    "section": "02 / 8A — DATA AND CAUSALITY",
+    "title": "Supported windows versus raw observations",
+    "assets": [
+      "T:eligibility",
+      "F:8H_transfer_eligibility"
+    ],
+    "body": "One actor can contribute multiple overlapping windows. A complete six-query window still requires valid reference support to enter error statistics. On transfer 12,937 complete forecast windows have 7,892 supported chains (61.00%); 5,045 are unsupported, not negative outcomes. Fit/calibration/development and transfer samples must not be pooled to claim independence."
+  },
+  {
+    "section": "02 / 8A — DATA AND CAUSALITY",
+    "title": "Input contract and reference limitations",
+    "assets": [],
+    "body": "No perception, trajectory, or velocity model was re-fit. Earlier Phase 7 confirmation and test archives remain consumed; they were not read for the original A–E numerical analysis. Metadata audit covered 850 nuScenes train/validation scenes across 68 logs; conservative all-exposure exclusion found zero certified fresh recording logs. Training OOF predictions share base-model dependencies and track windows overlap. Calibration is descriptive empirical evidence, not a distribution-free independent conformal guarantee."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Current actor state and signed errors",
+    "assets": [
+      "E01",
+      "E02",
+      "E03",
+      "F:8H_actor_state_uncertainty"
+    ],
+    "body": "The measured estimate is a two-dimensional metric ground-plane position. Define signed residuals from reference center minus measured position and reference velocity minus estimated velocity. Positive and negative residuals contain directional information; center labels differ from visible-surface points. The diagram is conceptual."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Ego-aligned residual coordinates",
+    "assets": [
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "body": "The rotation Q maps local ego-aligned vectors into world coordinates, and its transpose maps residuals into that local frame. Euclidean magnitude is invariant under rotation. Position is measured in meters; velocity error is in meters per second. Keep the sign for covariance and bias analysis before reducing to a magnitude."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Fixed empirical uncertainty radius",
+    "assets": [
+      "E07",
+      "E08",
+      "E09"
+    ],
+    "body": "A pooled residual distribution supplies an empirical radial quantile. A nominal 90% region is evaluated by the fraction of supported errors lying inside the radius. Coverage is not confidence in a specific actor, and calibration is not guaranteed to transfer under domain shift. Quantile fitting and calibration must be separated from the evaluation cohort."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Feature-conditioned scale and shrinkage",
+    "assets": [
+      "E10",
+      "E11",
+      "E12",
+      "E13"
+    ],
+    "body": "Group scale is the median residual magnitude shrunk toward the global scale using 100 pseudo-observations, with a 0.01 floor. Groups use causal measured range bins of 0–15, 15–30, 30–50 and at least 50 m, and less than four versus at least four historical observations. Normalized residuals are calibrated on the held-out calibration logs, then scaled back to physical units. This addresses unequal error scale while stabilizing small groups."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Measured current-position reliability",
+    "assets": [
+      "F:8B_position_reliability"
+    ],
+    "body": "The reliability curve compares observed coverage with nominal probability. It concerns reference-supported current-position errors, including surface-to-center geometry. At 90% on dev, fixed coverage is 94.17% with a 15.219 m radius; conditioned coverage is 93.48% with a 12.501 m mean radius. The fitted mean signed local residual is (-0.746, 0.118) m; no bias correction was applied."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Position radius and efficiency",
+    "assets": [
+      "F:8H_current_position_radius",
+      "T:current"
+    ],
+    "body": "Conditioning reduces mean region radius at the cost of some pooled coverage. The raw upstream geometric proxy encloses only 67.84% of development position errors and must not be called a calibrated 90% uncertainty interval. Transfer preserves a smaller conditional radius but has a different error distribution."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Measured velocity reliability",
+    "assets": [
+      "F:8B_velocity_reliability"
+    ],
+    "body": "On development, 90% fixed velocity coverage is 89.92% at 4.635 m/s; conditional coverage is 88.42% with 4.377 m/s mean radius. On transfer the corresponding values are 91.00% and 89.91%, with mean radii 4.635 and 4.455 m/s. Velocity calibration is not the same as position calibration."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Uncertainty proxy during missing observations",
+    "assets": [
+      "E14",
+      "F:8B_age_growth"
+    ],
+    "body": "Trace is the sum of the two position covariance diagonal terms, in square meters. A growing proxy with observation age is an engineering behavior, not verified true occluded-position accuracy. Phase 5 TTL20 emitted 1,327 development and 14,613 training hypothesis rows; these are not fresh observed measurements and are excluded from fresh-metric inference. The age-growth illustration is explicitly synthetic."
+  },
+  {
+    "section": "03 / 8B — CURRENT STATE",
+    "title": "Paired observed-to-memory covariance proxy",
+    "assets": [
+      "F:8H_paired_covariance_trace"
+    ],
+    "body": "Same-track comparisons yield median trace increases of 4, 8, 12 and 16 square meters over successive nominal half-second age bins. This audits stored uncertainty-proxy behavior, not hidden object ground truth or a fitted physical age law. Retain missing/occluded status rather than fabricating measurements."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Constant-velocity forecasting and state error",
+    "assets": [
+      "E15",
+      "E16",
+      "F:8H_forecast_uncertainty_concept"
+    ],
+    "body": "The preferred frozen CV-HGB forecast extrapolates the measured anchor with world-coordinate velocity. State residual stacks the two position and two velocity errors in one local frame. The growing future uncertainty depiction is conceptual, not measured error at one specific actor."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Uncentered second moment versus covariance",
+    "assets": [
+      "E17",
+      "E18"
+    ],
+    "body": "The 4 by 4 second moment regularized with a small diagonal term incorporates systematic mean bias as well as covariance. It is not simply centered random sensor noise; preserve the bias rather than silently correct it. The fitted moment is based on fit logs. There is no independently estimated process-noise model."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Constant-motion error propagation",
+    "assets": [
+      "E19",
+      "E20",
+      "E61"
+    ],
+    "body": "In an ideal constant-relative-state-error model, initial position error and accumulated velocity error determine future error. Real reference motion can accelerate and violate this approximation. A(t) is a 2 by 4 linear mapping for the constant-velocity propagation; the empirical future scores subsequently calibrate the residual model."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Covariance cross terms and block structure",
+    "assets": [
+      "E21",
+      "E22",
+      "E62"
+    ],
+    "body": "The 4 by 4 moment contains two position dimensions and two velocity dimensions. The off-diagonal position–velocity terms may amplify or offset uncertainty; dropping them would assume independence not supported by the measured residuals. M_t is the 2 by 2 propagated second moment for a given elapsed time."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Elliptical normalized error and joint calibration",
+    "assets": [
+      "E23",
+      "E24",
+      "E25"
+    ],
+    "body": "At each future query, use the square root of the quadratic form with inverse propagated second moment. Fit medians a_k normalize horizon-dependent score scales, then take the maximum normalized score across all six times for each window. The calibration quantile of these maxima targets simultaneous coverage, not six separate marginal events."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Shape matrix, ellipse and area",
+    "assets": [
+      "E26",
+      "E27",
+      "E28",
+      "F:8H_ellipse_geometry"
+    ],
+    "body": "The positive definite shape matrix scales the propagated moment using the fitted horizon scale and joint quantile. The ellipse contains residual vectors whose quadratic form is at most one. Area is pi times the square root of its determinant; area has units m². The conceptual ellipse illustrates axis orientation and semi-axis lengths."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Pointwise versus simultaneous coverage",
+    "assets": [
+      "E58",
+      "F:8H_pointwise_vs_joint"
+    ],
+    "body": "Pointwise calibration targets each query separately. A window is jointly covered only when every future reference point is within its corresponding region. Six individually calibrated marginal bands do not generally have the same all-six probability. The joint empirical indicator uses the maximum score; it is a window-level event, not a continuous-time guarantee."
+  },
+  {
+    "section": "04 / 8C — FUTURE UNCERTAINTY",
+    "title": "Measured coverage as horizon increases",
+    "assets": [
+      "F:8C_horizon_coverage_area",
+      "T:future_dev"
+    ],
+    "body": "At nominal 3 s, 90% pointwise circles/ellipses cover 91.20%/90.99%, but all-six coverage of those pointwise bands is only 88.91%/89.34%. The joint calibration gives 93.56%/94.21% joint development coverage. Mean region area across horizons is 1,513.15/743.12 m². At 3 s the joint circle radius is 25.77 m, ellipse mean area 1,057.52 m² and outer radius 34.08 m. The broad intervals are an important negative engineering finding."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Relative position, relative velocity and motion",
+    "assets": [
+      "E29",
+      "E30",
+      "E31"
+    ],
+    "body": "Relative position is actor minus ego, and relative velocity is actor velocity minus ego velocity in a consistent metric frame. Constant relative motion gives a straight relative trajectory as time increases. This is a kinematic proxy, not a vehicle dynamics or interaction model."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Radial closing speed and radial TTC",
+    "assets": [
+      "E32",
+      "E33",
+      "E60"
+    ],
+    "body": "Project relative velocity onto the line joining ego and actor. Radial closing is positive only when separation shrinks locally. Clearance divided by closing is meaningful for positive closing outside the assumed combined two-meter disk; a nonclosing or unavailable state is treated separately. Tangential motion means radial TTC can be wrong even when proximity decreases."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Illustrative radial closing calculation",
+    "assets": [
+      "E63",
+      "F:8H_radial_ttc_example"
+    ],
+    "body": "For a 20 m separation, 2 m assumed combined radius and 5 m/s radial closing, the radial estimate is 3.6 s, beyond the 3 s evaluation horizon. This is an idealized arithmetic example, not a measured incident or a collision claim."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Exact constant-relative-velocity disk entry",
+    "assets": [
+      "E34",
+      "E35",
+      "E36"
+    ],
+    "body": "To enter an assumed disk, the squared Euclidean distance of the relative trajectory equals the squared radius. Expand the dot products; the coefficients are positive squared speed, signed relative dot product, and present squared clearance. Entry requires appropriate motion and a real future intersection."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Quadratic solution and numerical stability",
+    "assets": [
+      "E37",
+      "E38",
+      "E39"
+    ],
+    "body": "Solve the quadratic using the first entry root. The alternative root expression avoids subtractive cancellation where appropriate. For an outside, moving, closing case with a nonnegative discriminant, use the stable positive root. Already overlapping means time zero, no entry is infinity, unavailable is NaN. Synthetic analytic tests passed. No physical collision labels are used."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Radial and exact disk geometry",
+    "assets": [
+      "F:8H_TTC_geometry"
+    ],
+    "body": "The radial estimate treats local approach as if the direction stayed aligned, while disk entry explicitly checks the relative line against a disk. A vehicle can have a positive closing rate and still miss the disk. The diagram illustrates geometry; the combined radius is assumed, not derived from real vehicle footprints."
+  },
+  {
+    "section": "05 / 8D — RELATIVE GEOMETRY AND TTC",
+    "title": "Development TTC proxy counts",
+    "assets": [
+      "F:8D_TTC_conflict_counts",
+      "T:ttc_dev"
+    ],
+    "body": "1,727 development rows have reference velocity support. There are only three reference disk-entry positives within 3 s. Disk entry predicts seven: three true positive, four false positive. Radial compared against the disk produces 418 false positives. The both-positive timing MAE of 0.375 s uses three rows only. Unbounded near-zero-closing errors are retained in raw metrics, with separate robust/clipped diagnostics."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Causal ego projection and synchronized proximity",
+    "assets": [
+      "E40",
+      "E41",
+      "E42",
+      "F:8H_ego_corridor_concept"
+    ],
+    "body": "Past ego pose differences estimate ego velocity, then constant-velocity projection supplies ego centers at the same six query instants as actor predictions. Spatial overlap of swept paths is not necessarily simultaneous contact. The nominal proxy flags when any synchronized center separation is at most the assumed combined radius. Actual future ego poses are not used as forecast inputs."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Potential intersection: circular and outer bounds",
+    "assets": [
+      "E43",
+      "E44",
+      "E45"
+    ],
+    "body": "For a circular region, potential intersection occurs when center distance is no larger than combined radius plus uncertainty radius. For an ellipse, a circle defined by the largest semi-axis is a conservative outer bound. This approximation can flag overlap even when the ellipse does not touch the disk."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Exact distance to an ellipse",
+    "assets": [
+      "E46",
+      "E47"
+    ],
+    "body": "The relevant geometry is minimum distance from the projected ego center (relative to ellipse center) to any point of the ellipse region. If this distance is no greater than the combined disk radius, there is potential overlap. If ego center is inside the ellipse, the distance is zero. This is ambiguity under an empirical envelope, not collision probability."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Closest point and scalar root solve",
+    "assets": [
+      "E48",
+      "E49"
+    ],
+    "body": "Transform the relative ego center into the ellipse's eigenvector coordinates, with semi-axes a_j. For an outside point, a nonnegative multiplier solves the scalar monotone boundary equation by bisection. Substitution yields the closest boundary point. Interior points have distance zero; analytic geometry tests passed. Exact ellipse distance reduces conservatism relative to its circumscribed disk."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Sufficient containment and decision status",
+    "assets": [
+      "E64"
+    ],
+    "body": "If center separation plus maximum semi-axis lies inside the assumed radius, every point in the envelope is inside that disk under this sufficient bound. Its failure is not proof of absence. Distinguish nominal hit, potential-only overlap, sufficient containment, clear within the tested envelope, and unknown. A clear envelope is not a safety guarantee; lack of reference is not negative truth."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Development corridor proxy results",
+    "assets": [
+      "F:8E_corridor_event_counts",
+      "T:corridor_dev"
+    ],
+    "body": "There is only one positive supported development window out of 1,398. Nominal predicts three windows (TP1, FP2); the joint circle yields 917 predicted windows, and the outer propagated ellipse 1,057. No sufficient containment occurs. The potential rules detect the lone proxy positive but are unusably broad as affirmative detection rules. 1,170 complete windows lack reference support."
+  },
+  {
+    "section": "06 / 8E — EGO CORRIDOR",
+    "title": "Measured bird's-eye-view example windows",
+    "assets": [
+      "F:8E_real_data_BEV_examples"
+    ],
+    "body": "Measured selected frozen development cases compare actor and projected ego futures, with empirical uncertainty. BEV is metric geometry aligned to the ego coordinate frame; it is not a projection of predicted uncertainty onto the camera image. Reference labels score only; the examples do not estimate event prevalence."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Conditioned propagated second moment",
+    "assets": [
+      "E50",
+      "E51"
+    ],
+    "body": "Instead of one fixed residual moment, group-specific sums shrink toward the global moment with 100 pseudo-rows. Use causal range and history bins. The group moment is propagated using A(t), then future normalized scores are fit and calibrated on disjoint designated logs. Bias and cross terms remain. No new perception or trajectory model is trained."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Development selection and frozen gates",
+    "assets": [
+      "F:8F_coverage_area_selection",
+      "T:ablation"
+    ],
+    "body": "Five methods were compared at 90% nominal joint coverage on the same 1,398 supported development windows. The improvement gates require at least 88% pooled coverage, at least 80% supported subgroup coverage (n at least 100), and area ratio at most 0.90 versus fixed propagated ellipse. Conditioned propagated and conditioned empirical ellipses qualify; select the smaller mean area."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Relative area and measured reduction",
+    "assets": [
+      "E52",
+      "E53"
+    ],
+    "body": "The gain is one minus the ratio of mean conditioned area to fixed propagated ellipse area. On development, 603.68 m² versus 743.12 m² gives 18.76% reduction with coverage lower by 1.01 percentage points using displayed rounding. This is a coverage/efficiency improvement, not evidence of better trajectory mean prediction."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Development exact versus outer geometry",
+    "assets": [
+      "F:8F_exact_vs_outer_false_flags",
+      "T:geomdev"
+    ],
+    "body": "Exact region geometry reduces outer-disk false flags for the selected ellipse from 1,033 to 839 (18.78%). Yet 839 is 60.06% of reference-negative development windows. Fixed ellipse exact yields 889 false flags versus 1,056 outer. One supported positive cannot select an affirmative conflict rule; sufficient containment misses it."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Assumed footprint sensitivity",
+    "assets": [
+      "F:8F_footprint_sensitivity"
+    ],
+    "body": "A disk radius of 1, 2, 3 or 4 m changes the positive proxy set and resulting false/missed conflict counts. The 2 m combined disk used for the frozen comparison is an explicit geometric assumption. It is not a real measured actor-specific footprint. Sensitivity is descriptive, not post hoc threshold tuning."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Recording-log heterogeneity",
+    "assets": [
+      "F:8F_log_group_coverage"
+    ],
+    "body": "Selected conditional ellipse development worst supported subgroup coverage is 88.89%; minimum individual log is 90.49%. Four-log cluster resampling gives a descriptive interval of 90.72–94.95% for pooled joint coverage. A few recording logs and overlapping actor windows cannot establish broad generalization."
+  },
+  {
+    "section": "07 / 8F — DEVELOPMENT ABLATIONS",
+    "title": "Independent confirmation blocker",
+    "assets": [],
+    "body": "The 8F protocol was committed before 8G, with the frozen uncertainty candidate and thresholds. All 14 superficially unallocated recording logs overlapped protected Phase 3 validation. No fresh recording log could satisfy the original all-exposure exclusion. The user authorized a separately labeled frozen cross-phase transfer diagnostic; the original independent design remains blocked. No relabeling of exposed scenes as fresh."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "All 113 transfer scenes processed",
+    "assets": [
+      "T:transfer"
+    ],
+    "body": "14 logs, 4,538 CAM_FRONT keyframes, 15,307 velocity histories and 12,937 complete six-query windows. 7,892 windows are reference-supported, representing 1,099 distinct scene/actor pairs; 5,045 complete windows lack reference chains. Position labels number 9,611; velocity labels 9,605. No new fit, retuning, replacement selection or label-dependent scene selection occurred. Prior Phase 3 recording-log exposure prevents strict independent confirmation."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Transfer current-state uncertainty",
+    "assets": [
+      "T:current"
+    ],
+    "body": "The frozen current-position and velocity radius models are evaluated without re-fit. Position conditioned mean radius 12.80 m versus 15.22 m fixed, with 91.48% versus 94.09% measured coverage. Transfer velocity mean radii 4.455 versus 4.635 m/s; coverage 89.91% versus 91.00%. These are empirical averages across supported labels."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Transfer joint trajectory coverage and area",
+    "assets": [
+      "F:8G_reliability_area",
+      "T:future_transfer"
+    ],
+    "body": "The selected propagated conditional ellipse attains 93.03% joint coverage and mean region area 607.25 m². Fixed ellipse achieves 94.17% and 743.30 m²; fixed circle 94.54% and 1,513.15 m². At 3 s, the selected joint band has 95.21% pointwise coverage and mean area 827.20 m². Coverage is conditional on complete reference support."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Transfer area reduction and numerical gates",
+    "assets": [
+      "E54",
+      "T:gates"
+    ],
+    "body": "The mean area ratio is 0.8170 (18.30% reduction from fixed propagated ellipse). Aggregate, supported subgroup, area ratio and log-count numerical gates all pass. Strict independence fails. The result supports continued research on uncertainty calibration, not production promotion. Counting logs is not the same as proving they were unexposed."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Transfer log-cluster coverage",
+    "assets": [
+      "F:8G_log_coverage"
+    ],
+    "body": "The worst supported subgroup joint coverage is 87.38%, above the frozen 80% gate. Recording-log resampling yields descriptive bounds 91.29–94.21% for the selected overall empirical coverage. This preserves cluster structure but cannot remove prior perception exposure or establish independent conformal guarantees."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Transfer relative TTC results",
+    "assets": [
+      "E59",
+      "F:8G_TTC_proxy",
+      "T:ttc_transfer"
+    ],
+    "body": "For 9,605 velocity-supported rows, 22 reference disk-entry proxy positives come from 12 unique actor pairs across eight logs. Disk entry TP6, FP115, FN16; radial versus disk TP13, FP1,731, FN9. Timing MAE 0.407 s on only six jointly positive disk rows cannot establish TTC accuracy; the restricted denominator is essential."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Precision, recall and decision metrics",
+    "assets": [
+      "E55",
+      "E56"
+    ],
+    "body": "True and false positives are defined only with respect to the frozen proxy reference, not physical collisions. Precision divides true positives by all predicted positives; recall divides true positives by all proxy positives. When no positives are predicted, precision is undefined, not zero. Unsupported reference is never silently counted as negative."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Transfer time-matched conflict confusion",
+    "assets": [
+      "F:8G_conflict_confusion",
+      "T:conflict_transfer"
+    ],
+    "body": "There are 20 positive proxy windows, representing 11 distinct scene/actor pairs across eight logs. Nominal TP11/FP87/FN9; selected exact region TP20/FP4,413/FN0; selected outer region TP20/FP5,844/FN0; containment TP0/FP0/FN20. The 30 unique positive-track gate is not met. Proxy recall alone cannot justify enormous false-flag burden."
+  },
+  {
+    "section": "08 / 8G — FROZEN TRANSFER",
+    "title": "Exact regions reduce false flags, not enough",
+    "assets": [
+      "E57"
+    ],
+    "body": "Exact selected overlap reduces outer false positives by 24.49%. Still, 4,413 of 7,872 reference-negative windows (56.06%) are flagged. The exact proxy precision is approximately 0.45%, versus 11.22% for nominal. These are highly imbalanced and dependent proxy windows, not validated physical collisions. An uncertainty envelope is best interpreted as ambiguity rather than an affirmative warning."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Four real-world camera cases",
+    "assets": [
+      "F:8H_actual_camera_contact_sheet",
+      "T:cases"
+    ],
+    "body": "Four selected transfer windows provide interpretable examples, not a random or prevalence-representative sample. All are original nuScenes CAM_FRONT keyframes synchronized by scene/frame/actor ID. Separate raw JPEGs and decoded PNGs, camera-only observation overlays, and camera/BEV prediction panels are retained. Future reference is evaluation only."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 1: bus — actual camera and overlay",
+    "assets": [
+      "C:case_01_original.png",
+      "C:case_01_camera_overlay.png"
+    ],
+    "body": "Scene-0221, frame 23, track 3. Cyan marks the selected currently observed target; gray boxes indicate other observed detections. The original camera still and overlay are from the same source keyframe. This does not establish a real collision or a warning."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 1: nominal proxy true positive",
+    "assets": [
+      "F:8H_case_01"
+    ],
+    "body": "The nominal minimum synchronized center separation is 0.86 m, below the 2 m assumed disk radius. The mean uncertainty area is 222.70 m². The time-matched reference proxy is positive and the region covers the reference chain. A geometrically positive proxy is not proof of actual contact."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 2: motorcyclist — actual camera and overlay",
+    "assets": [
+      "C:case_02_original.png",
+      "C:case_02_camera_overlay.png"
+    ],
+    "body": "Scene-0928, frame 28, track 33. The selected motorcyclist is highlighted in cyan on the camera image. Other observed detections are gray. This frame is drawn from the stored source sequence; no predicted ellipse is projected onto the camera."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 2: nominal miss, potential region positive",
+    "assets": [
+      "F:8H_case_02"
+    ],
+    "body": "Nominal minimum separation is 4.11 m, so the nominal disk proxy is negative. Exact region distance is zero, and the reference proxy is positive; mean area is 496.21 m². The broad envelope rescues this modeled miss as potential ambiguity, not collision probability. The example demonstrates why recall rises but must be balanced against false flags."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 3: nighttime — actual camera and overlay",
+    "assets": [
+      "C:case_03_original.png",
+      "C:case_03_camera_overlay.png"
+    ],
+    "body": "Scene-1073, frame 17, track 1. Actual nighttime imagery contains substantial noise and bright vehicle lights. The selected observed actor is highlighted; the uncertainty computation remains in metric ground-plane coordinates. Image appearance alone does not identify the cause of the false flag."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 3: potential-only false flag",
+    "assets": [
+      "F:8H_case_03"
+    ],
+    "body": "Nominal minimum separation is 9.53 m, yet region distance is zero. Mean area is 225.63 m² and the reference proxy is negative. Potential-only ambiguity can flag many geometrically negative windows. This is a deliberately preserved failure example, not proof the actor was dangerous."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 4: clear scenario — actual camera and overlay",
+    "assets": [
+      "C:case_04_original.png",
+      "C:case_04_camera_overlay.png"
+    ],
+    "body": "Scene-0969, frame 10, track 14. Original image and observed-object overlay display the selected tracked actor in its actual environment. The current image does not contain future state information; paths and scores are shown independently in the synchronized BEV panel."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Case 4: clear within the tested envelope",
+    "assets": [
+      "F:8H_case_04"
+    ],
+    "body": "Nominal minimum separation 35.57 m and minimum region distance 11.65 m exceed the assumed disk radius. Mean region area remains 842.45 m²; reference proxy is negative. This is a negative result within the modeled region and six evaluation instants, not a guarantee of actual safety."
+  },
+  {
+    "section": "09 / 8H — REAL CAMERA EVIDENCE",
+    "title": "Video provenance and reproducible media",
+    "assets": [
+      "T:media"
+    ],
+    "body": "Four raw and four corresponding annotated MP4 files reproduce 159 actual original camera keyframes at nominal 2 FPS. They are re-encoded keyframe sequences, not continuous sensor-recording or inference throughput benchmarks. Use camera-only and synchronized BEV videos for future review. The PDF contains stills instead of embedded video; full-resolution media, timestamps, source hashes and track/forecast manifests stay local."
+  },
+  {
+    "section": "10 / CLOSEOUT",
+    "title": "Numerical provenance and retained evidence",
+    "assets": [],
+    "body": "The 8A–8G outputs preserve raw CSV/NPZ, parameters, feature/history contracts, source hashes and per-row status/metrics; 8H review contains 557 inventoried files (262,048,228 bytes before the PDF). All 32 figures and 64 individually typeset equations are included; 12 earlier equation-card PNGs are archived as redundant layout assets, not printed as raster substitutes. Original JPEGs and lossless decoded PNGs represent the same source images. Project docs/V2/phase8_* checkpoints and src/v2/phase8* scripts provide reproducibility. No new experiments were performed for this document."
+  },
+  {
+    "section": "10 / CLOSEOUT",
+    "title": "Research disposition and limitations",
+    "assets": [],
+    "body": "The conditional propagated ellipse is the selected research uncertainty method. It passes numerical coverage and efficiency gates on the explicitly exposed transfer cohort, but strict independence is blocked. Reference surface-to-center mismatch, broad intervals, scarce positive actor pairs, repeated windows, no process-noise identification, constant-velocity mismatch, no actual footprint contact labels and no operational probability calibration remain unresolved. Neither nominal nor uncertainty-overlap rules are promoted for safety or vehicle control."
+  },
+  {
+    "section": "10 / CLOSEOUT",
+    "title": "Phase 9 handoff and future study",
+    "assets": [],
+    "body": "Phase 9 should test actual, synchronized actor and ego footprint motion in CARLA using simulator ground truth, varied scenarios and explicit event denominators. Verify contact/near-miss definitions, false alerts, missed events, timing and unknown status before any affirmative claim. Seek genuinely new recording-log-disjoint real data separately. Preserve at least representative raw and overlay clips per phase; a later curated ten-clips-per-phase review can be regenerated from archived sources. No Phase 9 implementation is included. Inspect licensing before public release; independent off-device backup remains outstanding."
+  }
+]

@@ -1,0 +1,774 @@
+{
+  "headline": {
+    "headers": [
+      "Key result",
+      "Frozen transfer evidence"
+    ],
+    "rows": [
+      [
+        "Joint uncertainty coverage",
+        "93.03% (7,892 supported windows)"
+      ],
+      [
+        "Selected mean region area",
+        "607.25 m²; 18.30% smaller than fixed ellipse"
+      ],
+      [
+        "Potential overlap false flags",
+        "4,413 / 7,872 reference-negative windows"
+      ],
+      [
+        "Decision",
+        "Uncertainty research candidate only; conflict rule not promoted"
+      ]
+    ],
+    "widths": [
+      0.43,
+      0.57
+    ]
+  },
+  "roadmap": {
+    "headers": [
+      "Phase",
+      "Research scope"
+    ],
+    "rows": [
+      [
+        "1",
+        "Semantic road and lane perception"
+      ],
+      [
+        "2",
+        "Calibration and metric geometry"
+      ],
+      [
+        "3",
+        "Occupancy and free-space reasoning"
+      ],
+      [
+        "4",
+        "Temporal tracking and identity association"
+      ],
+      [
+        "5",
+        "Persistent actor world state"
+      ],
+      [
+        "6",
+        "Metric motion and velocity estimation"
+      ],
+      [
+        "7",
+        "Trajectory prediction and future actor-state estimation"
+      ],
+      [
+        "8",
+        "Uncertainty propagation, TTC and predicted path conflicts (current)"
+      ],
+      [
+        "9",
+        "CARLA validation with simulator ground truth"
+      ],
+      [
+        "10",
+        "Personal / external generalization"
+      ],
+      [
+        "11",
+        "System-level ablations and evaluation"
+      ],
+      [
+        "12",
+        "Final report, integrated demo and defense"
+      ]
+    ],
+    "widths": [
+      0.13,
+      0.87
+    ]
+  },
+  "stages": {
+    "headers": [
+      "Experiment",
+      "Objective"
+    ],
+    "rows": [
+      [
+        "8A",
+        "Frozen source contract and eligibility"
+      ],
+      [
+        "8B",
+        "Current position / velocity uncertainty"
+      ],
+      [
+        "8C",
+        "Future uncertainty propagation and calibration"
+      ],
+      [
+        "8D",
+        "Relative geometry and TTC proxy"
+      ],
+      [
+        "8E",
+        "Time-matched ego-corridor proxy"
+      ],
+      [
+        "8F",
+        "Development ablation and selection"
+      ],
+      [
+        "8G",
+        "Frozen cross-phase transfer"
+      ],
+      [
+        "8H",
+        "Real-camera evidence and technical closeout"
+      ]
+    ],
+    "widths": [
+      0.18,
+      0.82
+    ]
+  },
+  "allocation": {
+    "headers": [
+      "Partition",
+      "Recording logs",
+      "Purpose"
+    ],
+    "rows": [
+      [
+        "Fit",
+        "8",
+        "Estimate scales and moments"
+      ],
+      [
+        "Calibration",
+        "4",
+        "Empirical quantiles"
+      ],
+      [
+        "Development",
+        "4",
+        "Compare and freeze candidate"
+      ],
+      [
+        "Transfer",
+        "14",
+        "No fitting; prior Phase 3 exposure"
+      ]
+    ],
+    "widths": [
+      0.31,
+      0.22,
+      0.47
+    ]
+  },
+  "eligibility": {
+    "headers": [
+      "Cohort",
+      "Scenes",
+      "Histories",
+      "Complete six queries",
+      "Supported"
+    ],
+    "rows": [
+      [
+        "Train (fit + cal)",
+        "194",
+        "29,764",
+        "24,812",
+        "15,238"
+      ],
+      [
+        "Development",
+        "19",
+        "3,073",
+        "2,568",
+        "1,398"
+      ],
+      [
+        "Transfer",
+        "113",
+        "15,307",
+        "12,937",
+        "7,892"
+      ]
+    ],
+    "widths": [
+      0.26,
+      0.12,
+      0.19,
+      0.22,
+      0.21
+    ]
+  },
+  "current": {
+    "headers": [
+      "Quantity / method",
+      "Dev coverage",
+      "Dev radius",
+      "Transfer coverage",
+      "Transfer radius"
+    ],
+    "rows": [
+      [
+        "Position fixed",
+        "94.17%",
+        "15.219",
+        "94.09%",
+        "15.219"
+      ],
+      [
+        "Position conditioned",
+        "93.48%",
+        "12.501",
+        "91.48%",
+        "12.798"
+      ],
+      [
+        "Velocity fixed",
+        "89.92%",
+        "4.635",
+        "91.00%",
+        "4.635"
+      ],
+      [
+        "Velocity conditioned",
+        "88.42%",
+        "4.377",
+        "89.91%",
+        "4.455"
+      ]
+    ],
+    "widths": [
+      0.31,
+      0.17,
+      0.17,
+      0.18,
+      0.17
+    ]
+  },
+  "ablation": {
+    "headers": [
+      "Method",
+      "Joint cov.",
+      "Mean area m²",
+      "Worst group",
+      "Qualified"
+    ],
+    "rows": [
+      [
+        "Fixed circle",
+        "93.56%",
+        "1,513.15",
+        "80.14%",
+        "No"
+      ],
+      [
+        "Fixed propagated ellipse",
+        "94.21%",
+        "743.12",
+        "87.80%",
+        "Reference"
+      ],
+      [
+        "Conditioned circle",
+        "90.70%",
+        "1,290.35",
+        "77.78%",
+        "No"
+      ],
+      [
+        "Conditioned propagated ellipse",
+        "93.20%",
+        "603.68",
+        "88.89%",
+        "Yes"
+      ],
+      [
+        "Conditioned empirical ellipse",
+        "93.06%",
+        "610.35",
+        "88.89%",
+        "Yes"
+      ]
+    ],
+    "widths": [
+      0.39,
+      0.15,
+      0.17,
+      0.16,
+      0.13
+    ]
+  },
+  "future_dev": {
+    "headers": [
+      "Method",
+      "All-six pointwise",
+      "Joint-band coverage",
+      "Mean joint area m²"
+    ],
+    "rows": [
+      [
+        "Fixed circle",
+        "88.91%",
+        "93.56%",
+        "1,513.15"
+      ],
+      [
+        "Fixed propagated ellipse",
+        "89.34%",
+        "94.21%",
+        "743.12"
+      ]
+    ],
+    "widths": [
+      0.34,
+      0.22,
+      0.22,
+      0.22
+    ]
+  },
+  "ttc_dev": {
+    "headers": [
+      "Method",
+      "TP",
+      "FP",
+      "FN",
+      "TN",
+      "Both ≤3 s",
+      "MAE (s)"
+    ],
+    "rows": [
+      [
+        "Disk entry",
+        "3",
+        "4",
+        "0",
+        "1,720",
+        "3",
+        "0.375"
+      ],
+      [
+        "Radial vs. disk",
+        "3",
+        "418",
+        "0",
+        "1,306",
+        "3",
+        "0.417"
+      ]
+    ],
+    "widths": [
+      0.29,
+      0.1,
+      0.1,
+      0.1,
+      0.13,
+      0.14,
+      0.14
+    ]
+  },
+  "ttc_transfer": {
+    "headers": [
+      "Method",
+      "TP",
+      "FP",
+      "FN",
+      "TN",
+      "Both ≤3 s",
+      "MAE (s)"
+    ],
+    "rows": [
+      [
+        "Disk entry",
+        "6",
+        "115",
+        "16",
+        "9,468",
+        "6",
+        "0.407"
+      ],
+      [
+        "Radial vs. disk",
+        "13",
+        "1,731",
+        "9",
+        "7,852",
+        "13",
+        "0.382"
+      ]
+    ],
+    "widths": [
+      0.29,
+      0.1,
+      0.1,
+      0.1,
+      0.13,
+      0.14,
+      0.14
+    ]
+  },
+  "corridor_dev": {
+    "headers": [
+      "Proxy rule",
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "rows": [
+      [
+        "Nominal",
+        "1",
+        "2",
+        "0",
+        "1,395"
+      ],
+      [
+        "Circle potential",
+        "1",
+        "916",
+        "0",
+        "481"
+      ],
+      [
+        "Ellipse outer potential",
+        "1",
+        "1,056",
+        "0",
+        "341"
+      ],
+      [
+        "Containment sufficient",
+        "0",
+        "0",
+        "1",
+        "1,397"
+      ],
+      [
+        "Spatial corridor (different proxy)",
+        "1",
+        "15",
+        "0",
+        "1,382"
+      ]
+    ],
+    "widths": [
+      0.46,
+      0.12,
+      0.14,
+      0.12,
+      0.16
+    ]
+  },
+  "geomdev": {
+    "headers": [
+      "Proxy rule",
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "rows": [
+      [
+        "Fixed ellipse outer",
+        "1",
+        "1,056",
+        "0",
+        "341"
+      ],
+      [
+        "Fixed ellipse exact",
+        "1",
+        "889",
+        "0",
+        "508"
+      ],
+      [
+        "Conditioned ellipse outer",
+        "1",
+        "1,033",
+        "0",
+        "364"
+      ],
+      [
+        "Conditioned ellipse exact",
+        "1",
+        "839",
+        "0",
+        "558"
+      ],
+      [
+        "Conditioned containment",
+        "0",
+        "0",
+        "1",
+        "1,397"
+      ]
+    ],
+    "widths": [
+      0.46,
+      0.12,
+      0.14,
+      0.12,
+      0.16
+    ]
+  },
+  "transfer": {
+    "headers": [
+      "Transfer count",
+      "Value"
+    ],
+    "rows": [
+      [
+        "Scenes / recording logs",
+        "113 / 14"
+      ],
+      [
+        "CAM_FRONT keyframes",
+        "4,538"
+      ],
+      [
+        "Velocity histories / labels",
+        "15,307 / 9,605"
+      ],
+      [
+        "Position reference labels",
+        "9,611"
+      ],
+      [
+        "Complete six-query windows",
+        "12,937"
+      ],
+      [
+        "Reference-supported / unsupported",
+        "7,892 / 5,045"
+      ],
+      [
+        "Unique supported scene/actor pairs",
+        "1,099"
+      ]
+    ],
+    "widths": [
+      0.61,
+      0.39
+    ]
+  },
+  "future_transfer": {
+    "headers": [
+      "Method",
+      "Joint cov.",
+      "Mean area m²",
+      "3 s cov.",
+      "3 s area m²"
+    ],
+    "rows": [
+      [
+        "Fixed circle",
+        "94.54%",
+        "1,513.15",
+        "97.40%",
+        "2,086.99"
+      ],
+      [
+        "Fixed propagated ellipse",
+        "94.17%",
+        "743.30",
+        "96.49%",
+        "1,058.21"
+      ],
+      [
+        "Conditioned propagated ellipse",
+        "93.03%",
+        "607.25",
+        "95.21%",
+        "827.20"
+      ]
+    ],
+    "widths": [
+      0.34,
+      0.15,
+      0.17,
+      0.15,
+      0.19
+    ]
+  },
+  "gates": {
+    "headers": [
+      "Frozen gate",
+      "Observed",
+      "Result"
+    ],
+    "rows": [
+      [
+        "Aggregate joint ≥88%",
+        "93.03%",
+        "Pass"
+      ],
+      [
+        "Supported subgroup ≥80%",
+        "87.38%",
+        "Pass"
+      ],
+      [
+        "Area ratio ≤0.90",
+        "0.8170",
+        "Pass"
+      ],
+      [
+        "At least 4 recording logs",
+        "14 transfer logs",
+        "Numeric pass"
+      ],
+      [
+        "At least 30 positive unique pairs",
+        "11",
+        "Fail"
+      ],
+      [
+        "At least 4 positive logs",
+        "8",
+        "Pass"
+      ],
+      [
+        "Strict independent recording logs",
+        "0 certified fresh",
+        "Fail"
+      ]
+    ],
+    "widths": [
+      0.53,
+      0.28,
+      0.19
+    ]
+  },
+  "conflict_transfer": {
+    "headers": [
+      "Proxy rule",
+      "TP",
+      "FP",
+      "FN",
+      "TN"
+    ],
+    "rows": [
+      [
+        "Nominal",
+        "11",
+        "87",
+        "9",
+        "7,785"
+      ],
+      [
+        "Selected exact region",
+        "20",
+        "4,413",
+        "0",
+        "3,459"
+      ],
+      [
+        "Selected outer disk",
+        "20",
+        "5,844",
+        "0",
+        "2,028"
+      ],
+      [
+        "Containment sufficient",
+        "0",
+        "0",
+        "20",
+        "7,872"
+      ]
+    ],
+    "widths": [
+      0.46,
+      0.12,
+      0.14,
+      0.12,
+      0.16
+    ]
+  },
+  "cases": {
+    "headers": [
+      "Scene / frame / ID",
+      "Proxy case",
+      "Min. nominal m",
+      "Mean area m²"
+    ],
+    "rows": [
+      [
+        "scene-0221 / 23 / 3",
+        "Nominal true positive",
+        "0.86",
+        "222.70"
+      ],
+      [
+        "scene-0928 / 28 / 33",
+        "Nominal miss; potential positive",
+        "4.11",
+        "496.21"
+      ],
+      [
+        "scene-1073 / 17 / 1",
+        "Potential false flag",
+        "9.53",
+        "225.63"
+      ],
+      [
+        "scene-0969 / 10 / 14",
+        "Clear; reference negative",
+        "35.57",
+        "842.45"
+      ]
+    ],
+    "widths": [
+      0.29,
+      0.36,
+      0.17,
+      0.18
+    ]
+  },
+  "media": {
+    "headers": [
+      "Scene / actor",
+      "Original keyframes",
+      "Raw MP4",
+      "Annotated MP4"
+    ],
+    "rows": [
+      [
+        "scene-0221 / 3",
+        "39",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "scene-0928 / 33",
+        "40",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "scene-1073 / 1",
+        "40",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "scene-0969 / 14",
+        "40",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "widths": [
+      0.39,
+      0.25,
+      0.18,
+      0.18
+    ]
+  }
+}
