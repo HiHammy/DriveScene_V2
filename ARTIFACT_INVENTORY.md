@@ -8,7 +8,7 @@
 - [Report verification index](docs/REPORT_INDEX.csv) — all eleven original PDFs, byte-verified.
 
 ## Code audit
-The scoped audit compared exact Git blob identities of 693 distinct source/config contents across 31 named Windows evidence folders, recognized loose DriveScene download scripts and the WSL project worktree source directories. 653 are in the canonical tree; 692 are in a GitHub branch-tip snapshot after the archive update. 1 remain unmatched. Older V1-era source remains in historical branches rather than cluttering active V2. This is not a promise that a dependency, external drive, device or uninspected directory contains no additional source.
+The scoped audit compared exact Git blob identities of 693 distinct source/config contents across 31 named Windows evidence folders, recognized loose DriveScene download scripts and the WSL project worktree source directories. 654 are in the canonical tree; all 693 are in a GitHub branch-tip snapshot after the archive update. No source/config content in the scoped inventory remains unmatched. Older V1-era source remains in historical branches rather than cluttering active V2. This is not a promise that a dependency, external drive, device or uninspected directory contains no additional source.
 
 ## Windows evidence (31 named project folders under Downloads)
 
