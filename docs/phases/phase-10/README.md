@@ -10,6 +10,10 @@
 
 **What this does not prove:** No independent Tesla labels, calibrated physical trajectory or road-readiness; private footage remains local.
 
+## Study
+
+[Open the dedicated study guide (30 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 228 original page positions. Public edition with protected/private visuals withheld; full unredacted original is local.
 - [Historical project log](Project_Log.md)

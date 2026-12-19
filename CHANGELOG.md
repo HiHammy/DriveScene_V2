@@ -7,3 +7,8 @@
 - Added a curated snapshot of Phase 9–11 research code/configuration, public protocols and selected evidence. Original experimental worktrees were not modified. Intermediate private local commit history was not pushed wholesale.
 - Published public editions of reports where necessary; full originals and private Tesla evidence remain local. No new research, training, promotion or safety claim.
 - Verified PDF count and hashes, navigation links, source syntax, and portable AB08 summary arithmetic.
+
+## 2026-12-19 — Active-study lesson guides
+
+- Added 11 completed-phase study guides (15–30 minutes each), plus Phase 12 preparation; each has mathematical intuition, worked examples, retrieval practice, answers and physical report page references.
+- Mirrored lessons and study navigation locally; existing PDFs unchanged. Privacy policy for report imagery unchanged pending owner decision.

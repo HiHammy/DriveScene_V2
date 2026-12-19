@@ -10,5 +10,9 @@
 
 **What this does not prove:** No end-to-end deployment readiness or safety certification.
 
+## Study
+
+[Open the dedicated study guide (15 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 No final deliverables are claimed; do not interpret prior-phase closure as full Phase 12 completion.

@@ -4,22 +4,24 @@ Independent camera-centric perception research by **Michael Arrant**. DriveScene
 
 Start with a phase guide, then open its technical report. Phases 1–11 are documented research investigations; Phase 12 is not declared complete.
 
+Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minute lesson per phase.
+
 ## Research phases and reports
 
-| Phase | Research area | Guide | PDF |
-|---:|---|---|---|
-| 1 | Semantic perception | [Guide](docs/phases/phase-01/README.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) |
-| 2 | Metric geometry and depth | [Guide](docs/phases/phase-02/README.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) |
-| 3 | Occupancy evidence | [Guide](docs/phases/phase-03/README.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) |
-| 4 | Temporal object tracking | [Guide](docs/phases/phase-04/README.md) | [PDF · 96 pages](docs/phases/phase-04/Technical_Report.pdf) |
-| 5 | Persistent state | [Guide](docs/phases/phase-05/README.md) | [PDF · 87 pages](docs/phases/phase-05/Technical_Report.pdf) |
-| 6 | Causal velocity | [Guide](docs/phases/phase-06/README.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) |
-| 7 | Future trajectories | [Guide](docs/phases/phase-07/README.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) |
-| 8 | Uncertainty regions | [Guide](docs/phases/phase-08/README.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) |
-| 9 | Simulation transfer | [Guide](docs/phases/phase-09/README.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
-| 10 | Real-world transfer | [Guide](docs/phases/phase-10/README.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
-| 11 | Cross-phase evidence synthesis | [Guide](docs/phases/phase-11/README.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
-| 12 | Integration and reproducibility | [Guide](docs/phases/phase-12/README.md) | Not final |
+| Phase | Research area | Quick guide | Study guide | PDF |
+|---:|---|---|---|---|
+| 1 | Semantic perception | [Guide](docs/phases/phase-01/README.md) | [Study · 15 min](docs/phases/phase-01/Study_Guide.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) |
+| 2 | Metric geometry and depth | [Guide](docs/phases/phase-02/README.md) | [Study · 18 min](docs/phases/phase-02/Study_Guide.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) |
+| 3 | Occupancy evidence | [Guide](docs/phases/phase-03/README.md) | [Study · 18 min](docs/phases/phase-03/Study_Guide.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) |
+| 4 | Temporal object tracking | [Guide](docs/phases/phase-04/README.md) | [Study · 25 min](docs/phases/phase-04/Study_Guide.md) | [PDF · 96 pages](docs/phases/phase-04/Technical_Report.pdf) |
+| 5 | Persistent state | [Guide](docs/phases/phase-05/README.md) | [Study · 15 min](docs/phases/phase-05/Study_Guide.md) | [PDF · 87 pages](docs/phases/phase-05/Technical_Report.pdf) |
+| 6 | Causal velocity | [Guide](docs/phases/phase-06/README.md) | [Study · 20 min](docs/phases/phase-06/Study_Guide.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) |
+| 7 | Future trajectories | [Guide](docs/phases/phase-07/README.md) | [Study · 25 min](docs/phases/phase-07/Study_Guide.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) |
+| 8 | Uncertainty regions | [Guide](docs/phases/phase-08/README.md) | [Study · 25 min](docs/phases/phase-08/Study_Guide.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) |
+| 9 | Simulation transfer | [Guide](docs/phases/phase-09/README.md) | [Study · 25 min](docs/phases/phase-09/Study_Guide.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
+| 10 | Real-world transfer | [Guide](docs/phases/phase-10/README.md) | [Study · 30 min](docs/phases/phase-10/Study_Guide.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
+| 11 | Cross-phase evidence synthesis | [Guide](docs/phases/phase-11/README.md) | [Study · 20 min](docs/phases/phase-11/Study_Guide.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
+| 12 | Integration and reproducibility | [Guide](docs/phases/phase-12/README.md) | [Study · 15 min](docs/phases/phase-12/Study_Guide.md) | Not final |
 
 ## Repository map
 

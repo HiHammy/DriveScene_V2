@@ -10,6 +10,10 @@
 
 **What this does not prove:** Rendered/sparse reference support does not establish dense occupancy or safety.
 
+## Study
+
+[Open the dedicated study guide (25 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 140 original page positions. Research report.
 - [Historical project log](Project_Log.md)

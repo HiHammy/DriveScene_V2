@@ -10,6 +10,10 @@
 
 **What this does not prove:** Not a calibrated multimodal trajectory planner; absolute error also inherits the initial localization error.
 
+## Study
+
+[Open the dedicated study guide (25 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 81 original page positions. Research report.
 - [Historical project log](Project_Log.md)

@@ -10,6 +10,10 @@
 
 **What this does not prove:** A retained hypothesis is not confirmation of actor existence or an independently calibrated probability.
 
+## Study
+
+[Open the dedicated study guide (15 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 87 original page positions. Research report.
 - [Historical project log](Project_Log.md)

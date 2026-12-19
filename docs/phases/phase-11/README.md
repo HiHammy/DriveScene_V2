@@ -10,6 +10,10 @@
 
 **What this does not prove:** No independent new cohort/model training, causal proof for all failure mechanisms or full pipeline reproducibility.
 
+## Study
+
+[Open the dedicated study guide (20 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 142 original page positions. Public edition with protected/private visuals withheld; full unredacted original is local.
 - [Historical project log](Project_Log.md)

@@ -10,6 +10,10 @@
 
 **What this does not prove:** Conditional reference support; no universal physical velocity accuracy. The scaling addendum is included in the canonical 116-page report.
 
+## Study
+
+[Open the dedicated study guide (20 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 116 original page positions. Research report.
 - [Historical project log](Project_Log.md)

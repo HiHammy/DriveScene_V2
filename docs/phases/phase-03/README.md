@@ -10,6 +10,10 @@
 
 **What this does not prove:** Sparse reference support cannot certify dense traversability or collision risk.
 
+## Study
+
+[Open the dedicated study guide (18 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
+
 ## Evidence and navigation
 - [Technical report (PDF)](Technical_Report.pdf) — 29 original page positions. Research report.
 - [Historical project log](Project_Log.md)
