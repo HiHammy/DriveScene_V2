@@ -1,0 +1,28 @@
+% Backproject the measured image point; surface proxy, not centroid.
+\[\mathbf{p}_c= z K^{-1}[u,v,1]^T\]
+% Camera to ego to global with supplied dataset poses.
+\[\mathbf{p}_g=R_{ge}(R_{ec}\mathbf{p}_c+\mathbf{t}_{ec})+\mathbf{t}_{ge}\]
+% Current ego-relative representation; stationary global proxy.
+\[\mathbf{p}_e=R_{ge}^{T}(\mathbf{p}_g-\mathbf{t}_{ge})\]
+% Actual seconds, not frame count.
+\[a_t=t-t_{\mathrm{last\ observed}}\]
+% Fixed lifetime for missing actors. Current observations are retained.
+\[\mathrm{emit}_t=\mathbb{1}[a_t\leq\tau]\]
+% Heuristic random-walk covariance proxy; not calibrated.
+\[P_{t|t-1}=P_{t-1}+q\Delta t I\]
+% Stationary smoothing candidate; rejected on development.
+\[K_t=P_{t|t-1}(P_{t|t-1}+R_t)^{-1}\]
+% Rejected smoothing variant; not used by selected MLP.
+\[\hat{x}_t=\hat{x}_{t|t-1}+K_t(z_t-\hat{x}_{t|t-1})\]
+% Heuristic score; not existence probability.
+\[s=c\,e^{-a/1.5}(1-e^{-h})\]
+% Selected learned relevance gate; threshold frozen on development.
+\[p_{\theta}(x)=\sigma(f_{\theta}(x)),\quad \mathrm{keep}=\mathbb{1}[p_{\theta}(x)\geq0.2]\]
+% Weighted binary cross-entropy on anchored labels only.
+\[\mathcal{L}=-w_+ y\log p-(1-y)\log(1-p)\]
+% Relative supported emission retention.
+\[R=\frac{N_{\mathrm{supported,\ learned}}}{N_{\mathrm{supported,\ TTL2}}}\]
+% Annotation absent plus unanchored; not false-positive truth.
+\[D=1-\frac{N_{\mathrm{unsupported,\ learned}}}{N_{\mathrm{unsupported,\ TTL2}}}\]
+% Image-plane span at predicted depth, not physical dimensions.
+\[w_{\mathrm{proxy}}=\frac{(u_2-u_1)z}{f_x},\quad h_{\mathrm{proxy}}=\frac{(v_2-v_1)z}{f_y}\]

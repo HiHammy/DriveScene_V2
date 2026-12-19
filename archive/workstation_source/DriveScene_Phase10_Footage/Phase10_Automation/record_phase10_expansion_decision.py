@@ -1,0 +1,29 @@
+from pathlib import Path
+root=Path.home()/'DriveScene-phase10'
+docs=root/'docs/V2'
+decision=docs/'phase10_post_pilot_decision_record.md'
+decision.write_text("""# Phase 10 — post-pilot decision record (2026-12-18, Central)
+
+## Decision point: preserve the original baseline, expand before final reporting
+The original Phase 10 (10A–F) and expanded diagnostic work (10G–N) are technically complete at baseline commit a03de42f94a99b2d7c909eda71af6f35eef1cb19. The original artifacts, 30 selected camera windows (22 roadway and 8 controls), 1,500 original 2 Hz observations, corrected source-aligned expanded evidence, separate primary/supplement cohorts, and 54 numbered review figures are preserved. The technical closeout is **NO_PROMOTION**: no independent human ground truth, validated Tesla camera calibration, or synchronized metric reference. The inspected 30 clips are development evidence going forward, not a new untouched holdout.
+
+## Why the research direction changed
+Michael reviewed the Phase 10 preliminary results and approved continuing research rather than treating the original result as the final phase. Perception transferred to real Tesla footage, but motion observability, geometry, trajectory forecasting, robustness, and reference/calibration limitations remain important research problems. The current windows are too limited in diversity and independent support to establish broad generalization. The owner already has approximately 70 GB of local personal Tesla footage, which should be quality-screened for duplicates, repeated routes and unusable conditions before additional model development. Phase 9 is accurately described as controlled simulation-based validation and failure analysis of a camera-centric autonomous perception pipeline; CARLA is useful for controlled references and hypotheses, not automatically the best source for indiscriminate training.
+
+## Why the PDF was deferred
+A final Phase 10 PDF would prematurely close the phase and spend limited reasoning/usage on a report that would immediately require major revision. Preserve original experiment artifacts, results, code, protocols, hashes and figures. The eventual PDF must explicitly document this decision point, original pilot baseline, why the approach changed, later dataset selection, algorithm and training ablations, independent holdout definitions, negative results, before-and-after comparisons, and remaining scientific limitations. This is an intentional decision to improve research quality, not a loss of evidence or omission of the pilot.
+
+## Approved roadmap and authorization boundary
+Owner approved the five coordinated workstreams described in phase10_next_work_plan.md: A quality-screen existing Tesla footage; B controlled BDD100K learning-curve improvement; C targeted supervised nuScenes geometry/motion/forecasting; D selective CARLA reproduction/diagnostics/synthetic trials; E Tesla-domain learning after appropriate split/supervision gates. Public Tesla downloads deferred. Prior plan commit d11c75d. The owner's approval of the roadmap is recorded. The owner wants one explicit GO for the entire coordinated, multi-hour unattended campaign, not a confirmation at every successfully completed job; the immediate-launch cue was not issued in this discussion. Await GO before starting research workloads, activating a watchdog or scheduling monitoring. After GO, proceed through eligible, validated jobs without unnecessary confirmations; scope remains bounded by available disk/GPU/CPU, data privacy, scientific protocol and normal usage/availability. Checkpoint progress, report job status, ETA from measured throughput, retries/fixes and blockers. Do not bypass usage limits, start unrelated jobs or silently alter metrics/splits. Persistent scientific/data integrity blockers pause the affected workstream; independent approved jobs may continue. No guarantee every workstream will finish in eight hours.
+
+## Documentation contract
+Before launch: freeze scope, input/model/code hashes, resource budget and success gates. Each stage must document its hypothesis and why chosen, exact input/cohort/split, parameters and runtime, changed code, artifact/log locations, verification, results and limitations, and next decision. Append failures as well as successes, separate infrastructure-only fixes from changed scientific protocols, preserve prior runs, never silently overwrite completed artifacts. Keep the project log and separate machine-readable status/receipts synchronized. Final PDF remains deferred until the expanded results can be interpreted responsibly.
+""",encoding='utf-8')
+log=docs/'phase10_project_log.md'
+marker='## Explicit Phase 10 post-pilot decision and roadmap approval — 2026-12-18'
+old=log.read_text(encoding='utf-8')
+if marker not in old:
+    with log.open('a',encoding='utf-8') as h:
+        h.write('\n\n'+marker+'\nMichael approved the proposed five-workstream research roadmap after review of the technically complete 10A–N pilot. We deliberately preserve the original baseline at a03de42, retain NO_PROMOTION scientific limits, classify inspected clips as development evidence, and extend Phase 10 before writing the final PDF. The report is deferred to preserve usage and avoid rewriting a premature closeout; eventual report must explicitly explain this decision and include the frozen baseline against expanded results. See [phase10_post_pilot_decision_record.md](phase10_post_pilot_decision_record.md) for rationale, approved scope, and ongoing evidence/documentation contract. Approval of the roadmap is not immediate launch; owner intends a single explicit GO covering the coordinated multi-hour unattended campaign, not approval for each job. No research processing, training, watchdog, or monitoring started during this documentation turn.\n')
+print('Decision:',decision)
+print('Log:',log)

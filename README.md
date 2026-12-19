@@ -34,6 +34,7 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 - **[Editable report sources](REPORT_SOURCES.md)** — report-building Python and LaTeX source organized by phase.
 - **docs/phases/** — canonical phase-by-phase guides, reports and selected evidence.
 - **docs/V2/** — historical protocol/compatibility paths retained for code and results; see [archive notes](docs/V2/README.md).
+- **[Historical workstation source archive](archive/workstation_source/README.md)** — local-only research utilities preserved separately from active code.
 - **src/v2/** — research implementations, experiment scripts and diagnostic tools; shared baseline helpers remain in src/.
 - **configs/v2/** — experiment configuration; **scripts/** — run/utility scripts.
 - **[Reproducibility](REPRODUCIBILITY.md)** — a dependency-light arithmetic replay and explicit limitations.
