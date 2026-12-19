@@ -23,5 +23,5 @@ No final deliverables are claimed; do not interpret prior-phase closure as full 
 
 ## Source and numerical evidence
 
-- [Phase-specific source code and configuration](Source_Code.md)
-- [Numerical data and results](Data_and_Results.md)
+- [Source code](Source_Code.md)
+- [Raw data (numerical data, plot inputs and results)](Data_and_Results.md)

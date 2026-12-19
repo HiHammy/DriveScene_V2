@@ -19,12 +19,12 @@
 [Open screenshots, figures and annotated videos](Visuals.md).
 
 ## Evidence and navigation
-- [Editable report-building source](Report_Source.md)
+- [PDF generation code](Report_Source.md) — scripts and editable files used to build the report.
 - [Technical report (PDF)](Technical_Report.pdf) — 228 original page positions. Full original report, including its original figures.
 - [Historical project log](Project_Log.md)
-- [Phase-specific source code and configuration](Source_Code.md) — file-by-file purpose, interface and research roles.
-- [Numerical data, plot inputs and results](Data_and_Results.md) — exact preserved evidence and links.
-- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+- [Source code](Source_Code.md) — file-by-file purpose, interface and research roles.
+- [Raw data (numerical data, plot inputs and results)](Data_and_Results.md) — saved experimental measurements and plot inputs; raw sensor recordings are not included.
+- [Experiment comparison summary](../phase-11/evidence/selected_controlled_ablation_register.csv) — selected controlled comparisons from across the research phases; aggregate results, not separate raw trials.
 - [Final research disposition](../../V2/phase10_final_research_disposition.md)
 
 - [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.
