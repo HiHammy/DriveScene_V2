@@ -1,0 +1,53 @@
+\section{AB01: depth calibration and range effects}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+The purpose of depth calibration is to transform relative predictions into useful metric measurements when camera and reference geometry permit. The controlled historical comparison uses raw versus adapted depth over two frozen nuScenes mini scenes, 81 frames and 212,778 projected LiDAR points. Points share scenes and image pixels, so the large point count is not independent statistical sample size. Aggregated raw measurements are available; complete matched per-pixel residual arrays for this historical cohort are not established.
+
+\begin{equation}
+\mathrm{MAE}_{\mathrm{point}}=\frac{\sum_b N_b\bar e_b}{\sum_bN_b},\qquad
+\mathrm{MAE}_{\mathrm{bin}}=\frac{1}{B}\sum_b\bar e_b
+\end{equation}
+Point weighting emphasizes the frequent range bins; equal-bin aggregation gives equal influence to each supported bin. Both should accompany the overall error.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{Range (m)} & \textbf{LiDAR points} & \textbf{Raw MAE (m)} & \textbf{Adapted MAE (m)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Range (m)} & \textbf{LiDAR points} & \textbf{Raw MAE (m)} & \textbf{Adapted MAE (m)} \\
+\midrule
+\endhead
+\midrule\multicolumn{4}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+1--10 & 102,541 & 3.023 & 0.769 \\
+10--20 & 57,595 & 5.354 & 2.792 \\
+20--40 & 35,453 & 5.368 & 4.633 \\
+40--60 & 13,792 & 9.926 & 10.950 \\
+60--80 & 3,397 & 16.934 & 15.554 \\
+Point-weighted & 212,778 & 4.714 & 2.856 \\
+Equal-bin & 5 bins & 8.121 & 6.940 \\
+\end{longtable}\endgroup
+The global point-weighted MAE improvement is approximately 39.4\%, but the equal-range-bin improvement is approximately 14.6\%. The 40--60 m bin actually regresses by about 1.024 m. Internal development comparisons were kept separate: raw, scale-only, scale-plus-offset and monotonic calibration used 244,639 points, and development was used for selection rather than merged into the holdout. The monotonic development model achieved 4.583 m versus raw 6.015 m, while the simple scale and offset variants were worse. Further Phase 9 near-versus-far tradeoffs reinforce the need for range-conditioned validation.
+
+Decision: keep calibrated metric interfaces as research inputs only when calibration and reference support are available. Do not claim metric Tesla range or a uniformly accurate monocular depth estimator.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M002_phase_2_holdout_depth_error_by_range.png}}
+\par\smallskip\raggedright\small\textbf{Figure F002: Phase 2 --- Holdout depth error by range.} Two historical holdout scenes; projected LiDAR points are correlated.
+
+{\footnotesize\textcolor{muted}{Source: F02\_\allowbreak{}\allowbreak{}depth\_\allowbreak{}\allowbreak{}range.png, phase2\_\allowbreak{}\allowbreak{}summary.json\allowbreak{}. Original ID: M002. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M003_phase_2_aggregation_changes_the_apparent_benefit.png}}
+\par\smallskip\raggedright\small\textbf{Figure F003: Phase 2 --- Aggregation changes the apparent benefit.} Point-weighted and equal-range-bin averages answer different questions.
+
+{\footnotesize\textcolor{muted}{Source: F03\_\allowbreak{}\allowbreak{}depth\_\allowbreak{}\allowbreak{}aggregation.png, phase2\_\allowbreak{}\allowbreak{}summary.json\allowbreak{}. Original ID: M003. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase2\_\allowbreak{}summary.json; phase2\_\allowbreak{}holdout\_\allowbreak{}depth\_\allowbreak{}bin\_\allowbreak{}comparison.csv; phase2\_\allowbreak{}aggregation\_\allowbreak{}parity.csv; phase2\_\allowbreak{}development\_\allowbreak{}calibration\_\allowbreak{}comparison.csv; Phase2 project log..}}

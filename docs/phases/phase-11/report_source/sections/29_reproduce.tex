@@ -1,0 +1,33 @@
+\section{11E: reproducibility, artifacts and report navigation}
+{\small\textcolor{accent}{Documentation and archive}}\par\medskip
+The Phase 11 checkpoint is retained locally on the workstation in DriveScene\_\allowbreak{}Phase11\_\allowbreak{}Audit/\allowbreak{}Final\_\allowbreak{}Synthesis\_\allowbreak{}20261218\_\allowbreak{}v4. Its Python generators, intermediate failed attempts, numeric tables, source manifests, exact case register, output manifests, report draft and technical receipts remain available. The phase logs are stored in the project repository. The expanded individual atlas keeps unmodified historical assets separate from newly derived PNG plots with source paths, SHA-256, dimensions, caption and interpretation. All atlas figure IDs are stable; captions in the report identify the source and limitations. Large or densely detailed figures should also be viewed as their native PNG.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{File / location} & \textbf{Purpose} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{File / location} & \textbf{Purpose} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+analysis\_\allowbreak{}input\_\allowbreak{}manifest.csv\allowbreak{}, historical\_\allowbreak{}hash\_\allowbreak{}rechecks.csv\allowbreak{} & Source paths, byte counts and expected/\allowbreak{}current digest checks. \\
+master\_\allowbreak{}ablation\_\allowbreak{}matrix.csv\allowbreak{} + historical matched contrasts & Structured quantitative comparison records, not independent experiments. \\
+selected\_\allowbreak{}controlled\_\allowbreak{}ablation\_\allowbreak{}register.csv\allowbreak{} & Ten principal comparisons and engineering dispositions. \\
+cross\_\allowbreak{}phase\_\allowbreak{}failure\_\allowbreak{}evidence\_\allowbreak{}register.csv\allowbreak{}, targeted\_\allowbreak{}case\_\allowbreak{}review\_\allowbreak{}register.csv\allowbreak{} & Unit-aware failure and contextual review index. \\
+trajectory\_\allowbreak{}error\_\allowbreak{}reconciliation.csv\allowbreak{}, measurement\_\allowbreak{}truth\_\allowbreak{}* & Exact decomposition and reference sensitivity. \\
+metric\_\allowbreak{}forecast\_\allowbreak{}leave\_\allowbreak{}one\_\allowbreak{}log\_\allowbreak{}out.csv\allowbreak{}, tesla\_\allowbreak{}forecast\_\allowbreak{}weight\_\allowbreak{}sensitivity.csv\allowbreak{} & Matched forecast robustness diagnostics. \\
+cadence\_\allowbreak{}quality\_\allowbreak{}weight\_\allowbreak{}sensitivity.csv\allowbreak{}, cadence\_\allowbreak{}timing\_\allowbreak{}pair\_\allowbreak{}reconciliation.csv\allowbreak{} & Quality aggregation and scoped timing separately. \\
+architecture\_\allowbreak{}decision\_\allowbreak{}register.csv\allowbreak{}, research\_\allowbreak{}gap\_\allowbreak{}register.csv\allowbreak{} & Component decisions and research boundary. \\
+phase11\_\allowbreak{}checkpoint\_\allowbreak{}receipt.json\allowbreak{}, final\_\allowbreak{}checkpoint\_\allowbreak{}manifest.csv\allowbreak{} & Pre-report numerical checkpoint and local file integrity. \\
+main.tex\allowbreak{}, sections/\allowbreak{}, preamble.tex\allowbreak{} & Editable modular LaTeX report source. \\
+pdf\_\allowbreak{}figure\_\allowbreak{}page\_\allowbreak{}index.csv\allowbreak{}, figure\_\allowbreak{}manifest.csv\allowbreak{} & Exact report page and individual atlas path for every included figure. \\
+\end{longtable}\endgroup
+For a targeted text revision, edit the corresponding LaTeX section file and recompile main.tex\allowbreak{} with the retained preamble and adjacent atlas. The report generator is also saved for reproducibility; do not rerun the initial generator over manually revised section files unless deliberately regenerating them. The Markdown companion contains the same initial section material and figure references; after any later direct source edit it must be synchronized before a new release. LaTeX recompilation is not a rerun of the research experiments.
+
+No private Tesla footage or underlying personal camera archive was publicly uploaded. The report is local research documentation. Reference/\allowbreak{}label limitations, prior log exposure, target support and exact dataset-specific deployment boundaries remain explicit. The appendix organizes the remaining selected figures by their evidence family. It is not new experimental activity.
+
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase11\_\allowbreak{}project\_\allowbreak{}log.md; phase11\_\allowbreak{}checkpoint\_\allowbreak{}receipt.json; final\_\allowbreak{}checkpoint\_\allowbreak{}manifest.csv; figure atlas verification and generated report receipts..}}

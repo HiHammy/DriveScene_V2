@@ -1,0 +1,36 @@
+\section{What the other historical Phase 10 comparisons add}
+{\small\textcolor{accent}{11B: supplementary evidence}}\par\medskip
+The 330 supplementary comparison rows preserve variation in the post-pilot experiments, rather than collapsing the historical work into the three final workstreams. The matched historical summary families include LK versus ORB/\allowbreak{}SIFT, accepted pairs and common held-out residuals, matched low-frequency 8 Hz down to 0.5 Hz, mixed detector and state rates, common-anchor forecast methods, and the Kalman regression history. The summary index records all six sources and schemas.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Family} & \textbf{Valid comparison} & \textbf{Invalid overreach} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Family} & \textbf{Valid comparison} & \textbf{Invalid overreach} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Motion estimation & Acceptance coverage or residual on common accepted pairs & Metric ego pose or unconditioned best method from each method's own accepted support \\
+Low cadence & Fixed method /\allowbreak{} threshold on common accepted anchors across cadence & Different time separation or survivor samples as unconditional accuracy \\
+Mixed rate & Agreement and matching residuals on named common reference sets & A universal detector FPS configuration \\
+Forecast & Matched cohort, method, horizon and image-space variant & A metric Tesla trajectory or causal claim from equal counts alone \\
+Kalman & Preserved source comparisons with their named paired supports & Arbitrarily joining duplicate baseline rows \\
+\end{longtable}\endgroup
+The important methodological observation is selection bias. Motion compensation can appear very accurate on accepted correspondences only, while accepting fewer pairings at challenging motion intervals. A lower residual on a conditional common subset does not measure the quality of rejected intervals; report acceptance and residual together. The historical low-cadence experiments changed physical time separation as well as nominal rate. The rejected final adaptive schedule should not be retroactively rescued by tuning the prior sweeps on the same development footage.
+
+The final research workstreams were deliberately selected to resolve the most consequential uncertainty: do measurements tell the truth, does the estimator beat strong controls, and is the measurable cost-quality tradeoff acceptable? The retrospective comparisons strengthen those answers without introducing another search.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q041_motion_lowrate_common_residual.png}}
+\par\smallskip\raggedright\small\textbf{Figure F125: Phase 10 historical --- low-rate residual on all-rate common support.} Rate reduction is evaluated on common support rather than own-method residuals.
+Historical common accepted pairs at all rates, per method and threshold. Selection-conditioned and image-plane only, not absolute pose.\par
+{\footnotesize\textcolor{muted}{Source: phase10\_\allowbreak{}\allowbreak{}historical\_\allowbreak{}\allowbreak{}matched\_\allowbreak{}\allowbreak{}contrasts.csv\allowbreak{}. Original ID: Q041. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: editorial\_\allowbreak{}evidence/phase10\_\allowbreak{}historical\_\allowbreak{}summary\_\allowbreak{}index.csv; phase10\_\allowbreak{}historical\_\allowbreak{}matched\_\allowbreak{}contrasts.csv; prior Phase10 research protocol/results..}}

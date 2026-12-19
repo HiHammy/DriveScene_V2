@@ -1,0 +1,63 @@
+\section{AB10: compute reduction, quality gate and timing scope}
+{\small\textcolor{accent}{11B /\allowbreak{} 11C: Phase 10 efficiency}}\par\medskip
+The adaptive-cadence investigation explicitly separated detector measurement calls from the nominal 8 Hz state-update grid. The frozen heuristic uses a grayscale motion cue threshold determined on eight calibration clips and 3,825 samples; its threshold was not tuned using evaluation output. The evaluation cohort contains 65 remaining development clips and 31,104 samples, with 147,612 dense detector reference boxes. This is detector-reference agreement, not independent detection recall. D8 observes the same dense detector used as proxy; no schedule is qualified by that alone.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}@{}}
+\toprule
+\textbf{Arm} & \textbf{Proxy agreement} & \textbf{Pooled loss (pp)} & \textbf{Measurement reduction} & \textbf{Mean scoped latency} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Arm} & \textbf{Proxy agreement} & \textbf{Pooled loss (pp)} & \textbf{Measurement reduction} & \textbf{Mean scoped latency} \\
+\midrule
+\endhead
+\midrule\multicolumn{5}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+D8 & 92.314\% & 0 & 0\% & 128.252 ms \\
+D6 & 89.911\% & 2.404 & 25.03\% & 122.272 ms \\
+D4 & 86.846\% & 5.468 & 49.96\% & 117.006 ms \\
+Adaptive 4\(\to\)8 & 90.041\% & 2.274 & 29.10\% & 120.979 ms \\
+\end{longtable}\endgroup
+\begin{equation}
+\Delta_q=100\left(\frac{M_{D8}}{N_{\mathrm{ref}}}-\frac{M_C}{N_{\mathrm{ref}}}\right),\qquad s_t=100\frac{\bar t_{D8}-\bar t_C}{\bar t_{D8}}
+\end{equation}
+Quality loss is expressed in percentage points; latency savings are relative percentages. Reference and timing cohorts are separately defined.
+
+The frozen quality gate requires pooled loss <=2 pp with fewer detector measurement calls and positive measured scoped saving. Adaptive scheduling misses the gate (2.274 pp) despite 5.67\% scoped compute saving. D6 saves 4.66\% and D4 saves 8.77\% but both exceed the quality limit. Detector-call reductions do not translate directly into proportional end-to-end savings because segmentation and relative depth remain dense.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M016_cadence_quality_sensitivity.png}}
+\par\smallskip\raggedright\small\textbf{Figure F016: Cadence quality sensitivity.} 65 processing clips; zero-reference clips excluded from equal-clip rates; pooled gate only.
+
+{\footnotesize\textcolor{muted}{Source: F16\_\allowbreak{}\allowbreak{}cadence\_\allowbreak{}\allowbreak{}quality.png, cadence\_\allowbreak{}\allowbreak{}quality\_\allowbreak{}\allowbreak{}weight\_\allowbreak{}\allowbreak{}sensitivity.csv\allowbreak{}. Original ID: M016. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M017_paired_scoped_timing.png}}
+\par\smallskip\raggedright\small\textbf{Figure F017: Paired scoped timing.} Four clips \(\times\) two repeats; not full pipeline FPS. Warmup removed.
+
+{\footnotesize\textcolor{muted}{Source: F17\_\allowbreak{}\allowbreak{}scoped\_\allowbreak{}\allowbreak{}timing.png, cadence\_\allowbreak{}\allowbreak{}timing\_\allowbreak{}\allowbreak{}pair\_\allowbreak{}\allowbreak{}reconciliation.csv\allowbreak{}. Original ID: M017. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\subsection*{Timing versus quality, and new aggregation analysis}
+The timed cohort uses four deterministic clips, two repeats per clip and arm, 8 warmup samples and 48 synchronized timed samples per run (384 per arm, 1,536 total, 1,792 rows including warmup). The RTX 2080 SUPER timing includes decode, cue, live detector/\allowbreak{}appearance, dense segmentation, depth and tracking; it excludes camera compensation, forecast, matching/\allowbreak{}audit, export and full deployment infrastructure. Baseline segmentation plus relative depth accounted for about 78.49\% of scoped latency. The adaptive measured call reduction within those four timing clips is 25\%, not the quality-cohort 29.10\%. Some paired runs are slower than D8.
+
+Phase 11's equal-eligible-clip losses are 2.073 pp adaptive, 4.203 pp D6 and 7.832 pp D4. Of 65 processed clips, 64 have reference boxes and one has zero. Zero-reference clips count toward processing coverage, not an individual rate. Adaptive exceeds 2 pp in 31/\allowbreak{}64 eligible clips, a descriptive clip threshold, while the actual gate applies only to the pooled evaluation cohort. Both pooled and equal-eligible-clip summaries place the adaptive candidate beyond 2 pp. Selectively reporting the more favorable chronology group would not change the frozen gate.
+
+Decision: retain D8 as the scope-specific reference configuration. No new rate or schedule is promoted. Future efficiency work should target the dominant segmentation and depth components with a properly scoped, reference-supported benchmark.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q038_cadence_quality_latency_tradeoff.png}}
+\par\smallskip\raggedright\small\textbf{Figure F122: Phase 10 --- scoped timing versus evaluation agreement loss.} All three candidate schedules reduce scoped runtime but exceed the pooled quality criterion.
+Quality: 65 evaluation clips, 147,612 cached references. Timing: separate 4 clips x 2 repeats; not an end-to-end same-clip speed/\allowbreak{}quality curve.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q038. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: Phase10\_\allowbreak{}Closure\_\allowbreak{}AdaptiveCadence\_\allowbreak{}v1/proxy\_\allowbreak{}summary.csv, timing\_\allowbreak{}summary.csv, protocol.json; cadence\_\allowbreak{}paired\_\allowbreak{}clip\_\allowbreak{}quality.csv; cadence\_\allowbreak{}quality\_\allowbreak{}weight\_\allowbreak{}sensitivity.csv; cadence\_\allowbreak{}timing\_\allowbreak{}pair\_\allowbreak{}reconciliation.csv..}}

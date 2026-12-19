@@ -1,0 +1,38 @@
+\section{Phase 1: segmentation and label support}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+The first upstream limitation is visible in the lane segmentation ledger. A recovered checkpoint was evaluated on 1,000 development images. This is not exact parity with the lost original checkpoint or an independent evaluation. Recomputed pooled lane pixel IoU was 0.350115, recall 0.70694 and precision 0.40956. The per-image table contained 8 annotated-positive images with zero intersection and 23 images with predicted lane pixels despite absent annotated lane pixels. These 31 records prioritize review; they do not prove that a physically visible road lane was missed or falsely invented.
+
+\begin{equation}
+\mathrm{IoU}=\frac{|\widehat L\cap L|}{|\widehat L\cup L|}=\frac{TP}{TP+FP+FN}
+\end{equation}
+The ground-truth annotation L is the reference in this calculation. An absent annotation cannot alone establish the absence of a physical lane.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Annotated lane support} & \textbf{Images} & \textbf{Pooled pixel IoU} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Annotated lane support} & \textbf{Images} & \textbf{Pooled pixel IoU} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Absent & 55 & 0 (no labeled positives) \\
+1--999 pixels & 209 & 0.29946 \\
+1,000--2,999 & 502 & 0.33348 \\
+3,000+ & 234 & 0.37862 \\
+\end{longtable}\endgroup
+Low-support images have poorer overlaps than the largest labeled region stratum. This is descriptive and could reflect annotation sparsity, geometry, distance, image visibility and model behavior. It is not an isolated causal lane-occlusion mechanism. Segmentation is retained as a research input but phase-one topology, lane association and current-image boundaries are still not independently qualified. The next credible improvement would target a well-defined semantic and lane-geometry reference, not maximize one pooled IoU metric alone.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M001_lane_support_sensitivity.png}}
+\par\smallskip\raggedright\small\textbf{Figure F001: Lane support sensitivity.} Recovered 1,000-image development checkpoint; zero-support stratum is not physical lane truth.
+
+{\footnotesize\textcolor{muted}{Source: F01\_\allowbreak{}\allowbreak{}lane\_\allowbreak{}\allowbreak{}support.png, phase1\_\allowbreak{}\allowbreak{}summary.json\allowbreak{}. Original ID: M001. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: 11B\_\allowbreak{}early\_\allowbreak{}phases/phase1\_\allowbreak{}summary.json; phase1\_\allowbreak{}lane\_\allowbreak{}support\_\allowbreak{}strata.csv; phase1\_\allowbreak{}lane\_\allowbreak{}flagged\_\allowbreak{}images.csv; Phase1 project log..}}

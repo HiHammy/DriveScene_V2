@@ -1,0 +1,51 @@
+\section{The Phase 9 ellipse-membership evaluator defect}
+{\small\textcolor{accent}{11C: critical correctness audit}}\par\medskip
+A strong research workflow must detect errors in the evaluator as well as errors in model outputs. The historical Phase 9 scorer saved S=q\textsuperscript{2}B, where B is an unscaled shape/\allowbreak{}covariance-like matrix and q is the fitted scale, but used the already scaled S in its normalized score then compared with q. That double-applied the scale in effect. Correct unit membership must compare with one if S is already scaled.
+
+\begin{equation}
+S=q^2B,\qquad \sqrt{\mathbf e^{\mathsf T}S^{-1}\mathbf e}=\frac{1}{q}\sqrt{\mathbf e^{\mathsf T}B^{-1}\mathbf e}
+\end{equation}
+For positive q, comparing the left score with q instead of 1 expands the intended membership criterion relative to the saved region.
+
+\begin{equation}
+\underbrace{\sqrt{\mathbf e^{\mathsf T}B^{-1}\mathbf e}\le q}_{\text{unscaled matrix}}\quad\Longleftrightarrow\quad\underbrace{\sqrt{\mathbf e^{\mathsf T}S^{-1}\mathbf e}\le 1}_{\text{scaled matrix}}
+\end{equation}
+The two correct forms are algebraically equivalent. Do not combine the left matrix's threshold with the right matrix's score.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Conditioned ellipse cohort} & \textbf{Archived incorrect joint coverage} & \textbf{Corrected joint coverage} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Conditioned ellipse cohort} & \textbf{Archived incorrect joint coverage} & \textbf{Corrected joint coverage} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Original 9F holdout, 2,195 windows & 100\% & 85.968\% \\
+Fresh 9X original, 1,973 windows & 100\% & 86.771\% \\
+Fresh 9X adapted, 1,973 windows & 100\% & 97.263\% \\
+\end{longtable}\endgroup
+The corrected independent audit covers 53,001 method-window rows across ten different cohorts and preserves the original outputs as historical evidence. Corrected risk flags and area checks reconciled for those audited windows; region geometry and exact geometric intersection flags are not identical to membership coverage. This correction is not a model performance gain. The originally reported 100\% coverage is invalid and must never be promoted as scientific evidence. Earlier Phase 8F/\allowbreak{}G source expressions were inspected and are algebraically consistent, but that source-level check is not a universal numeric replay of every past evaluator.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M011_phase_9_correct_ellipse_membership_not_model_changes.png}}
+\par\smallskip\raggedright\small\textbf{Figure F011: Phase 9 --- Correct ellipse membership, not model changes.} Archived double-threshold result superseded. Correct membership is <=1.
+
+{\footnotesize\textcolor{muted}{Source: F11\_\allowbreak{}\allowbreak{}coverage\_\allowbreak{}\allowbreak{}correction.png, uncertainty\_\allowbreak{}\allowbreak{}coverage\_\allowbreak{}\allowbreak{}all\_\allowbreak{}\allowbreak{}cohorts\_\allowbreak{}\allowbreak{}summary.csv\allowbreak{}. Original ID: M011. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q027_carla_corrected_membership_cohorts.png}}
+\par\smallskip\raggedright\small\textbf{Figure F111: Phase 9 --- corrected joint membership across retained cohorts.} All corrected cohort/method results, not merely the original-vs-corrected example.
+Correct unit-ellipse membership replaces archived wrong threshold. Cohorts overlap; no model change. Coverage is not risk probability.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q027. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase11\_\allowbreak{}phase9\_\allowbreak{}integration/coverage\_\allowbreak{}correction\_\allowbreak{}notice.md; phase9\_\allowbreak{}review\_\allowbreak{}evidence/uncertainty\_\allowbreak{}coverage\_\allowbreak{}all\_\allowbreak{}cohorts\_\allowbreak{}summary.csv; phase9\_\allowbreak{}scientific\_\allowbreak{}disposition.md..}}

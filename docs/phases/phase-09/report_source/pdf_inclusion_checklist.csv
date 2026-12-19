@@ -1,0 +1,195 @@
+kind,id,caption,page,file,sha256
+fig,9.0B,Conceptual pipeline. Image detections feed the association branch as well as the geometry branch.,1,figures/9.0B - Model interconnections.png,07ac58acd0c01538140d0d6d2eeea2f421bfbd97aabd5a1b11f842b3cee74263
+table,Striking results from the paired fresh cohort,Striking results from the paired fresh cohort,1,guide_pages.json,
+fig,9.0A,Project roadmap. Phase 9 is the integration and controlled validation stage.,2,figures/9.0A - Twelve phase roadmap.png,5d838433e70b2c7dd0262572e3222fe1c65525e705183408e14e6fc9538e75bd
+table,Project roadmap and role,Project roadmap and role,3,guide_pages.json,
+table,Frozen and diagnostic inputs,Frozen and diagnostic inputs,4,guide_pages.json,
+table,Phase 9 work sequence,Phase 9 work sequence,5,guide_pages.json,
+fig,9.01,"Actual rendered RGB, fresh lead-braking pair 05, frame 794.",6,figures/9.01 - Raw camera frame 794.png,18dab95d3fa3d514b2fdb145983b6714a3659d24d0547a89305bca5649e5cc1b
+fig,9.02,"Exact original, adapted, guarded and reference maps for frame 794.",7,figures/9.02 - Lead braking - frame 794 - four maps.png,bcd1e4482c21d25cc2da7d4989523ad2b80c58fea26477ca495495ec20002350
+fig,9.03,Frame 794 - cell states,8,figures/9.03 - Frame 794 - cell states.png,199429fc58ea37dd1ee90f721755018eb36a1a8cf61f99ffab5a4e0c7ea5fdf5
+eq,E01,Cell-level false-free fraction for this frame,8,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,Readiness checkpoints,Readiness checkpoints,9,guide_pages.json,
+fig,9.04,"Data flow. Simulator truth enters the evaluator, and diagnostic oracle replacements are separately identified.",10,figures/9.04 - Experiment data flow and reference isolation.png,321d4cc615f151df23fc3ac5c6f514e6aabda5e3da7b7a5bcd23a00cb5c3f56c
+fig,9.05,Capture clocks and sampling,11,figures/9.05 - Capture clocks and sampling.png,746e74c4fbbb93d0775b2477c83eb3fb44b52e481cf257ff449c9d82a8da01a8
+eq,E02,Temporal sampling and counts per 20-second episode,11,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.06,Formal cohort allocation. The initial simulator smoke and pilot examples are separate from these 200 episodes.,12,figures/9.06 - Development and holdout cohorts.png,7df00766b1b7120c1c64e59b003b379b8ff4149468e0b5285e23ae3d4859ca62
+eq,E03,Total raw and evaluation frames,12,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.07,Camera-ray geometry,13,figures/9.07 - Camera-ray geometry.png,6456431941eb481a42dd87add8f7294a07c904ad6c572189fc4278ac29f31606
+eq,E04,Pinhole projection and inverse ray,13,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.08,Depth convention validation,14,figures/9.08 - Depth convention validation.png,b33030de1dc2e2979cb8d349a5c5736eeaf466b0ae462657023cce7b77c9025e
+eq,E05,Radial versus optical-axis reconstruction,14,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E06,Rigid transform to ego coordinates,14,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.0C,Vehicle center and surface geometry,15,figures/9.0C - Vehicle center and surface geometry.png,c408e49a3a8cc66a551cf5ff317fb1ce8ed39b036746cd0e2646ebbb6ef7322b
+eq,E07,Ray-plane intersection for plane normal n and offset d,15,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,Five scenario families,Five scenario families,16,guide_pages.json,
+fig,9.09,Actual CARLA pilot RGB with reference overlay; lead actor approximately 10.8 m away.,17,figures/9.09 - Pilot lead braking.png,db342eda8db57b0eebc0c7d9751db8bc078470bd6bb75b075edee3e490feb63a
+fig,9.10,Actual pilot reference overlay; close cut-in target approximately 8 m away.,18,figures/9.10 - Pilot cut-in.png,37bbebb31536bc21109bcdb39d0452e5e3fb4e94649af30f17dcbb2dcfc289a2
+fig,9.11,Actual pilot reference overlay; secondary target approximately 23.3 m away.,19,figures/9.11 - Pilot occlusion.png,a7678e3c80183f74942cbc2ffbb498c45e035618ae3299e141cac2bbe64ea4d5
+fig,9.12,Actual pilot reference overlay; pedestrian near the right image edge approximately 4.8 m away.,20,figures/9.12 - Pilot pedestrian crossing.png,e9123940bce9edb4c0301ec5ef57b429162a3b658a6a688648d100db5be428f5
+fig,9.13,Actual wet / night pilot reference overlay; lead actor approximately 20 m away.,21,figures/9.13 - Pilot weather.png,f92e3b52c82b4535c14721b87ca71dc9599a36f96bb9a8afe98aace788f4e5e0
+table,Capture integrity and storage,Capture integrity and storage,22,guide_pages.json,
+eq,E08,Projected box overlap used in matching,23,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E09,Visible surface and ground proxy concept,23,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,Full development baseline,Full development baseline,24,guide_pages.json,
+fig,9.89,Measured original holdout performance dashboard.,25,figures/9.89 - Original holdout performance dashboard.png,408f5a3e176475c217f5e1e126bf963d95b5dbbe2d97bcb15f1caecaf36335a6
+table,Original holdout spatial counts,Original holdout spatial counts,25,guide_pages.json,
+eq,E10,Absolute depth residual and valid sample set,26,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E11,Mean absolute error,26,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E12,Root mean squared error,26,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E13,Absolute relative depth error,26,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.14,"Original held-out frame 802: observed camera output, original map and reference proxy.",27,figures/9.14 - Original holdout lead braking frame 802.png,4429838e3b944d97e6fe628bd269c8c7f060fb83be543b2c73af693008129f0c
+fig,9.15,Original holdout cut-in frame 775,28,figures/9.15 - Original holdout cut-in frame 775.png,b6e64b5d2b9739de229cd580b11ffd1faf36f0b6ae1a0e98143e434a7e0b3ba9
+fig,9.16,Original holdout occlusion frame 567,29,figures/9.16 - Original holdout occlusion frame 567.png,5919365f5c8be0d3b1e2710612d5bfe8a730fbaf5484d3c5124a65b9006c45c8
+fig,9.17,Original holdout pedestrian frame 753,30,figures/9.17 - Original holdout pedestrian frame 753.png,c25b514339f16a33b9fa3240ed5a6989d2b5b837eb4f2095937adec50ce2b53d
+fig,9.18,Original holdout weather frame 860,31,figures/9.18 - Original holdout weather frame 860.png,dca811080ed1ecfb6f2766669b28467c52ad2f1fb74cbc3edfeacfd16bdf1486
+fig,9.19,Supported reference and precision,32,figures/9.19 - Supported reference and precision.png,ceb65a130b9cc070b4ac123fa10546fb687a25c6a6f996f209297fcacc54fa9f
+eq,E14,Supported cell recall and false-free rate,32,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E15,Precision on reference-supported predicted FREE,32,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.20,Development 20-episode common-lattice factorial diagnostic. Oracle inputs used only for analysis.,33,figures/9.20 - Depth and semantic filtering.png,fa3746c8f4f8f8c0d4f0c995af89e2d0a9563a159241d8d6ed10f11216f189c7
+fig,9.21,Development diagnostic recovery. The methods were not promoted.,34,figures/9.21 - Correction recall comparison.png,e6247748c046624c5a0c29c9c228a7427da21217056d2696a8fece10bd212f4e
+eq,E16,Illustrative monotonic and scale corrections,34,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.22,Incorrect FREE as percentage of reference-supported actor cells on development validation.,35,figures/9.22 - Incorrect free space by correction.png,c90bc57685f9cd9be4a9eecba7e8bc4fb27b17261f5c1104a670107ed55a732e
+fig,9.23,Ground contact geometry,36,figures/9.23 - Ground contact geometry.png,5c7292a591bf5bee884bac88ee7a60d9b2616e59ccb47761b3cec03ec4a8c52f
+eq,E17,Level-road contact and sensitivity,36,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.31,Tracking method comparison,37,figures/9.31 - Tracking method comparison.png,0f7e873a3c3d1c0e081c2421d0c716bce51b0d39cd9105e5f3b01b3e388daaa3
+table,Original holdout comparison,Original holdout comparison,37,guide_pages.json,
+fig,9.32,False positive tracking counts,38,figures/9.32 - False positive tracking counts.png,e3a4057c15d59f32cf0db3da7d5b411bb41069ebd7d5e7d5dcaa338f4004a395
+eq,E18,MOTA and identity F1 score,38,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.29,"Actual RGB, evaluator reference projection, and unchanged frozen detector boxes.",39,figures/9.29 - Missed eligible detection.png,b09db5ebd4c14d366dbeef810877079f5120bba8498e2f373319eab9cdf94e6e
+fig,9.30,Tracking identity switch,40,figures/9.30 - Tracking identity switch.png,beae6a3b5bb68763bd09f3a15f3cff463d2b49b95a46aeae831d5aed858f54a6
+fig,9.33,History and forecast eligibility,41,figures/9.33 - History and forecast eligibility.png,2758e3dc45c06913c6af630dd511079d25b2b714c5c766dbabf9c116f853f7f4
+eq,E19,Six-horizon query grid and constant-velocity estimate,41,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E20,Absolute average displacement error and final displacement error,42,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E21,Motion-only displacement ADE,42,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E22,Initial position error,42,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.34,Absolute and displacement forecast errors,43,figures/9.34 - Absolute and displacement forecast errors.png,e8f35a51329761027ca5e975f8abbb29fa5124fff3900c795c84ea884a43efed
+table,Complete-window forecast metrics (meters),Complete-window forecast metrics (meters),43,guide_pages.json,
+fig,9.35,Forecast error cancellation schematic,44,figures/9.35 - Forecast error cancellation schematic.png,26299f14acfa7ffc53abc92f2ce0a6ae791c126b8b741ff5e0e960bf1d986554
+eq,E23,Exact absolute error decomposition,44,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.36,Oracle forecast interventions,45,figures/9.36 - Oracle forecast interventions.png,5ff720242aa3bf456dab2d52d1fc7c8f3d576384150f3852c47c0286584e8b11
+eq,E24,Four diagnostic forecasts,45,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.37,Velocity and anchor interventions by family,46,figures/9.37 - Velocity and anchor interventions by family.png,7d9d34c76261bbd686423017b552ae04c43357d3f952f4eba1f3a7717c7469ff
+table,"HGB absolute ADE, reference-anchor experiment (m)","HGB absolute ADE, reference-anchor experiment (m)",46,guide_pages.json,
+fig,9.38,HGB attribution by family,47,figures/9.38 - HGB attribution by family.png,c4a9a9b3d99ea780882b06c452e405fd5500dc71a0dd5d88831edf99b3091300
+fig,9.39,Actual archived three-second paths reconstructed on the common true reference anchor.,48,figures/9.39 - Weather forecast cancellation frame 698.png,688d096beb1b337100ec04b76c2efd912a1c977ed717fdd62f7777968dfcefeb
+eq,E25,Signed residual state in two ground-plane dimensions,49,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E26,Uncentered second moment and covariance,49,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E27,Linear propagation map,50,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E28,Base shape and its cross terms,50,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E29,Saved scaled ellipse and area,50,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.40,Six-horizon uncertainty membership,51,figures/9.40 - Six-horizon uncertainty membership.png,966b614bd8982ede6b01d73d55fc31daca142baff06143fda99ee8db22bae397
+eq,E30,Unit ellipse membership at horizon h,51,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E31,Pointwise versus simultaneous fraction,51,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E32,Nominal and possible time-matched flags,52,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E33,Area and outer radius from eigenvalues,52,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.82,Nominal and possible conflict,53,figures/9.82 - Nominal and possible conflict.png,dfeabea04baf2646e199e58117143c3be10d7c6ef712cc45ad21e77cf837763f
+table,Original holdout conditioned conflict confusion,Original holdout conditioned conflict confusion,53,guide_pages.json,
+table,Media scope,Media scope,54,guide_pages.json,
+fig,9.24,Original lead braking temporal review,55,figures/9.24 - Original lead braking temporal review.png,e134ea8e4ade9a564d14562e89319816c73693c035a9f2b5121a0d5eabe6b362
+fig,9.25,Original cut-in temporal review,56,figures/9.25 - Original cut-in temporal review.png,a4e9ff77083b8305787f28278e619c19de43a37505b5c369b7f14a4bd9b6aeed
+fig,9.26,Original occlusion temporal review,57,figures/9.26 - Original occlusion temporal review.png,9dec7d597d16f5616bd5889e0cd54281b46fe9efb19ca37341007291587745d4
+fig,9.27,Original pedestrian temporal review,58,figures/9.27 - Original pedestrian temporal review.png,09fdb25f12118080ab0aadcbc0a520f1d68e2f2e546e3e05db403e52bb9562ef
+fig,9.28,Original weather temporal review,59,figures/9.28 - Original weather temporal review.png,2b0c16406d133df70d9ad7553ac169eaa4bac2194886bcef194f2011805933c4
+table,Isolated changes and frozen interfaces,Isolated changes and frozen interfaces,60,guide_pages.json,
+fig,9.42,"Compact residual MLP. Diagram shows representative units, not the full width.",61,figures/9.42 - Depth adapter network.png,1666005be3b58e7e4693418a6cdfb864353daa411ed817809a0861f9d899b3c3
+eq,E34,Log-ratio supervision and residual correction,61,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E35,Fully connected residual network parameter count,62,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E36,SiLU hidden activation,62,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,Candidate feature categories,Candidate feature categories,62,guide_pages.json,
+fig,9.43,Smooth L1 loss,63,figures/9.43 - Smooth L1 loss.png,a2187e4da4cd9350aa1a9f135c6505513fcc64256df03052ebfaf614dd3feacc
+eq,E37,Smooth L1 with log-depth residual error d,63,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.44,Sampled validation training curves,64,figures/9.44 - Sampled validation training curves.png,1a81d569a41f9a6e0fcc5ffd413126998ef5a50fa14921c72e0c549ad983aedc
+fig,9.45,Full validation depth comparison,65,figures/9.45 - Full validation depth comparison.png,37ad0598e4b903249a02be425b916de9b4b820825de1233703383ad5fcac6832
+table,Development validation candidate comparison,Development validation candidate comparison,65,guide_pages.json,
+fig,9.46,Guard threshold comparison,66,figures/9.46 - Guard threshold comparison.png,d77415d753347aa2ff0e0346c65b32bb7e37de9f8c963b1c15d7119cc721b7f4
+eq,E38,A conjunction of separate acceptance requirements,66,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.47,Event support across matched pairs,67,figures/9.47 - Event support across matched pairs.png,9aacccac1b8a522f3c7a5af55d2bfd3f149b3c25d38f33f05e66de681434149a
+table,Fresh scenario support accounting,Fresh scenario support accounting,67,guide_pages.json,
+fig,9.48,Actual RGB contact sheet of all eight fresh lead-braking pairs.,68,figures/9.48 - Fresh lead braking all pairs.png,f13e5bfcd66f89e11ccdb22515db589e288c90fefb79a7952ed4683ebae2baa6
+fig,9.49,Actual RGB contact sheet of all eight fresh cut-in pairs.,69,figures/9.49 - Fresh cut-in all pairs.png,1d0fd45785237f3ea843dfae035606d2891068bf38fd6f2919113478b4b5daee
+fig,9.50,Actual RGB contact sheet including the failed event-support pairs; no rerolling.,70,figures/9.50 - Fresh occlusion all pairs.png,164c43608659b0ac6c655dee4b1ae2cf70f577963b26819960c6f1660328f172
+fig,9.51,Actual RGB contact sheet of all eight fresh pedestrian pairs.,71,figures/9.51 - Fresh pedestrian all pairs.png,ed12f2469395ccfb9787ea8b956e7ea04729816def630c9c2b4743ca5e9366aa
+fig,9.52,Actual RGB contact sheet of all eight fresh weather pairs.,72,figures/9.52 - Fresh weather all pairs.png,d323bdbc34e6f0d446a3e374c971921db844648c4a2c62023976698f8b317d22
+table,Fresh paired pixel and actor metrics,Fresh paired pixel and actor metrics,73,guide_pages.json,
+eq,E39,Relative change in pooled metrics,73,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.53,Depth MAE by range,74,figures/9.53 - Depth MAE by range.png,77e82fca6fa95cd3e7ffd029f4ff1d52bb4437ed189fa1b27bc99107006f2fec
+table,Range support and depth MAE (m),Range support and depth MAE (m),74,guide_pages.json,
+fig,9.54,Depth RMSE by range,75,figures/9.54 - Depth RMSE by range.png,71ab817a670fa5f9be638ca5b2cc13d97c678cc990ad283743f48932f573451b
+eq,E40,Contribution of each range to squared error,75,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.55,Absolute error attribution by range,76,figures/9.55 - Absolute error attribution by range.png,b74fd0c1451e604b1a730d5f6e2a789a1dd3c4d0800d43357a071f6b37ed5912
+eq,E41,Pixel-weighted aggregation and range contribution,76,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.87,Range weighted improvement concentration,77,figures/9.87 - Range weighted improvement concentration.png,2b02133a5cbc90acd620e011c4b57f120d9cd385da16236e788c331c42d69962
+fig,9.56,Depth MAE by scenario family,78,figures/9.56 - Depth MAE by scenario family.png,cfa0638afb426f38485bc8d8eb21f68d52fa5fb6832bd0dbd7118e3c520cb0b2
+table,Pooled family depth MAE (m),Pooled family depth MAE (m),78,guide_pages.json,
+fig,9.60,"Classification of the identical 54,896 supported surface cells. The gray remainder is UNKNOWN.",79,figures/9.60 - Surface state distribution.png,2ae62f398987eb3df9e06d4876dbce80bc48923e89649a3acb99da068aad8536
+table,Pooled common-reference spatial counts,Pooled common-reference spatial counts,79,guide_pages.json,
+fig,9.57,Occupied recall by family,80,figures/9.57 - Occupied recall by family.png,3291c07dc9b1509dfa1573f338557bba8b05fe29c198307e4fbb6a9b3dc4d063
+fig,9.58,False free by family,81,figures/9.58 - False free by family.png,d88b4ec3ecc4ac8ea74958976fbbf99a94a8711931b0edfa9672edb61e435e97
+table,Family supported actor cell counts,Family supported actor cell counts,81,guide_pages.json,
+fig,9.88,Precision versus false free risk,82,figures/9.88 - Precision versus false free risk.png,27c1e53ec02c6518b5609a11446dd7fa13120c9eda332c1e2a642bdbb7f2afa2
+eq,E42,"Two denominators, same error count",82,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.59,Paired depth and occupancy tradeoff,83,figures/9.59 - Paired depth and occupancy tradeoff.png,a2d2378a4bb32d73dd0c621b6d0ffc9b9dcbdc93149c0d4810e79b7c9bfdacf7
+fig,9.86,Pair level tradeoff quadrants,84,figures/9.86 - Pair level tradeoff quadrants.png,22031d9bfdf7052c787c56bc0b3c0bc7874c55de1f8cbdc48f6346ad79434f4c
+eq,E43,Macro pair difference and bootstrap statistic,85,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,Paired macro mean change and 95% percentile interval,Paired macro mean change and 95% percentile interval,85,guide_pages.json,
+table,Full cohort versus supported subset,Full cohort versus supported subset,86,guide_pages.json,
+eq,E44,Mask-based guard restricted to FREE decisions,87,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E45,Prespecified retention and incorrect FREE constraints,87,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.61,Guard acceptance threshold,88,figures/9.61 - Guard acceptance threshold.png,610c25550c5b5e1a49be24d779e6a719de3eba939fa346f14d013207e8e7830a
+table,Fresh guard outcomes,Fresh guard outcomes,88,guide_pages.json,
+fig,9.S13,Supplemental archived guard tradeoff plot. Retention and false-free rate must pass jointly.,89,figures/9.S13 - guard tradeoff.png,42fb0bf286a7cd5bd4f0ce134e40fec18fa9d76bd1a271befdff2cbf396f5295
+table,Candidate pools and selection criteria,Candidate pools and selection criteria,90,guide_pages.json,
+fig,9.62,Lead braking frame 800 large recovery,92,figures/9.62 - Lead braking frame 800 large recovery.png,739d00ff95b76a2bb8438083f439866292a4d3af9e6867b8a8955acf96ce8b9c
+fig,9.63,Lead braking frame 785 typical recovery,93,figures/9.63 - Lead braking frame 785 typical recovery.png,bf92b5bd6844a72c49a2ceb6e7b47efb48c948986b45400b43df2e32a8eefddf
+fig,9.64,Exact per-frame guard tradeoff; the camera frame and four maps appear in Figures 9.01–9.03.,94,figures/9.64 - Lead braking frame 794 guard tradeoff.png,252c3f6a4cccf9b274e8b1fdba57a110582934b50905627bc30092df04212867
+table,Frame 794 exact supported map counts,Frame 794 exact supported map counts,94,guide_pages.json,
+fig,9.65,Cut-in frame 722 large recovery,95,figures/9.65 - Cut-in frame 722 large recovery.png,ea995dbeedaaa170c64add410c56859b26a670b4d6aa7ab8f1225abfa4bad74a
+fig,9.66,Cut-in frame 715 typical recovery,96,figures/9.66 - Cut-in frame 715 typical recovery.png,55662488f9262efc2224fb804b6119829981ae6da7d3082e556425ecd6e0cfd0
+fig,9.67,Cut-in frame 578 false free failure,97,figures/9.67 - Cut-in frame 578 false free failure.png,ff9cab4baf44493f32cde835dfb17fbdfc2d1397a4dd21fa69c7fe729ee454df
+fig,9.68,Occlusion frame 945 large recovery,98,figures/9.68 - Occlusion frame 945 large recovery.png,9b27b0638a0f0e45ef6d68b943b9d94242802065f580ba0036afeaec9013d1b9
+fig,9.69,Occlusion frame 684 typical recovery,99,figures/9.69 - Occlusion frame 684 typical recovery.png,985692454c5c4ad7843b9c6a92144e85044d2b462ba427574f45a0c67dd315a0
+fig,9.70,Occlusion frame 906 residual failure,100,figures/9.70 - Occlusion frame 906 residual failure.png,20aacb054d0df3371a7907d14eb877929b40d48c1df24077c78f23ffcf382d88
+fig,9.71,Pedestrian frame 768 large recovery,101,figures/9.71 - Pedestrian frame 768 large recovery.png,5a850cea6a7df9050d802e6b4313f1c29141485e15cd3ab7849b72cc89e7446d
+fig,9.72,Pedestrian frame 725 typical recovery,102,figures/9.72 - Pedestrian frame 725 typical recovery.png,d093780f3c18a0a9486403a7fd74fdae35ca19017dd06fc17f86a9d41f7c2642
+fig,9.73,Pedestrian frame 746 false free failure,103,figures/9.73 - Pedestrian frame 746 false free failure.png,772a4fc51805f5c9df4d6a87311ac0e5eeb91361d29304c28938016cfd46d55e
+fig,9.74,Weather frame 708 large recovery,104,figures/9.74 - Weather frame 708 large recovery.png,66b6334e860c909a5535bd497354f38c071ed995ae2bb2e856abe46d49cad66e
+fig,9.75,Weather frame 859 typical recovery,105,figures/9.75 - Weather frame 859 typical recovery.png,2d8cc10673b9ac01f7e3f0e6860187e3677f9b7ffdf93cf39e751c1b6b8a9163
+fig,9.76,Weather frame 1087 false free failure,106,figures/9.76 - Weather frame 1087 false free failure.png,9af01dff68c2a7614d6e5e6230db44d6c9f5323c378205ba9a2d37962ff91e61
+fig,9.77,Forecast error after adaptation,107,figures/9.77 - Forecast error after adaptation.png,680d39b6e77f2ac72b9b730c249c45a8ac9c0b9ed515af3fed9ecc8d880db37a
+table,Fresh matched forecasting error (m),Fresh matched forecasting error (m),107,guide_pages.json,
+fig,9.78,Stress propagation,108,figures/9.78 - Stress propagation.png,6ae497ac1528b5631ba684836359e9ee2ced8077d91443cbffe7f6bb24e89c98
+eq,E46,Retention and matched stress difference,108,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,Retention and matched CV-KF stress ADE change,Retention and matched CV-KF stress ADE change,109,guide_pages.json,
+fig,9.41,Double scaling correction,110,figures/9.41 - Double scaling correction.png,6e4fe71393980480ac49c6d8144af2fd3aa0ea25753e4fd9717d6be64a5ab930
+eq,E47,Incorrect and correct membership conditions,110,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+eq,E48,Equivalent unscaled form,110,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.79,Archived double-scaled membership versus actual saved-region membership.,111,figures/9.79 - Uncertainty coverage correction.png,66ccf13fe5efd6786f182ffcdf206d1546039ba4aca505f1cf0eb78d302b90f5
+fig,9.80,Pointwise and joint coverage,112,figures/9.80 - Pointwise and joint coverage.png,01c432d3bb55a2190fde34984a33c3df1fb0a83c828e56034adb85ffe669927c
+table,"Simultaneous joint coverage, corrected (%)","Simultaneous joint coverage, corrected (%)",113,guide_pages.json,
+fig,9.81,Coverage under stress,114,figures/9.81 - Coverage under stress.png,ce3f2bd3421cf4f74e4feabc835dfa1e799f545337454b4b3f906098f5f617b5
+eq,E49,Closest ellipse point for outside principal-frame point x,115,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+table,"Fresh possible conflict confusion, same 1,973 windows","Fresh possible conflict confusion, same 1,973 windows",116,guide_pages.json,
+eq,E50,Conflict precision and false-positive rate,116,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.83,Paired conflict decisions,117,figures/9.83 - Paired conflict decisions.png,d83cb17df1c67bb8bfc1c61d6a65686ab04fc235ab78bc7d41fbbbb188690673
+eq,E51,Paired decision reconciliation,117,phase9_equations_vector.tex,8e446832dd973ee6fc574241f55790bf9cee0065b5063df128da385563475d68
+fig,9.84,Recovered pedestrian conflict,118,figures/9.84 - Recovered pedestrian conflict.png,4d84bb2fb89f8357fe91adc40bb4e749b8136523f05b9bfa95e724832ac1a79f
+fig,9.85,New false positive lead braking control,119,figures/9.85 - New false positive lead braking control.png,b6861bbb93d8f1c6a9da9f2d4188191c10a4dc989c80a4d9f11a5ca859162d39
+table,Scientific gate summary,Scientific gate summary,120,guide_pages.json,
+table,Evidence ledger scope,Evidence ledger scope,122,guide_pages.json,
+fig,9.S01,Actual initial CARLA pilot contact sheet.,125,figures/9.S01 - phase9 B actual CARLA pilot contact sheet.png,a5217abd0774c238ae763f94149e20d4141418c01a93e2a0a3596bc63338c258
+fig,9.S02,lead braking case contact sheet,126,figures/9.S02 - lead braking case contact sheet.png,449220390231853432a49dba7f5d5efb290fade6bae8db60059e262cc34e3bd3
+fig,9.S03,merge cut in case contact sheet,127,figures/9.S03 - merge cut in case contact sheet.png,a6e681248425527ebf50d3e891b09a5f096e9ec90204eda7acf90fca098d07b3
+fig,9.S04,occlusion reappearance case contact sheet,128,figures/9.S04 - occlusion reappearance case contact sheet.png,801169aa80d3aeed3224e20181c2772e95c27ab363d0cfd7173366f311224531
+fig,9.S05,pedestrian crossing case contact sheet,129,figures/9.S05 - pedestrian crossing case contact sheet.png,94662e6367c2b354a9c4b1bb5885835b892d2f6cf12c0b0164294fc6a56f6966
+fig,9.S06,weather case contact sheet,130,figures/9.S06 - weather case contact sheet.png,ce68b3c096217755db331700cca5acfc6f9f832d3d1d4ede06672f0fb21ca822
+fig,9.S07,mae paired,131,figures/9.S07 - mae paired.png,f52f0c6f96db104a335d03ad5a6ea238679b4964600f4bedc11f8aae586699c6
+fig,9.S08,free paired,132,figures/9.S08 - free paired.png,182dfa403a14f4efabc76ec27e52f8bd3a0dda0ab4d1b6f666f2ddf214a34cf9
+fig,9.S09,occupied paired,133,figures/9.S09 - occupied paired.png,1d043c1952a95830b51b44ca5aacc82bf0d6b828506fdda87ea56b42e1569496
+fig,9.S10,false free paired,134,figures/9.S10 - false free paired.png,62c085e1c6eee16489314d4a5f8d34461c9fea44eecfffd252ce867a5cc7d6e3
+fig,9.S11,forecast comparison,135,figures/9.S11 - forecast comparison.png,349aa713407b224d9099286ee78398b2679288847e7e15702f4564f7b5e95c0b
+fig,9.S12,geometry attribution,136,figures/9.S12 - geometry attribution.png,f8e7664a60b2e707d5791a69d27f46823af7fc40c750bb43a7bf62f62af16e40
+fig,9.S14,Family results overview,137,figures/9.S14 - Family results overview.png,0121696544798d48312b0463a3bce161df516e77044aa192744372b3cb4b2c3c
+fig,9.S15,Depth range overview,138,figures/9.S15 - Depth range overview.png,d21be5bf16539311153973d17b3ddc5f14e650e913eb7b05268351e9f42786cd
+fig,9.S16,Training history overview,139,figures/9.S16 - Training history overview.png,5ba8bf262c6e95be6f620818211a777082cba34694b2ce26eeb0c841ac8c6b65
+fig,9.S17,Expanded representative case overview,140,figures/9.S17 - Expanded representative case overview.png,9e6d82c30f22c191dce93a838afe991c74edcc3acda7c8db1b782b9db0d42fbe

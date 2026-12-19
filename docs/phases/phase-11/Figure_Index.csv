@@ -72,17 +72,17 @@ F070,109,Phase 9 — Identity-switch frame sequence,False
 F071,110,Phase 9 — Anchor/displacement cancellation case,False
 F072,111,Phase 9 — New false-positive risk region example,False
 F073,112,Phase 9 — Recovered positive risk-region example,False
-F074,120,Phase 10 — Figure 06 gmc high consensus accepted,True
-F075,121,Phase 10 — Figure 07 gmc low consensus rejected,True
-F076,122,Phase 10 — Figure 08 gmc all cadences rejected,True
-F077,123,Phase 10 — Figure 09 gmc shorter cadence chain recovery,True
-F078,124,Phase 10 — Figure 12 corrected depth correspondences,True
-F079,125,Phase 10 — Figure 18 forecast actual frame examples,True
-F080,126,Phase 10 — Figure 22 component propagation,True
-F081,127,Phase 10 — P10_003 Perception + tracks representative frame,True
-F082,128,Phase 10 — P10_003 Segmentation mask representative frame,True
-F083,129,Phase 10 — P10_011 Perception + tracks representative frame,True
-F084,130,Phase 10 — P10_011 Segmentation mask representative frame,True
+F074,120,Phase 10 — Figure 06 gmc high consensus accepted,False
+F075,121,Phase 10 — Figure 07 gmc low consensus rejected,False
+F076,122,Phase 10 — Figure 08 gmc all cadences rejected,False
+F077,123,Phase 10 — Figure 09 gmc shorter cadence chain recovery,False
+F078,124,Phase 10 — Figure 12 corrected depth correspondences,False
+F079,125,Phase 10 — Figure 18 forecast actual frame examples,False
+F080,126,Phase 10 — Figure 22 component propagation,False
+F081,127,Phase 10 — P10_003 Perception + tracks representative frame,False
+F082,128,Phase 10 — P10_003 Segmentation mask representative frame,False
+F083,129,Phase 10 — P10_011 Perception + tracks representative frame,False
+F084,130,Phase 10 — P10_011 Segmentation mask representative frame,False
 F085,8,Archived hash audit — records by provenance source,False
 F086,141,Historical artifact inventory — retained evidence types,False
 F087,10,Master comparison matrix — evidence kind by phase,False

@@ -1,0 +1,33 @@
+{
+  "pages": 116,
+  "verified_items": 176,
+  "distinct_visuals": 176,
+  "bytes": 31537762,
+  "sha256": "67b97954c5e75e551b933a0575e9490880471196365db11ea0ef1c67b27944a1",
+  "raw_photos": 9,
+  "measured_overlays": 9,
+  "equations": 43,
+  "tables": 13,
+  "scope": "Original 89 pages raster/text identical; 27 A6 pages appended, 46 registered A6 visual assets included; original checklist remains historical and A6 checklist is separate.",
+  "qa": "All 89 actual PDF pages rasterized; eight contact sheets and enlarged samples of equation, feature table and real camera pages inspected; 130 caption/image-presence checks passed; all original 335 review files and 614 experimental files reverified. Not a new independent experimental or exhaustive human factual audit.",
+  "windows_pdf": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase6_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase6_Technical_Study_Guide.pdf",
+  "camera_pages": [
+    62,
+    63,
+    64,
+    66,
+    67,
+    68,
+    70,
+    71,
+    72
+  ],
+  "index_pages": [
+    82,
+    89
+  ],
+  "original_guide_summary": "A6_preappend_original/guide_summary.json in scaling review archive",
+  "a6_appendix_pages": 27,
+  "a6_verified_items": 46,
+  "a6_verification": "A6_pdf_verification.json"
+}

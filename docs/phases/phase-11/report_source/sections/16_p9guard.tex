@@ -1,0 +1,45 @@
+\section{AB08: visibility guard and false-FREE criterion}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+The frozen visibility guard investigation compared no guard, clearance gating, a frozen shadow guard and combined gating on the same adapted geometry outputs. The guard only withdraws FREE evidence into UNKNOWN; an added guard is not an occupancy classifier that creates true obstacle evidence. The predefined criterion required false FREE at or below 2\% of supported occupied reference. Occupancy performance is separate.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Variant} & \textbf{False FREE supported reference} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Variant} & \textbf{False FREE supported reference} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+No guard & 18.132\% \\
+Clearance & 10.551\% \\
+Frozen shadow & 12.62\% \\
+Combined & 9.00\% \\
+Frozen ceiling & 2.00\% \\
+\end{longtable}\endgroup
+Each guard reduces false FREE versus the unguarded adapted configuration; no variant passes the frozen gate. The combined result is preserved as an experimental arm, but cannot be selected after viewing consumed confirmation outcomes. Retention of FREE is a tradeoff, not a single scalar objective. The original adapted geometry and all guard arms remain separate historical configurations; no model or guard is promoted.
+
+Selected exact case plates show both large recoveries and false-FREE failures. They provide concrete mechanisms at the geometry layer and preserve the underlying sparse reference cells. They are purpose-selected and must not be treated as prevalence. Recovery of an individual projected target does not establish dense traversability or safe vehicle control.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M012_false_free_guard.png}}
+\par\smallskip\raggedright\small\textbf{Figure F012: False FREE guard.} Same adapted geometry; FREE withdrawal does not establish safe occupancy.
+
+{\footnotesize\textcolor{muted}{Source: F12\_\allowbreak{}\allowbreak{}false\_\allowbreak{}\allowbreak{}free\_\allowbreak{}\allowbreak{}guard.png, guard\_\allowbreak{}\allowbreak{}metric\_\allowbreak{}\allowbreak{}parity.csv\allowbreak{}. Original ID: M012. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q018_carla_recall_family.png}}
+\par\smallskip\raggedright\small\textbf{Figure F102: Phase 9 --- free and occupied-surface recall by scenario family.} Separate supported-cell recall outcomes under original and adapted geometry.
+All frozen 80 episodes; FREE and OCC denominators distinct. No road-readiness claim.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q018. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase9\_\allowbreak{}integration/guard\_\allowbreak{}metric\_\allowbreak{}parity.csv; phase9\_\allowbreak{}scientific\_\allowbreak{}disposition.md; phase9\_\allowbreak{}review\_\allowbreak{}evidence/case\_\allowbreak{}inventory.csv..}}

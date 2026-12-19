@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "individual_pngs": 127,
+  "total_bytes": 52284737,
+  "unique_sha256": 127,
+  "duplicates": [],
+  "preserved": 84,
+  "derived": 43,
+  "manifest_sha256": "6e304feb5ddb7146a8d05296df2617d8fec12cb9bac6539949cc96a4b481d430",
+  "validation": "Every PNG decoded, dimensions and manifest SHA-256 matched; exact media copies verified. Original stage source-hash receipts retained."
+}

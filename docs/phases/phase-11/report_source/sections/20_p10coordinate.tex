@@ -1,0 +1,63 @@
+\section{AB09: Tesla coordinate-restoration sensitivity}
+{\small\textcolor{accent}{11B /\allowbreak{} 11C: Phase 10 Tesla forecasting}}\par\medskip
+The live-camera coordinate-restoration diagnostic asked whether a causal transformation of history improves detector-proxy image-space prediction. It processed 73 clips; 21,748 two-second common anchors were available, 15,952 had a valid one-second causal transform chain, and 15,941 matched anchors from 63 contributing clips remained after 11 insufficient-history exclusions. The same 1 s history and matched 2 s future detector target are the important control. This is a pixel diagnostic; not true object motion, range, calibrated pose or metric prediction.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Method on identical matched anchors} & \textbf{2 s FDE (px)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Method on identical matched anchors} & \textbf{2 s FDE (px)} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+M0 robust 2s & 21.734 \\
+M8 robust 2s & 21.956 \\
+M8 KF & 42.132 \\
+M8 restored KF 1s & 27.885 \\
+M8 raw robust 1s & 20.635 \\
+M8 coordinate robust 1s & 23.677 \\
+\end{longtable}\endgroup
+The coordinate candidate reduces error relative to the tested KF variants, but is worse than the simplest strong same-history raw robust control by 3.042 px pooled. It worsens 54 out of 63 contributing clip means. The first implementation completed computations but failed final JSON serialization on a NumPy integer; v2 changed only the receipt generation/\allowbreak{}output path, with 127,528 archived values exactly reproduced and six CSV/\allowbreak{}PNG outputs byte-identical. The two attempts are retained; no model was changed.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Provisional chronology group} & \textbf{Clips / anchors} & \textbf{Pooled candidate-minus-control FDE} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Provisional chronology group} & \textbf{Clips / anchors} & \textbf{Pooled candidate-minus-control FDE} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Group 01 & 6 /\allowbreak{} 554 & +5.280 px \\
+Group 02 & 17 /\allowbreak{} 2,332 & +8.143 px \\
+Group 03 & 40 /\allowbreak{} 13,055 & +2.035 px \\
+All & 63 /\allowbreak{} 15,941 & +3.042 px \\
+\end{longtable}\endgroup
+Phase 11's equal-clip average is +4.974 px, rather than +3.042 with anchor-weighting. Leaving out any one clip yields +2.787 to +3.173 px. All three provisional chronology groups worsen on average; these groups are not verified independent drives. The negative conclusion survives these checks, while detector-dependent target quality and absence of independent metric ground truth remain fundamental limits.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M015_tesla_forecast_sensitivity.png}}
+\par\smallskip\raggedright\small\textbf{Figure F015: Tesla forecast sensitivity.} Matched detector-proxy 2 s endpoints; clips are not independent drives.
+
+{\footnotesize\textcolor{muted}{Source: F15\_\allowbreak{}\allowbreak{}tesla\_\allowbreak{}\allowbreak{}forecast.png, tesla\_\allowbreak{}\allowbreak{}forecast\_\allowbreak{}\allowbreak{}per\_\allowbreak{}\allowbreak{}clip\_\allowbreak{}\allowbreak{}reconciled.csv\allowbreak{}. Original ID: M015. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q034_tesla_group_weighting.png}}
+\par\smallskip\raggedright\small\textbf{Figure F118: Phase 10 --- weighting by proxy anchors versus equal clips.} Positive regression persists across each provisional chronology group and both aggregation rules.
+All groups use shared matched detector-proxy anchors; chronology groups not independent verified drives.\par
+{\footnotesize\textcolor{muted}{Source: tesla\_\allowbreak{}\allowbreak{}forecast\_\allowbreak{}\allowbreak{}weight\_\allowbreak{}\allowbreak{}sensitivity.csv\allowbreak{}. Original ID: Q034. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: Phase10\_\allowbreak{}Closure\_\allowbreak{}Forecast\_\allowbreak{}TeslaCoordinate\_\allowbreak{}v2/summary.csv, paired\_\allowbreak{}deltas.csv, matched\_\allowbreak{}anchor\_\allowbreak{}metrics.csv; tesla\_\allowbreak{}forecast\_\allowbreak{}per\_\allowbreak{}clip\_\allowbreak{}reconciled.csv; tesla\_\allowbreak{}forecast\_\allowbreak{}weight\_\allowbreak{}sensitivity.csv..}}

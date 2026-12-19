@@ -1,0 +1,28 @@
+\section{What remains unresolved and why}
+{\small\textcolor{accent}{11D: evidence gaps and research stop}}\par\medskip
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Gap} & \textbf{Disposition / next credible evidence} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Gap} & \textbf{Disposition / next credible evidence} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Independent Tesla boxes, lane/\allowbreak{}identity labels and drive-level split & Acquire blind independent annotations; adjudicate primary/\allowbreak{}secondary labels and seal untouched drives before evaluation. \\
+Metric Tesla ego pose, depth and motion & Verify per-camera intrinsics/\allowbreak{}extrinsics and synchronized reference pose/\allowbreak{}range. \\
+Full upstream causes of sparse occupancy failure & Existing oracle and gate interventions identify contributors; exact original dense intermediate arrays incomplete. Fresh controlled replay required for additional causal attribution. \\
+Exact historical media review & 38 numerical cases reviewed; 24 exact visual panels verified; 14 unresolved. No fabricated examples. \\
+Independent cross-dataset generalization & Freeze a genuinely independent reference-supported cohort; do not retune consumed holdouts. \\
+Full raw-input reproducibility and runtime & Phase 12 task; historical evaluator replays and scoped benchmarks are not clean end-to-end pipeline verification. \\
+Evaluator correctness & Phase 9 membership corrected; earlier Phase 8 algebra checked; no universal historic correctness assumption. \\
+Another parameter sweep & Stop: existing negative findings and evidence gaps do not justify arbitrary further sweeps on consumed data. \\
+\end{longtable}\endgroup
+New experimental work can be justified by one consequential unanswered hypothesis, a meaningful control, adequate independent evidence, and a predeclared acceptance criterion. Increasing sample volume without independent label quality, or running more hyperparameters on an already consulted validation cohort, cannot close the central gaps. Research stopping is not the same thing as solving every scientific challenge.
+
+For Phase 12 the appropriate objectives include a bounded raw-RGB-to-perception reproduction with archived inputs and checkpoint, audit of artifact provenance, transparent timing scope, and an integrated report/\allowbreak{}demo that clearly distinguishes facts from work still missing. Raw evaluation ledgers from same-host evaluator replay are valuable but insufficient for a clean-machine reproduction claim. The Phase 11 research recommendation is complete at its bounded evidentiary scope; no independent Tesla performance or deployment acceptance follows.
+
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: editorial\_\allowbreak{}evidence/research\_\allowbreak{}gap\_\allowbreak{}register.csv; phase9\_\allowbreak{}to\_\allowbreak{}12\_\allowbreak{}closeout\_\allowbreak{}checklist.md; Phase11\_\allowbreak{}Technical\_\allowbreak{}Review\_\allowbreak{}Draft.md..}}

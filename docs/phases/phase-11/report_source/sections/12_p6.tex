@@ -1,0 +1,39 @@
+\section{AB05: causal velocity and closing motion}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+The actor velocity task is a metric prediction from causal history, not direct optical-flow speed in pixels. The archived comparison of CV-KF against HGB-L1 uses 1,951 matched reference-supported velocity rows. The true target and the availability of suitable history determine evaluation eligibility. A track that has no genuine metric history should return unavailable rather than a fabricated extrapolation.
+
+\begin{equation}
+e_v=\|\widehat{\mathbf v}-\mathbf v^{*}\|_2,\qquad e_c=|\widehat c-c^{*}|
+\end{equation}
+Vector error measures velocity difference in metric units, while closing error compares radial closing rate with its reference.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Estimator} & \textbf{Mean vector error (m/s)} & \textbf{Mean closing error (m/s)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Estimator} & \textbf{Mean vector error (m/s)} & \textbf{Mean closing error (m/s)} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Zero & 1.904 & 1.614 \\
+CV-KF & 2.317 & 2.071 \\
+HGB-L1 & 1.574 & 1.351 \\
+\end{longtable}\endgroup
+On this expanded matched cohort HGB-L1 improves both measures relative to CV-KF (about -0.744 and -0.720 m/\allowbreak{}s). The zero baseline matters: a more complicated motion model may be worse than stationary on noisy histories, and learned estimates must also satisfy the original moving/\allowbreak{}stationary criteria. Archived intervals for the paired HGB-minus-KF contrasts are negative, while some contrasts to zero retain uncertainty. The original Phase 6 test point gates passed, but limited log-level intervals and reused recording logs restrict the generalization claim.
+
+Decision: maintain HGB as a provisional research velocity estimator on eligible causal history. Do not change observed position or infer safe closing decisions directly from an uncalibrated radial estimate. This does not validate its use when an actor is missing or the camera coordinate frame is uncalibrated.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M007_phase_6_velocity_estimator_substitution.png}}
+\par\smallskip\raggedright\small\textbf{Figure F007: Phase 6 --- Velocity estimator substitution.} 1,951 matched reference-supported expanded velocity rows.
+
+{\footnotesize\textcolor{muted}{Source: F07\_\allowbreak{}\allowbreak{}velocity.png, master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: M007. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: 11A/paired\_\allowbreak{}ablation\_\allowbreak{}metrics.csv; phase6\_\allowbreak{}project\_\allowbreak{}log.md; phase6\_\allowbreak{}scaling\_\allowbreak{}addendum.md..}}

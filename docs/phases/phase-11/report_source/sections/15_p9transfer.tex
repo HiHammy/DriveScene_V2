@@ -1,0 +1,48 @@
+\section{Phase 9: simulation transfer and spatial failure}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+Phase 9 used CARLA to investigate frozen research components under controlled scenario challenges. The fresh confirmation contained 80/\allowbreak{}80 sensor-integrity passes, but only 70/\allowbreak{}80 event-supported episodes: five complete occlusion pairs lacked event support. The all-planned ensemble and supported-pair sensitivity must stay distinct; dropping unsupported scenes or rerolling them post hoc would change the design.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Fresh geometry metric} & \textbf{Original} & \textbf{Adapted} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Fresh geometry metric} & \textbf{Original} & \textbf{Adapted} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Pooled depth MAE (m) & 6.963 & 5.485 \\
+RMSE (m) & 10.185 & 12.039 \\
+60--80 m MAE (m) & 10.153 & 24.702 \\
+Supported FREE recall & 0.0169\% & 27.53\% \\
+Supported OCC recall & 0.537\% & 35.02\% \\
+False FREE supported occupied surface & 6.47\% & 18.13\% \\
+\end{longtable}\endgroup
+The adapted geometry improves some aggregate spatial metrics, but far-depth tail error and supported false FREE become substantially worse. A lower pooled MAE cannot compensate for a far-range regression or violation of the false-FREE acceptance criterion. Development-only oracle depth and frozen semantic gating interventions provide evidence that depth and semantic gates contribute to geometry failure. Even oracle/\allowbreak{}gate changes leave substantial occupied support limitations, so they do not isolate a single upstream cause for every cell.
+
+In the original 80-episode holdout, the actor funnel has 2,796 eligible actor-frame rows, 2,678 raw matched detections, 2,629 matched DS-Track-A rows, 2,531 scored histories and 2,195 supported future/\allowbreak{}uncertainty rows. Each funnel stage can change eligibility. These counts are actor-frame or window rows, not independent actors, and raw and tracking assignments differ. Fresh confirmation detection transfer was poorer (2,497 /\allowbreak{} 2,789 eligible actor-frame rows) than original holdout (2,678 /\allowbreak{} 2,796). The simulator results demonstrate limitations of the frozen stack under these cases, not independent real-world performance.
+
+The Phase 9 archiving and correction work is foundational to Phase 11 because it demonstrates both the limits of better aggregate depth and the importance of evaluator correctness.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q016_carla_depth_scenario_family.png}}
+\par\smallskip\raggedright\small\textbf{Figure F100: Phase 9 --- fresh CARLA depth regression by scenario family.} Pooled improvement masks merge/cut-in and occlusion/reappearance regression.
+All 80 frozen episodes, 16 per family; pooled all uses same projected support. Pixel counts are not independent samples.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q016. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q022_carla_forecast_rank_reversal.png}}
+\par\smallskip\raggedright\small\textbf{Figure F106: Phase 9 --- original CARLA: absolute/displacement ranking reversal.} HGB lowers absolute error while worsening displacement error against CV-KF in this archive.
+Historical 40-pair holdout; 2,195 reference-supported windows. Absolute and displacement metrics answer different questions.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q022. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase9\_\allowbreak{}scientific\_\allowbreak{}disposition.md; phase9\_\allowbreak{}integration/geometry\_\allowbreak{}all\_\allowbreak{}and\_\allowbreak{}supported.csv; swarm\_\allowbreak{}original\_\allowbreak{}carla/actor\_\allowbreak{}funnel\_\allowbreak{}by\_\allowbreak{}condition.csv..}}

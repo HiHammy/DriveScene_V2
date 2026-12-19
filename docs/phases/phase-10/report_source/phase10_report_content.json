@@ -1,0 +1,1708 @@
+[
+  {
+    "title": "What is DriveScene?",
+    "sub": "PROJECT CONTEXT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "DriveScene V2 is Michael Arrant's independent camera-centric autonomous-perception research project. It investigates how monocular RGB measurements, semantic segmentation, object detection, calibration and scene geometry, temporal tracking, persistent spatial evidence, velocity estimation, forecasting and uncertainty propagate through an integrated perception stack. The goal is to understand the engineering and mathematical limits of each interface, not to build or certify a road-ready autonomous-driving system."
+      },
+      {
+        "type": "text",
+        "text": "The predecessor, DriveScene V1, was a 2D perception and multi-object tracking prototype using YOLOv8m and ByteTrack on BDD100K footage, including explicit failure analysis. V2 extends that work from image-space masks and local track IDs toward calibrated metric coordinates where reference data exist. BDD100K retains the original 2D semantic task; nuScenes contributes calibrated cameras, ego pose, LiDAR and 3D annotation references; CARLA supplies controlled simulated scenarios. Phase 10 asks what survives transfer to Michael's personal Tesla dashcam footage, where calibration, independent identity annotations and metric pose truth are absent."
+      },
+      {
+        "type": "text",
+        "text": "The system is modular so failures can be isolated instead of hidden inside aggregate visual scores. A technically successful replay, low residual, or high detector agreement is not proof that a car, lane, position or future trajectory is correct. Every scientific claim in this report is tied to its measurement support, reference source and scope."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          2
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Phase 0 is not a new phase; historical V1 is the predecessor. Repo: https://github.com/HiHammy/DriveScene_V2 (origin verified; private footage not published)."
+      }
+    ],
+    "source": "Project logs 1-9; final_report_context_notes.md; Phase 10 project log."
+  },
+  {
+    "title": "Twelve-phase roadmap",
+    "sub": "PROJECT CONTEXT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Only Phase 10 is treated in depth here. Earlier phases are contextual dependencies; later phases are the consolidation and reproducibility activities, not a claim that all remaining gates have passed."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Phase",
+          "One-sentence purpose"
+        ],
+        "rows": [
+          [
+            "1 · Semantics",
+            "Learn and evaluate road, alternative drivable-area and lane segmentation in image space."
+          ],
+          [
+            "2 · Metric geometry",
+            "Use camera calibration and depth/geometry references to place image observations in physical coordinates where supported."
+          ],
+          [
+            "3 · Occupancy",
+            "Convert aligned perception and depth into ego-centric FREE, OCCUPIED and UNKNOWN evidence."
+          ],
+          [
+            "4 · Tracking",
+            "Associate detections through time with motion, appearance and local identity state."
+          ],
+          [
+            "5 · Persistent state",
+            "Maintain separate observed and hypothesized actor/occupancy memory under temporarily missing observations."
+          ],
+          [
+            "6 · Velocity",
+            "Estimate metric actor velocity and closing motion from noisy temporal measurements."
+          ],
+          [
+            "7 · Forecast",
+            "Compare causal kinematic and learned temporal trajectory predictors over future horizons."
+          ],
+          [
+            "8 · Uncertainty",
+            "Propagate trajectory uncertainty and assess potential geometric conflict without claiming calibrated risk."
+          ],
+          [
+            "9 · Simulation",
+            "Exercise the frozen camera stack under controlled, reference-supported CARLA challenges."
+          ],
+          [
+            "10 · Real footage",
+            "Investigate domain transfer, timebase, reference validity, forecasting and measured computational cost on personal footage."
+          ],
+          [
+            "11 · Ablations / failure database",
+            "Consolidate controlled contrasts and cross-phase error mechanisms with explicit support and failure evidence."
+          ],
+          [
+            "12 · Reproducibility / integration",
+            "Assemble reproducible source, numerical and visual evidence, documented runtime and publication-ready reports."
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Phase 10 research computation is closed with NO_PROMOTION; the independently labeled Tesla benchmark and public release remain open. Phases 11-12 are contextual next-stage objectives; previously completed preliminary replays are not full closure."
+      }
+    ],
+    "source": "Phase 1-9 project logs; phase9_to_12_closeout_checklist.md; phase12_text_first_documentation_requirements.md."
+  },
+  {
+    "title": "Executive summary: the conclusion",
+    "sub": "PHASE 10 OVERVIEW",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "The thesis of Phase 10 is not that higher frequency, more sensors or a more complex predictor automatically improve autonomy. It is that an engineering change must improve a well-defined quantity on comparable evidence without moving the goalposts. Three final research questions were frozen: (A) do detector-based measurements tell the truth relative to independent projected references? (B) can a causal forecasting estimator beat strong simpler and learned controls? (C) can computation be reduced while retaining a predeclared quality threshold?"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question",
+          "What was learned",
+          "Decision"
+        ],
+        "rows": [
+          [
+            "A · truth",
+            "D2 proxy agreement 81.63%; reference recall 44.91%; common misses 47.05%.",
+            "Proxy is not truth."
+          ],
+          [
+            "B · forecast",
+            "Metric LSTM 2.711 m vs new gate 4.045 m; Tesla raw robust 20.635 px vs coordinate candidate 23.677 px.",
+            "No new candidate promoted."
+          ],
+          [
+            "C · efficiency",
+            "Adaptive saves 5.67% scoped compute; loses 2.27 pp agreement vs 2 pp gate.",
+            "D8 retained."
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The private archive contains 420 unique recordings (15.653 GB) across four camera positions. Coverage extension processed the 105 accessible front-camera clips (49,474 sampled frames, capped nested 8 Hz schedule), not 420 camera model runs or 105 independent drives. The 73 new-development clips are the principal post-pilot research cohort; the 32 complementary clips complete coverage, not a fresh holdout."
+      },
+      {
+        "type": "text",
+        "text": "All final technical workstreams and 416 integrity checks passed. Several substantive negative findings persisted. No metric Tesla depth, true trajectory accuracy, independently verified identity, safety, collision avoidance, or deployment validation is claimed."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          6
+        ]
+      }
+    ],
+    "source": "Phase10_FinalClosure_20261218/aggregate_closure_receipt.json; phase10_final_research_disposition.md."
+  },
+  {
+    "title": "Phase 10 evolution: why reopen the original work?",
+    "sub": "PHASE 10 OVERVIEW",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A-F was the first inspectable transfer checkpoint: freeze personal footage windows, run frozen image-space perception/tracking, inspect coarse visual outputs and audit motion. G-N expanded into calibration feasibility, true media timestamps, relative depth, motion, temporal state, causal forecasts, robustness and a blind annotation packet. That was already technically closed, but the author deferred the PDF because too many scientific statements remained proxy-bound and the sample was shallow."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "10A-F",
+          "10G-N",
+          "Subsequent work"
+        ],
+        "rows": [
+          [
+            "A intake / B freeze",
+            "G calibration / timebase",
+            "Campaign A intake, B BDD audit"
+          ],
+          [
+            "C frozen inference",
+            "H relative depth / I motion",
+            "Campaign C nuScenes, D CARLA"
+          ],
+          [
+            "D diagnostics",
+            "J tracking / K forecast",
+            "Campaign E Tesla scale-up"
+          ],
+          [
+            "E assisted visual review",
+            "L corruption / alignment",
+            "Motion, KF, SIFT, low Hz"
+          ],
+          [
+            "F GMC synthesis",
+            "M blind review / N propagation",
+            "Closure A truth, B forecast, C cost"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The lettered Phase 10 stages, initial five-workstream campaign A-E and final three closure workstreams A-C are different naming systems; the naming reflects chronology rather than competing definitions of Phase 10. No earlier baseline was silently replaced."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          1
+        ]
+      }
+    ],
+    "source": "phase10_project_log.md; phase10_post_pilot_decision_record.md; phase10_final_closure_plan.md."
+  },
+  {
+    "title": "Sources, cohort design and accessible footage",
+    "sub": "ORIGINAL PILOT + SCALE-UP",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Original source ZIPs were privately decrypted/extracted. The verified accessible copy held 420 unique camera recordings, 15,653,360,080 bytes, 105 front candidates and 3,922,196,885 front bytes. Automated scan found 92 near-duplicate candidate pairs, two short clips and 19 low-change flags; those flags are screening cues, not human labels. An earlier approximately 70 GB reference was not fully accessible, so this report does not claim 70 GB analysis."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cohort",
+          "Clips or windows",
+          "Sampled frames",
+          "Role"
+        ],
+        "rows": [
+          [
+            "Pilot primary",
+            "24",
+            "1,200 nominal 2 Hz",
+            "Frozen original windows"
+          ],
+          [
+            "Pilot supplement",
+            "6",
+            "300 nominal 2 Hz",
+            "Separate raw-only roadway freeze"
+          ],
+          [
+            "Expanded pilot",
+            "30",
+            "5,910 nominal 8 Hz",
+            "Nested same original windows"
+          ],
+          [
+            "New development",
+            "73",
+            "34,929",
+            "Primary expanded research cohort"
+          ],
+          [
+            "Complementary",
+            "32",
+            "14,545",
+            "Remaining accessible front clips"
+          ],
+          [
+            "Full accessible front",
+            "105",
+            "49,474",
+            "Coverage extension; not independent test"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "These counts overlap: pilot windows are earlier subsets and should not be added to 49,474. Raw screening preceded model-output selection. Three provisional chronological groups, correlated windows/actors and near-duplicate clusters do not constitute 105 independent drives. All cameras retained in the archive, but the expanded inference is front-camera only."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          16
+        ]
+      }
+    ],
+    "source": "Phase10_Intake/all_camera_inventory_private.csv; campaign/A_intake/result.json; FullCoverage receipt; phase10_project_log.md."
+  },
+  {
+    "title": "10A-10E: frozen pilot design",
+    "sub": "ORIGINAL PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "10A intake and 10B freeze used raw-only maximin screening of 103 eligible candidates, chronologically separated windows, file/frame hashes and an explicit 24-window primary split. Six roadway windows were separately frozen after the initial set exposed non-road controls; selection was raw-only and the primary was not overwritten. Combined 22 roadway and eight non-road/parking/access controls, 1,500 sampled frames and 150 AI-assisted visual-review frames."
+      },
+      {
+        "type": "text",
+        "text": "10C froze SegFormer-B2 semantic masks (drivable, alternative, lane classes), YOLOv8m operating point, ImageNet ResNet18 appearance descriptors and the DS-Track-A/raw classical control. 10D derived detector counts, predicted mask occupancy, GMC acceptance, track support and diagnostic flags. 10E coarse AI-assisted review sought plausible and anomalous behaviors, not manually verified errors. 11,431 emitted observation rows across two variants and 858 flagged frame rows are dependent measurements, not distinct physical actors, ID switches or proven failures."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          27,
+          20
+        ]
+      }
+    ],
+    "source": "Phase10_10B_E_Evidence/condition_coverage.csv; combined_clip_summary_private.csv; phase10_project_log.md."
+  },
+  {
+    "title": "What the actual pilot imagery showed",
+    "sub": "ORIGINAL PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Clear highways, underpasses and some night scenes often showed spatially plausible masks and local tracks. Potential failure leads include glare-related missing boxes, lane boundaries confused with road edges, alternative-drivable extension toward shoulders, near-foreground holes and intersection/parking fragmentation. Non-road controls are diagnostic context, not evidence of road competence. None of the 150 reviewed frames has independent verified human labels."
+      },
+      {
+        "type": "text",
+        "text": "Segmentation and detector outputs may be internally consistent while wrong; visual plausibility is not IoU, precision, recall or safety. The examples below illustrate lane and depth outputs. The per-clip appendix retains an individual overlay, mask, relative-depth map and optional review plate for the 30 original windows. The model outputs must remain private until reviewed."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          50,
+          54
+        ]
+      }
+    ],
+    "source": "Phase10_Research_Run_v1; Phase10_Research_Supplement_v1; original review figure manifest."
+  },
+  {
+    "title": "10F: global motion compensation (GMC) audit",
+    "sub": "ORIGINAL PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Image-space GMC estimates dominant camera-induced background motion, not physical camera pose. With same-class tracking and temporal warps, an accepted transform may maintain consistent image coordinates; false acceptances and rejections can both hurt downstream predictions. The original frozen gate considered geometric fit and inlier support. All 1,470 original Tesla transitions reproduced archived decisions and transforms; 7,800 Phase 9 ledger rows were compared as the same internal gate construct, never as cross-domain accuracy."
+      },
+      {
+        "type": "math",
+        "latex": "\\mathbf{p}'\\approx A\\mathbf{p}+\\mathbf{b},\\qquad r_i=\\|\\mathbf{p}'_i-(A\\mathbf{p}_i+\\mathbf{b})\\|_2",
+        "explain": "Illustrative affine transform; residual in pixels, not meters or calibrated vehicle displacement."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pilot roadway cadence",
+          "Accepted complete chains",
+          "Fraction"
+        ],
+        "rows": [
+          [
+            "2 Hz",
+            "100 / 264",
+            "37.9%"
+          ],
+          [
+            "4 Hz",
+            "137 / 264",
+            "51.9%"
+          ],
+          [
+            "8 Hz",
+            "186 / 264",
+            "70.5%"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Original masked roadway acceptance was 459/1,078; 595/600 quality-gate roadway rejections violated the inlier-ratio gate. The all-pixel matched intervals above have a different support and mask convention, so their rates are not interchangeable. Higher cadence improved the gate, not validated ego pose. Original 1,003 archived files (366,581,599 bytes) later rehashed exactly."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          30
+        ]
+      }
+    ],
+    "source": "Phase10_10F_Evidence/cadence_summary.csv; phase10_F_scientific_disposition.md."
+  },
+  {
+    "title": "10G: calibration feasibility and actual time",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "The camera's onboard calibration is not available as verified intrinsics, extrinsics or synchronized ego pose. A camera pixel can define a ray under an assumed camera model, but not a metric location without depth/geometry. A ground plane is hypothetical unless its height, pose and validity are known. Prior nuScenes calibration cannot be reused for Tesla footage."
+      },
+      {
+        "type": "math",
+        "latex": "\\lambda\\tilde{\\mathbf{u}}=K[R\\mid\\mathbf{t}]\\tilde{\\mathbf{X}},\\qquad \\mathbf{r}=K^{-1}[u,v,1]^T",
+        "explain": "Calibrated pinhole projection and back-projected ray; K, R and t require valid camera-specific calibration."
+      },
+      {
+        "type": "math",
+        "latex": "\\mathbf{X}(\\alpha)=\\mathbf{C}+\\alpha\\mathbf{r},\\qquad \\alpha=-\\frac{\\mathbf{n}^T\\mathbf{C}+d}{\\mathbf{n}^T\\mathbf{r}}",
+        "explain": "Illustrative ray-plane intersection. Near the horizon nᵀr approaches zero; sensitivity becomes large, and arbitrary camera assumptions cannot be treated as measurements."
+      },
+      {
+        "type": "text",
+        "text": "G checked 30 source hashes, 5,910 sequential timestamps and 189 hypothetical normalized ray cases. Worst primary elapsed nominal-to-container deviation 2.2147 s (P10_019). This made actual presentation timestamps (PTS) essential: nominal sample frequency determines spacing targets, but state propagation uses measured media deltas, not synchronized vehicle clock."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          35
+        ]
+      }
+    ],
+    "source": "10G_calibration_feasibility_v1; phase10_G_calibration_feasibility_disposition.md."
+  },
+  {
+    "title": "10H: relative depth, not calibrated range",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Depth Anything V2 ViTS produced 5,910 stride-4 relative signal maps from 30 windows. The purpose was to study temporal consistency when true depth is absent. A monocular relative prediction can be stable but geometrically wrong; the signal scale and offset are nuisance quantities, not meters. We use adjacent frame correspondence points rather than blindly subtracting maps at identical pixels."
+      },
+      {
+        "type": "text",
+        "text": "Frozen correspondences: 640×480 grayscale; up to 400 Shi-Tomasi features, pyramidal LK 21×21 window/level 3; forward-backward residual <=1 half-resolution px; remove invalid/brightness mismatch >35. Six actor classes (confidence >=.35), 8-original-pixel expanded masks exclude candidate moving actors from background fit. Actor-box points are not static/dynamic labels or verified identities."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat a,\\hat b=\\arg\\min_{a>0,b}\\sum_{i\\in \\mathcal{F}}\\rho_\\delta(d_{t,i}-a d_{t+\\Delta,i}-b)",
+        "explain": "Positive affine fit on disjoint checkerboard background fit cells, with least squares and three Huber reweightings; at least 20 fit and 20 held-out background points."
+      },
+      {
+        "type": "math",
+        "latex": "e_{\\rm rel}=\\frac{\\frac{1}{|\\mathcal{T}|}\\sum_{i\\in\\mathcal{T}}|d_{t,i}-(\\hat a d_{t+\\Delta,i}+\\hat b)|}{P_{95}(d_t)-P_{05}(d_t)}",
+        "explain": "Evaluate on held-out background or actor-box points, using source signal range. Invalid scale/support yields attrition, not imputation."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          36
+        ]
+      }
+    ],
+    "source": "phase10_H_relative_temporal_protocol.md; 10H_relative_depth_cache; 10H_relative_temporal_v1 and corrected summaries."
+  },
+  {
+    "title": "10H results: consistency has an important boundary",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Across 10,290 pairs (49/98/196 per window at nominal 2/4/8 Hz), original run yielded 9,233 valid fits and retained 2,362,680 raw sparse correspondence rows. The primary 2 Hz original background normalized raw/aligned medians were .01015/.00816; corrected all-30 summaries show the 8 Hz primary .00764/.00604 and supplement .00871/.00692. Equal-clip medians avoid letting long/dense windows dominate. Source alignment correction later superseded the affected original linkage."
+      },
+      {
+        "type": "text",
+        "text": "Background alignment generally improved the held-out background residual but worsened primary actor-box residual at every tested cadence. This is consistent with an affine nuisance transform learned on a background proxy not capturing independently moving actors or changing depth. It does not establish which network produced true metric depth. P10_010 had no valid fits after actor-mask exclusions, P10_004 showed correspondence attrition; those cases must remain visible."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          65,
+          67
+        ]
+      }
+    ],
+    "source": "10L_aligned_downstream_v1/H_summary; phase10_expanded_closeout.md; 10H cohort_equal_clip_summary.csv (original preserved)."
+  },
+  {
+    "title": "10I: motion estimation and correspondence design",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Lucas-Kanade tracks local image patches assuming approximate brightness constancy and coherent local flow. ORB uses binary oriented features and descriptor matching; SIFT uses scale-space keypoints and gradient descriptors. Their support and geometric hypotheses differ. To isolate the estimator, use identical endpoint pairs, RANSAC acceptance gates and disjoint evaluation correspondences. LK-derived held-out points can favor LK, a known proxy bias."
+      },
+      {
+        "type": "math",
+        "latex": "I_x u+I_y v+I_t\\approx0,\\qquad \\hat{\\mathbf{v}}=(G^TG)^{-1}G^T\\mathbf{b}",
+        "explain": "Conceptual local LK linear system for a patch; pyramid and forward-backward filtering mitigate large displacement and bad support."
+      },
+      {
+        "type": "math",
+        "latex": "r_i=\\|\\mathbf{q}_i-T(\\mathbf{p}_i)\\|_2,\\qquad \\mathcal{I}=\\{i:r_i\\leq\\tau\\}",
+        "explain": "RANSAC evaluates geometric hypotheses using thresholded residuals; consensus is not physical camera-pose truth."
+      },
+      {
+        "type": "text",
+        "text": "I tested 10,290 original masked affine steps, 2,520 predefined matched steps, 7,560 essential-hypothesis rows at three hypothetical centered intrinsics and 1,080 matched chains. Initial OpenCV assertion came from non-contiguous NPZ slices; the versioned fix materialized identical float32 coordinates, not new thresholds. Primary matched chain acceptance 175/288, 200/288, 210/288 at 2/4/8 Hz; supplement 20/72, 33/72, 44/72. Hypothetical FOV caused extreme direction instability in tails, so no calibrated visual odometry or translation scale."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          12
+        ]
+      }
+    ],
+    "source": "phase10_I_motion_protocol.md; phase10_I_motion_disposition.md; 10I_motion_v1_iofix."
+  },
+  {
+    "title": "10J: factorized tracking architecture",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Phase 4 hybrid tracker state enters Phase 10 in image coordinates: raw detector centroid, log width/height, velocity, covariance and local ID; appearance association vs classical association, D2/D4/D8 detections crossed with motion disabled M0 or motion frequency >= detector cadence. In D2/M8, four fine affine steps form one chain before the next detection update. All substeps must pass or the chain is skipped. This design separates motion cadence within a fixed detection cadence; changing D also changes confirmation latency and observation opportunities."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat x_{k|k-1}=F(\\Delta t)x_{k-1},\\quad P^-_k=F P_{k-1}F^T+Q",
+        "explain": "Conceptual Kalman prediction: propagated uncertainty and velocity use measured media time."
+      },
+      {
+        "type": "math",
+        "latex": "K_k=P^-_k H^T(HP^-_kH^T+R)^{-1},\\quad x_k=x^-_k+K_k(z_k-Hx^-_k)",
+        "explain": "Measurement update against detector observation; Q/R are model/process and measurement covariance, not learned safety uncertainty."
+      },
+      {
+        "type": "math",
+        "latex": "\\mathrm{IoU}(B_1,B_2)=\\frac{|B_1\\cap B_2|}{|B_1\\cup B_2|}",
+        "explain": "Overlap is one association aid, not a physical identity guarantee. Same-class high-confidence detector links use IoU >= .30; matching maximizes cardinality before total IoU."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          10
+        ]
+      }
+    ],
+    "source": "phase10_J_tracking_protocol.md; phase10_J_tracking_design_handoff.md; 10J_tracking_v1."
+  },
+  {
+    "title": "10J results: more observations, not necessarily better motion",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "All 18 variants across 30 windows executed: 53,460 updates, 222,597 emitted observation rows, 342,794 state rows, 75,024 variant link rows (4,168 raw candidate links repeated across variants), six fixed comparison videos. Two-update confirmation, max age 2 s, unchanged detector/appearance/frozen tracker."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Compared factor",
+          "Common-endpoint finding"
+        ],
+        "rows": [
+          [
+            "D2→D8, fixed appearance M8",
+            "Corrected +6.31 pp primary / +16.54 pp supplement paired median high-conf coverage"
+          ],
+          [
+            "M2→M8, fixed D2 appearance",
+            "Zero median common high-conf endpoint coverage change both cohorts"
+          ],
+          [
+            "Appearance vs classical D8/M8",
+            "+0.66 / +0.85 pp paired median coverage (primary / supplement)"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "More detector observations improved emitted high-confidence coverage. Finer GMC acceptance did not independently improve median fixed-D2 emission coverage. The metrics use detector candidates and local assigned IDs; same ID does not prove true identity and different IDs do not prove switches. A track state can be internally consistent and physically wrong."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          42
+        ]
+      }
+    ],
+    "source": "10L_aligned_downstream_v1/J_summary; phase10_expanded_closeout.md; 10J_tracking_v1."
+  },
+  {
+    "title": "10K: causal prediction and error definitions",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "The original forecast problem is image-space, because real 3D target coordinates and ego pose are missing. Anchors are high-confidence detector candidates at common 2 Hz endpoints; require emitted track linked to anchor and at least two observed same local-ID history centers within trailing 2 s. CP holds raw box, CV extrapolates anchored least-squares velocity in raw (x,y,log width,log height), KF extrapolates filtered position/velocity. No future image or transform is consumed by a causal predictor."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat v=\\frac{\\sum_{i<t}\\Delta t_i(z_i-z_t)}{\\sum_{i<t}(\\Delta t_i)^2},\\quad\\hat z(t+h)=z_t+h\\hat v",
+        "explain": "Anchored least squares using actual media time; z is raw image state. CP is the special case v=0; KF uses its filtered origin instead."
+      },
+      {
+        "type": "math",
+        "latex": "\\mathrm{ADE}=\\frac{1}{J}\\sum_{j=1}^J\\|\\hat{\\mathbf{p}}_j-\\mathbf{p}_j^*\\|_2,\\qquad\\mathrm{FDE}=\\|\\hat{\\mathbf{p}}_J-\\mathbf{p}_J^*\\|_2",
+        "explain": "Pixel residual on linked future detector centers for Tesla; same equations with labeled metric coordinates for nuScenes displacement errors."
+      },
+      {
+        "type": "text",
+        "text": "Future overlap chain is class-compatible high-confidence (>=.4) clean detections, IoU >=.30, Hungarian maximum cardinality then overlap; it must survive every intervening endpoint. The future chain is independent of tested tracker IDs, not independent truth. Report emission, history eligibility, future-chain survival and matched errors separately."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          9
+        ]
+      }
+    ],
+    "source": "phase10_K_causal_forecast_protocol.md; 10K_causal_forecast_v1."
+  },
+  {
+    "title": "10K results: why causal motion did not automatically win",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "17,050 base anchor-horizon keys, 306,900 variant rows and 179,892 jointly eligible were retained in the original run; two clips with no eligible high-confidence anchors were kept. On source-aligned primary/supplement, appearance D8/M8 2 s absolute detector-agreement medians (equal-clip aggregation) CP/CV/KF 20.49/21.68/41.32 px vs 17.19/25.54/48.06 px. Corrected joint eligible counts 2,658/4,913 and 240/585 anchors respectively for this arm."
+      },
+      {
+        "type": "text",
+        "text": "A longer horizon requires repeated overlap survival, preferentially retaining stable visible detections. Comparing residuals among survivors without reporting attrition can reward a method that loses hard anchors. The image-space filtered origin and compensated velocity can be inconsistent with raw moving-image target. This observation motivated later exact coordinate diagnostics, not a claim of true motion cause."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          43,
+          48
+        ]
+      }
+    ],
+    "source": "10L_aligned_downstream_v1/K_summary; phase10_K_causal_forecast_disposition.md; phase10_L_robustness_disposition.md."
+  },
+  {
+    "title": "10L: paired perturbation, not weather simulation",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "For each of 1,500 original endpoints the sequential decoder fed clean, synthetic dim and synthetic blur images through the same frozen detector. 4,500 calls, 31,065 raw boxes, 37,898 ledger rows, 18 fixed plates. Class-compatible IoU >=.5 and both confidences >=.4 determined high-confidence retention relative to clean detector output. No true recall claim, because clean detector can itself miss an actor."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cohort",
+          "Dim retention",
+          "Blur retention",
+          "Paired dim-minus-blur"
+        ],
+        "rows": [
+          [
+            "Primary (22/24 eligible)",
+            "94.39%",
+            "80.01%",
+            "+13.70 pp"
+          ],
+          [
+            "Supplement (6/6)",
+            "87.68%",
+            "63.34%",
+            "+25.28 pp"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Primary pooled counts: 5,321 clean-high, 5,024 dim, 4,188 blur; supplement 631, 572, 429. Blur was more damaging than this fixed dimming operation on these images; neither synthetic corruption is physical weather, night driving, or a safety benchmark. Observational condition labels remain AI-assisted coarse labels."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          45
+        ]
+      }
+    ],
+    "source": "10L_robustness_v1; phase10_L_robustness_disposition.md."
+  },
+  {
+    "title": "10L: exact-source alignment failure and repair",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Clean re-inference failed parity on four clips. A separate pixel-SHA audit found 788/5,910 requested sampled pixels (200/1,500 common endpoints) matched earlier sequential frames rather than their nominal cache indices. P10_007/P10_023/P10_S002 were one frame earlier; P10_019 was 87 frames earlier (2.407-3.636 s). Twenty-six clips matched exactly. The backend's reported index was not proof of decoded pixel identity."
+      },
+      {
+        "type": "text",
+        "text": "Recomputed four affected caches only with the identical frozen models and exact sequential source assertion: 788 depth/perception frames, 5,221 detections, four overlays. Reran H/I/J/K and aligned L summary routes for affected clips, merged with unchanged 26. Corrected cache-clean replay 10,111/10,111 primary plus 1,519/1,519 supplement detector rows. Audited 26 summary files and 150 clip-stage marker sets. Original evidence retained verbatim; corrected 10L_aligned_downstream_v1 summaries authoritative for exact source linkage. A defect in data provenance is not a model failure, but uncorrected downstream scientific comparisons would be invalid."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          46,
+          72
+        ]
+      }
+    ],
+    "source": "10L_decoder_alignment_v1; 10L_corrected_depth_cache_v1; 10L_corrected_perception_cache_v1; 10L_aligned_downstream_v1."
+  },
+  {
+    "title": "10M: blind independent reference was prepared, not completed",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Thirty exact-source blind sequences, nine 2 Hz frames each, 270 primary box/identity frame slots and 60 mask slots. Six sequences were duplicated for independent secondary review (54 box frames, 12 masks). Existing 150+150 historical queues remained pending. The private identity key is segregated from the raw annotation package; no model-assisted labels masquerade as independent human truth."
+      },
+      {
+        "type": "text",
+        "text": "Later motion studies produced 365 additional exact raw stills from 73 clips, five per clip; all remained unlabeled. Secondary duplicate frames are quality-control reviews, not extra independent footage. The proposed workflow needs blind annotation, independent agreement, adjudication and a separately frozen drive-level split before any trusted Tesla precision/recall or identity claim. Do not use the private key or inferred labels to choose successful examples."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          124
+        ]
+      }
+    ],
+    "source": "10M_blind_benchmark_v1; phase10_M_annotation_rubric.md; closure A annotation_readiness_audit.json."
+  },
+  {
+    "title": "10N: downstream propagation, matched support and synthesis",
+    "sub": "EXPANDED PILOT",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Feed the same clean/dim/blur detector outputs into fixed classical D2/M0 tracker and causal forecast, with identical clean raw anchor universe, no appearance/GMC or metric geometry. 17,074 clean anchor-horizon keys, 51,222 variants. Clean replay exactly matched corrected K on all 17,074 keys; 27,990 NPZ error rows independently recomputed (max float32 roundoff .000154 px). Final synthesis audited 1,003 original files, 1,775 expanded artifacts, 68,296 linked component forecast rows."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "2 s arm",
+          "Primary joint / clean anchors",
+          "Supplement joint / clean anchors"
+        ],
+        "rows": [
+          [
+            "Clean",
+            "2,538 / 4,913",
+            "229 / 585"
+          ],
+          [
+            "Dim",
+            "2,502 / 4,913",
+            "224 / 585"
+          ],
+          [
+            "Blur",
+            "2,326 / 4,913",
+            "221 / 585"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Blur reduced candidate support more than dim even when surviving paired FDE changes looked tiny or negative. The paired survivor counts differ (blur 2,309 and 220). Therefore condition on support and report attrition jointly with residual; a small conditional error does not validate robustness. N initial synthesis blocked because a provenance SHA referred to complete.json, not alignment.csv; the versioned repair changed only pathname and independently checked marker and file."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          73,
+          47
+        ]
+      }
+    ],
+    "source": "10N_detector_propagation_v1; 10N_aligned_synthesis_v1_iofix; phase10_expanded_closeout.md."
+  },
+  {
+    "title": "Post-pilot campaign A-E: what was actually expanded",
+    "sub": "DATA AND ALGORITHMS",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Following the technically closed G-N pilot the author authorized a separate bounded campaign, not a deployment run. One GPU lane, capped 60 s/clip nominal 8 Hz sample grid; CPU jobs independent; minimum free disk reserve. A checked archive manifests/CRC/SHA and raw candidate screening. B audited existing BDD100K training/dev/holdout and frozen checkpoints. C trained bounded supervised KF shrinkage on nested frozen nuScenes cohorts. D compared controlled historical CARLA pairs. E processed 73 previously unused but development-only front clips using identical frozen perception/tracking and relative depth."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Campaign",
+          "Completed result"
+        ],
+        "rows": [
+          [
+            "A",
+            "420 hashes, 105 front recordings, 73 dev, 30 prior, 2 short review"
+          ],
+          [
+            "B",
+            "8,000 train / 1,000 dev / 1,000 holdout; 16k unavailable"
+          ],
+          [
+            "C",
+            "32/194 roster; 2,169/15,238 supervised rows; 30/189 reference-supported scenes"
+          ],
+          [
+            "D",
+            "35 supported pairs, 5 unsupported; historical paired effects"
+          ],
+          [
+            "E",
+            "73/73 clips, 34,929 samples, 0 blocked"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "C initial scene denominator assertion preceded fitting: 194 roster, 192 represented, 189 reference-supported; versioned repair preserved frozen roster and reported empty scene counts. E used a versioned repair sibling and subsequent 32 complementary coverage extension. No holdout reused for training; no Tesla fine-tuning; no new simulated training masquerading as independent support."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          18
+        ]
+      }
+    ],
+    "source": "Phase10_Campaign_20261218_1045/{A_intake,B_audit,C_nuscenes_repair_v2,D_carla,E_tesla_repair_v2}/result.json."
+  },
+  {
+    "title": "Campaign B and D: frozen BDD and simulated contrast",
+    "sub": "DATA AND ALGORITHMS",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Both recovered 8k SegFormer-B2 frozen checkpoint variants, best and best-lane, gave the same old 1,000-development-image evaluation: pixel accuracy 0.95194, mean IoU 0.69107, foreground mean IoU 0.60103, drivable IoU 0.77672, alternative IoU 0.67625, lane IoU 0.35012. This is a frozen reevaluation, not a new 16k training result or fresh holdout. The local original 8k/1k/1k data lacked additional official labeled samples."
+      },
+      {
+        "type": "text",
+        "text": "Historical CARLA D used 35 supported paired challenge-control comparisons, five unsupported explicitly excluded. Difference-in-differences for adaptation relative to control captures a scoped simulation contrast, not a Tesla or closed-loop safety result. Weather MAE effect +1.9761 (archived units, bootstrap [1.5064,2.5813]); lead braking +.1340 [.0795,.2050]; pedestrian crossing +.0129 [-.0187,.0382]. Pair bootstrap is descriptive, not independent real-world testing."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          107,
+          110
+        ]
+      }
+    ],
+    "source": "B_frozen_dev/result.json; D_carla/paired_challenge_effects.csv and supported_episode_deltas.csv."
+  },
+  {
+    "title": "Campaign C: larger labeled roster, not automatically better",
+    "sub": "DATA AND ALGORITHMS",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Fit two bounded shrinkage gates using the same original nested selection procedure and actual past features on 32 and 194-scene rosters. Larger roster yields 15,238 supervised rows, not 194 fully represented labeled scenes. On the identical historical confirmation support (3,370 anchors, 56 scenes), hold 3.779 m, standard CV-KF 7.182 m, gated KF 32 4.037 m, gated KF 194 4.110 m (3 s displacement FDE). The larger fit loses to the smaller one and to stationary hold pooled. It is the right question to compare with a fixed common cohort, not a reason to repeatedly tune on historical confirmation."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat{\\mathbf{p}}(h)=\\mathbf{p}_0+h\\,g(\\boldsymbol{\\phi})\\hat{\\mathbf{v}}_{\\rm KF},\\qquad 0\\leq g\\leq1",
+        "explain": "Conceptual bounded KF-shrinkage gate, which reduces extrapolation when current/history features indicate unreliable motion."
+      },
+      {
+        "type": "text",
+        "text": "Reference labels supply targets during training only; test time features are causal. Historical confirmation was previously used and is not an untouched split. Sparse/stationary prevalence and anchor localization complicate pooled results. Strong learned controls are brought back in final workstream B."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          106
+        ]
+      }
+    ],
+    "source": "C_nuscenes_repair_v2/comparison.csv; frozen_fits.json; phase10_project_log.md."
+  },
+  {
+    "title": "Post-campaign motion forecast: acceleration is not free",
+    "sub": "DATA AND ALGORITHMS",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "On 73 new-development clips the cache-only ablation verified 598,480 archived CP/CV ADE/FDE values exactly. Constant acceleration (CA) and fixed 25% blend were added to CP/CV/KF/robust median-slope; all controls restricted to same detector proxy anchor support. 21,428 two-second CA-eligible anchors per variant across 66 clips. More degrees of freedom amplify noisy image measurements and changing camera motion."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat{\\mathbf{p}}(h)=\\mathbf{p}_0+h\\hat{\\mathbf{v}}+\\frac{h^2}{2}\\hat{\\mathbf{a}}",
+        "explain": "Constant acceleration can amplify estimation noise quadratically with horizon; the 25% blend was fixed before scoring."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "2 s mean FDE proxy (px)",
+          "M0 (no GMC)",
+          "M8 (GMC)"
+        ],
+        "rows": [
+          [
+            "CP",
+            "24.51",
+            "24.51"
+          ],
+          [
+            "CV",
+            "22.15",
+            "22.38"
+          ],
+          [
+            "KF",
+            "24.57",
+            "41.11"
+          ],
+          [
+            "Robust",
+            "20.20",
+            "20.40"
+          ],
+          [
+            "CA",
+            "47.68",
+            "48.29"
+          ],
+          [
+            "25% CA blend",
+            "23.74",
+            "23.70"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "CA is a negative result in this tested setting. Robust history performs best on this support, but still agrees with a noisy detector chain, not physical paths. On the distinct 21,748 matched baseline anchors, KF M0/M8 25.49/42.31 px; robust 21.58/21.86 px. Do not compare cohorts as if numerically identical."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          113
+        ]
+      }
+    ],
+    "source": "Phase10_Research_Forecast_v1/summary.csv; matched_anchor_all_methods.csv; coverage.csv."
+  },
+  {
+    "title": "LK versus ORB versus SIFT: method and threshold sweep",
+    "sub": "POST-PILOT MOTION",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "73 clips × eight predefined endpoints × three nested gaps = 1,752 selected pairs. LK/ORB at 1/2/4 half-res-px RANSAC thresholds and later SIFT (mutual L2 ratio .75) produced 10,512 and 5,256 setting rows, respectively. Exact source hashes verified and 365 blind stills prepared. Compare accepted coverage and residual on common held-out LK correspondences, require >=15 held-out points; holdout is not independent metric pose."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Gap4 (~2 Hz), threshold2",
+          "Accepted of 584",
+          "Common 3-method pair median residual (px)"
+        ],
+        "rows": [
+          [
+            "LK",
+            "345 (59.1%)",
+            "0.946"
+          ],
+          [
+            "ORB",
+            "441 (75.5%)",
+            "1.122"
+          ],
+          [
+            "SIFT",
+            "345 (59.1%)",
+            "1.124"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Common three-method support 298 pairs. ORB accepts more, LK has lower residual on LK-derived evaluation points; SIFT shows no clear advantage on this particular proxy. The earlier LK/ORB pair comparison uses 331 common accepted pairs (1.272 vs 1.605 px). All-six threshold common pairs are a different survival cohort; lower residual on fewer pairs may be selection bias, not better actual pose."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          96,
+          97
+        ]
+      }
+    ],
+    "source": "Phase10_Research_Motion_v1; Phase10_Research_SIFT_v1; cross_threshold_common_support.csv."
+  },
+  {
+    "title": "How low can we go? Matched cadence down to 0.5 Hz",
+    "sub": "POST-PILOT MOTION",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "511 fixed endpoints across 73 clips; 1,022 new direct pairs at 1 and 0.5 Hz, higher rates reused on exact anchor keys. At threshold 2 half-res px, the common all-rate residual cohort has only 196 endpoints; more difficult pairs disappear at long gaps. Coverage is the key paired counterpart to conditional residual."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rate",
+          "LK accepted",
+          "ORB accepted",
+          "SIFT accepted",
+          "LK common residual px"
+        ],
+        "rows": [
+          [
+            "8 Hz",
+            "83.0%",
+            "90.6%",
+            "84.7%",
+            "0.143"
+          ],
+          [
+            "4 Hz",
+            "72.2%",
+            "85.7%",
+            "73.0%",
+            "0.090"
+          ],
+          [
+            "2 Hz",
+            "59.1%",
+            "75.9%",
+            "59.1%",
+            "0.111"
+          ],
+          [
+            "1 Hz",
+            "50.9%",
+            "56.9%",
+            "49.3%",
+            "0.129"
+          ],
+          [
+            "0.5 Hz",
+            "41.7%",
+            "43.6%",
+            "42.9%",
+            "0.208"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The longer-gap matching problem loses support from viewpoint/appearance change, occlusion and displacement. At 0.5 Hz a nominal measurement arrives every 2 seconds, close to tracker expiry; that is distinct from image motion solver success. No tested range establishes ground-truth camera motion. The lowest cadence is not the best just because it saves detector calls."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          84,
+          85
+        ]
+      }
+    ],
+    "source": "Phase10_Research_LowCadence_v1/summary.csv; all_rates_common_anchors.csv."
+  },
+  {
+    "title": "Mixed measurement and state rates",
+    "sub": "POST-PILOT MOTION",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Freeze an 8 Hz state timeline, then change observation cadence while holding prediction cadence fixed. D8/D2/D1/D0.5 measurements, M0 and cached M8 affine motion, expiry 2.0 s plus 2.25 s sensitivity at 0.5 Hz. Matched dense detector proxy and assignments exactly replayed. Cached full-rate appearance/motion-mask data are an optimistic research replay, not measured compute or a deployable sparse policy."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Arm",
+          "Agreement %",
+          "Common-center residual px"
+        ],
+        "rows": [
+          [
+            "D8 M0 / M8",
+            "92.25 / 93.29",
+            "1.95 / 1.65"
+          ],
+          [
+            "D2 M0 / M8",
+            "75.75 / 77.38",
+            "3.36 / 2.87"
+          ],
+          [
+            "D1 M0 / M8",
+            "64.65 / 64.84",
+            "4.02 / 3.54"
+          ],
+          [
+            "D0.5 M0 / M8",
+            "29.04 / 28.19",
+            "4.17 / 3.97"
+          ],
+          [
+            "D0.5 age2.25 M0 / M8",
+            "51.28 / 49.03",
+            "4.54 / 4.29"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Common support 26,144 for the archived comparison above. Extended expiry recovers some sparse agreement but can preserve stale tracks. A prediction step is not a measurement; model-only extrapolation does not reveal new objects. Workstream A later quantifies proxy bias against independent projected annotation references."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          7,
+          94
+        ]
+      }
+    ],
+    "source": "Phase10_Research_MixedCadence_v1/summary.csv; frame_summary.csv; phase10_project_log.md."
+  },
+  {
+    "title": "Kalman regression: investigate the coordinate mismatch",
+    "sub": "POST-PILOT FORECAST",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Matched 21,748 two-second anchors, 66 clips, 51 near-duplicate clusters and three provisional chronology groups: original M0 KF mean 25.4866 px versus M8 KF 42.3139 px, mean paired delta +16.8273 px but median +0.01775. 62.70% worse, 35.24% worse by >5px; p90 delta +66.00, p99 +216.29 px; 56/66 clip means worse. Tail behavior and paired support matter more than a flattering median."
+      },
+      {
+        "type": "text",
+        "text": "Hypothesis: M8 applies affine background warps before KF updates, but forecasting compensated velocity in the raw moving image omits future relative camera motion. This coordinate consistency problem is plausible, not independently established. Exact replay verified 298,712 stored residuals and 252,420 state/covariance checks. Tested anchor origin, past affine chain restoration, fixed association Q multipliers .25/4, R .5/2 and motion covariance variants. Future transform is noncausal oracle only, never a deployable forecast."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Common cohort",
+          "M0 KF",
+          "M8 KF",
+          "Candidate"
+        ],
+        "rows": [
+          [
+            "All 21,748",
+            "25.487",
+            "42.314",
+            "Q4: 40.302"
+          ],
+          [
+            "15,952 causal 1 s histories",
+            "26.293",
+            "42.243",
+            "Restored KF: 28.006"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The anchored causal restoration reduced M8 mean residual by 33.7%, still 6.5% worse than M0 on exact same support. Merely tuning noise covariance did not close the gap. This demonstrates how to test a specific root-cause hypothesis instead of running arbitrary sweeps."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          105,
+          114
+        ]
+      }
+    ],
+    "source": "Phase10_Research_Kalman_v1/summary.csv; matched_kf_predictions.csv; baseline regression audit."
+  },
+  {
+    "title": "Final workstream A: measurement truth and proxy optimism",
+    "sub": "CLOSURE A",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "A selected 58 historical nuScenes confirmation scenes across seven recording logs (2,327 keyframes), using frozen detector/appearance and projected official eligible 3D annotation boxes. These are reference-backed projected boxes, not manually tight 2D human boxes, not independent fresh test and not Tesla labels. Common unobserved odd frames: 1,152; 4,901 reference boxes and 4,143 detector proxy boxes. Same evaluation frame support across sparse arms."
+      },
+      {
+        "type": "math",
+        "latex": "A_{\\rm proxy}=\\frac{N_{\\rm tracker\\leftrightarrow detector}}{N_{\\rm eligible\\ detector}},\\qquad R_{\\rm reference}=\\frac{N_{\\rm tracker\\leftrightarrow reference}}{N_{\\rm eligible\\ reference}}",
+        "explain": "Different denominators, different estimands. Class-compatible geometric matching against detector versus projected annotations. Neither proxy agreement nor identity consistency equals physical safety."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Measurement arm",
+          "Detector agreement",
+          "Reference recall"
+        ],
+        "rows": [
+          [
+            "D2 age2",
+            "81.63%",
+            "44.91%"
+          ],
+          [
+            "D1 age2",
+            "41.95%",
+            "26.95%"
+          ],
+          [
+            "D0.5 age2",
+            "22.57%",
+            "14.87%"
+          ],
+          [
+            "D0.5 age2.25",
+            "27.42%",
+            "18.36%"
+          ]
+        ]
+      },
+      {
+        "type": "figures",
+        "ids": [
+          116
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_ReferenceValidation_v1/summary.csv; protocol.json; result.json."
+  },
+  {
+    "title": "A: shared misses, denominator traps and label plan",
+    "sub": "CLOSURE A",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Dense detector annotation-backed recall is only 49.07%. D2 and dense detector both miss 2,306 of 4,901 eligible reference boxes (47.05%). D2 has 1,101 predictions matching only the proxy versus 149 matching only truth. The detector and tracker share errors; agreement is directional diagnostic rather than ground truth. Projected-reference identity diagnostic IDF1 all frames 38.73/32.04/18.42/23.41% across D2/D1/D0.5/D0.5 age2.25. These are not official nuScenes benchmark scores or Tesla identity accuracy."
+      },
+      {
+        "type": "math",
+        "latex": "\\mathrm{IDF1}=\\frac{2\\,\\mathrm{IDTP}}{2\\,\\mathrm{IDTP}+\\mathrm{IDFP}+\\mathrm{IDFN}}",
+        "explain": "Identity match counts require reference identities; projected-reference camera diagnostic only."
+      },
+      {
+        "type": "text",
+        "text": "The seven-log bootstrap for D1 versus D2 proxy/reference change difference was -21.73 pp (interval [-25.54,-17.51] pp under archived contrast convention). This is descriptive historical cluster evidence, not proof of new Tesla generalization. The 270 primary/54 secondary box frames, 60/12 mask slots and 365 stills remain unannotated. A is closed as diagnostic; human validation and independent drive split are the true blockers."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          118,
+          121
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_ReferenceValidation_v1; human_reference_completion_protocol.md; phase10_final_research_disposition.md."
+  },
+  {
+    "title": "Final workstream B: metric-space causal training design",
+    "sub": "CLOSURE B",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "The metric nuScenes study uses a retained 194/19/58 scene training/development/historical-confirmation roster, 12/4/7 logs. Metric histories use orthonormal local transforms Qᵀ(past global surface measurement - current surface anchor); coordinate roundtrip and reference target checks verified. No Tesla camera calibration is borrowed. Train-only fitted robust shrinkage gate and motion-regime conditional convex mixture, selected minimum equally weighted group macro 3 s displacement FDE on development before opening historical confirmation."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat v_{\\rm robust,j}=\\operatorname{median}_{a<b}\\left(\\frac{p_{b,j}-p_{a,j}}{t_b-t_a}\\right)",
+        "explain": "Componentwise median pairwise slope, less sensitive than least squares to some outlier histories; shrinkage and learned weighting remain causal."
+      },
+      {
+        "type": "math",
+        "latex": "\\hat{\\mathbf{v}}=\\sum_{k}w_k(\\boldsymbol{\\phi})\\mathbf{v}_k,\\quad w_k\\geq0,\\quad\\sum_k w_k=1",
+        "explain": "Regime mixture experts are hold, robust slope and KF; stationary expert holds, slow/moving experts fit on train. True regime never provided at inference."
+      },
+      {
+        "type": "text",
+        "text": "19 reference-free features: history support/span, range/sigma, speed estimates, pairwise disagreement, direction cosine, slope spread, position-fit error, last-step speed and median dt. HGB parameters max_iter 80, 12 leaves, min leaf 30, L2 5, RNG 42, early stop false. Original float32 expression was vital: float64 reconstruction differed up to ~3e-7 and changed tree splits; v1 aborted before confirmation, v2 restored historical arithmetic without changing candidate models/training."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          5,
+          13
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_Forecast_v2/protocol.json; v1 blocked receipt; original train split and freeze."
+  },
+  {
+    "title": "B: metric error versus displacement, and strong controls",
+    "sub": "CLOSURE B",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Correct comparison uses same eligible anchors; absolute position error incorporates initial surface-to-reference offset, while displacement assesses motion prediction separately. 3,370 supported windows/56 confirmation scenes/seven logs out of 5,889 complete queries. Prior Phase 7 CV-HGB and LSTM are fixed stronger controls; this is historical, already-exposed confirmation."
+      },
+      {
+        "type": "math",
+        "latex": "e_{\\rm abs}(h)=\\|\\hat p(t+h)-p^*(t+h)\\|_2,\\quad e_{\\rm disp}(h)=\\|[\\hat p(t+h)-\\hat p(t)]-[p^*(t+h)-p^*(t)]\\|_2",
+        "explain": "Absolute and displacement estimates have different physical meanings; meters on nuScenes labeled data, not pixels."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "3 s pooled displacement FDE",
+          "Mean m"
+        ],
+        "rows": [
+          [
+            "Prior LSTM",
+            "2.711"
+          ],
+          [
+            "Prior CV-HGB",
+            "2.850"
+          ],
+          [
+            "Hold",
+            "3.779"
+          ],
+          [
+            "New robust gate",
+            "4.045"
+          ],
+          [
+            "Old gated KF",
+            "4.110"
+          ],
+          [
+            "Standard KF",
+            "7.182"
+          ],
+          [
+            "Raw CV LS",
+            "9.453"
+          ],
+          [
+            "Robust median",
+            "9.270"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "New gate minus old -0.066 m; paired cluster-log bootstrap (10,000 draws) [-0.204,+0.119] m. Not a robust improvement over old and loses to hold, HGB and LSTM. The five frozen Phase 7 acceptance gates all fail on development and historical confirmation: >=5% pooled disp ADE/FDE gain vs best hold/CV-HGB, abs ADE/FDE within +2% CV-HGB, moving FDE within +5% best CV-KF/CV-HGB. Negative result; no adoption."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          126,
+          135
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_Forecast_v2/historical_confirmation_metrics.csv; paired_log_bootstrap.csv; protocol.json."
+  },
+  {
+    "title": "B: why motion regimes and tail support matter",
+    "sub": "CLOSURE B",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Pooled aggregate can favor stationary objects. On common reference-supported 3 s anchors, 2,349 stationary examples dominate the cohort. New gate FDE stationary 1.842 m, slow 3.877 m, moving 13.488 m; standard KF 6.012/6.113/13.019 m; LSTM .920/3.345/9.746 m. Gate helps stationary relative to standard KF but loses moving and stronger learned candidates. Regime classifier had weak slow-motion recall."
+      },
+      {
+        "type": "text",
+        "text": "Group-wise errors and tail distributions should accompany pooled metrics; macro selection gives each true motion group equal weight on development, not at inference. Paired log bootstrap samples whole recording logs, preserving within-log correlation; only seven clusters means intervals describe the retained evidence and should not be presented as generalization guarantees. A lower point estimate cannot establish a genuine gain without uncertainty and matched support."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          129,
+          131,
+          133
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_Forecast_v2/historical_confirmation_metrics.csv; historical_confirmation_anchor_metrics.csv; paired_log_bootstrap.csv."
+  },
+  {
+    "title": "B: causal coordinate-restoration diagnostic on Tesla",
+    "sub": "CLOSURE B",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Freeze a single additional causal candidate after the metric result: transform past observed M8 centers into the current anchor image using only fully accepted one-second past affine chain. Estimate component median slopes with existing noise shrinkage in the anchor image; restore estimated past camera-induced velocity using inverse chain and actual PTS. Extrapolate from raw anchor; no future warp or new tuning. The earlier KF restoration partially supported coordinate mismatch but still lost to M0."
+      },
+      {
+        "type": "math",
+        "latex": "\\tilde{\\mathbf{p}}_i=T_{i\\rightarrow t}(\\mathbf{p}_i),\\qquad \\hat{\\mathbf{p}}(t+h)=\\mathbf{p}_t+h(\\hat{\\mathbf{v}}_{\\rm aligned}+\\hat{\\mathbf{v}}_{\\rm camera,past})",
+        "explain": "Conceptual decomposition: past transform chain maps history into anchor frame; restore estimated past camera-induced raw-image component. The true future motion and physical coordinates remain unknown."
+      },
+      {
+        "type": "text",
+        "text": "Cohort funnel: 73 clips scanned; 21,748 common 2 s anchors; 15,952 valid one-second chains; 15,941 matched after excluding 11 insufficient history; 63 contributing clips. Both control and candidate use identical same-class raw detector overlap-chain proxy. Cached dense actor masks are not a measured compute method."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          4,
+          141
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_Forecast_TeslaCoordinate_v2/protocol.json; coverage.csv; matched_anchor_metrics.csv."
+  },
+  {
+    "title": "B: final Tesla negative result, not an unresolved experiment",
+    "sub": "CLOSURE B",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "2 s mean FDE proxy (px)",
+          "Matched 15,941 anchors"
+        ],
+        "rows": [
+          [
+            "M0 raw robust 2 s",
+            "21.734"
+          ],
+          [
+            "M8 raw robust 2 s",
+            "21.956"
+          ],
+          [
+            "M8 KF",
+            "42.132"
+          ],
+          [
+            "M8 restored KF",
+            "27.885"
+          ],
+          [
+            "M8 raw robust 1 s",
+            "20.635"
+          ],
+          [
+            "Coordinate robust 1 s",
+            "23.677"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Coordinate robust beats both tested KF controls but loses the simpler equal-history raw robust control by 3.042 px and worsens clip means in 54/63. This is a valuable negative result. We cannot promote camera-compensated forecasting merely because it reduces the specific KF failure."
+      },
+      {
+        "type": "text",
+        "text": "v1 completed all clips but failed only final receipt serialization on numpy int64. v2 changed output version and integer cast only; 127,528 archived numeric predictions exactly reproduced; six experimental CSV/PNG outputs byte-identical between attempts, max difference 0 px. This is an infrastructure repair, not a scientific rerun with retuned parameters. The result remains detector agreement, not true Tesla motion accuracy."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          136,
+          140
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_Forecast_TeslaCoordinate_v1/blocked.json; v2 result.json; paired_deltas.csv; final_integrity_checks.csv."
+  },
+  {
+    "title": "Final workstream C: adaptive scheduling protocol",
+    "sub": "CLOSURE C",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "The question changed from reducing detector calls in cached replay to actual scoped computation whilst preserving predeclared proxy quality. All arms retain 8 Hz state prediction, M0 no GMC (no unavailable full-rate mask oracle), unchanged age 2 s, real media PTS. D8 every sample; D6 three of four indexed samples; D4 two of four. Adaptive A4to8 begins at 4 Hz and adds a measurement when current cheap grayscale change exceeds frozen threshold."
+      },
+      {
+        "type": "math",
+        "latex": "c_k=\\frac{1}{HW}\\sum_{u,v}|G_k(u,v)-G_{k-1}(u,v)|,\\quad\\tau=\\mathrm{median}_{k\\in\\mathcal{C}_{\\rm odd}}c_k",
+        "explain": "Unmasked 160×120 grayscale absolute difference; calibration group only (8 clips, 3,825 samples), odd samples; threshold 5.0877604 frozen before evaluation."
+      },
+      {
+        "type": "text",
+        "text": "65 remaining developmental evaluation clips, 31,104 nominal samples, 147,612 dense detector reference boxes. Class-compatible maximum-cardinality IoU >=.5 against dense cached detections confidence >=.4; compare all same frames, report unmatched predictions and common-support center errors. D8 observes the reference detector; agreement is circular. Gate <=2 percentage points absolute agreement loss vs D8 plus reduced calls and actual scoped saving >0; no promotion even if met because no independent labels."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          7,
+          145
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_AdaptiveCadence_v1/protocol.json; schedule_frozen.json; proxy_summary.csv."
+  },
+  {
+    "title": "C: measured quality/cost tradeoff",
+    "sub": "CLOSURE C",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Arm",
+          "Agreement",
+          "Loss pp",
+          "Calls saved",
+          "Latency ms",
+          "Saving"
+        ],
+        "rows": [
+          [
+            "D8",
+            "92.314%",
+            "0.000",
+            "0%",
+            "128.252",
+            "0%"
+          ],
+          [
+            "D6",
+            "89.911%",
+            "2.404",
+            "25.03%",
+            "122.272",
+            "4.66%"
+          ],
+          [
+            "D4",
+            "86.846%",
+            "5.468",
+            "49.96%",
+            "117.006",
+            "8.77%"
+          ],
+          [
+            "A4→8",
+            "90.041%",
+            "2.274",
+            "29.10%",
+            "120.979",
+            "5.67%"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The adaptive policy loses 2.274 pp at 29.10% detector-call reduction; it outperforms fixed D6 in proxy agreement by 0.13 pp despite fewer calls, but fails the frozen 2 pp limit. Fixed D4 saves most measured computation and loses most quality. No candidate passes. Keep D8 reference and reject moving the threshold after observing results."
+      },
+      {
+        "type": "math",
+        "latex": "S=100\\left(1-\\frac{\\overline{t}_{\\rm candidate}}{\\overline{t}_{D8}}\\right),\\qquad L=A_{D8}-A_{\\rm candidate}",
+        "explain": "Scoped measured mean compute saving in %, with agreement loss expressed in percentage points, not percent relative decrease."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          154
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_AdaptiveCadence_v1/proxy_summary.csv; timing_summary.csv; result.json."
+  },
+  {
+    "title": "C: actual timing scope and bottleneck",
+    "sub": "CLOSURE C",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Four deterministic evaluation clips (low/high motion from each of two groups), 2 repeats per arm, 48 timed samples after 8 warmup; 32 runs, 1,536 timed samples and 1,792 rows including warmup. RTX 2080 SUPER CUDA synchronized real timing includes decode, cheap cue, live YOLO and appearance when measured, dense SegFormer segmentation and relative depth every sample, tracker. Excludes verification hashes, evaluation/matching, forecasting, camera compensation, export, visualization, deployment and closed-loop feedback. CPU jobs may share CPU."
+      },
+      {
+        "type": "text",
+        "text": "D8 segmentation plus depth 100.658 ms = 78.49% of 128.252 ms scoped baseline. Detector frequency alone cannot eliminate dominant dense stages. Latency measured per sampled frame, not camera capture FPS; the timing experiment does not prove hard real-time or complete system throughput. Timing block 32 snapshots exactly reconciled to independently hashed aggregate frame CSV; 1,792 rows verified."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          153,
+          155
+        ]
+      }
+    ],
+    "source": "Phase10_Closure_AdaptiveCadence_v1/timing_environment.json; timing_runs.csv; timing_frames.csv; timing_summary.csv."
+  },
+  {
+    "title": "Engineering findings, failures and corrective actions",
+    "sub": "RESEARCH SYNTHESIS",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Observation",
+          "Root cause or evidence",
+          "Disposition"
+        ],
+        "rows": [
+          [
+            "Pilot nonroad and night ambiguity",
+            "Raw-only screening and assisted review; no human labels",
+            "Preserve controls; no truth claim"
+          ],
+          [
+            "Increased GMC cadence",
+            "Acceptance up; fixed-D2 endpoint coverage unchanged",
+            "Do not equate gate with pose"
+          ],
+          [
+            "Depth alignment",
+            "Background residual improves; actor proxy worsens",
+            "No metric depth promotion"
+          ],
+          [
+            "Incorrect cache pixels",
+            "Exact byte matches to earlier sequential frames",
+            "788 corrected; retain original"
+          ],
+          [
+            "Long gap motion",
+            "Coverage loss at 1/0.5 Hz, conditional support shrinks",
+            "Reject blanket low-rate claim"
+          ],
+          [
+            "KF M8 regression",
+            "Tail-dominated paired error; past restoration partly recovers",
+            "No new forecast promoted"
+          ],
+          [
+            "Detector proxy optimism",
+            "Shared misses 2,306/4,901",
+            "Independent reference required"
+          ],
+          [
+            "Adaptive cadence",
+            "Efficiency gain; quality loss > fixed gate",
+            "Retain D8 reference"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Infrastructure blockers were preserved and repaired only with evidence-preserving changes: non-contiguous OpenCV points, producer-marker path, C scene denominator bookkeeping, E versioned receipt repair, float32 historical baseline, Tesla int64 JSON. Plotting attempts were also versioned. Technical recovery does not excuse negative model results. All repeatable evidence is retained."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          49
+        ]
+      }
+    ],
+    "source": "phase10_project_log.md; phase10_final_research_disposition.md; final_integrity_checks.csv."
+  },
+  {
+    "title": "What the 416 integrity checks do and do not establish",
+    "sub": "REPRODUCIBILITY",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Closure independently reverified 39 baseline files plus one audit receipt; 46 new aggregate artifact hashes (11 A, 16 metric B, 9 Tesla B, 10 C); six byte-identical Tesla numerical/figure outputs between attempts; 73 C cue files, 73 replay markers, 146 underlying raw replay files, 32 timing block integrity snapshots. Timing block snapshots were not pre-existing expected hashes; exact row equality with independently hashed aggregate timing_frames.csv supplies independent consistency evidence. Sum 416 checks, not 416 independent scientific experiments."
+      },
+      {
+        "type": "text",
+        "text": "All 277 atlas PNGs unique by SHA; 101 newly generated (14 schematics, 87 plots), 176 byte-identical preserved PNGs; 209 source files verified and 277 navigation targets. Original native 320 × 240 depth maps were retained without manufactured resolution. The figure index lists interpretation, source, dimensions and checksum; representative spot-checks do not replace a full manual editorial review. Core report references each figure using the stable atlas ID (F001-F277). The appendix supplies the remaining individually enumerated figures, including diagnostic panels and optional original clip plates."
+      },
+      {
+        "type": "text",
+        "text": "Each reproduction must start with frozen protocol, exact input/model hashes and source version; use recorded run directories and read-only audit scripts before considering a new independently versioned experiment. Preserve failure logs and masks, tables, markers, frame PTS, NPZ, overlay videos and raw source. Videos are intentionally not embedded in this PDF."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          6
+        ]
+      }
+    ],
+    "source": "Phase10_FinalClosure_20261218/aggregate_closure_receipt.json; final_integrity_checks.csv; figure_atlas_v3_atlas_verification_receipt.json."
+  },
+  {
+    "title": "Reproduction map and evidence locations",
+    "sub": "REPRODUCIBILITY",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Private root: C:/Users/Michael/Downloads/DriveScene_Phase10_Footage (WSL /mnt/c/Users/Michael/Downloads/DriveScene_Phase10_Footage). Repo /home/michael/DriveScene-phase10, origin github.com/HiHammy/DriveScene_V2. The original model checkpoints, raw Tesla data, calibration-free assumptions and versioned repairs are retained locally. Do not share private footage, keys or raw manifests publicly."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Question / run",
+          "Evidence files and code (relative to recorded roots)"
+        ],
+        "rows": [
+          [
+            "Original 10A-F",
+            "Phase10_Research_Run_v1; Phase10_Research_Supplement_v1; Phase10_10B_E_Evidence; Phase10_10F_Evidence"
+          ],
+          [
+            "Expanded G-N",
+            "Phase10_Expanded_Evidence/10L_aligned_downstream_v1; 10N_aligned_synthesis_v1_iofix; 10M blind packet"
+          ],
+          [
+            "Campaign",
+            "Phase10_Campaign_20261218_1045/A_intake, B_audit, B_frozen_dev, C_nuscenes_repair_v2, D_carla, E_tesla_repair_v2"
+          ],
+          [
+            "Motion studies",
+            "Phase10_Research_Motion_v1, SIFT_v1, LowCadence_v1, MixedCadence_v1, Kalman_v1, Forecast_v1, FullCoverage_v1"
+          ],
+          [
+            "Closure A",
+            "Phase10_Closure_ReferenceValidation_v1; src/v2/phase10_closure_reference_validation_v1.py"
+          ],
+          [
+            "Closure B",
+            "Phase10_Closure_Forecast_v2; Phase10_Closure_Forecast_TeslaCoordinate_v2; src/v2/phase10_closure_forecast_v2.py and coordinate v2 source"
+          ],
+          [
+            "Closure C",
+            "Phase10_Closure_AdaptiveCadence_v1; src/v2/phase10_adaptive_cadence.py"
+          ],
+          [
+            "Audit / atlas",
+            "Phase10_FinalClosure_20261218/final_integrity_checks.csv; src/v2/phase10_closure_final_audit.py; figure atlas v3 manifest"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Verify evidence prior to reproduction, do not blindly re-run the original immutable folders: review each frozen protocol and environment, use a separately versioned output directory and require the old baseline receipt to match. The same-host numerical replay is not a clean-machine reproduction; no Git push or public publication is implied by this document."
+      }
+    ],
+    "source": "phase10_project_log.md; phase10_final_research_disposition.md; final_integrity_checks.csv."
+  },
+  {
+    "title": "Final disposition and next research boundary",
+    "sub": "CLOSURE DECISION",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Phase 10 is computationally closed: original A-N, the bounded five-workstream expansion, post-pilot targeted ablations and the three final closure questions have terminal evidence. NO_PROMOTION is an affirmative research conclusion, not an invitation to tune until a gate passes. The most consequential remaining uncertainty is independent reference validity on truly held-out Tesla drives. Acquire human-confirmed boxes, classes, identities and masks, adjudicate double review and freeze drive-level holdout; verify metric calibration and synchronized camera/pose reference before claiming real 3D trajectory accuracy."
+      },
+      {
+        "type": "text",
+        "text": "Forecasting needs better measurement localization, coordinate consistency, causal ego motion and strong learned/kinematic controls. Efficiency work should isolate the true bottleneck (segmentation/depth) and compare new candidate methods on independent criteria rather than sacrificing unmeasured recall to detector cadence. These are next-phase or future project research tasks, not unfinished arbitrary Phase 10 sweeps. Phase 11 can consolidate controlled failures and Phase 12 package reproducibility."
+      },
+      {
+        "type": "text",
+        "text": "Study takeaway: explain each failure from inputs and coordinate frames through estimator support to evaluation denominators. A tracker agreeing with a detector is not a truthful world model. High frequency is not accuracy, motion compensation is not metric odometry, shared missing evidence is not a success, and hypothetical calibration is not verified physical geometry. Stop here to study and defend the work."
+      },
+      {
+        "type": "figures",
+        "ids": [
+          3,
+          154
+        ]
+      }
+    ],
+    "source": "phase10_final_research_disposition.md; phase9_to_12_closeout_checklist.md; user requirements."
+  }
+]

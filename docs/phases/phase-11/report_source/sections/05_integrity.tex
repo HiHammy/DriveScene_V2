@@ -1,0 +1,26 @@
+\section{11A: verify and inventory the archive}
+{\small\textcolor{accent}{11A: historical evidence audit}}\par\medskip
+The investigation recovered prior Phase 11 preliminary work instead of repeating it. The early Phase 3--8 archive held 45 paired contrasts, 62 archived numerical parity checks and 160 source-file hashes; portable reproduction later checked 315 scalar values. Its 3,603 threshold flags and 38-case shortlist were deliberately separate from a random sample of typical driving. Later work added early Phase 1/\allowbreak{}2 descriptive audits, a CARLA integration audit, a motion evaluator replay, a forecast microbenchmark, a targeted numerical case review and a metric trajectory decomposition.
+
+For the final synthesis every listed historical provenance expectation in the selected manifests was checked against the current file bytes. The result was 901 successful entries covering 872 unique files and 374,438,337 unique bytes. Phase 10 contributed 416 entries, including 32 prior snapshot hashes; those are integrity checks of archived outputs, not independent expected physical measurements. The explicit 108-row artifact inventory contains each phase log, selected numerical evidence, receipts, scripts and correction records. The 122 inputs used directly in the synthesis were separately recorded.
+
+\begin{equation}
+H(f)=\operatorname{SHA256}(\mathrm{bytes}(f)),\qquad H_{\mathrm{now}}=H_{\mathrm{recorded}}
+\end{equation}
+Equality verifies the presently inspected file against the recorded digest. It does not prove the measurement is physically accurate, the source is complete, or a model reproduces from clean raw inputs.
+
+The prior Phase 9 9X archive full integrity audit encompassed 61,562 current files (16.40 GiB), no unexpected historical differences. That older broader audit remains separate from this selected rehash. We did not scan every raw image, video, model file or all project storage from scratch; nor did we move private data off the workstation. The final Phase 11 checkpoint also verified 184 follow-up source and selected figure assertions. Multiple references to one file must not be counted as unique independent evidence.
+
+\subsection*{Implementation and retry provenance}
+Three preliminary consolidation script attempts stopped because of ordinary implementation issues: tuple versus keyed row representation, a pandas column-name collision, and undefined per-clip rates for a clip with zero eligible detector references. The fourth attempt resolved those issues, repeated the 901 archived checks successfully, and reconciled the intended aggregate metrics. These are software-processing repairs, not experiment retuning; failed logs are retained. Zero-reference clips remain visible in processing coverage and excluded from equal-clip rate calculations.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q001_hash_audit_provenance.png}}
+\par\smallskip\raggedright\small\textbf{Figure F085: Archived hash audit --- records by provenance source.} Source-archive breakdown of historical hash rechecks. Snapshot references remain distinct from original checks.
+901 records passed, including 32 snapshot references; 872 unique paths. Repeated paths are provenance checks, not independent data.\par
+{\footnotesize\textcolor{muted}{Source: historical\_\allowbreak{}\allowbreak{}hash\_\allowbreak{}\allowbreak{}rechecks.csv\allowbreak{}. Original ID: Q001. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: 11A\_\allowbreak{}integrity\_\allowbreak{}summary.json; experiment\_\allowbreak{}artifact\_\allowbreak{}inventory.csv; historical\_\allowbreak{}hash\_\allowbreak{}rechecks.csv; analysis\_\allowbreak{}input\_\allowbreak{}manifest.csv; final\_\allowbreak{}reconciliation\_\allowbreak{}checks.csv; phase11\_\allowbreak{}project\_\allowbreak{}log.md..}}

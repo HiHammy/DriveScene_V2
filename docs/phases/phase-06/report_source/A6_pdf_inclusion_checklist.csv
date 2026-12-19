@@ -1,0 +1,47 @@
+id,title,path,source,image_sha256,pdf_page,appendix_page,pdf_status
+S6-01,Labeled velocity training samples,figures/S6-01.png,sample_counts.csv,7d07cec6fb09f17b7015bcc7a74d100c4d8f1335dd972dc6334c7c00ecc7b6ea,90,1,verified_rendered
+T01,Training data expansion,tables/T01.png,plot_sources/T01.csv,1c68b3c2766404d5055447ebaf77b6911093138e75675df16b9b465f3652f527,90,1,verified_rendered
+S6-02,Expanded experimental split,figures/S6-02.png,train/development/test_summary.json,25c14c557b6c4f1dd991d20f6dae2934fb14b2160a84513868d26433ca3d1783,91,2,verified_rendered
+T02,Labeled partitions,tables/T02.png,plot_sources/T02.csv,8c339546c62b101881c48d8b55079119c3e7b3d9aaae2c39ca931fd82420e749,91,2,verified_rendered
+T03,Observation eligibility,tables/T03.png,plot_sources/T03.csv,f0c9963765c693cc396e54a75b2f6f9fd583e7bf80920fd9c5f32896bea33883,92,3,verified_rendered
+S6-03,Controlled scaling pipeline,figures/S6-03.png,phase67_scaling_model_protocol.json,2d55af813122d938526c1b8b05aeebb527a352a4f71d36ad9217139496014449,93,4,verified_rendered
+T04,Fixed HGB hyperparameters,tables/T04.png,plot_sources/T04.csv,1a8ab89c10cf74fffbfe4d8a02e9ffcdcefba7c13c5a3dfb03e57bebf685b7db,93,4,verified_rendered
+E01,Equation,equations/E01.png,equations/equations.tex,0d5dfbff9c38b86a6c7f75831bc6e9808e37853816c31aec7e8125f42f9283c6,94,5,verified_rendered
+E02,Equation,equations/E02.png,equations/equations.tex,412e88fdfe27b8e5e0e503daa766843ffd12364e43fb88f9df289534cea169fd,94,5,verified_rendered
+T05,Nested training subsets,tables/T05.png,plot_sources/T05.csv,1fffff468c80b00b267293933d62c8a2fbfd95c023c527bd13715ecd9ecf0016,95,6,verified_rendered
+T06,Development learning curves,tables/T06.png,plot_sources/T06.csv,89ae2294118e44cfadff12f5db41dbc763ce3eaa945673df8913b773089268e1,95,6,verified_rendered
+S6-04,Measured development learning curves,figures/S6-04.png,learning_curve_velocity.csv,79257496ea9d592b90aef94a42558ab09b390b069795ab209e6cee0816b6cef7,96,7,verified_rendered
+S6-05,All 12 conceptual log folds (chat slider states),figures/S6-05.png,phase67_scaling_split.json,3671e6ddeb9e8b4503841000ef7b949de1a623f1d3b9be28c8b59d93476fff8e,97,8,verified_rendered
+T07,Training out-of-fold metrics,tables/T07.png,plot_sources/T07.csv,a391809900b30d19eba4af6cab20f032b867580adc6ae644c519a968dd93cb2f,97,8,verified_rendered
+S6-05-state-01,Conceptual slider state,figures/S6-05-state-01.png,phase67_scaling_split.json,71c05ca6be4653cfcd19afe612088f5b17ba4568cebb7eede9e8575264fd7944,98,9,verified_rendered
+S6-05-state-02,Conceptual slider state,figures/S6-05-state-02.png,phase67_scaling_split.json,4314eab22b97a5591efd4067c481a88b6b96252adf087e5fac95239353809ffe,98,9,verified_rendered
+S6-05-state-03,Conceptual slider state,figures/S6-05-state-03.png,phase67_scaling_split.json,ae941a7aa9317477b937ca08eb682cd22a5a044d1294ba47e2713a356eaa3853,99,10,verified_rendered
+S6-05-state-04,Conceptual slider state,figures/S6-05-state-04.png,phase67_scaling_split.json,4bfddc8470148d695f86b084b559b42d31809c1545df8924549f7402fa7bbf2e,99,10,verified_rendered
+S6-05-state-05,Conceptual slider state,figures/S6-05-state-05.png,phase67_scaling_split.json,76be5fe4315abc55f9ab584e3f410f29f9806e27ca0216ea7fe44710ef2324ba,100,11,verified_rendered
+S6-05-state-06,Conceptual slider state,figures/S6-05-state-06.png,phase67_scaling_split.json,9472add7d7c1e3f612336a75efd56b47968ef6a4f5e0098c1a10e06381f70bbf,100,11,verified_rendered
+S6-05-state-07,Conceptual slider state,figures/S6-05-state-07.png,phase67_scaling_split.json,ef0d46513418f672da5f6b5248199bf787ee5cb5709e36c7c84352f6f125092c,101,12,verified_rendered
+S6-05-state-08,Conceptual slider state,figures/S6-05-state-08.png,phase67_scaling_split.json,bebcbe949397b4376ba3fb7a4360137150143282cc979f66badafdd0174cdc94,101,12,verified_rendered
+S6-05-state-09,Conceptual slider state,figures/S6-05-state-09.png,phase67_scaling_split.json,dfb5cc8cfdd98793fcf921bd3f7d38d73f14b98f8e391a6be2c074a3a68f0d94,102,13,verified_rendered
+S6-05-state-10,Conceptual slider state,figures/S6-05-state-10.png,phase67_scaling_split.json,15bf3ec952bdd575f3eb5958f5de4f85e7b5cfec1616a5bb18a815df1b3b502c,102,13,verified_rendered
+S6-05-state-11,Conceptual slider state,figures/S6-05-state-11.png,phase67_scaling_split.json,384f0e79791d41fe6899e9304c6ea18f344592a66323c98f130dc4ff8201d9c1,103,14,verified_rendered
+S6-05-state-12,Conceptual slider state,figures/S6-05-state-12.png,phase67_scaling_split.json,326500357b0248df91bfcc08d3a7d3e25a9209207945446be06ff3c23ffae13f,103,14,verified_rendered
+S6-06,Fresh confirmation: velocity and closing error,figures/S6-06.png,velocity_metrics.csv,c68d6a0c4db75896ae2c990e9ad431032c163dcc9bfa08eec5991220458135f2,104,15,verified_rendered
+T08,Fresh confirmation metrics,tables/T08.png,plot_sources/T08.csv,aa025f2b438dc6f64d681f99e54272754e8506cac5e4b7a234d31866f62399a4,104,15,verified_rendered
+S6-07,Error by motion category,figures/S6-07.png,velocity_metrics.csv,676f113e4831ae53ae6760c06f459b43f2c79d01087bc6f5cea8d5ef2aaa71b5,105,16,verified_rendered
+T09,Motion categories,tables/T09.png,plot_sources/T09.csv,cfe7eb2363c35fbe034faace2abc4b124aba4576c007f33710f4b58e3a0ebffa,105,16,verified_rendered
+S6-08,Vector error versus measured ego range,figures/S6-08.png,range_metrics.csv,31f16aea80890e3206c2d62c81df62ba53c2e5ddf785d67ca6a550dd33fb7bd7,106,17,verified_rendered
+T10,Measured range,tables/T10.png,plot_sources/T10.csv,4b5aa83e0849c7cebb30c4298345de28dbc7aca165afaa68180da84f8e359e86,106,17,verified_rendered
+S6-09,Confirmation velocity error percentiles,figures/S6-09.png,error_percentiles.csv,7c88adff0dd038e11b6339da6e283030a8f15b40ee2a332a58a2591da14fd458,107,18,verified_rendered
+S6-10,Paired improvement across all seven confirmation logs,figures/S6-10.png,log_metrics.csv,15b5dbb9a655f4c05c62b6ee3da16f06644f3ee30f9dba93b5bf8a468f9ab0a2,108,19,verified_rendered
+T11,Paired log results,tables/T11.png,plot_sources/T11.csv,e8828e198c2e3849b40079f70a8c5da8cf94d21ac13b94c0fdde9e5f9a21507b,108,19,verified_rendered
+S6-11,Confirmation uncertainty intervals,figures/S6-11.png,paired_log_bootstrap.csv,7baa195aa471cf4ea5351dc3e71cd2365dcbc764ef67e7f18fe5c42957a2f701,109,20,verified_rendered
+E03,Equation,equations/E03.png,equations/equations.tex,4b880cc13bc54166b562380373b42237600fb574e7db29e857a1008af339ac4f,109,20,verified_rendered
+T12,Acceptance gates,tables/T12.png,plot_sources/T12.csv,23c10788e6842b638853a9abb60a2907c9d2c65fe6f5cca93ec92b88192ab11c,110,21,verified_rendered
+S6-12,Actual held-out camera cases and local velocity vectors,figures/S6-12.png,camera_cases.csv + original photos,63a0affed71c1545107a93f85ae1629fc1d10de8f8f5bfaa8df46be7c03ee72c,111,22,verified_rendered
+T13,Representative cases,tables/T13.png,plot_sources/T13.csv,055e14ce7ed43b1b763588af9d7cad4a2f66e566e63e6715438eb412b0b4bcf2,111,22,verified_rendered
+S6-12-1-original,Improved source photo,camera_originals/scene-0366_frame20_original.jpg,samples/CAM_FRONT/n015-2018-08-03-15-00-36+0800__CAM_FRONT__1533279866662460.jpg,a1303d0536a4b64cde41314a4856d452b66720d9b5b53c7bf319f70cee9168e5,112,23,verified_rendered
+S6-12-1-overlay,Improved camera box overlay,camera_overlays/scene-0366_frame20_overlay.png,camera original + actor CSV,889cdfb338ae6acb7740bb7dc604a426855f7c9f45d4a4a17d795aa17206489a,112,23,verified_rendered
+S6-12-2-original,Nearly unchanged source photo,camera_originals/scene-0454_frame24_original.jpg,samples/CAM_FRONT/n008-2018-09-18-12-07-26-0400__CAM_FRONT__1537287317662404.jpg,e6cc673969a9608f86c1865b847460040a651c89461cb896306d98e902d45b89,113,24,verified_rendered
+S6-12-2-overlay,Nearly unchanged camera box overlay,camera_overlays/scene-0454_frame24_overlay.png,camera original + actor CSV,7a1098d87e1dc8a9f71dba2f889c46fb30c013623c8b7e123e9e195cae506d4d,113,24,verified_rendered
+S6-12-3-original,Regressed source photo,camera_originals/scene-1108_frame39_original.jpg,samples/CAM_FRONT/n015-2018-11-21-19-58-31+0800__CAM_FRONT__1542801673662474.jpg,0c43219d16c7a2374b51d0466f13cabaced191bc15070381a06c5da5aa9429a1,114,25,verified_rendered
+S6-12-3-overlay,Regressed camera box overlay,camera_overlays/scene-1108_frame39_overlay.png,camera original + actor CSV,2ec6ad8c855cb87f6b8adfc12128f0270576859938107b823293ce112a9a5548,114,25,verified_rendered

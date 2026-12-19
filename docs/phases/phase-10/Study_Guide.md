@@ -106,4 +106,4 @@ Adaptive reduced measurement calls ~29.10%; scoped mean timing saved ~5.67%, but
 - [Phase 11 pp. 29–38](../phase-11/Technical_Report.pdf#page=29): measurement, forecast and cadence sensitivity.
 - [Phase 10 final research disposition](../../V2/phase10_final_research_disposition.md) and [AB09–AB10 register](../phase-11/evidence/selected_controlled_ablation_register.csv).
 
-**Privacy note:** the GitHub public edition may withhold private or unreviewed images; the complete original PDF and individual figure archive remain in the local handoff. Page positions are retained.
+**Evidence note:** GitHub now includes the complete original PDF with its original visuals. The full individual figure archive and raw recordings remain on the workstation.

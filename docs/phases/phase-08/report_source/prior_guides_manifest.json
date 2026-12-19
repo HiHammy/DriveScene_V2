@@ -1,0 +1,121 @@
+[
+  {
+    "phase": 1,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase1_Review_Graphics/05_technical_study_guide/DriveScene_V2_Phase1_Technical_Study_Guide.pdf",
+    "pages": 31,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nRoad and lane perception\nDriveScene V2 is a staged autonomous-driving perception research project. Phase 1 asks what\nthe camera sees: which image pixels represent the main road, alternative drivable area, lane\nmarkings or background? Its semantic output later helps constrain spatial evidence in Phase 3.\nConceptual road scene with semantic overlays. This is an illustration, not a measured prediction.\nPhase 1 of 12: the semantic road/lane rebuild is complete as a research milestone.\nStru",
+    "fonts": [
+      "EVICAO+DejaVuSans-Bold",
+      "GCWXDV+DejaVuSans-Oblique",
+      "BMQQDV+DejaVuSans",
+      "EGWXSV+DejaVuSansDisplay",
+      "JYHTGI+STIXSizeOneSym-Regular",
+      "Helvetica"
+    ]
+  },
+  {
+    "phase": 2,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase2_Review_Graphics/06_technical_study_guide/DriveScene_V2_Phase2_Technical_Study_Guide.pdf",
+    "pages": 45,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nCalibration and metric geometry\nDriveScene V2 is a staged autonomous-driving perception research project. Phase 1 classified\nroad and lane pixels. Phase 2 asks where observations lie in physical space: how can a\ncalibrated monocular camera estimate distances and recover metric 3D coordinates? Phase 3\nuses these measurements to construct spatial evidence.\nIllustration: ordinary RGB imagery versus metric depth. Not a measured prediction.\nFinal holdout metric\nRaw VKITTI\nDriveScene\nMean ab",
+    "fonts": [
+      "EVICAO+DejaVuSans-Bold",
+      "BMQQDV+DejaVuSans",
+      "Helvetica"
+    ]
+  },
+  {
+    "phase": 3,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase3_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase3_Technical_Study_Guide.pdf",
+    "pages": 29,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nOccupancy and free-space reasoning\nDriveScene V2 is a staged autonomous-driving perception research project. Phase 3 takes a\nfront camera image, predicts road semantics, object detections and metric depth, then projects\nthis evidence into a bird's-eye-view (BEV) grid. The goal is a reproducible spatial representation\nthat later tracking and world-state modules can consume.\nConceptual progression from image perception to spatial and temporal reasoning.\nThis is Phase 3 of 12. The enginee",
+    "fonts": [
+      "EVICAO+DejaVuSans-Bold",
+      "GCWXDV+DejaVuSans-Oblique",
+      "BMQQDV+DejaVuSans",
+      "Helvetica"
+    ]
+  },
+  {
+    "phase": 4,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase4_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase4_Technical_Study_Guide.pdf",
+    "pages": 96,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nTemporal tracking and identity association\nDriveScene V2 is a staged autonomous-driving perception research project. Phase 4 asks how to\npreserve actor identities across time and adjacent cameras. A detector reports visible objects; a\ntracker estimates which observations belong to the same actor. This guide assumes no prior\nDriveScene knowledge.\nThree frames with persistent IDs.\nResult\nIndependent evidence\nDS-Track-A, original final test\nHOTA 37.69%; IDF1 45.46%\nDS-Track-X, original ov",
+    "fonts": [
+      "EVICAO+DejaVuSans-Bold",
+      "BMQQDV+DejaVuSans"
+    ]
+  },
+  {
+    "phase": 5,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase5_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase5_Technical_Study_Guide.pdf",
+    "pages": 87,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nPersistent actor world state\nDriveScene V2 is a staged autonomous-driving perception research project. A camera image\nalone does not say what exists beyond the current view. Phase 1 recognizes road and lane\nsurfaces; Phase 2 estimates metric depth; Phase 3 constructs bird\u2019s-eye-view (BEV) spatial\nevidence; Phase 4 associates detections over time. Phase 5 adds explicit memory of previously\nobserved actors. This guide assumes no prior knowledge of DriveScene.\nF01 | Conceptual illustratio",
+    "fonts": [
+      "EVICAO+DejaVuSans-Bold",
+      "BMQQDV+DejaVuSans"
+    ]
+  },
+  {
+    "phase": 6,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase6_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase6_Technical_Study_Guide.pdf",
+    "pages": 116,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nMetric motion and velocity estimation\nDriveScene V2 is a staged autonomous-driving perception research project. Earlier phases\nrecognize road surfaces, estimate metric depth, form bird\u2019s-eye-view (BEV) spatial evidence,\nassociate actors across time and preserve hypotheses during missed observations. Phase 6\nasks how those actors move through the physical world. This standalone guide assumes no\nprior DriveScene knowledge.\nX01 | Summary visual: Phase 6 headline results.\nHeld-out result\nV",
+    "fonts": [
+      "EVICAO+DejaVuSans-Bold",
+      "BMQQDV+DejaVuSans"
+    ]
+  },
+  {
+    "phase": 7,
+    "path": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase7_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase7_Technical_Study_Guide.pdf",
+    "pages": 81,
+    "size": [
+      0.0,
+      0.0,
+      612.0,
+      792.0
+    ],
+    "header": "DRIVESCENE V2     /     TECHNICAL STUDY GUIDE\n01 / OVERVIEW\nTrajectory prediction and future actor-state estimation\nDriveScene V2 \u2022 Phase 7 of 12 \u2022 Michael Arrant \u2022 December 2026. Research\nquestion: given a current observed actor and causal measurement history, how\naccurately can monocular perception forecast its next three seconds? Original\ntraining: 32 scenes; expanded: 194. Fresh confirmation: 58 scenes, 3,370 labeled\nwindows. Expanded velocity estimation improves motion ADE by 21.27%; LSTM adds\n4.94% but fails the frozen 5% gate. This is re",
+    "fonts": [
+      "DejaVu Sans Book",
+      "DejaVu Sans Bold"
+    ]
+  }
+]

@@ -1,0 +1,229 @@
+﻿page,section,kind,figure_ids
+1,DriveScene V2,cover,
+2,Contents,contents,
+3,Contents,contents,
+4,Evidence atlas navigator,contents,
+5,What is DriveScene?,main,F002
+6,What is DriveScene? | Twelve-phase roadmap,main,
+7,Twelve-phase roadmap | Executive summary: the conclusion,main,
+8,Executive summary: the conclusion,main,F006
+9,Phase 10 evolution: why reopen the original work?,main,
+10,Phase 10 evolution: why reopen the original work?,main,F001
+11,"Sources, cohort design and accessible footage",main,
+12,"Sources, cohort design and accessible footage",main,F016
+13,10A-10E: frozen pilot design,main,F027
+14,10A-10E: frozen pilot design | What the actual pilot imagery showed,main,F020
+15,What the actual pilot imagery showed,main,F050
+16,What the actual pilot imagery showed,main,F054
+17,10F: global motion compensation (GMC) audit,main,
+18,10F: global motion compensation (GMC) audit,main,F030
+19,10G: calibration feasibility and actual time,main,
+20,10G: calibration feasibility and actual time,main,F035
+21,"10H: relative depth, not calibrated range",main,
+22,"10H: relative depth, not calibrated range",main,F036
+23,10H results: consistency has an important boundary,main,F065
+24,10H results: consistency has an important boundary,main,F067
+25,10I: motion estimation and correspondence design,main,
+26,10I: motion estimation and correspondence design,main,F012
+27,10J: factorized tracking architecture,main,
+28,10J: factorized tracking architecture,main,F010
+29,"10J results: more observations, not necessarily better motion",main,
+30,"10J results: more observations, not necessarily better motion",main,F042
+31,10K: causal prediction and error definitions,main,
+32,10K: causal prediction and error definitions,main,F009
+33,10K results: why causal motion did not automatically win,main,F043
+34,10K results: why causal motion did not automatically win,main,F048
+35,"10L: paired perturbation, not weather simulation",main,F045
+36,10L: exact-source alignment failure and repair,main,F046
+37,10L: exact-source alignment failure and repair,main,F072
+38,"10M: blind independent reference was prepared, not completed",main,F124
+39,"10N: downstream propagation, matched support and synthesis",main,
+40,"10N: downstream propagation, matched support and synthesis",main,F073
+41,"10N: downstream propagation, matched support and synthesis",main,F047
+42,Post-pilot campaign A-E: what was actually expanded,main,
+43,Post-pilot campaign A-E: what was actually expanded,main,F018
+44,Campaign B and D: frozen BDD and simulated contrast,main,F107
+45,Campaign B and D: frozen BDD and simulated contrast,main,F110
+46,"Campaign C: larger labeled roster, not automatically better",main,F106
+47,"Campaign C: larger labeled roster, not automatically better | Post-campaign motion forecast: acceleration is not free",main,
+48,Post-campaign motion forecast: acceleration is not free,main,F113
+49,LK versus ORB versus SIFT: method and threshold sweep,main,
+50,LK versus ORB versus SIFT: method and threshold sweep,main,F096
+51,LK versus ORB versus SIFT: method and threshold sweep,main,F097
+52,How low can we go? Matched cadence down to 0.5 Hz,main,
+53,How low can we go? Matched cadence down to 0.5 Hz,main,F084
+54,How low can we go? Matched cadence down to 0.5 Hz,main,F085
+55,Mixed measurement and state rates,main,
+56,Mixed measurement and state rates,main,F007
+57,Mixed measurement and state rates,main,F094
+58,Kalman regression: investigate the coordinate mismatch,main,F105
+59,Kalman regression: investigate the coordinate mismatch | Final workstream A: measurement truth and proxy optimism,main,F114
+60,Final workstream A: measurement truth and proxy optimism,main,F116
+61,"A: shared misses, denominator traps and label plan",main,F118
+62,"A: shared misses, denominator traps and label plan",main,F121
+63,Final workstream B: metric-space causal training design,main,
+64,Final workstream B: metric-space causal training design,main,F005
+65,Final workstream B: metric-space causal training design,main,F013
+66,"B: metric error versus displacement, and strong controls",main,
+67,"B: metric error versus displacement, and strong controls",main,F126
+68,"B: metric error versus displacement, and strong controls",main,F135
+69,B: why motion regimes and tail support matter,main,F129
+70,B: why motion regimes and tail support matter,main,F131
+71,B: why motion regimes and tail support matter,main,F133
+72,B: causal coordinate-restoration diagnostic on Tesla,main,F004
+73,"B: causal coordinate-restoration diagnostic on Tesla | B: final Tesla negative result, not an unresolved experiment",main,F141
+74,"B: final Tesla negative result, not an unresolved experiment",main,F136
+75,"B: final Tesla negative result, not an unresolved experiment",main,F140
+76,Final workstream C: adaptive scheduling protocol,main,F145
+77,Final workstream C: adaptive scheduling protocol | C: measured quality/cost tradeoff,main,
+78,C: measured quality/cost tradeoff,main,F154
+79,C: actual timing scope and bottleneck,main,F153
+80,C: actual timing scope and bottleneck,main,F155
+81,"Engineering findings, failures and corrective actions",main,
+82,"Engineering findings, failures and corrective actions",main,F049
+83,What the 416 integrity checks do and do not establish,main,
+84,Reproduction map and evidence locations,main,
+85,Final disposition and next research boundary,main,F003
+86,Final disposition and next research boundary,main,
+87,Concepts and roadmap,appendix,F008 F011
+88,Concepts and roadmap,appendix,F014 F015
+89,Intake and original pilot,appendix,F017
+90,Intake and original pilot,appendix,F019
+91,Intake and original pilot,appendix,F021 F022
+92,Intake and original pilot,appendix,F023 F024
+93,Intake and original pilot,appendix,F025
+94,Original core figures,appendix,F026
+95,Original core figures,appendix,F028
+96,Original core figures,appendix,F029
+97,Original core figures,appendix,F031
+98,Original core figures,appendix,F032
+99,Original core figures,appendix,F033
+100,Original core figures,appendix,F034
+101,Original core figures,appendix,F037
+102,Original core figures,appendix,F038
+103,Original core figures,appendix,F039
+104,Original core figures,appendix,F040
+105,Original core figures,appendix,F041
+106,Original core figures,appendix,F044
+107,Original individual demonstrations,appendix,F051 F052
+108,Original individual demonstrations,appendix,F053 F055
+109,Original individual demonstrations,appendix,F056 F057
+110,Original individual demonstrations,appendix,F058 F059
+111,Original individual demonstrations,appendix,F060 F061
+112,Expanded 10G-10N,appendix,F062
+113,Expanded 10G-10N,appendix,F063 F064
+114,Expanded 10G-10N,appendix,F066 F068
+115,Expanded 10G-10N,appendix,F069 F070
+116,Expanded 10G-10N,appendix,F071 F074
+117,Expanded 10G-10N,appendix,F075 F076
+118,Expanded 10G-10N,appendix,F077 F078
+119,Expanded 10G-10N,appendix,F079
+120,Expanded 10G-10N,appendix,F080 F081
+121,Post-pilot motion and cadence,appendix,F082 F083
+122,Post-pilot motion and cadence,appendix,F086 F087
+123,Post-pilot motion and cadence,appendix,F088 F089
+124,Post-pilot motion and cadence,appendix,F090 F091
+125,Post-pilot motion and cadence,appendix,F092 F093
+126,Post-pilot motion and cadence,appendix,F095 F098
+127,Post-pilot motion and cadence,appendix,F099
+128,Post-pilot forecasting and campaign,appendix,F100 F101
+129,Post-pilot forecasting and campaign,appendix,F102 F103
+130,Post-pilot forecasting and campaign,appendix,F104 F108
+131,Post-pilot forecasting and campaign,appendix,F109 F111
+132,Post-pilot forecasting and campaign,appendix,F112 F115
+133,Closure A - measurement truth,appendix,F117
+134,Closure A - measurement truth,appendix,F119
+135,Closure A - measurement truth,appendix,F120
+136,Closure A - measurement truth,appendix,F122
+137,Closure A - measurement truth,appendix,F123
+138,Closure A - measurement truth,appendix,F125
+139,Closure B - motion forecasting,appendix,F127 F128
+140,Closure B - motion forecasting,appendix,F130 F132
+141,Closure B - motion forecasting,appendix,F134 F137
+142,Closure B - motion forecasting,appendix,F138
+143,Closure B - motion forecasting,appendix,F139 F142
+144,Closure B - motion forecasting,appendix,F143
+145,Closure C - computational cost,appendix,F144
+146,Closure C - computational cost,appendix,F146
+147,Closure C - computational cost,appendix,F147
+148,Closure C - computational cost,appendix,F148
+149,Closure C - computational cost,appendix,F149
+150,Closure C - computational cost,appendix,F150
+151,Closure C - computational cost,appendix,F151
+152,Closure C - computational cost,appendix,F152
+153,Closure C - computational cost,appendix,F156 F157
+154,Individual annotated frame examples,appendix,F158 F159
+155,Individual annotated frame examples,appendix,F160 F161
+156,Individual annotated frame examples,appendix,F162 F163
+157,Individual annotated frame examples,appendix,F164 F165
+158,Individual annotated frame examples,appendix,F166 F167
+159,Individual annotated frame examples,appendix,F168 F169
+160,Individual annotated frame examples,appendix,F170 F171
+161,Individual annotated frame examples,appendix,F172 F173
+162,Individual annotated frame examples,appendix,F174 F175
+163,Individual annotated frame examples,appendix,F176 F177
+164,Individual annotated frame examples,appendix,F178 F179
+165,Individual annotated frame examples,appendix,F180 F181
+166,Individual annotated frame examples,appendix,F182 F183
+167,Individual annotated frame examples,appendix,F184 F185
+168,Individual annotated frame examples,appendix,F186 F187
+169,Individual annotated frame examples,appendix,F188 F189
+170,Individual annotated frame examples,appendix,F190 F191
+171,Individual annotated frame examples,appendix,F192 F193
+172,Individual annotated frame examples,appendix,F194 F195
+173,Individual annotated frame examples,appendix,F196 F197
+174,Individual annotated frame examples,appendix,F198 F199
+175,Individual annotated frame examples,appendix,F200 F201
+176,Individual annotated frame examples,appendix,F202 F203
+177,Individual annotated frame examples,appendix,F204 F205
+178,Individual annotated frame examples,appendix,F206 F207
+179,Individual annotated frame examples,appendix,F208 F209
+180,Individual annotated frame examples,appendix,F210 F211
+181,Individual annotated frame examples,appendix,F212 F213
+182,Individual annotated frame examples,appendix,F214 F215
+183,Individual annotated frame examples,appendix,F216 F217
+184,Individual relative-depth examples,appendix,F218 F219
+185,Individual relative-depth examples,appendix,F220 F221
+186,Individual relative-depth examples,appendix,F222 F223
+187,Individual relative-depth examples,appendix,F224 F225
+188,Individual relative-depth examples,appendix,F226 F227
+189,Individual relative-depth examples,appendix,F228 F229
+190,Individual relative-depth examples,appendix,F230 F231
+191,Individual relative-depth examples,appendix,F232 F233
+192,Individual relative-depth examples,appendix,F234 F235
+193,Individual relative-depth examples,appendix,F236 F237
+194,Individual relative-depth examples,appendix,F238 F239
+195,Individual relative-depth examples,appendix,F240 F241
+196,Individual relative-depth examples,appendix,F242 F243
+197,Individual relative-depth examples,appendix,F244 F245
+198,Individual relative-depth examples,appendix,F246 F247
+199,Original per-clip review plates,appendix,F248
+200,Original per-clip review plates,appendix,F249
+201,Original per-clip review plates,appendix,F250
+202,Original per-clip review plates,appendix,F251
+203,Original per-clip review plates,appendix,F252
+204,Original per-clip review plates,appendix,F253
+205,Original per-clip review plates,appendix,F254
+206,Original per-clip review plates,appendix,F255
+207,Original per-clip review plates,appendix,F256
+208,Original per-clip review plates,appendix,F257
+209,Original per-clip review plates,appendix,F258
+210,Original per-clip review plates,appendix,F259
+211,Original per-clip review plates,appendix,F260
+212,Original per-clip review plates,appendix,F261
+213,Original per-clip review plates,appendix,F262
+214,Original per-clip review plates,appendix,F263
+215,Original per-clip review plates,appendix,F264
+216,Original per-clip review plates,appendix,F265
+217,Original per-clip review plates,appendix,F266
+218,Original per-clip review plates,appendix,F267
+219,Original per-clip review plates,appendix,F268
+220,Original per-clip review plates,appendix,F269
+221,Original per-clip review plates,appendix,F270
+222,Original per-clip review plates,appendix,F271
+223,Original per-clip review plates,appendix,F272
+224,Original per-clip review plates,appendix,F273
+225,Original per-clip review plates,appendix,F274
+226,Original per-clip review plates,appendix,F275
+227,Original per-clip review plates,appendix,F276
+228,Original per-clip review plates,appendix,F277

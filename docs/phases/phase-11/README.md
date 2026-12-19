@@ -14,8 +14,13 @@
 
 [Open the dedicated study guide (20 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
 
+## Visual demonstrations
+
+[Open screenshots, figures and annotated videos](Visuals.md).
+
 ## Evidence and navigation
-- [Technical report (PDF)](Technical_Report.pdf) — 142 original page positions. Public edition with protected/private visuals withheld; full unredacted original is local.
+- [Editable report-building source](Report_Source.md)
+- [Technical report (PDF)](Technical_Report.pdf) — 142 original page positions. Full original report, including its original figures.
 - [Historical project log](Project_Log.md)
 - [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
 - [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.

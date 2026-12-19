@@ -1,0 +1,48 @@
+\section{AB06: compare future trajectory designs}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+A useful forecast must distinguish performance of the displacement model from the initial localization error carried into the anchor. Phase 7 compared causal hold, finite difference, EMA, weighted least squares, CV-KF, HGB velocity with constant-velocity rollout, recurrent LSTM and other experimental candidates. The selected expanded comparison uses 3,370 reference-valid actor anchors from seven historical confirmation logs. The initial location, future reference and horizon are kept matched.
+
+\begin{equation}
+\mathrm{ADE}=\frac1{H}\sum_{k=1}^{H}\|\hat{\mathbf p}_k-\mathbf p_k^{*}\|_2,\qquad
+\mathrm{FDE}=\|\hat{\mathbf p}_{H}-\mathbf p_{H}^{*}\|_2
+\end{equation}
+Absolute displacement error metrics include anchor location error. The displacement-only variant subtracts the corresponding initial position from each trajectory before comparison.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{3 s matched metric (m)} & \textbf{CV-KF} & \textbf{CV-HGB} & \textbf{LSTM} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{3 s matched metric (m)} & \textbf{CV-KF} & \textbf{CV-HGB} & \textbf{LSTM} \\
+\midrule
+\endhead
+\midrule\multicolumn{4}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Absolute ADE & 6.993 & 5.687 & 5.657 \\
+Displacement ADE & 4.162 & 1.629 & 1.549 \\
+\end{longtable}\endgroup
+CV-HGB clearly improves over CV-KF on this matched cohort: absolute ADE decreases by 1.306 m and displacement ADE decreases by 2.532 m. LSTM has slightly better point estimates than CV-HGB, but intervals on the paired differences span zero in the recorded comparison and the historical multi-metric qualification rule was not fully satisfied. The Phase 7 research choice retains CV-HGB as a provisional kinematic default, not a claim that LSTM was incapable or that future research on recurrent or multimodal methods is useless. The later metric-space robust gate in Phase 10 is a different candidate and was compared on the same already accessed historical confirmation logs.
+
+The conclusion is not that a forecast with lower absolute ADE always has more accurate dynamics. If the initial anchor error and predicted displacement error point in opposing directions, one error may cancel the other. The system-level decomposition in Section 11C quantifies this.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M008_forecast_performance.png}}
+\par\smallskip\raggedright\small\textbf{Figure F008: Forecast performance.} 3,370 frozen reference-valid anchors; same cohorts for each comparison.
+
+{\footnotesize\textcolor{muted}{Source: F08\_\allowbreak{}\allowbreak{}forecast.png, master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: M008. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q014_forecast_lstm_comparison.png}}
+\par\smallskip\raggedright\small\textbf{Figure F098: Phase 7 --- retained CV-HGB versus LSTM by horizon.} Learned comparator remains competitive; a global model promotion is not justified by comparison to weaker baseline.
+Same 3,370 reference-valid windows; frozen expanded confirmation cohort. ADE absolute includes position; displacement removes initial offset.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q014. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase7\_\allowbreak{}project\_\allowbreak{}log.md; 11A matched ablation CSV; trajectory\_\allowbreak{}error\_\allowbreak{}reconciliation.csv..}}

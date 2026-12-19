@@ -1,0 +1,10 @@
+{
+  "pages": 140,
+  "unique_pngs": 109,
+  "figures_placements": 109,
+  "equation_blocks": 51,
+  "native_tables": 34,
+  "sha256": "f80cd970475fe924ab7ed921de28e520b54ed6b6b9e39dd3415ef011a33da3a5",
+  "bytes": 58003127,
+  "qa": "All 140 pages rendered and visually reviewed at contact-sheet scale; full-size selected page checks; 109 unique source PNGs included, 51 vector equation blocks, 34 native tables, fonts embedded, margins and links verified."
+}

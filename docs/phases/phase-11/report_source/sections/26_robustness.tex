@@ -1,0 +1,26 @@
+\section{What the sensitivity analyses establish, and what they do not}
+{\small\textcolor{accent}{11C: cross-phase scientific conclusion}}\par\medskip
+Before this synthesis, Phase 10's final new candidate failures were already established on the frozen evaluation cohort. Phase 11 asks a different question: do those conclusions change if one potentially influential log or clip is removed, or if weights are changed? The calculations use previously retained rows and make no new inference or fit. Each omission estimate has a different eligible count; they are sensitivity diagnostics, not new independent test folds.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Diagnostic} & \textbf{New result} & \textbf{Interpretation} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Diagnostic} & \textbf{New result} & \textbf{Interpretation} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Proxy minus reference D2 & 35.67--39.02 pp across 7 single-log omissions & Large target-agreement discrepancy persists; different denominators. \\
+Robust gate minus LSTM metric FDE & 1.034--1.534 m across 7 single-log omissions & Candidate still loses to strong control. \\
+Tesla coordinate minus raw robust FDE & 2.787--3.173 px across 63 single-clip omissions & Candidate deterioration persists despite weighting. \\
+Cadence adaptive loss & 2.274 pp pooled; 2.073 pp equal eligible clip & Both summaries exceed the 2 pp pooled acceptance threshold. \\
+\end{longtable}\endgroup
+Exploratory cluster sampling should not be presented as proof of future performance. Seven historical logs and 63 clips have correlated repeated windows; the clip identifiers do not establish independent drives. The same source archive can be reused to test arithmetic and weighting but this does not create new calibration data or true reference labels. No tuning on the consumed confirmation cohort is justified by the additional summaries.
+
+The decision implication is to stop parameter sweeps on the present data. Measurement validity, accurate anchor localization, and fresh reference support are more consequential than another small candidate change assessed with the same proxy. This is precisely the reason to consolidate Phase 11 before moving to project-level reproducibility.
+
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: key\_\allowbreak{}synthesis\_\allowbreak{}findings.json; measurement\_\allowbreak{}truth\_\allowbreak{}log\_\allowbreak{}bootstrap.csv; metric\_\allowbreak{}forecast\_\allowbreak{}leave\_\allowbreak{}one\_\allowbreak{}log\_\allowbreak{}out.csv; tesla\_\allowbreak{}forecast\_\allowbreak{}weight\_\allowbreak{}sensitivity.csv; cadence\_\allowbreak{}quality\_\allowbreak{}weight\_\allowbreak{}sensitivity.csv..}}

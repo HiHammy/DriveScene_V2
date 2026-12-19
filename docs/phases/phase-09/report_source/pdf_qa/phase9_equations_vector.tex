@@ -1,0 +1,262 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=7.3in,paperheight=3.2in,margin=0.22in]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\pdfmapfile{=cm.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+symbols.map}
+\begin{document}
+% E01 Cell-level false-free fraction for this frame
+\begin{align*}
+R_{\mathrm{false\,FREE}}=\frac{17}{31}=54.84\%,\qquad R_{\mathrm{shadow}}=\frac{7}{31}=22.58\%
+\end{align*}
+\newpage
+% E02 Temporal sampling and counts per 20-second episode
+\begin{align*}
+\Delta t_{\rm physics}=\frac{1}{20}=0.05\,\mathrm{s},\qquad \Delta t_{\rm RGB}=\frac{1}{10}=0.1\,\mathrm{s}\\ \Delta t_{\rm eval}=\frac{1}{2}=0.5\,\mathrm{s},\qquad N_{\rm eval}=20\cdot 2=40
+\end{align*}
+\newpage
+% E03 Total raw and evaluation frames
+\begin{align*}
+N_{\rm ep}=40+80+80=200,\quad N_{\rm RGB}=200(200)=40{,}000\\N_{\rm key}=200(40)=8{,}000
+\end{align*}
+\newpage
+% E04 Pinhole projection and inverse ray
+\begin{align*}
+K=\begin{bmatrix} f_x&0&c_x\\0&f_y&c_y\\0&0&1\end{bmatrix},\quad \tilde{\mathbf u}=\begin{bmatrix}u\\v\\1\end{bmatrix},\quad \mathbf r=K^{-1}\tilde{\mathbf u}\\ Z\tilde{\mathbf u}=K\mathbf p_c,\qquad \hat{\mathbf p}_c=\hat Z\mathbf r
+\end{align*}
+\newpage
+% E05 Radial versus optical-axis reconstruction
+\begin{align*}
+\rho=Z\|\mathbf r\|_2,\qquad \mathbf p_{c,Z}=Z\mathbf r,\qquad \mathbf p_{c,\rho}=\rho\frac{\mathbf r}{\|\mathbf r\|_2}
+\end{align*}
+\newpage
+% E06 Rigid transform to ego coordinates
+\begin{align*}
+\begin{bmatrix}\mathbf p_e\\1\end{bmatrix}=T_{e\leftarrow c}\begin{bmatrix}\mathbf p_c\\1\end{bmatrix},\quad T=\begin{bmatrix}R&\mathbf t\\\mathbf0^\top&1\end{bmatrix}
+\end{align*}
+\newpage
+% E07 Ray-plane intersection for plane normal n and offset d
+\begin{align*}
+\mathbf p(\lambda)=\mathbf o+\lambda\mathbf r_e,\quad \mathbf n^\top\mathbf p+d=0\\\lambda=-\frac{\mathbf n^\top\mathbf o+d}{\mathbf n^\top\mathbf r_e},\qquad \lambda>0
+\end{align*}
+\newpage
+% E08 Projected box overlap used in matching
+\begin{align*}
+\operatorname{IoU}(B_p,B_r)=\frac{|B_p\cap B_r|}{|B_p\cup B_r|},\qquad \operatorname{IoU}\ge 0.5
+\end{align*}
+\newpage
+% E09 Visible surface and ground proxy concept
+\begin{align*}
+\mathcal G=\{\mathbf p_e:|z_e|\le\epsilon_z\},\quad \mathcal O_a=\{\mathbf p_e:\mathbf p_e\in\mathcal C_a\ \text{and visible depth supported}\}
+\end{align*}
+\newpage
+% E10 Absolute depth residual and valid sample set
+\begin{align*}
+e_i=\hat Z_i-Z_i,\qquad i\in\mathcal V,\qquad N=|\mathcal V|
+\end{align*}
+\newpage
+% E11 Mean absolute error
+\begin{align*}
+\operatorname{MAE}=\frac{1}{N}\sum_{i\in\mathcal V}|e_i|
+\end{align*}
+\newpage
+% E12 Root mean squared error
+\begin{align*}
+\operatorname{RMSE}=\sqrt{\frac{1}{N}\sum_{i\in\mathcal V}e_i^2}
+\end{align*}
+\newpage
+% E13 Absolute relative depth error
+\begin{align*}
+\operatorname{AbsRel}=\frac{1}{N}\sum_{i\in\mathcal V}\frac{|\hat Z_i-Z_i|}{Z_i}
+\end{align*}
+\newpage
+% E14 Supported cell recall and false-free rate
+\begin{align*}
+R_F=\frac{|F\cap G|}{|G|},\qquad R_O=\frac{|P\cap O|}{|O|},\qquad R_{FF}=\frac{|F\cap O|}{|O|}
+\end{align*}
+\newpage
+% E15 Precision on reference-supported predicted FREE
+\begin{align*}
+\operatorname{Prec}_{F,\rm known}=\frac{|F\cap G|}{|F\cap G|+|F\cap O|}=\frac{760}{3155}
+\end{align*}
+\newpage
+% E16 Illustrative monotonic and scale corrections
+\begin{align*}
+\hat Z_{\rm mono}=g(\hat Z),\quad g(z_1)\le g(z_2)\ \text{if}\ z_1\le z_2\\\hat Z_{\rm scale}=\alpha\hat Z,\quad \alpha>0
+\end{align*}
+\newpage
+% E17 Level-road contact and sensitivity
+\begin{align*}
+X=\frac{h}{\tan\theta}=h\cot\theta,\qquad \frac{dX}{d\theta}=-h\csc^2\theta
+\end{align*}
+\newpage
+% E18 MOTA and identity F1 score
+\begin{align*}
+\mathrm{MOTA}=1-\frac{\mathrm{FP}+\mathrm{FN}+\mathrm{IDSW}}{N_{\rm ref}},\\ \mathrm{IDF1}=\frac{2\mathrm{IDTP}}{2\mathrm{IDTP}+\mathrm{IDFP}+\mathrm{IDFN}}
+\end{align*}
+\newpage
+% E19 Six-horizon query grid and constant-velocity estimate
+\begin{align*}
+t_k=0.5k\,\mathrm{s},\quad k=1,\ldots,6,\qquad \hat{\mathbf p}(t_k)=\hat{\mathbf p}_0+t_k\hat{\mathbf v}_0
+\end{align*}
+\newpage
+% E20 Absolute average displacement error and final displacement error
+\begin{align*}
+\mathrm{ADE}_{\rm abs}=\frac{1}{6}\sum_{k=1}^6\|\hat{\mathbf p}(t_k)-\mathbf p(t_k)\|_2\\\mathrm{FDE}_{\rm abs}=\|\hat{\mathbf p}(t_6)-\mathbf p(t_6)\|_2
+\end{align*}
+\newpage
+% E21 Motion-only displacement ADE
+\begin{align*}
+\mathrm{ADE}_{\rm disp}=\frac{1}{6}\sum_{k=1}^6\|[\hat{\mathbf p}(t_k)-\hat{\mathbf p}_0]-[\mathbf p(t_k)-\mathbf p_0]\|_2
+\end{align*}
+\newpage
+% E22 Initial position error
+\begin{align*}
+E_0=\|\hat{\mathbf p}_0-\mathbf p_0\|_2
+\end{align*}
+\newpage
+% E23 Exact absolute error decomposition
+\begin{align*}
+\mathbf e_0=\hat{\mathbf p}_0-\mathbf p_0,\quad \mathbf e_d=\Delta\hat{\mathbf p}-\Delta\mathbf p,\quad \mathbf e_{\rm abs}=\mathbf e_0+\mathbf e_d\\ \|\mathbf e_{\rm abs}\|_2^2=\|\mathbf e_0\|_2^2+\|\mathbf e_d\|_2^2+2\mathbf e_0^\top\mathbf e_d
+\end{align*}
+\newpage
+% E24 Four diagnostic forecasts
+\begin{align*}
+\hat{\mathbf p}_A=\hat{\mathbf p}_0+t\hat{\mathbf v}_0,\quad \hat{\mathbf p}_B=\mathbf p_0+t\hat{\mathbf v}_0\\\hat{\mathbf p}_C=\hat{\mathbf p}_0+t\mathbf v_0,\quad \hat{\mathbf p}_D=\mathbf p_0+t\mathbf v_0
+\end{align*}
+\newpage
+% E25 Signed residual state in two ground-plane dimensions
+\begin{align*}
+\boldsymbol\eta=\begin{bmatrix}\mathbf e_p\\\mathbf e_v\end{bmatrix}\in\mathbb R^4,\qquad M=\mathbb E[\boldsymbol\eta\boldsymbol\eta^\top]
+\end{align*}
+\newpage
+% E26 Uncentered second moment and covariance
+\begin{align*}
+M=\operatorname{Cov}(\boldsymbol\eta)+\boldsymbol\mu\boldsymbol\mu^\top,\qquad \boldsymbol\mu=\mathbb E[\boldsymbol\eta]
+\end{align*}
+\newpage
+% E27 Linear propagation map
+\begin{align*}
+A(t)=\begin{bmatrix}I_2&tI_2\end{bmatrix},\qquad \mathbf e(t)=A(t)\boldsymbol\eta
+\end{align*}
+\newpage
+% E28 Base shape and its cross terms
+\begin{align*}
+B(t)=A(t)MA(t)^\top\\ B(t)=M_{pp}+t(M_{pv}+M_{vp})+t^2M_{vv}
+\end{align*}
+\newpage
+% E29 Saved scaled ellipse and area
+\begin{align*}
+S_h=q_h^2 B_h,\qquad \mathcal E_h=\{\mathbf e:\mathbf e^\top S_h^{-1}\mathbf e\le1\}\\ \operatorname{area}(\mathcal E_h)=\pi\sqrt{\det S_h}
+\end{align*}
+\newpage
+% E30 Unit ellipse membership at horizon h
+\begin{align*}
+I_{w,h}=\mathbf 1\!\left[\mathbf e_{w,h}^\top S_{w,h}^{-1}\mathbf e_{w,h}\le1\right]
+\end{align*}
+\newpage
+% E31 Pointwise versus simultaneous fraction
+\begin{align*}
+C_{\rm point}=\frac{1}{6W}\sum_{w=1}^W\sum_{h=1}^6 I_{w,h},\quad C_{\rm joint}=\frac1W\sum_{w=1}^W\prod_{h=1}^6 I_{w,h}
+\end{align*}
+\newpage
+% E32 Nominal and possible time-matched flags
+\begin{align*}
+F_{\rm nominal}=\mathbf1\!\left[\min_h \|\hat{\mathbf p}_{a,h}-\hat{\mathbf p}_{e,h}\|_2\le r_e\right]\\ F_{\rm possible}=\mathbf1\!\left[\min_h\operatorname{dist}(\hat{\mathbf p}_{e,h},\mathcal E_h+\hat{\mathbf p}_{a,h})\le r_e\right]
+\end{align*}
+\newpage
+% E33 Area and outer radius from eigenvalues
+\begin{align*}
+S=U\operatorname{diag}(\lambda_1,\lambda_2)U^\top,\quad a_i=\sqrt{\lambda_i}\\A=\pi a_1a_2,\qquad r_{\rm outer}=\max(a_1,a_2)
+\end{align*}
+\newpage
+% E34 Log-ratio supervision and residual correction
+\begin{align*}
+y_i=\log Z_i^{\rm ref}-\log \hat Z_i\\ \hat Z_i^{\rm new}=\operatorname{clip}_{[0.1,150]}\!\left(\hat Z_i\exp[\operatorname{clip}_{[-2,2]}(f_\theta(\mathbf x_i))]\right)
+\end{align*}
+\newpage
+% E35 Fully connected residual network parameter count
+\begin{align*}
+P=(12+1)64+(64+1)64+(64+1)32+(32+1)1=7105
+\end{align*}
+\newpage
+% E36 SiLU hidden activation
+\begin{align*}
+\operatorname{SiLU}(x)=x\sigma(x)=\frac{x}{1+e^{-x}}
+\end{align*}
+\newpage
+% E37 Smooth L1 with log-depth residual error d
+\begin{align*}
+d=f_\theta(\mathbf x)-y,\qquad \ell_\beta(d)=\begin{cases}\frac{d^2}{2\beta},&|d|<\beta,\\ |d|-\frac\beta2,&|d|\ge\beta\end{cases}\\\beta=0.15,\qquad \mathcal L(\theta)=\frac{1}{N_{\rm sample}}\sum_i \ell_\beta(d_i)
+\end{align*}
+\newpage
+% E38 A conjunction of separate acceptance requirements
+\begin{align*}
+\frac{\mathrm{MAE}_{\rm orig}-\mathrm{MAE}_{\rm new}}{\mathrm{MAE}_{\rm orig}}\ge0.10,\\\Delta R_F\ge0.05,\quad\Delta R_O\ge0.05,\quad R_{FF}\le0.02
+\end{align*}
+\newpage
+% E39 Relative change in pooled metrics
+\begin{align*}
+\Delta_{\rm MAE}=\frac{5.4853-6.9633}{6.9633}=-21.23\%,\quad\Delta_{\rm RMSE}=\frac{12.0387-10.1847}{10.1847}=+18.20\%
+\end{align*}
+\newpage
+% E40 Contribution of each range to squared error
+\begin{align*}
+\mathrm{RMSE}^2=\frac{\sum_b\mathrm{SSE}_b}{\sum_b N_b},\qquad\mathrm{SSE}_b=\sum_{i\in b}e_i^2
+\end{align*}
+\newpage
+% E41 Pixel-weighted aggregation and range contribution
+\begin{align*}
+\mathrm{MAE}=\frac{\sum_b N_b\mathrm{MAE}_b}{\sum_b N_b}\\\frac{\Delta\mathrm{SAE}_{1\text{--}10}}{\Delta\mathrm{SAE}_{\rm all}}\approx\frac{287.56}{290.84}=98.87\%
+\end{align*}
+\newpage
+% E42 Two denominators, same error count
+\begin{align*}
+\operatorname{Prec}_{F,\rm known}=\frac{843450}{843450+9954}=98.83\%\\R_{FF}=\frac{9954}{54896}=18.13\%
+\end{align*}
+\newpage
+% E43 Macro pair difference and bootstrap statistic
+\begin{align*}
+d_i=\frac{\Delta m_{i,\rm ch}+\Delta m_{i,\rm ctl}}2,\qquad \bar d=\frac{1}{40}\sum_{i=1}^{40}d_i\\\bar d^{*(b)}=\frac{1}{40}\sum_{j=1}^{40}d_{I_j^{(b)}},\quad b=1,\ldots,5000
+\end{align*}
+\newpage
+% E44 Mask-based guard restricted to FREE decisions
+\begin{align*}
+F_{\rm guard}=F_{\rm adapted}\setminus\mathcal H,\quad P_{\rm guard}=P_{\rm adapted}\\\mathcal H\in\{\varnothing,\mathcal H_{\rm clearance},\mathcal H_{\rm shadow},\mathcal H_{\rm clearance}\cup\mathcal H_{\rm shadow}\}
+\end{align*}
+\newpage
+% E45 Prespecified retention and incorrect FREE constraints
+\begin{align*}
+\frac{|F_{\rm guard}\cap G|}{|F_{\rm adapted}\cap G|}\ge0.80,\qquad\frac{|F_{\rm guard}\cap O|}{|O|}\le0.02
+\end{align*}
+\newpage
+% E46 Retention and matched stress difference
+\begin{align*}
+R_{\rm retain}=\frac{|\mathcal W_{\rm stress}|}{|\mathcal W_{\rm base}|}\\\Delta_{\rm matched}=\frac{1}{|\mathcal W_\cap|}\sum_{w\in\mathcal W_\cap}(\mathrm{ADE}_{w,\rm stress}-\mathrm{ADE}_{w,\rm base})
+\end{align*}
+\newpage
+% E47 Incorrect and correct membership conditions
+\begin{align*}
+S=q^2 B,\quad s=\sqrt{\mathbf e^\top S^{-1}\mathbf e}=\frac{\sqrt{\mathbf e^\top B^{-1}\mathbf e}}{q}\\\text{Historical: }s\le q,\qquad \text{Correct: }s\le1
+\end{align*}
+\newpage
+% E48 Equivalent unscaled form
+\begin{align*}
+\sqrt{\mathbf e^\top B^{-1}\mathbf e}\le q\quad\Longleftrightarrow\quad\mathbf e^\top S^{-1}\mathbf e\le1
+\end{align*}
+\newpage
+% E49 Closest ellipse point for outside principal-frame point x
+\begin{align*}
+\mathbf u_i=\frac{a_i^2 x_i}{a_i^2+\lambda},\qquad \sum_{i=1}^2\frac{u_i^2}{a_i^2}=1,\quad\lambda\ge0\\d(\mathbf x,\mathcal E)=\|\mathbf x-\mathbf u\|_2,\qquad F=\mathbf1[d\le2\,\mathrm m]
+\end{align*}
+\newpage
+% E50 Conflict precision and false-positive rate
+\begin{align*}
+\operatorname{Prec}=\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FP}},\qquad \operatorname{FPR}=\frac{\mathrm{FP}}{\mathrm{FP}+\mathrm{TN}}\\\operatorname{Rec}=\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FN}}
+\end{align*}
+\newpage
+% E51 Paired decision reconciliation
+\begin{align*}
+\mathrm{FP}_{\rm adapted}=825+742=1567,\qquad \Delta\mathrm{FP}=742-48=694\\\mathrm{TP}_{\rm adapted}=75+5=80
+\end{align*}
+\end{document}

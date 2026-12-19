@@ -1,0 +1,36 @@
+\section{Cross-domain error cancellation and stress attrition}
+{\small\textcolor{accent}{11C: matched support and causal limitations}}\par\medskip
+The original CARLA holdout illustrates why an improvement in absolute trajectory error can be misleading. CV-KF absolute ADE was 12.731 m and HGB 10.973 m, yet displacement ADE was 1.605 m versus 2.971 m in the reverse direction. The corresponding FDE comparison has the same issue: 12.884\(\to\)9.877 m absolute but 2.747\(\to\)5.084 m displacement. On supported original holdout, the true-anchor CV-KF diagnostic gives 1.605 m ADE; oracle velocity alone gives 13.029 m, worse than baseline. This illustrates cancellation and cannot be assigned solely to one upstream cause.
+
+The fresh original-to-adapted CV-KF comparison gives absolute ADE approximately 13.076\(\to\)3.482 m, displacement ADE 1.481\(\to\)1.511 m, and anchor error 13.615\(\to\)3.156 m. This supports improved anchor localization on selected reference-supported rows while displacement prediction does not improve. It does not validate transfer across unsupported scenarios or all range bins.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{Fresh stress condition} & \textbf{History support} & \textbf{Future label support} & \textbf{Matched CV-KF ADE delta original / adapted} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Fresh stress condition} & \textbf{History support} & \textbf{Future label support} & \textbf{Matched CV-KF ADE delta original / adapted} \\
+\midrule
+\endhead
+\midrule\multicolumn{4}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+IID 20\% missing & 1,796 /\allowbreak{} 2,274 & 1,558 /\allowbreak{} 1,973 & -0.028 /\allowbreak{} +0.012 m \\
+Burst 2 s & 2,018 /\allowbreak{} 2,274 & 1,726 /\allowbreak{} 1,973 & -0.230 /\allowbreak{} +0.021 m \\
+Depth bias 20\% & All & All & +5.799 /\allowbreak{} +1.451 m \\
+\end{longtable}\endgroup
+Attrition and error on surviving matched targets are distinct. A missing-history experiment can reduce the eligible set and improve the surviving average even if the full system becomes less useful. Unobservable/\allowbreak{}prediction-unavailable rows should never be imputed as zero error. The Phase 9 stress rows preserve retained fractions, matched support and separate original/\allowbreak{}adapted arms. The adopted protocol cannot demonstrate physical collision risk; it tests controlled perturbations under its simulator and reference contracts.
+
+The strongest scientific decision is to evaluate future trajectories using absolute and displacement metrics side by side, preserve matching and anchor provenance, and explicitly count eligible/\allowbreak{}missing/\allowbreak{}future-supported rows. Independent fresh data would be needed to validate a new joint depth/\allowbreak{}tracking/\allowbreak{}motion architecture.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q021_carla_adapted_stress_delta.png}}
+\par\smallskip\raggedright\small\textbf{Figure F105: Phase 9 --- adapted geometry: stress-induced forecast ADE change.} Paired nominal-versus-stress ADE change; differences among stress columns should not be treated as identical cohorts.
+Within each stress test nominal and candidate matched windows only; support counts differ across stress types (1,558 /\allowbreak{} 1,726 /\allowbreak{} 1,973).\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q021. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: swarm\_\allowbreak{}original\_\allowbreak{}carla/paired\_\allowbreak{}scenario\_\allowbreak{}contrasts.csv; phase9\_\allowbreak{}integration/stress\_\allowbreak{}all\_\allowbreak{}method\_\allowbreak{}ade\_\allowbreak{}checks.csv; phase9\_\allowbreak{}scientific\_\allowbreak{}disposition.md; trajectory\_\allowbreak{}error\_\allowbreak{}cancellation\_\allowbreak{}metrics.csv..}}

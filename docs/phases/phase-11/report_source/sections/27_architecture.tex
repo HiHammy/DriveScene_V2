@@ -1,0 +1,31 @@
+\section{11D: architecture decision register}
+{\small\textcolor{accent}{11D: research recommendations}}\par\medskip
+The objective is not to declare a single production stack. Each retained component was originally selected under a specific research contract, with its own dataset support and frozen gates. Some components are retained as a useful representation despite known accuracy limits; some are provisional research defaults; a candidate may remain useful as a diagnostic but not be adopted. The architecture recommendation preserves these distinctions.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Phase / component} & \textbf{Research recommendation} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Phase / component} & \textbf{Research recommendation} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+1 Segmentation & Retain research segmentation baseline; improve lane semantics, topology and association with independent annotations. \\
+2 Metric geometry & Retain calibrated interface only where calibration and range support exist; improve long-range errors. \\
+3 Occupancy & Retain tri-state evidence and explicit UNKNOWN; improve occupied support and false-FREE failures. \\
+4 Tracking & Retain DS-Track-A and narrow DS-X under historical contracts; no blanket GMC or Phase4P promotion. \\
+5 Memory & Maintain observed versus hypothesized states separately; provisional MLP relevance gate only. \\
+6 Velocity & Retain HGB for eligible genuine measurement history; return unavailable if unsupported. \\
+7 Forecast & Retain CV-HGB provisional research default; no new robust gate or post-hoc learned promotion. \\
+8 Uncertainty & Retain conditioned ellipse as research representation, not calibrated risk or a planner decision. \\
+9 Simulation transfer & Preserve original/\allowbreak{}adapted and guard arms separately; do not promote failing geometry candidate or guard. \\
+10 Real footage & Retain D8 reference configuration for studied replay; no new coordinate forecast, schedule or metric Tesla claim. \\
+\end{longtable}\endgroup
+\subsection*{Interfaces are more important than a label}
+The image-space tracker can be studied without pretending that its metric state is valid. The occupancy layer should consume metric geometry only under valid calibration and support, and UNKNOWN must not be overwritten by a memory hypothesis. A velocity estimator requires genuine metric observations and causal time deltas. A forecast requires a supported anchor and history; uncertainty should not manufacture reference support or identity. The project is not yet verified as one coherent road-ready runtime pipeline. A provisional recommendation for a component should not be silently interpreted as permission to deploy the integrated system.
+
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: editorial\_\allowbreak{}evidence/architecture\_\allowbreak{}decision\_\allowbreak{}register.csv; original phase dispositions; Phase11 checkpoint..}}

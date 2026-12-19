@@ -14,5 +14,9 @@
 
 [Open the dedicated study guide (15 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
 
+## Visual demonstrations
+
+[Open screenshots, figures and annotated videos](Visuals.md).
+
 ## Evidence and navigation
 No final deliverables are claimed; do not interpret prior-phase closure as full Phase 12 completion.

@@ -1,0 +1,39 @@
+\section{AB04: persistence versus unsupported memory}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+Phase 5 separates a currently observed actor from a persisted hypothesis. Memory is not a new measurement: a held track's observed status, age and reference support are distinct. The question is whether longer persistence improves valid gap retention without increasing the burden of unsupported or unanchored hypotheses. The archived matched natural-gap comparison includes 233 supported opportunities and 2,202 observed rows; the denominators are not interchangeable.
+
+\begin{equation}
+h_i(t)=\mathbf1[t-t_i^{\mathrm{last}}\leq\tau]
+\end{equation}
+An illustrative TTL eligibility condition preserves a hypothesis for at most tau after its last genuine observation. It is not a probability of existence.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{Metric} & \textbf{Observed only} & \textbf{TTL 1s} & \textbf{TTL 2s} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Metric} & \textbf{Observed only} & \textbf{TTL 1s} & \textbf{TTL 2s} \\
+\midrule
+\endhead
+\midrule\multicolumn{4}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Supported coverage & 0\% & 69.528\% & 87.554\% \\
+Annotation absent /\allowbreak{} observed & 0\% & 0.136\% & 0.454\% \\
+Unanchored /\allowbreak{} observed & 0\% & 13.533\% & 24.750\% \\
+\end{longtable}\endgroup
+A longer TTL retains more supported gaps but raises the unanchored burden substantially. The learned-selected gate was another distinct design, and comparisons relative to TTL1 versus TTL2 are not interchangeable. In Phase 5H a frozen MLP relevance gate retained 1,401/\allowbreak{}1,505 projected-supported emissions (93.09\%) and reduced annotation-absent plus unanchored emissions from 2,558 to 1,850 (27.68\%) versus the TTL2 hypothesis pool; group bootstrap intervals crossed the required retention and reduction gates. The test used 25 scenes over five previously exposed recording logs.
+
+Decision: preserve the separation between observed and hypothesized state and the MLP relevance candidate as bounded research integration. Do not interpret gated memory as verified actor identity, calibrated existence probability or permission to overwrite current occupancy. Long-gap detection reacquisition with a changed identity is not solved by keeping a stale hypothesis.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M006_phase_5_memory_retention_trades_off_with_unsupported_emissions.png}}
+\par\smallskip\raggedright\small\textbf{Figure F006: Phase 5 --- Memory retention trades off with unsupported emissions.} Support denominator differs from per-observed burden; no physical existence claim.
+
+{\footnotesize\textcolor{muted}{Source: F06\_\allowbreak{}\allowbreak{}persistence.png, master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: M006. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase5\_\allowbreak{}project\_\allowbreak{}log.md; 11A paired contrasts; swarm\_\allowbreak{}failure\_\allowbreak{}review/summary.json..}}

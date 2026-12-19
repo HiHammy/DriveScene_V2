@@ -1,0 +1,46 @@
+\section{AB03: identity tracking and the GMC question}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+Tracking links measurements into identities; it cannot recover objects absent from the detector reference simply because the association logic is more complex. DS-Track-A emerged as a provisional research tracker, with separate narrow cross-camera DS-X constraints. A particularly valuable retrospective comparison tests large\_\allowbreak{}full against large\_\allowbreak{}full\_\allowbreak{}gmc within the archived tracker setting. Although global motion compensation is the changing design term, the archived scope describes this as a matched tracker comparison, so it is not claimed as a perfectly isolated physical-motion causal intervention.
+
+\begin{equation}
+\mathrm{IDF1}=\frac{2IDTP}{2IDTP+IDFP+IDFN}
+\end{equation}
+Identity F1 measures the correspondence of identity assignments relative to reference identities.
+
+\begin{equation}
+\mathrm{MOTA}=1-\frac{FN+FP+IDSW}{GT}
+\end{equation}
+MOTA can be negative when the sum of detection and identity errors exceeds reference observations. The error ratio is 1-MOTA, not MOTA itself.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Historical metric} & \textbf{Control} & \textbf{Candidate} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Historical metric} & \textbf{Control} & \textbf{Candidate} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Classical raw \(\to\) DS-Track-A IDF1 & 45.296\% & 47.686\% \\
+Classical raw \(\to\) DS-Track-A switch rate /\allowbreak{} GT & 3.937\% & 3.138\% \\
+Classical raw \(\to\) DS-Track-A MOTA errors /\allowbreak{} GT & 84.077\% & 82.159\% \\
+Large full \(\to\) GMC IDF1 & 48.903\% & 48.864\% \\
+Large full \(\to\) GMC switch rate /\allowbreak{} GT & 1.772\% & 1.816\% \\
+\end{longtable}\endgroup
+The historical GMC variant IDF1 delta is approximately -0.039 pp, with paired interval about [-0.408, +0.318] pp. No clear gain is established and identity switches are not reduced. Phase 4P's expanded candidate also failed its promotion gate; the existing DS-A and narrow DS-X remain retained within their research constraints, not a broader validated cross-camera tracking system.
+
+The selected case audit reconciled six duplicate-identity examples, two known distinct-reference merges, five unknown-reference counts and 76 archived identity-switch flags with prior changed tracks. These numerically supported selected cases motivate identity and detection evidence review without treating every overlapping box as a true duplicate.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M005_phase_4_does_gmc_improve_the_frozen_tracker.png}}
+\par\smallskip\raggedright\small\textbf{Figure F005: Phase 4 --- Does GMC improve the frozen tracker?.} Matched scene cohort; metrics have different semantics; no joint scalar score.
+
+{\footnotesize\textcolor{muted}{Source: F05\_\allowbreak{}\allowbreak{}gmc.png, master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: M005. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: 11A/paired\_\allowbreak{}ablation\_\allowbreak{}metrics.csv; swarm\_\allowbreak{}failure\_\allowbreak{}review/summary.json; phase4\_\allowbreak{}project\_\allowbreak{}log.md..}}

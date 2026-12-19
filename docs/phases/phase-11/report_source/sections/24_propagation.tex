@@ -1,0 +1,51 @@
+\section{Derivation: distinguish localization from dynamics}
+{\small\textcolor{accent}{11C: exact error propagation}}\par\medskip
+Suppose an estimated trajectory is represented as the predicted anchor plus a predicted displacement from the anchor. Reference trajectory points have their own anchor and reference displacement. Define the two vector errors a and d(t) explicitly; both are in the same metric reference frame for a supported window.
+
+\begin{equation}
+\widehat{\mathbf p}(t)=\widehat{\mathbf p}_0+\widehat{\mathbf s}(t),\qquad \mathbf p^{*}(t)=\mathbf p^{*}_0+\mathbf s^{*}(t)
+\end{equation}
+Trajectory positions are an initial anchor plus displacement relative to the corresponding initial point.
+
+\begin{equation}
+\mathbf a=\widehat{\mathbf p}_0-\mathbf p^{*}_0,\qquad \mathbf d(t)=\widehat{\mathbf s}(t)-\mathbf s^{*}(t),\qquad \mathbf e(t)=\mathbf a+\mathbf d(t)
+\end{equation}
+The absolute pointwise error vector includes initial localization error and displacement prediction error.
+
+\begin{equation}
+\|\mathbf e(t)\|^2=\|\mathbf a\|^2+\|\mathbf d(t)\|^2+2\,\mathbf a^{\mathsf T}\mathbf d(t)
+\end{equation}
+The cross term can be positive or negative; two poor components can partly cancel. This identity is about squared pointwise vector errors rather than additive ADE.
+
+Replacing the anchor with reference truth is an oracle intervention. The resulting absolute error is the displacement error, but the absolute error is not necessarily smaller on every window: removing a vector that was canceling another error may increase the magnitude. An oracle is not a deployable algorithm, and it cannot establish that the upstream problem was specifically monocular depth rather than detection, association, calibration, reference semantics or temporal alignment.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.16\linewidth}@{}}
+\toprule
+\textbf{Phase 7 confirmation} & \textbf{Anchor\textsuperscript{2} (m\textsuperscript{2})} & \textbf{Displacement\textsuperscript{2} (m\textsuperscript{2})} & \textbf{Cross (m\textsuperscript{2})} & \textbf{Absolute\textsuperscript{2} (m\textsuperscript{2})} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Phase 7 confirmation} & \textbf{Anchor\textsuperscript{2} (m\textsuperscript{2})} & \textbf{Displacement\textsuperscript{2} (m\textsuperscript{2})} & \textbf{Cross (m\textsuperscript{2})} & \textbf{Absolute\textsuperscript{2} (m\textsuperscript{2})} \\
+\midrule
+\endhead
+\midrule\multicolumn{5}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+CV-HGB & 51.907 & 14.054 & 0.262 & 66.223 \\
+CV-KF & 51.907 & 50.814 & -2.763 & 99.957 \\
+LSTM & 51.907 & 13.754 & 0.334 & 65.994 \\
+\end{longtable}\endgroup
+The denominator of the anchor contribution ratio for CV-HGB is 66.223 m\textsuperscript{2} after averaging the components. The ratio 51.907/\allowbreak{}66.223 is approximately 78.38\%. It is a ratio of pooled mean squared terms, not a fraction of ADE, not a causal variance attribution, and not an independent measure of depth error. The terms do not have to be individually positive. On the same windows the oracle-anchor replacement worsens ADE for 10.45\% of CV-HGB windows and 25.79\% of CV-KF windows.
+
+The exact reconciliation includes 18,002 method-window rows: three Phase 7 methods x 3,370 anchors and 7,892 Phase 8 transfer CV-HGB windows from separate cohorts. The maximum absolute identity residual is 1.364e-12 m\textsuperscript{2}. This confirms the arithmetic decomposition of retained metric observations, not raw sensor-to-state validity. The Phase 8 transfer mean anchor squared term is 55.819 m\textsuperscript{2}, displacement 23.699 m\textsuperscript{2}, cross -3.602 m\textsuperscript{2} and total 75.915 m\textsuperscript{2}. Do not pool the phases as a single IID cohort.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M009_exact_squared_error_decomposition.png}}
+\par\smallskip\raggedright\small\textbf{Figure F009: Exact squared-error decomposition.} Absolute squared error = anchor\textsuperscript{2} + displacement\textsuperscript{2} + cross term; not additive ADE.
+
+{\footnotesize\textcolor{muted}{Source: F09\_\allowbreak{}\allowbreak{}squared\_\allowbreak{}\allowbreak{}decomposition.png, trajectory\_\allowbreak{}\allowbreak{}error\_\allowbreak{}\allowbreak{}reconciliation.csv\allowbreak{}. Original ID: M009. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: swarm\_\allowbreak{}propagation/trajectory\_\allowbreak{}window\_\allowbreak{}errors.csv; trajectory\_\allowbreak{}error\_\allowbreak{}reconciliation.csv; phase11\_\allowbreak{}checkpoint\_\allowbreak{}receipt.json..}}

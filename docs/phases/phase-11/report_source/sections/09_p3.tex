@@ -1,0 +1,49 @@
+\section{AB02: sparse occupancy evidence and temporal carry}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+Occupancy is represented as a discrete tri-state interface. FREE denotes supported free evidence, OCCUPIED denotes supported occupied evidence, and UNKNOWN denotes an evidence deficit rather than physical clearance. A surface policy is compared to point evidence on the same matched frames across 146 archived scenes. The sparse LiDAR ground and projected actor support provide different denominators; unknown is not dense free-space truth.
+
+\begin{equation}
+R_{\mathrm{OCC}}=\frac{N(\widehat{\mathrm{OCC}}\cap\mathrm{OCC}_{ref})}{N(\mathrm{OCC}_{ref})},\quad F_{\mathrm{FREE}}=\frac{N(\widehat{\mathrm{FREE}}\cap\mathrm{OCC}_{ref})}{N(\mathrm{OCC}_{ref})}
+\end{equation}
+A false-FREE supported occupied reference is a particularly undesirable disagreement, but a cell-rate is not a measured collision rate.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{Metric (supported cell \%)} & \textbf{Points} & \textbf{Surface} & \textbf{Aligned carry} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Metric (supported cell \%)} & \textbf{Points} & \textbf{Surface} & \textbf{Aligned carry} \\
+\midrule
+\endhead
+\midrule\multicolumn{4}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+FREE recall & 61.476 & 61.267 & 64.570 \\
+OCC recall & 0.474 & 23.096 & 22.996 \\
+False FREE & 5.637 & 4.709 & 5.772 \\
+False OCC & 0.032 & 0.678 & 0.662 \\
+\end{longtable}\endgroup
+Surface representation sharply increases supported occupied recall (about +22.62 pp) while modestly reducing false FREE compared with points; supported false OCC rises from 0.032\% to 0.678\%. Aligned temporal carry improves FREE recall compared with current surface evidence, but also increases false FREE. The comparison of aligned versus unaligned carry shows a small improvement in occupied recall and false FREE while FREE recall falls. Therefore more accumulated history is not uniformly beneficial. The 146-scene bootstrap is descriptive because scenes can share logs.
+
+Selected exact saved grid interventions in the historical failure review illustrate the mechanism at the output: among 833 supported occupied cells in those selected cases, 191 false-FREE cells were found in the baseline, of which 107 were withdrawn by repeated-FREE gating. Supported free true positives changed from 779 to 616. These are selected worst/\allowbreak{}context cases and a gate tradeoff, not general-population prevalence. The missing occupied surface-evidence mechanism at the grid is verified; the unique upstream reason for absent surface evidence is not.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M004_phase_3_point_versus_surface_evidence.png}}
+\par\smallskip\raggedright\small\textbf{Figure F004: Phase 3 --- Point versus surface evidence.} Identical sparse-reference frame support; no dense traversability guarantee.
+
+{\footnotesize\textcolor{muted}{Source: F04\_\allowbreak{}\allowbreak{}surface\_\allowbreak{}\allowbreak{}ablation.png, master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: M004. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q010_occupancy_carry_alignment.png}}
+\par\smallskip\raggedright\small\textbf{Figure F094: Phase 3 --- compare aligned and unaligned temporal carry.} Alignment-only comparison, with separate FREE/OCC and false-rate effects.
+Same evaluated frames; no claim of road traversability, scene-cluster intervals exploratory.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q010. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: 11A paired ablation metrics; swarm\_\allowbreak{}failure\_\allowbreak{}review/summary.json; phase3\_\allowbreak{}project\_\allowbreak{}log.md..}}

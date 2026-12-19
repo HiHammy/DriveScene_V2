@@ -1,0 +1,59 @@
+\section{Measurement truth: the detector is not ground truth}
+{\small\textcolor{accent}{11B /\allowbreak{} 11C: Phase 10 reference validity}}\par\medskip
+Phase 10 Workstream A compared measurement agreement against a dense detector proxy and projected official nuScenes reference boxes. The common unobserved odd-frame cohort contains 1,152 historical frames across 58 scenes and seven logs, 4,901 eligible projected reference boxes and 4,143 dense detector boxes. These references are different populations. They can share misses, and a tracker can agree with a detector without finding everything the reference contains. This is not an independently labeled Tesla benchmark.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}@{}}
+\toprule
+\textbf{Cadence arm} & \textbf{Projected reference recall} & \textbf{Dense-detector agreement} & \textbf{Both miss / GT} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Cadence arm} & \textbf{Projected reference recall} & \textbf{Dense-detector agreement} & \textbf{Both miss / GT} \\
+\midrule
+\endhead
+\midrule\multicolumn{4}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+D2 age 2 & 44.909\% & 81.632\% & 47.052\% \\
+D1 age 2 & 26.954\% & 41.950\% & 47.419\% \\
+D0.5 age 2 & 14.875\% & 22.568\% & 49.072\% \\
+D0.5 age 2.25 & 18.364\% & 27.420\% & 48.643\% \\
+\end{longtable}\endgroup
+\begin{equation}
+R_{\mathrm{ref}}=\frac{TP_{\mathrm{proj}}}{N_{\mathrm{proj}}},\quad A_{\mathrm{proxy}}=\frac{TP_{\mathrm{dense}}}{N_{\mathrm{dense}}}
+\end{equation}
+Projected-box recall and dense detector agreement have independent reference supports. Their difference is not a calibrated estimator bias.
+
+For D2, projected recall = 2,201 /\allowbreak{} 4,901 = 44.91\%, while dense-detector agreement = 3,382 /\allowbreak{} 4,143 = 81.63\%. The dense detector independently matches 2,405 /\allowbreak{} 4,901 projected references (49.07\%). The joint miss count is 2,306 /\allowbreak{} 4,901 (47.05\%): neither tracker nor dense detector finds these reference boxes. No detector-proxy agreement result can establish true recall in the absence of independent labels.
+
+\subsection*{New Phase 11 robustness checks}
+The paired common-frame ledger was reconciled across all four arms and the seven recording logs (4,608 frame-arm rows). The D2 difference between dense agreement and projected recall is +36.72 percentage points pooled. Omitting any one log still leaves a gap of +35.67 to +39.02 pp. A new deterministic 10,000-draw paired log bootstrap yields an exploratory 2.5--97.5\% spread of +32.24 to +41.19 pp. Those findings are robust to these sampling choices, while retaining the original seven-log data limitations. The projected reference may have its own visibility and annotation restrictions, and no independent Tesla truth is inferred.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M013_phase_10_proxy_optimism_across_recording_logs.png}}
+\par\smallskip\raggedright\small\textbf{Figure F013: Phase 10 --- Proxy optimism across recording logs.} Seven historical nuScenes logs; separate denominators. Not Tesla ground truth.
+
+{\footnotesize\textcolor{muted}{Source: F13\_\allowbreak{}\allowbreak{}proxy\_\allowbreak{}\allowbreak{}truth.png, measurement\_\allowbreak{}\allowbreak{}truth\_\allowbreak{}\allowbreak{}per\_\allowbreak{}\allowbreak{}log.csv\allowbreak{}. Original ID: M013. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q028_measurement_pooled_arms.png}}
+\par\smallskip\raggedright\small\textbf{Figure F112: Phase 10 --- projected-reference recall and dense-detector agreement.} Dense proxy rates and projected-reference recall should not be interpreted as interchangeable measures.
+7 historical nuScenes logs, 4,901 projected reference objects vs 4,143 dense detector objects, repeated across arms. Separate denominators.\par
+{\footnotesize\textcolor{muted}{Source: measurement\_\allowbreak{}\allowbreak{}truth\_\allowbreak{}\allowbreak{}per\_\allowbreak{}\allowbreak{}log.csv\allowbreak{}. Original ID: Q028. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q030_measurement_gap_sensitivity.png}}
+\par\smallskip\raggedright\small\textbf{Figure F114: Phase 10 --- proxy/reference gap across log omission checks.} Each arm retains a proxy gap after removing individual logs; interval method differs from omission range.
+Historical 7 logs, reference and dense denominators differ; leave-one-log-out and bootstrap are dependent sensitivity diagnostics, not new validation.\par
+{\footnotesize\textcolor{muted}{Source: measurement\_\allowbreak{}\allowbreak{}truth\_\allowbreak{}\allowbreak{}leave\_\allowbreak{}\allowbreak{}one\_\allowbreak{}\allowbreak{}log\_\allowbreak{}\allowbreak{}out.csv\allowbreak{}, measurement\_\allowbreak{}\allowbreak{}truth\_\allowbreak{}\allowbreak{}log\_\allowbreak{}\allowbreak{}bootstrap.csv\allowbreak{}. Original ID: Q030. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: Phase10\_\allowbreak{}Closure\_\allowbreak{}ReferenceValidation\_\allowbreak{}v1/summary.csv and frame\_\allowbreak{}metrics.csv; measurement\_\allowbreak{}truth\_\allowbreak{}per\_\allowbreak{}log.csv; measurement\_\allowbreak{}truth\_\allowbreak{}leave\_\allowbreak{}one\_\allowbreak{}log\_\allowbreak{}out.csv; measurement\_\allowbreak{}truth\_\allowbreak{}log\_\allowbreak{}bootstrap.csv..}}

@@ -8,14 +8,19 @@
 
 **Headline result:** Dense proxy versus projected-reference recall diverged; 2 s coordinate restoration was worse than raw robust by 3.042 px. Adaptive 4→8 agreement loss 2.274 pp exceeded 2 pp gate despite 5.67% scoped latency savings.
 
-**What this does not prove:** No independent Tesla labels, calibrated physical trajectory or road-readiness; private footage remains local.
+**What this does not prove:** No independent Tesla labels, calibrated physical trajectory or road-readiness; raw recordings remain local; selected original report visuals are included.
 
 ## Study
 
 [Open the dedicated study guide (30 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
 
+## Visual demonstrations
+
+[Open screenshots, figures and annotated videos](Visuals.md).
+
 ## Evidence and navigation
-- [Technical report (PDF)](Technical_Report.pdf) — 228 original page positions. Public edition with protected/private visuals withheld; full unredacted original is local.
+- [Editable report-building source](Report_Source.md)
+- [Technical report (PDF)](Technical_Report.pdf) — 228 original page positions. Full original report, including its original figures.
 - [Historical project log](Project_Log.md)
 - [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
 - [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.

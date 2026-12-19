@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "scope": "Phase 11 analytical checkpoint and final local documentation; no new promotion or independent deployment validation",
+  "report": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase11_Final_Report_20261218/DriveScene_V2_Phase11_Technical_Report.pdf",
+  "atlas": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase11_Final_Atlas_20261218",
+  "report_sha256": "1716134db4527d06c000656f6ae9570e25b1893334261b76ae5000f0ff16d068",
+  "pages": 142,
+  "report_bytes": 46308479,
+  "figure_count": 127,
+  "atlas_manifest_sha256": "6e304feb5ddb7146a8d05296df2617d8fec12cb9bac6539949cc96a4b481d430",
+  "source_sections": 29,
+  "pdf_verification_receipt": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase11_Final_Report_20261218/pdf_verification_receipt.json",
+  "figure_page_index": "/mnt/c/Users/Michael/Downloads/DriveScene_Phase11_Final_Report_20261218/pdf_figure_page_index.csv",
+  "checkpoint": "Final_Synthesis_20261218_v4"
+}

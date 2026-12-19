@@ -1,0 +1,34 @@
+\section{Study design, datasets and reference contracts}
+{\small\textcolor{accent}{11A: methodology}}\par\medskip
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Dataset / domain} & \textbf{Permitted measurement} & \textbf{Boundary} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Dataset / domain} & \textbf{Permitted measurement} & \textbf{Boundary} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+BDD100K & Annotated image-space lanes and regions & Annotation semantics do not guarantee physical lane topology. \\
+nuScenes & Calibrated projections, sparse LiDAR or actor reference, temporal pose & Reference support varies by range, visibility, scene, recording log and task. \\
+CARLA & Controlled simulator conditions, eligible actor and projected geometry references & Simulator truth/\allowbreak{}support does not establish real-world external generalization. \\
+Tesla personal footage & Detector proxies, image-space residuals, chronology and scoped measured timing & No independent verified box/\allowbreak{}identity ground truth or metric depth/\allowbreak{}pose calibration. \\
+\end{longtable}\endgroup
+Grouping and denominators are integral to each measurement. A scene may contain many frames, a frame may contain numerous cells or actor boxes, and an actor may appear at many time points. Adjacent temporal windows share observations. Logs may contain multiple scenes. Treating all windows, pixels or cells as IID data would dramatically overstate effective sample size. Phase 11 keeps source grouping intact, preserves original exploratory intervals and does not pool unlike reference populations.
+
+The evaluation philosophy is to compare a candidate and named control on common, predeclared reference support whenever possible. Where different target populations are intrinsic to the calculation, such as dense detector agreement versus official projected-box recall, the contrast is explicitly diagnostic and its denominator is not hidden. Where an experimental bundle changes several elements, it is a comparative design rather than a single-factor causal ablation.
+
+\begin{equation}
+\hat m=\frac{\sum_{i\in\mathcal S} n_i}{\sum_{i\in\mathcal S} d_i}
+\end{equation}
+A pooled rate uses its predeclared eligible denominator d\_\allowbreak{}i. Equal-cluster means answer another question and should be shown separately. A sample with d\_\allowbreak{}i=0 cannot contribute an individual rate.
+
+\begin{equation}
+\Delta=m_{\mathrm{candidate}}-m_{\mathrm{control}}
+\end{equation}
+Candidate-minus-control is the signed contrast. Higher or lower is desirable only for the named metric; a favorable signed delta does not automatically satisfy a multi-metric acceptance gate.
+
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase11\_\allowbreak{}final\_\allowbreak{}synthesis\_\allowbreak{}v4.py; historical\_\allowbreak{}hash\_\allowbreak{}rechecks.csv; master\_\allowbreak{}ablation\_\allowbreak{}matrix.csv; selected\_\allowbreak{}controlled\_\allowbreak{}ablation\_\allowbreak{}register.csv..}}

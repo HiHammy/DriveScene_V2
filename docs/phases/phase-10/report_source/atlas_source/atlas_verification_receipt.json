@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "figures_verified": 277,
+  "unique_png_hashes": 277,
+  "sources_verified": 209,
+  "index_targets_verified": 277,
+  "manifest_sha": "9f96d8baa0e917a5426ea07032f0722e6f22fb6e9403b2a61a56920a0b5b333f",
+  "index_sha": "ae466ad3680dfa3a68caef83a6a732144aa277530bccf74875a6f47a2d110808",
+  "generated_figures": 101,
+  "preserved_png": 176,
+  "native_depth_resolution_preserved": true,
+  "visual_spot_checks": "Concept map, measurement proxy/reference comparison, metric forecasting rank, and latency stack/quality tradeoff spot-checked; not individual human visual editorial acceptance of all 277.",
+  "review_state": "AWAITING_OWNER_REVIEW_NO_PDF",
+  "timestamp_unix": 1797643347.1730537
+}

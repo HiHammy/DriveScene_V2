@@ -1,0 +1,44 @@
+\section{AB07: uncertainty coverage, shape and sharpness}
+{\small\textcolor{accent}{11B: component evidence}}\par\medskip
+Phase 8 constructed geometric uncertainty regions around predicted trajectories. A useful uncertainty-region comparison needs both coverage (whether the reference lies within the region) and sharpness (region size). Arbitrarily widening the region can improve coverage while making it uninformative. The fixed-circle versus conditioned-propagated-ellipse comparison changes several design elements; it is a matched design bundle, not isolation of the shape parameter alone.
+
+\begin{equation}
+\mathcal E_k=\{\mathbf x:(\mathbf x-\hat{\mathbf p}_k)^{\mathsf T}S_k^{-1}(\mathbf x-\hat{\mathbf p}_k)\leq1\}
+\end{equation}
+An ellipse defined by its already scaled shape matrix S has unit membership. Coverage is a geometric property of the region, not a calibrated probability of safe motion.
+
+\begin{equation}
+A_k=\pi\sqrt{\det S_k},\qquad C_{\mathrm{joint}}=\frac1N\sum_{i=1}^{N}\mathbf1[\mathbf p_{i,k}^{*}\in\mathcal E_{i,k}\ \forall k]
+\end{equation}
+Area measures sharpness. Joint coverage requires every reference point on the evaluated horizon to lie inside its respective region.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}@{}}
+\toprule
+\textbf{Transfer comparison} & \textbf{Fixed circle} & \textbf{Conditioned propagated ellipse} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Transfer comparison} & \textbf{Fixed circle} & \textbf{Conditioned propagated ellipse} \\
+\midrule
+\endhead
+\midrule\multicolumn{3}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Reference-supported windows & 7,892 & 7,892 \\
+Joint coverage & 94.539\% & 93.031\% \\
+Mean region area (m\textsuperscript{2}) & 1,513.15 & 607.25 \\
+\end{longtable}\endgroup
+The conditioned ellipse is much sharper, but its pooled joint coverage is lower by about 1.51 pp. The historical comparison includes 14 logs previously exposed in other phases, and strict project-wide independence was not established. On the truth-defined >=10 m reference-anchor error stratum, conditioned joint coverage is only about 76.6\%, versus 93.0\% overall. Such a stratum is meaningful diagnostically because reference anchor error is available during evaluation; it cannot be used as an operational filter without independent measurements.
+
+Decision: retain conditioned uncertainty regions as a research representation, but do not promote a collision proxy, probability estimate, or planning rule. Coverage and false-alarm tradeoffs must be measured together over appropriate independent reference support.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M010_uncertainty_by_anchor_error.png}}
+\par\smallskip\raggedright\small\textbf{Figure F010: Uncertainty by anchor error.} Truth-defined stratum; not available to operational filters. Coverage is conditional on matched windows.
+
+{\footnotesize\textcolor{muted}{Source: F10\_\allowbreak{}\allowbreak{}uncertainty\_\allowbreak{}\allowbreak{}anchor.png, phase8\_\allowbreak{}\allowbreak{}uncertainty\_\allowbreak{}\allowbreak{}strata.csv\allowbreak{}. Original ID: M010. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: phase8\_\allowbreak{}project\_\allowbreak{}log.md; swarm\_\allowbreak{}propagation/phase8\_\allowbreak{}uncertainty\_\allowbreak{}strata.csv; 11A matched contrasts..}}

@@ -1,0 +1,23 @@
+{
+  "pages": 68,
+  "equations_vector": 64,
+  "figures": 32,
+  "camera_stills": 8,
+  "native_table_placements": 19,
+  "asset_placements": 123,
+  "evidence_inventory_verified": 557,
+  "previous_guides_pages": [
+    31,
+    45,
+    29,
+    96,
+    87,
+    116,
+    81
+  ],
+  "sha256": "36a2ba5e950a2cbac26d28d37525adc74ffbb67805fb4c09ffbc20082f0f5dc7",
+  "bytes": 30913125,
+  "math_rendering": "64 numbered true pdfLaTeX vector equations with embedded Type 1 fonts, original source preserved; no raster equation substitutes",
+  "qa": "All 68 pages rendered and inspected in six contact sheets after correcting asset placement. Full-page samples 12, 21 and 57 visually checked. Automated asset inclusion, page boundaries, footer/link, vector math and image count checks passed. All 557 pre-existing 8H evidence files hash verified in WSL and Windows mirror.",
+  "scope": "No new inference or training; no PDF modifications to Phases 1\u20137; no Phase 9 work."
+}

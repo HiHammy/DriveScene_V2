@@ -1,0 +1,32 @@
+\section{The twelve-phase research roadmap}
+{\small\textcolor{accent}{Project context}}\par\medskip
+This report covers Phase 11 in depth. The other phases are summarized in one sentence each to explain the dependencies and keep the report standalone. Phase 12 remains integration and reproducibility work, not a declaration that full end-to-end reproduction has already been achieved.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Phase} & \textbf{Purpose} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Phase} & \textbf{Purpose} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+1 --- Semantic perception & Learn and evaluate road, drivable-area and lane segmentation in image space. \\
+2 --- Metric geometry & Use camera calibration and depth references to place observations in metric coordinates where supported. \\
+3 --- Occupancy & Convert aligned geometry and perception into explicit FREE, OCCUPIED and UNKNOWN evidence. \\
+4 --- Tracking & Associate detections over time using motion, appearance, identity state and controlled tracking comparisons. \\
+5 --- Persistent state & Maintain observed and hypothesized actor and occupancy evidence separately through temporarily missing observations. \\
+6 --- Velocity & Estimate causal metric actor velocity and closing motion from noisy genuine measurements. \\
+7 --- Forecast & Compare causal kinematic and learned future trajectory predictors across horizons and motion regimes. \\
+8 --- Uncertainty & Propagate future uncertainty and compare region coverage and geometric conflict flags without claiming calibrated risk. \\
+9 --- Simulation & Evaluate frozen components against controlled CARLA challenges and reference-supported transfer experiments. \\
+10 --- Personal footage & Investigate real-world domain transfer, measurement truth, causal forecasting and detector scheduling on Tesla recordings. \\
+11 --- System synthesis & Reconcile controlled comparisons, failure mechanisms and architecture decisions across the first ten phases. \\
+12 --- Reproducibility and integration & Consolidate the research artifacts, complete bounded frozen pipeline reproduction and controlled benchmark work, and prepare final documentation. \\
+\end{longtable}\endgroup
+Phase 11 does not supersede original Phase 1--10 experimental reports. It establishes a cross-phase evidence layer. The original model checkpoints, archived results, failed candidates, videos and timing scopes remain intact.
+
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: DriveScene V2 phase logs and original closeout checklist; Phase 10 final research disposition; Phase 11 project log..}}

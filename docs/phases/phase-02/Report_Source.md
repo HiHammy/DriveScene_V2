@@ -1,0 +1,7 @@
+# Phase 2 — Editable report source
+
+The original PDF is the frozen document. These are the retained report builders and supporting scripts; they may require the original local evidence, fonts, Python packages and paths. A clean report rebuild has not been verified.
+
+- [PDF builder: export_phase2_study_guide.py](../../../src/v2/export_phase2_study_guide.py)
+
+- [Original guide-source support files](report_source/).

@@ -14,7 +14,12 @@
 
 [Open the dedicated study guide (18 min)](Study_Guide.md) — algorithms, mathematical explanations, worked examples, retrieval practice and report references.
 
+## Visual demonstrations
+
+[Open screenshots, figures and annotated videos](Visuals.md).
+
 ## Evidence and navigation
+- [Editable report-building source](Report_Source.md)
 - [Technical report (PDF)](Technical_Report.pdf) — 29 original page positions. Research report.
 - [Historical project log](Project_Log.md)
 - [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)

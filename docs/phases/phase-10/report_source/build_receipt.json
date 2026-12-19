@@ -1,0 +1,21 @@
+{
+  "status": "PDF_BUILT_AWAITING_RENDER_REVIEW",
+  "pdf": "DriveScene_V2_Phase10_Technical_Report.pdf",
+  "pages": 228,
+  "front_pages": 4,
+  "main_pages": 82,
+  "appendix_pages": 142,
+  "narrative_sections": 42,
+  "figures": 277,
+  "unique_figures": 277,
+  "embedded_main_figures": 58,
+  "pdf_bytes": 86888891,
+  "pdf_sha256": "b4a35381b1ef38b6566f1ab5e5b4ac0005af78c500aa7a526b62372eb1b17cfd",
+  "markdown_sha256": "504693d5f0b1b71b88300ceff6c3c6318f984cfdeb0c01de11a8754958db6da6",
+  "figure_index_sha256": "dd6b9e8f8e5179d7fc688c5ece977fbe0371fdc52c91a047655261ca60c0a27b",
+  "source_content_sha256": "c21fe8a891d16450c27d9535ce1ec60c990ad8c1679ded76cbc2baff651aee0a",
+  "figure_manifest_sha256": "9f96d8baa0e917a5426ea07032f0722e6f22fb6e9403b2a61a56920a0b5b333f",
+  "preview_count": 228,
+  "elapsed_s": 79.0,
+  "scientific_disposition": "NO_PROMOTION; owner review pending; no public publication or independent Tesla safety/metric truth claim."
+}

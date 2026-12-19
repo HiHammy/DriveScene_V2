@@ -1,0 +1,1 @@
+Current PDF: 116 pages. Original 89 pages are unchanged; A6 pages 90-116. Original 130-item checklist remains valid for pages 1-89. A6 checklist covers 46 additional assets. Original complete guide bundle preserved in scaling archive. No Phase 7 PDF or integration change.

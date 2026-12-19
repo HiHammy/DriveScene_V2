@@ -1,0 +1,94 @@
+{
+  "pdf_header_eof_valid": true,
+  "pdf_page_objects": 228,
+  "pdf_sha256_verified": true,
+  "all_image_hashes_verified": true,
+  "unique_image_count": 277,
+  "all_figures_mapped_exactly_once": true,
+  "markdown_hash_and_figure_links_verified": true,
+  "all_layout_preview_images_decoded": true,
+  "preview_count": 228,
+  "sparse_pages": [
+    [
+      86,
+      0.0223,
+      "Final disposition and next research boundary"
+    ],
+    [
+      56,
+      0.0305,
+      "Mixed measurement and state rates"
+    ],
+    [
+      64,
+      0.0315,
+      "Final workstream B: metric-space causal training design"
+    ],
+    [
+      28,
+      0.0323,
+      "10J: factorized tracking architecture"
+    ],
+    [
+      123,
+      0.0326,
+      "Post-pilot motion and cadence"
+    ],
+    [
+      32,
+      0.0327,
+      "10K: causal prediction and error definitions"
+    ],
+    [
+      94,
+      0.033,
+      "Original core figures"
+    ],
+    [
+      87,
+      0.0333,
+      "Concepts and roadmap"
+    ],
+    [
+      78,
+      0.0343,
+      "C: measured quality/cost tradeoff"
+    ],
+    [
+      20,
+      0.0351,
+      "10G: calibration feasibility and actual time"
+    ],
+    [
+      80,
+      0.0352,
+      "C: actual timing scope and bottleneck"
+    ],
+    [
+      106,
+      0.0358,
+      "Original core figures"
+    ],
+    [
+      10,
+      0.0361,
+      "Phase 10 evolution: why reopen the original work?"
+    ],
+    [
+      45,
+      0.0364,
+      "Campaign B and D: frozen BDD and simulated contrast"
+    ],
+    [
+      53,
+      0.0364,
+      "How low can we go? Matched cadence down to 0.5 Hz"
+    ],
+    [
+      127,
+      0.0364,
+      "Post-pilot motion and cadence"
+    ]
+  ],
+  "actual_pdf_render_status": "Independent page render not yet complete; source-layout previews generated."
+}

@@ -1,0 +1,47 @@
+\section{11B: build a defensible comparison register}
+{\small\textcolor{accent}{11B: controlled ablation consolidation}}\par\medskip
+The 338-row master matrix normalizes the previous 45 paired contrasts together with Phase 2 calibration, Phase 9 geometry and robustness, corrected uncertainty membership, and Phase 10 final measurement, forecasting and cadence conclusions. The separate 330-row history matrix covers six archived post-pilot Phase 10 summaries (motion, SIFT, low cadence, mixed cadence, forecast and Kalman diagnostics), using named common supports where recoverable. The Kalman summary has repeated baselines with metric-specific support, so the source is indexed and not treated as a new arbitrary pairing.
+
+Neither count equals the number of new experimental campaigns. Many rows measure multiple outcomes for the same intervention and some are evaluator corrections rather than model comparisons. Phase 1 is handled as a descriptive audit because the selected recovered ledger does not define a matched control. The register records phase, cohort, metric, unit, baseline, candidate, signed delta, denominators and clustering, archived interval when appropriate, scope, source, and whether the direction is favorable for that metric. No aggregate score mixes IoU, pixel FDE, metric FDE, runtime and occupancy cell recalls.
+
+\begin{equation}
+\widehat{\Delta}^{*(b)}=\hat m_C(\mathcal L_b)-\hat m_B(\mathcal L_b),\qquad \mathcal L_b\sim\mathrm{Resample}(\mathcal L)
+\end{equation}
+Paired bootstrap samples resample matched scene/\allowbreak{}log/\allowbreak{}scenario clusters, not individual pixels or windows. The 2.5th and 97.5th percentiles are exploratory intervals when cluster counts are small or logs previously exposed.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Register group} & \textbf{Rows} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Register group} & \textbf{Rows} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Phase 2 & 21 \\
+Phase 3 & 12 \\
+Phase 4 & 6 \\
+Phase 5 & 9 \\
+Phase 6 & 4 \\
+Phase 7 & 12 \\
+Phase 8 & 2 \\
+Phase 9 & 155 \\
+Phase 10 closure & 117 \\
+Master total & 338 \\
+Phase 10 historical summary supplement & 330 \\
+\end{longtable}\endgroup
+Ten comparisons were selected for the principal engineering decision register. This selection is editorial and retrospective, not a new preregistered experiment. It includes several isolated switches, several estimator substitutions on matched targets, and several policy/\allowbreak{}design bundles. Original frozen gates, independent data limits and negative outcomes remain in force.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q003_comparison_matrix_coverage.png}}
+\par\smallskip\raggedright\small\textbf{Figure F087: Master comparison matrix --- evidence kind by phase.} Coverage includes historical contrasts, evaluator corrections and reference diagnostics; not a performance score.
+338 rows; repeated methods, metrics and cohorts are not distinct tests. Phase 1 is descriptive, not an ablation.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q003. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: master\_\allowbreak{}ablation\_\allowbreak{}matrix.csv; editorial\_\allowbreak{}evidence/phase10\_\allowbreak{}historical\_\allowbreak{}matched\_\allowbreak{}contrasts.csv; editorial\_\allowbreak{}evidence/selected\_\allowbreak{}controlled\_\allowbreak{}ablation\_\allowbreak{}register.csv..}}

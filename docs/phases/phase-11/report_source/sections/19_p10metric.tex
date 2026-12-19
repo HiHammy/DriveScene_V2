@@ -1,0 +1,48 @@
+\section{Forecasting: the robust gate does not beat strong controls}
+{\small\textcolor{accent}{11B /\allowbreak{} 11C: Phase 10 metric forecasting}}\par\medskip
+Phase 10 Workstream B returned to metric-space causal prediction with a robust gate proposed for the noisy measurement-history problem. Candidate selection was frozen before historical confirmation. The 3,370 common eligible anchors across 56 historical nuScenes scenes and seven logs allow comparison of identical reference-supported histories. These are historical confirmation measurements, not a newly independent data split. The primary numbers below are 3 s displacement FDE, not absolute trajectory FDE or pixel units.
+
+\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.29\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\toprule
+\textbf{Estimator} & \textbf{3 s displacement FDE (m)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Estimator} & \textbf{3 s displacement FDE (m)} \\
+\midrule
+\endhead
+\midrule\multicolumn{2}{r}{\footnotesize Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+Hold & 3.779 \\
+Standard KF & 7.182 \\
+Old gated KF & 4.110 \\
+New robust gate & 4.045 \\
+CV-HGB & 2.850 \\
+LSTM & 2.711 \\
+\end{longtable}\endgroup
+The new gate is slightly better than the old gated KF by about -0.066 m. Its seven-log bootstrap interval [-0.204,+0.119] m overlaps zero. The stronger LSTM and CV-HGB controls matter: robust gate versus LSTM is 4.045 versus 2.711 m, a +1.334 m deterioration, and all five original Phase 7 promotion gates failed. A candidate that only beats a weak baseline is not qualified.
+
+Phase 11 explicitly omitted each individual recording log in turn without fitting or changing the model. The robust gate remains worse than the prior LSTM for 3 s displacement FDE by +1.034 to +1.534 m under every omission. The conclusion does not depend on one specific historical recording log. Those leave-one-out checks are sensitivity diagnostics; they are not cross-validation with new model selection.
+
+The original Phase 7 CV-HGB provisional decision is not automatically overturned by this model ranking because its selection used multiple criteria and its own frozen baseline context. The new gate itself is not adopted. Interpret absolute error and displacement error separately: the reference-supported image-to-metric anchor and timebase influence both.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/historical_media/01_checkpoint_quantitative/M014_metric_forecast_sensitivity.png}}
+\par\smallskip\raggedright\small\textbf{Figure F014: Metric forecast sensitivity.} Historical 3 s reference-supported forecast; omission of one log at a time, no new fit.
+
+{\footnotesize\textcolor{muted}{Source: F14\_\allowbreak{}\allowbreak{}metric\_\allowbreak{}\allowbreak{}loo.png, metric\_\allowbreak{}\allowbreak{}forecast\_\allowbreak{}\allowbreak{}leave\_\allowbreak{}\allowbreak{}one\_\allowbreak{}\allowbreak{}log\_\allowbreak{}\allowbreak{}out.csv\allowbreak{}. Original ID: M014. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{\detokenize{../DriveScene_Phase11_Final_Atlas_20261218/new_quantitative/Q031_robust_gate_disp_FDE.png}}
+\par\smallskip\raggedright\small\textbf{Figure F115: Phase 10 --- robust-gate comparison: Displacement FDE.} Robust-gate advantage against weak baselines does not imply advantage against retained strong comparators.
+Development: 1,398 anchors /\allowbreak{} 4 logs; confirmation: 3,370 /\allowbreak{} 7 logs. Exploratory matched log bootstrap; no new fit or retuning.\par
+{\footnotesize\textcolor{muted}{Source: master\_\allowbreak{}\allowbreak{}ablation\_\allowbreak{}\allowbreak{}matrix.csv\allowbreak{}. Original ID: Q031. Full provenance in figure\_\allowbreak{}\allowbreak{}manifest.csv\allowbreak{}.}\par}
+\end{minipage}
+\end{center}
+\par\smallskip{\footnotesize\textcolor{muted}{Evidence: Phase10\_\allowbreak{}Closure\_\allowbreak{}Forecast\_\allowbreak{}v2/historical\_\allowbreak{}confirmation\_\allowbreak{}metrics.csv; paired\_\allowbreak{}log\_\allowbreak{}bootstrap.csv; metric\_\allowbreak{}forecast\_\allowbreak{}leave\_\allowbreak{}one\_\allowbreak{}log\_\allowbreak{}out.csv; Phase10 final research disposition..}}

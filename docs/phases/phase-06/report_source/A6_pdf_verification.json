@@ -1,0 +1,13 @@
+{
+  "original_pages": 89,
+  "appendix_pages": 27,
+  "total_pages": 116,
+  "original_sha256": "7b9ee3e532d7782d05378275c149eb78c2b0eba5e4425f72d16df33dfc87489e",
+  "updated_sha256": "67b97954c5e75e551b933a0575e9490880471196365db11ea0ef1c67b27944a1",
+  "appendix_sha256": "bdac9ee38f4b8ce90ed6cb344a3a18ea45f1ed1c6a6d8692f58a2f7f33cd79eb",
+  "visuals_verified": 46,
+  "review_inventory_verified": 78,
+  "original_pages_pixel_identical_at_72dpi": 89,
+  "original_pages_text_identical": 89,
+  "scope": "Append-only candidate; all added pages rendered and image/caption counts checked. No training or integration."
+}

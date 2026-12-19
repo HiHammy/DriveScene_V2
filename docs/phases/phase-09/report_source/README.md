@@ -1,0 +1,7 @@
+# DriveScene V2 Phase 9 Technical Study Guide
+
+The guide follows the actual Phase 6, Phase 7 and Phase 8 technical study guides: letter-size pages, teal header, numbered subject blocks, native text/tables, actual simulation images and plots, vector LaTeX equations, author and repository footer. The earlier guides were inspected directly from their Windows PDF files. Phase 9 opens with a standalone project overview and a representative failure rather than assuming previous-phase knowledge.
+
+Source: guide_content.py (narrative and structured assets), guide_pages.json (fully resolved narrative), build_guide.py (PyMuPDF renderer), and pdf_qa/phase9_equations_vector.{tex,pdf} (typeset math). The 109 PNGs and figure_manifest.json in the parent review graphics directory are the required inputs. Figures are hash-checked before use. The precompiled equation PDF can be reused when its TeX source is unchanged; otherwise pdfLaTeX with amsmath, amssymb, bm, geometry and Computer Modern Type 1 fonts is required. The report used local offline pdfTeX with a regenerated LaTeX format. Python requires PyMuPDF, NumPy, Pillow and DejaVu Sans system fonts.
+
+The report describes existing Phase 9 evidence and scientific disposition; it does not rerun experiments, change model selection, or promote the adaptation. All 140 pages were rendered and checked at overview scale; the original full-resolution PNGs remain individually available for closer inspection. The guide_summary.json and pdf_inclusion_checklist.csv are output checks, not new scientific results.

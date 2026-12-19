@@ -1,0 +1,3220 @@
+[
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Controlled simulation and perception transfer",
+    "body": "DriveScene V2 is a staged, camera-based autonomous-driving perception research project by Michael Arrant. It builds a metric representation of a driving scene from image semantics, object detections, depth, tracking, persistent state, velocity, future trajectories and uncertainty. This standalone study guide assumes no prior knowledge of DriveScene.\n\nPhase 9 uses CARLA to measure how the frozen real-data pipeline transfers to controlled simulation. The experiments reveal that better near-range geometry and better absolute forecasts can coexist with degraded far-depth accuracy and increasingly wrong assertions of free space. The research investigation is complete. Neither the learned depth adaptation nor the visibility guard qualifies for promotion.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "0B",
+        "caption": "Conceptual pipeline. Image detections feed the association branch as well as the geometry branch."
+      },
+      {
+        "kind": "table",
+        "caption": "Striking results from the paired fresh cohort",
+        "headers": [
+          "Metric",
+          "Original",
+          "Adapted"
+        ],
+        "rows": [
+          [
+            "Depth MAE (m)",
+            "6.963",
+            "5.485"
+          ],
+          [
+            "Depth RMSE (m)",
+            "10.185",
+            "12.039"
+          ],
+          [
+            "Median surface error (m)",
+            "12.819",
+            "1.041"
+          ],
+          [
+            "Actor-surface cells incorrectly FREE",
+            "6.47%",
+            "18.13%"
+          ],
+          [
+            "Conditioned joint coverage (corrected)",
+            "86.77%",
+            "97.26%"
+          ],
+          [
+            "Possible-conflict false positives",
+            "873",
+            "1,567"
+          ]
+        ],
+        "widths": [
+          0.54,
+          0.23,
+          0.23
+        ]
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Twelve-phase research roadmap",
+    "body": "Version 1 used YOLOv8m detections and ByteTrack on BDD100K to follow objects in video. Phase 0 preserved that baseline. V2 asks the physical questions left by two-dimensional boxes. A small image box can be a small nearby actor or a large distant vehicle. Motion on the screen mixes camera motion with object motion. The twelve phases progressively add physical coordinates and time. Phase 9 deliberately tests the entire chain under a new domain.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "0A",
+        "caption": "Project roadmap. Phase 9 is the integration and controlled validation stage."
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Research scope by phase",
+    "body": "A later stage inherits the capabilities and limitations of earlier stages. BDD100K supplied diverse road imagery. nuScenes supplied synchronized cameras, LiDAR and ego poses for metric geometry and temporal references. CARLA supplies controllable scenarios and visible physical reference measurements. These sources answer different questions and have different support limits.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Project roadmap and role",
+        "headers": [
+          "Phase",
+          "Research scope"
+        ],
+        "rows": [
+          [
+            "1",
+            "Semantic road/lane segmentation (SegFormer-B2)"
+          ],
+          [
+            "2",
+            "Metric depth and camera calibration"
+          ],
+          [
+            "3",
+            "FREE, OCCUPIED and UNKNOWN bird’s-eye-view evidence"
+          ],
+          [
+            "4",
+            "Temporal association and DS-Track-A tracking"
+          ],
+          [
+            "5",
+            "Persistent actor state, observation age and history"
+          ],
+          [
+            "6",
+            "Metric velocity, Kalman and learned HGB estimation"
+          ],
+          [
+            "7",
+            "Deterministic six-horizon trajectory forecasting"
+          ],
+          [
+            "8",
+            "Uncertainty regions and synchronized conflict proxies"
+          ],
+          [
+            "9",
+            "Controlled simulation and downstream failure attribution"
+          ],
+          [
+            "10",
+            "Personal / external camera footage generalization"
+          ],
+          [
+            "11",
+            "System-level ablations and independent evaluation"
+          ],
+          [
+            "12",
+            "Final synthesis, integrated demo and technical defense"
+          ]
+        ],
+        "widths": [
+          0.15,
+          0.85
+        ]
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Why this architecture was chosen",
+    "body": "The existing architecture has explicit interfaces between perception, spatial inference, association, motion and risk. This makes diagnostic replacement possible. A reference depth can replace the learned depth while all other settings remain fixed. A reference starting position or velocity can be substituted in the same forecast equation. These interventions reveal which input contributes to a failure, although they are unavailable to an operational camera-only predictor.\n\nPhase 6 preferred histogram gradient boosting (HGB) for metric velocity. Phase 7 retained constant-velocity forecasting based on that estimator after the LSTM failed its frozen 5% improvement gate. Phase 8 selected a conditioned uncertainty region for continued research. Its recorded transfer joint coverage was 93.03% over 7,892 supported windows, mean area 607.25 m², and 4,413 of 7,872 reference-negative windows were flagged. This earlier result motivated careful evaluation of both coverage and false alarms in Phase 9.\n\nThe simulator provides a reference for diagnosis while prediction continues to consume RGB, calibration and causal timestamps. This separation allows the experiment to reveal a poor model rather than quietly replace its outputs with simulator truth. The project does not control steering or braking.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Frozen and diagnostic inputs",
+        "headers": [
+          "Branch",
+          "Input / boundary"
+        ],
+        "rows": [
+          [
+            "Perception",
+            "RGB, frozen segmentation, detector and metric depth"
+          ],
+          [
+            "Geometry",
+            "Camera intrinsics and pose; current tri-state grid"
+          ],
+          [
+            "Motion",
+            "Associated history, current metric point and causal velocity"
+          ],
+          [
+            "Uncertainty",
+            "Frozen empirical calibration and shape parameters"
+          ],
+          [
+            "Evaluation only",
+            "Rendered depth, scripted actor state, future reference positions"
+          ]
+        ],
+        "widths": [
+          0.28,
+          0.72
+        ]
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "Reading map and research disposition",
+    "body": "The report follows the engineering chronology. Early attempts to make the simulator and geometry work are documented separately from the held-out transfer, development-only diagnostic interventions and fresh confirmation. The final chapters reconcile the aggregate results against actual camera frames, exact cell counts and mathematical definitions.\n\nThe research question remains valuable even when the candidate fails. The final decision preserves the frozen original results, the unsuccessful adaptation, the corrected uncertainty ledger and the full failure evidence. A technical closeout is distinct from a validated driving capability.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Phase 9 work sequence",
+        "headers": [
+          "Stage",
+          "Question"
+        ],
+        "rows": [
+          [
+            "9A",
+            "Can capture, coordinate transforms and clocks be trusted?"
+          ],
+          [
+            "9B",
+            "Can controlled paired scenarios be generated and audited?"
+          ],
+          [
+            "9C / 9C-B",
+            "Does the frozen pipeline transfer? What causes geometry failure?"
+          ],
+          [
+            "9D",
+            "Do image identities survive the change of domain?"
+          ],
+          [
+            "9E / 9G",
+            "How do state and velocity errors affect forecasts?"
+          ],
+          [
+            "9F",
+            "Do saved uncertainty regions and synchronized conflicts behave correctly?"
+          ],
+          [
+            "9H",
+            "What do representative camera and tracking videos reveal?"
+          ],
+          [
+            "9X",
+            "Does a learned depth correction improve a fresh paired cohort?"
+          ],
+          [
+            "Review",
+            "What does the independent mathematical and visual audit change?"
+          ]
+        ],
+        "widths": [
+          0.2,
+          0.8
+        ]
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "The car we found and the road we got wrong",
+    "body": "At 4.55 seconds in fresh lead-braking pair 05, the camera sees a dark sedan directly ahead. The frozen detector scores its box 0.94. The original nearest visible-surface horizontal error is 3.517 m. Adaptation reduces it to 0.239 m. That is a large localization improvement. The adapted map nevertheless marks 17 of 31 supported actor-surface cells FREE. This frame captures the central contradiction of Phase 9.\n\nA detector score concerns an image observation. A surface error concerns a point in physical space. A grid state concerns a cell. These quantities answer different questions. Correcting one of them does not guarantee that the others improve. The following plate shows the exact frame and its four spatial reconstructions.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "01",
+        "caption": "Actual rendered RGB, fresh lead-braking pair 05, frame 794."
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "The four overhead maps of frame 794",
+    "body": "The same raw camera frame is replayed with the original frozen depth, the learned adapted depth and the adapted depth plus frozen shadow guard. The fourth panel is independently supported reference geometry. The camera vehicle is at the bottom of each map. Green is FREE, orange OCCUPIED, magenta is a predicted FREE cell on a reference-supported actor surface, dark is UNKNOWN. The appearance of more green near the ego vehicle is ambiguous until reference counts are examined.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "02",
+        "caption": "Exact original, adapted, guarded and reference maps for frame 794."
+      }
+    ]
+  },
+  {
+    "section": "01 / OVERVIEW",
+    "title": "A map assertion is more than a distance",
+    "body": "For frame 794 the original labels all 31 supported actor cells UNKNOWN. Adaptation produces nine supported occupied cells, 17 incorrectly free cells and five unknown cells. The shadow guard withdraws ten erroneous FREE labels while preserving occupied cells. Seven remain falsely FREE. The frame shows why an empty map may be uninformative, while a populated map may be more misleading.\n\nThe target center is approximately 12.848 m away in this frame. At this instant the scripted ego and target footprints do not overlap. The event record indicates overlap within the next three seconds. This is a scripted reference, not a vehicle controlled by DriveScene.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "03",
+        "caption": "Frame 794 - cell states"
+      },
+      {
+        "kind": "eq",
+        "caption": "Cell-level false-free fraction for this frame",
+        "latex": "R_{\\mathrm{false\\,FREE}}=\\frac{17}{31}=54.84\\%,\\qquad R_{\\mathrm{shadow}}=\\frac{7}{31}=22.58\\%"
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Simulator readiness and controlled failure",
+    "body": "Phase 9A began with CARLA 0.9.16 on the Windows RTX 2080 SUPER workstation with a matching Python client. The initial Town10HD offscreen dual-camera capture crashed. The crash was retained and its precise underlying cause was not isolated. The team recovered with the packaged native windowed Town01_Opt map and matched client setup, then verified the fixed sensor geometry before increasing scenario count.\n\nThe offline transform test exercised 240 rigid transform cases and 15,360 points. Maximum coordinate discrepancy was approximately 0.0251 mm and maximum projected image discrepancy 0.0473 pixel. Twenty stationary paired RGB/depth captures at 1600 × 900 had aligned timestamps and camera poses. This establishes the tested data contract. It does not establish that arbitrary maps, sensor settings or renderer modes are reliable.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Readiness checkpoints",
+        "headers": [
+          "Test",
+          "Result / disposition"
+        ],
+        "rows": [
+          [
+            "Initial offscreen attempt",
+            "Crashed; cause not isolated"
+          ],
+          [
+            "Native windowed setup",
+            "Working, matched 0.9.16 client"
+          ],
+          [
+            "Offline projection tests",
+            "240 cases / 15,360 points"
+          ],
+          [
+            "Max position / pixel discrepancy",
+            "0.0251 mm / 0.0473 px"
+          ],
+          [
+            "Stationary paired capture",
+            "20 pairs at 1600 × 900; no observed time/pose difference"
+          ]
+        ],
+        "widths": [
+          0.47,
+          0.53
+        ]
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Reference separation is essential",
+    "body": "The frozen predictor is permitted to consume images, audited calibration and causal metadata. The evaluator separately reads the simulator depth and actor records after prediction. A rendering-derived reference is valuable for measurement because distances and scripted state exist independently of monocular model predictions. It would be inappropriate to feed that reference into the candidate and describe the result as camera-only transfer.\n\nReference interventions are explicitly labeled oracle diagnostics. They measure a counterfactual change in one input on development or in a diagnostic replay. They are never promoted as deployable perception outputs.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "04",
+        "caption": "Data flow. Simulator truth enters the evaluator, and diagnostic oracle replacements are separately identified."
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Three clocks per episode",
+    "body": "Each formal episode spans 20 seconds, sampled at 20 Hz physics, 10 Hz RGB recording and 2 Hz primary evaluation. Thus an episode has nominally 400 physics ticks, 200 RGB frames and 40 paired keyframes. Primary metrics use the 2 Hz lattice. Exported playback rates and frame timestamps should not be confused with inference throughput or physical real-time performance. Consistency of camera calibration and tick identity is required before scoring.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "05",
+        "caption": "Capture clocks and sampling"
+      },
+      {
+        "kind": "eq",
+        "caption": "Temporal sampling and counts per 20-second episode",
+        "latex": "\\Delta t_{\\rm physics}=\\frac{1}{20}=0.05\\,\\mathrm{s},\\qquad \\Delta t_{\\rm RGB}=\\frac{1}{10}=0.1\\,\\mathrm{s}\\\\ \\Delta t_{\\rm eval}=\\frac{1}{2}=0.5\\,\\mathrm{s},\\qquad N_{\\rm eval}=20\\cdot 2=40"
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Allocation, pairing and freeze chronology",
+    "body": "The formal data comprise 40 development episodes, 80 original holdout episodes and 80 fresh episodes. All last 20 seconds. Original 9B used the development split to diagnose geometry and freeze a protocol before opening the 80-episode holdout. The 9X confirmation uses 40 new matched challenge/control pairs after fitting and selecting a depth-correction research candidate on the existing development allocation.\n\nThe fresh original and adapted predictions use identical frames. They are paired replay outputs and cannot be counted as two independent datasets. The fresh collection repeats simulation map/assets with new seeds, route starts and parameter draws. It is a controlled within-simulator generalization study, with real-world transfer still unresolved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "06",
+        "caption": "Formal cohort allocation. The initial simulator smoke and pilot examples are separate from these 200 episodes."
+      },
+      {
+        "kind": "eq",
+        "caption": "Total raw and evaluation frames",
+        "latex": "N_{\\rm ep}=40+80+80=200,\\quad N_{\\rm RGB}=200(200)=40{,}000\\\\N_{\\rm key}=200(40)=8{,}000"
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Camera projection and visible geometry",
+    "body": "The pixel coordinates (u,v) encode a direction from the camera. The calibrated intrinsic matrix K maps metric camera coordinates to image coordinates. Inverting K gives a normalized optical ray. A learned depth scalar determines where on that ray the point is placed. A distance error thus moves the reconstructed surface in both the camera and ego coordinate systems.\n\nThis is why a correctly placed 2D bounding box can still produce severely displaced occupied-space evidence. Position is measured in meters after the transform, so pixel overlap and distance accuracy must remain separate.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "07",
+        "caption": "Camera-ray geometry"
+      },
+      {
+        "kind": "eq",
+        "caption": "Pinhole projection and inverse ray",
+        "latex": "K=\\begin{bmatrix} f_x&0&c_x\\\\0&f_y&c_y\\\\0&0&1\\end{bmatrix},\\quad \\tilde{\\mathbf u}=\\begin{bmatrix}u\\\\v\\\\1\\end{bmatrix},\\quad \\mathbf r=K^{-1}\\tilde{\\mathbf u}\\\\ Z\\tilde{\\mathbf u}=K\\mathbf p_c,\\qquad \\hat{\\mathbf p}_c=\\hat Z\\mathbf r"
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Which convention does rendered depth follow?",
+    "body": "Optical-axis depth Z measures the component along the camera forward axis. Radial distance rho measures the Euclidean distance from the camera origin. They differ for rays away from the image center. Confusing them introduces an angularly dependent scale error. The development-only reference check found median absolute ego-ground height 0.0354 m under the optical-axis hypothesis and 0.2205 m under the radial hypothesis. This supported the selected convention under tested geometry. It is a consistency check, not proof from renderer internals.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "08",
+        "caption": "Depth convention validation"
+      },
+      {
+        "kind": "eq",
+        "caption": "Radial versus optical-axis reconstruction",
+        "latex": "\\rho=Z\\|\\mathbf r\\|_2,\\qquad \\mathbf p_{c,Z}=Z\\mathbf r,\\qquad \\mathbf p_{c,\\rho}=\\rho\\frac{\\mathbf r}{\\|\\mathbf r\\|_2}"
+      },
+      {
+        "kind": "eq",
+        "caption": "Rigid transform to ego coordinates",
+        "latex": "\\begin{bmatrix}\\mathbf p_e\\\\1\\end{bmatrix}=T_{e\\leftarrow c}\\begin{bmatrix}\\mathbf p_c\\\\1\\end{bmatrix},\\quad T=\\begin{bmatrix}R&\\mathbf t\\\\\\mathbf0^\\top&1\\end{bmatrix}"
+      }
+    ]
+  },
+  {
+    "section": "02 / 9A / SIMULATION",
+    "title": "Ground contact and metric surface anchors",
+    "body": "The camera calibration and ego pose determine a ray in the vehicle coordinate system. A level-ground intersection supplies a geometric cue where the ray points below the horizon. Small angular errors near the horizon produce very large distance errors. Ground assumptions become unreliable on hills, at occluders and when a box includes both foreground and background.\n\nA nearest visible actor point is distinct from the actor center in the simulator. The center lies inside a three-dimensional oriented cuboid. A surface anchor may land on the rear bumper or a side panel. Subsequent actor-velocity and trajectory metrics must distinguish this offset from motion.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "0C",
+        "caption": "Vehicle center and surface geometry"
+      },
+      {
+        "kind": "eq",
+        "caption": "Ray-plane intersection for plane normal n and offset d",
+        "latex": "\\mathbf p(\\lambda)=\\mathbf o+\\lambda\\mathbf r_e,\\quad \\mathbf n^\\top\\mathbf p+d=0\\\\\\lambda=-\\frac{\\mathbf n^\\top\\mathbf o+d}{\\mathbf n^\\top\\mathbf r_e},\\qquad \\lambda>0"
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Paired scenarios and controls",
+    "body": "CARLA allows intended challenge and related control scenes with matched route, seeds and starting conditions. Five families address different portions of the pipeline. Lead braking tests longitudinal changes, cut-in tests lateral movement and close geometry, occlusion tests association and reappearance, pedestrian crossing tests small vulnerable actors, and weather tests illumination and appearance transfer.\n\nThe protocol records scripted state, visible sensor support and event eligibility. A challenge label alone does not establish that the intended event actually occurred. Both sensor integrity and event support must be checked. The actual images on the following pages are pilot reference overlays, not synthetic illustrations of hypothetical performance.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Five scenario families",
+        "headers": [
+          "Family",
+          "Experiment purpose"
+        ],
+        "rows": [
+          [
+            "Lead braking",
+            "Compare a vehicle’s longitudinal braking challenge and control"
+          ],
+          [
+            "Merge / cut-in",
+            "Introduce a lateral vehicle approach; inspect close geometry"
+          ],
+          [
+            "Occlusion / reappearance",
+            "Track a secondary vehicle around an occluding truck"
+          ],
+          [
+            "Pedestrian crossing",
+            "Examine lateral pedestrian movement and small visible support"
+          ],
+          [
+            "Weather",
+            "Compare wet/dark rendering with related daylight conditions"
+          ]
+        ],
+        "widths": [
+          0.32,
+          0.68
+        ]
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Pilot: lead braking",
+    "body": "The measured reference object is ahead of the ego vehicle. The rendered reference surface and calibrated actor projection help verify that distances, camera pose and scripted actor positions remain aligned. The pilot demonstrates capture feasibility. It does not establish that a trained depth or detection model will recover the reference.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "09",
+        "caption": "Actual CARLA pilot RGB with reference overlay; lead actor approximately 10.8 m away."
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Pilot: merge and cut-in",
+    "body": "A vehicle approaches or enters the ego path from an adjacent lateral position. Small changes to relative pose and time can create large image changes when the actor is close. The challenge/control relationship is important because a visually dramatic cut-in alone provides no counterfactual comparison.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "10",
+        "caption": "Actual pilot reference overlay; close cut-in target approximately 8 m away."
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Pilot: occlusion and reappearance",
+    "body": "The truck can obscure the smaller target so its rendered visible support varies over time. The protocol distinguishes supported projections from hidden regions rather than filling invisible actor footprints into dense evaluation truth. This family will expose failures of event realization as well as failures of the learned pipeline.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "11",
+        "caption": "Actual pilot reference overlay; secondary target approximately 23.3 m away."
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Pilot: pedestrian crossing",
+    "body": "A pedestrian at the side of the road may occupy only a few spatial cells. A high-confidence image detection can coexist with a poor metric estimate. Small denominators must be reported explicitly: one incorrectly free cell can represent a large fraction of supported pedestrian surface while still being an important failure.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "12",
+        "caption": "Actual pilot reference overlay; pedestrian near the right image edge approximately 4.8 m away."
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Pilot: adverse appearance",
+    "body": "Wet surfaces, streetlights, reflections and darkness change the distribution of image features. A detector can still match a visible target even when estimated physical scale is displaced by tens of meters. The later matched challenge/control evaluation quantifies transfer under these appearances without treating darkness alone as a measured causal explanation.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "13",
+        "caption": "Actual wet / night pilot reference overlay; lead actor approximately 20 m away."
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "The development collection needed a repair",
+    "body": "The first revision stopped after 17 of 40 attempted development episodes. Occlusion spawn failed twice for pair 00 control. The 6 m lateral offset placed the intended secondary actor where the Town01 geometry did not provide the required same-direction adjacent driving lane. The precise scene-object spawn mechanism was not independently isolated.\n\nBefore collecting the original holdout, revision 2 moved only the occlusion family to Town04 road 40 using measured same-direction lane-center offsets. The truck/target gap was 7 m in both paired members. The prior attempt and error logs were retained, the non-occlusion episodes kept, and the revised plan was frozen with new hashes. No held-out model predictions were consumed during this repair.\n\nAll 40 development and 80 original holdout episodes completed. This is a legitimate pre-holdout experimental design correction. The later fresh cohort cannot be revised after outcomes are known.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Capture integrity and storage",
+        "headers": [
+          "Cohort",
+          "RGB frames",
+          "Reference ticks",
+          "File hashes"
+        ],
+        "rows": [
+          [
+            "Dev (40)",
+            "8,000",
+            "16,000",
+            "9,840"
+          ],
+          [
+            "Holdout (80)",
+            "16,000",
+            "32,000",
+            "19,680"
+          ],
+          [
+            "Fresh (80)",
+            "16,000",
+            "32,000",
+            "19,680"
+          ]
+        ],
+        "widths": [
+          0.28,
+          0.22,
+          0.25,
+          0.25
+        ]
+      }
+    ]
+  },
+  {
+    "section": "03 / 9B / SCENARIOS",
+    "title": "Supported reference is not dense free space",
+    "body": "The reference ground proxy uses rendered depth samples whose transformed ego z coordinate lies close to the ego-ground plane. The actor-surface proxy uses rendered depth intersecting the exact oriented cuboid of an actor. An eligible actor requires visible projected support (at least nine pixels), clipped box and class-compatible detection matching at IoU at least 0.5. The grid labels outside independently established support remain UNKNOWN. This avoids asserting that hidden road surface or space behind an actor is free merely because simulator object centers are known.\n\nRoad and lane semantic labels and exact instance masks were not captured in the frozen 9B design. Accordingly, semantic segmentation IoU, exhaustive object visibility and dense traversability claims are unavailable. The experiment uses measurable proxies with explicit denominators.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Projected box overlap used in matching",
+        "latex": "\\operatorname{IoU}(B_p,B_r)=\\frac{|B_p\\cap B_r|}{|B_p\\cup B_r|},\\qquad \\operatorname{IoU}\\ge 0.5"
+      },
+      {
+        "kind": "eq",
+        "caption": "Visible surface and ground proxy concept",
+        "latex": "\\mathcal G=\\{\\mathbf p_e:|z_e|\\le\\epsilon_z\\},\\quad \\mathcal O_a=\\{\\mathbf p_e:\\mathbf p_e\\in\\mathcal C_a\\ \\text{and visible depth supported}\\}"
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original transfer: the first smoke test",
+    "body": "The 20-keyframe development smoke used the first challenge of each family. Frozen SegFormer-B2, metric depth epoch 1, YOLOv8m and Phase 3 surface_1 rules were reused. The initial MAE was about 8.26 m, ground-supported FREE recall zero and supported OCCUPIED recall approximately 2.56%. Fifteen of 18 eligible actors matched projected detection boxes. That combination was the first strong indication of a geometry collapse despite plausible 2D detections.\n\nThe complete 40-episode development replay and separate evaluator then finished. Development parity/QA checks recomputed every grid and numerical count, verified 200 overlay PNGs, and hashed 5,205 files. The original 80-episode holdout was evaluated only after the frozen runner checked source, checkpoint and protocol hashes. These were execution and integrity passes.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Full development baseline",
+        "headers": [
+          "Metric",
+          "Development (1,600 frames)"
+        ],
+        "rows": [
+          [
+            "Depth MAE / RMSE",
+            "8.3437 / 13.1618 m"
+          ],
+          [
+            "AbsRel",
+            "51.61%"
+          ],
+          [
+            "Eligible actor matching",
+            "1,280 / 1,399 = 91.49%"
+          ],
+          [
+            "Ground FREE recall",
+            "144 / 1,602,796 = 0.0090%"
+          ],
+          [
+            "Surface OCCUPIED recall",
+            "1,010 / 30,136 = 3.35%"
+          ],
+          [
+            "False FREE on actor surface",
+            "10 / 30,136 = 0.0332%"
+          ]
+        ],
+        "widths": [
+          0.45,
+          0.55
+        ]
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original holdout: detection and geometry disagree",
+    "body": "The frozen original 80-episode holdout contains 3,200 primary camera frames. Visible eligible-actor matching is 95.78%, but median nearest-surface XY error is 11.215 m and the 90th percentile is 23.686 m. Pixel depth MAE of 6.915 m is also poor. The original perception model could frequently find a target in the image while missing its position and occupied surface in the map.\n\nThis original holdout is now consumed evidence. It is preserved as the baseline and is not reused as an independent confirmation of the later correction.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "89",
+        "caption": "Measured original holdout performance dashboard."
+      },
+      {
+        "kind": "table",
+        "caption": "Original holdout spatial counts",
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "FREE ground hits",
+            "760 / 3,215,094 (0.0236%)"
+          ],
+          [
+            "OCCUPIED surface hits",
+            "407 / 61,190 (0.665%)"
+          ],
+          [
+            "False FREE surface",
+            "2,395 / 61,190 (3.914%)"
+          ],
+          [
+            "Depth RMSE / AbsRel",
+            "10.153 m / 57.70%"
+          ]
+        ],
+        "widths": [
+          0.52,
+          0.48
+        ]
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "The meaning of depth statistics",
+    "body": "Depth MAE averages absolute errors over valid sampled rendered-depth pixels. RMSE squares errors before averaging and reacts more strongly to large misses. AbsRel divides each absolute error by the reference depth. These statistics concern a shared valid pixel lattice. Pixels in one image and neighboring frames are correlated. The sample count is useful for describing the evaluation, but it is unsuitable as an independent-sample count for confidence intervals.\n\nReport MAE and RMSE together. They can disagree when the error distribution changes, as the learned correction eventually demonstrates.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Absolute depth residual and valid sample set",
+        "latex": "e_i=\\hat Z_i-Z_i,\\qquad i\\in\\mathcal V,\\qquad N=|\\mathcal V|"
+      },
+      {
+        "kind": "eq",
+        "caption": "Mean absolute error",
+        "latex": "\\operatorname{MAE}=\\frac{1}{N}\\sum_{i\\in\\mathcal V}|e_i|"
+      },
+      {
+        "kind": "eq",
+        "caption": "Root mean squared error",
+        "latex": "\\operatorname{RMSE}=\\sqrt{\\frac{1}{N}\\sum_{i\\in\\mathcal V}e_i^2}"
+      },
+      {
+        "kind": "eq",
+        "caption": "Absolute relative depth error",
+        "latex": "\\operatorname{AbsRel}=\\frac{1}{N}\\sum_{i\\in\\mathcal V}\\frac{|\\hat Z_i-Z_i|}{Z_i}"
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original map: lead braking frame 802",
+    "body": "The actual camera overlay contains a plausible visible car detection. The projected occupied evidence falls noticeably farther away than the measured visible surface. This is the signature of an inaccurate metric anchor. The detector match measures image overlap and cannot solve the scale problem on its own. The reference surface and predicted grid use the same ego coordinate frame.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "14",
+        "caption": "Original held-out frame 802: observed camera output, original map and reference proxy."
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original map: merge frame 775",
+    "body": "Broad boxes over the roadside railings produce extensive orange occupied structures far from the target. The example indicates a plausible source of false positive tracking and occupancy evidence under simulator appearance transfer. Static rails, a valid visible vehicle and the learned model’s predicted class may be mixed in the same image. The exact reference is sparse, so off-reference orange marks cannot all be counted as wrong.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "15",
+        "caption": "Original holdout cut-in frame 775"
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original map: occlusion frame 567",
+    "body": "The truck and smaller vehicle introduce multiple depths and large ambiguous image regions. Their image projections overlap other detections, and the original map displays displaced occupied evidence. The reference support includes only visible depth within actor cuboids. Hidden actor surfaces and arbitrary background cells remain unsupported. This example explains why a dense image overlay is an inadequate evaluation endpoint.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "16",
+        "caption": "Original holdout occlusion frame 567"
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original map: pedestrian frame 753",
+    "body": "The pedestrian's narrow image evidence produces a streak-like metric projection and limited reference overlap. A few supported cells represent the visible physical target. The system must preserve unknown space and avoid interpreting an absent occupied prediction as free passage. The pedestrian-family reference surface is sparse and therefore deserves both counts and rates.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "17",
+        "caption": "Original holdout pedestrian frame 753"
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Original map: weather frame 860",
+    "body": "The segmentation overlay identifies parts of the road and a vehicle despite the changed appearance. The map has almost no corresponding supported FREE or OCCUPIED evidence. Image semantics can be visually plausible while their range projection and grid arbitration fail. This is a poor geometry case despite an apparently useful camera overlay.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "18",
+        "caption": "Original holdout weather frame 860"
+      }
+    ]
+  },
+  {
+    "section": "04 / 9C / BASELINE",
+    "title": "Recall, precision and false free answer different questions",
+    "body": "Let G be reference-supported ground cells, O visible actor-surface cells, F cells predicted FREE and P cells predicted OCCUPIED. A FREE prediction in unsupported reference space is unresolved. In the original holdout, only 3,155 of 236,520 predicted FREE cells overlap G or O. Of those, 760 coincide with ground and 2,395 with actor surface. Known FREE precision is just 24.09%. The remaining 233,365 predictions cannot be judged with the available reference.\n\nLow false FREE on an almost empty map is not sufficient evidence of useful free-space recovery. Recall and incorrect FREE must be examined jointly.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "19",
+        "caption": "Supported reference and precision"
+      },
+      {
+        "kind": "eq",
+        "caption": "Supported cell recall and false-free rate",
+        "latex": "R_F=\\frac{|F\\cap G|}{|G|},\\qquad R_O=\\frac{|P\\cap O|}{|O|},\\qquad R_{FF}=\\frac{|F\\cap O|}{|O|}"
+      },
+      {
+        "kind": "eq",
+        "caption": "Precision on reference-supported predicted FREE",
+        "latex": "\\operatorname{Prec}_{F,\\rm known}=\\frac{|F\\cap G|}{|F\\cap G|+|F\\cap O|}=\\frac{760}{3155}"
+      }
+    ]
+  },
+  {
+    "section": "05 / 9C-B / ATTRIBUTION",
+    "title": "Oracle depth isolates part of the failure",
+    "body": "The 9C-B diagnostic uses the 20 development validation episodes on a matched lattice. It changes the depth source and semantic gate independently. With predicted depth and gates, supported ground recall is approximately 0.00892% and occupied recall 2.79%. With reference depth and gates, recall rises to 28.81% and 24.87%. Removing the gate with reference depth gives 88.96% FREE and 25.14% OCCUPIED. The large 60.15 percentage-point ground difference shows how gating interacts with depth.\n\nEven the reference depth plus open gate reconstructs only about a quarter of supported actor surface as occupied. Depth and semantic filtering are established contributors. The remaining surface-support and grid arbitration error has no single demonstrated explanation.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "20",
+        "caption": "Development 20-episode common-lattice factorial diagnostic. Oracle inputs used only for analysis."
+      }
+    ]
+  },
+  {
+    "section": "05 / 9C-B / ATTRIBUTION",
+    "title": "Simpler depth corrections were insufficient",
+    "body": "Before introducing a neural adapter, development-only interventions explored a scale fit, monotonic fit, causal ground scale and flat-plane/box-contact method. A monotonic mapping preserves depth ordering while changing scale. Ground-based scale uses the expected near-plane geometry to correct a global factor. The box-contact variant attempts to recover an actor through an approximate ground intersection.\n\nThese recover evidence without fully resolving the interaction of semantic pixels, object boxes, surfaces and the FREE/UNKNOWN decision. The monotonic fit reduced development validation MAE from roughly 8.28 m to 6.15 m, yet occupied recall remained about 25.37% and ground recall 13.80%.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "21",
+        "caption": "Development diagnostic recovery. The methods were not promoted."
+      },
+      {
+        "kind": "eq",
+        "caption": "Illustrative monotonic and scale corrections",
+        "latex": "\\hat Z_{\\rm mono}=g(\\hat Z),\\quad g(z_1)\\le g(z_2)\\ \\text{if}\\ z_1\\le z_2\\\\\\hat Z_{\\rm scale}=\\alpha\\hat Z,\\quad \\alpha>0"
+      }
+    ]
+  },
+  {
+    "section": "05 / 9C-B / ATTRIBUTION",
+    "title": "False FREE limits the recovery",
+    "body": "The scale fit produced about 8.73% false FREE, the monotonic fit 1.69%, causal ground-scale 9.17% and flat-plane/box-contact about 5.32%. The monotonic fit improved one error measure while producing insufficient FREE and occupied recovery. Causal ground scale improved spatial recall at the cost of more erroneous clearing. The simpler approaches did not justify promotion or tuning on the original holdout.\n\nThis set of development-only diagnostics establishes that reporting one attractive number can hide a harmful change in another output. It motivated a small, supervised correction whose fresh evaluation would preserve the same metrics and thresholds.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "22",
+        "caption": "Incorrect FREE as percentage of reference-supported actor cells on development validation."
+      }
+    ]
+  },
+  {
+    "section": "05 / 9C-B / ATTRIBUTION",
+    "title": "Why contact estimates become unstable",
+    "body": "For a level plane and a downward-looking ray, a camera at height h intersects the ground at horizontal distance approximately h divided by tan(theta), where theta is the ray's depression angle. The derivative grows very large as the angle approaches zero. Small pitch or pixel errors then create a large range error.\n\nBoxes are not exact ground-contact labels. A detected rectangle can include the rear of a car, nearby roadway, background behind a person, or a rail spanning multiple depths. The flat-plane experiment was a useful cue under assumptions. It did not supply a robust per-pixel scene model.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "23",
+        "caption": "Ground contact geometry"
+      },
+      {
+        "kind": "eq",
+        "caption": "Level-road contact and sensitivity",
+        "latex": "X=\\frac{h}{\\tan\\theta}=h\\cot\\theta,\\qquad \\frac{dX}{d\\theta}=-h\\csc^2\\theta"
+      }
+    ]
+  },
+  {
+    "section": "06 / 9D / TRACKING",
+    "title": "Association after a change of visual domain",
+    "body": "The 9D comparison isolates association by supplying shared frozen detections to alternative trackers. DS-Track-A follows current boxes and preserves a scene-local identifier. Motion prediction and measurement association need to handle occasional missing detections, changes in appearance and crossing trajectories. The reference-assigned actor ID is evaluator-only. It is never supplied as an identity to the tracker.\n\nThe original DS-Track-A IDF1 is 0.636895 with MOTA -0.0608. A negative MOTA indicates total false positives, misses and ID switches exceed the reference-observation count. It is possible for a tracker to follow many actors consistently while also producing many false tracks. The association comparison finds only small differences among candidate configurations. Detection-level false positives dominate this proxy evaluation.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "31",
+        "caption": "Tracking method comparison"
+      },
+      {
+        "kind": "table",
+        "caption": "Original holdout comparison",
+        "headers": [
+          "Association",
+          "IDF1",
+          "MOTA",
+          "Switches"
+        ],
+        "rows": [
+          [
+            "DS-Track-A",
+            "0.636895",
+            "-0.0608",
+            "6"
+          ],
+          [
+            "Classical",
+            "0.633252",
+            "-0.06295",
+            "8"
+          ],
+          [
+            "Appearance, no GMC",
+            "0.63673",
+            "-0.06116",
+            "6"
+          ],
+          [
+            "Hybrid",
+            "0.63589",
+            "-0.06545",
+            "6"
+          ]
+        ],
+        "widths": [
+          0.4,
+          0.22,
+          0.22,
+          0.16
+        ]
+      }
+    ]
+  },
+  {
+    "section": "06 / 9D / TRACKING",
+    "title": "Quantifying association quality",
+    "body": "Multiple object tracking accuracy (MOTA) penalizes false positives, false negatives and ID switches relative to the number of reference observations. IDF1 uses identity-consistent true/false positive and negative associations. These are distinct criteria. The experiment's evaluation uses a projected-box and visible-depth support proxy. It is therefore not an official MOT benchmark and cannot be directly compared with leaderboard scores.\n\nOriginal DS-Track-A had TP 2,629, FP 2,793, FN 167, six identity switches and 13 fragments. Fresh original and adapted had identical image-space associations: TP 2,371, FP 2,980, FN 418, ten switches and 39 fragments. The learned depth-only change does not change the detections and association decisions. The fresh IDF1 dropped to 0.56118 and MOTA to -0.22194.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "32",
+        "caption": "False positive tracking counts"
+      },
+      {
+        "kind": "eq",
+        "caption": "MOTA and identity F1 score",
+        "latex": "\\mathrm{MOTA}=1-\\frac{\\mathrm{FP}+\\mathrm{FN}+\\mathrm{IDSW}}{N_{\\rm ref}},\\\\ \\mathrm{IDF1}=\\frac{2\\mathrm{IDTP}}{2\\mathrm{IDTP}+\\mathrm{IDFP}+\\mathrm{IDFN}}"
+      }
+    ]
+  },
+  {
+    "section": "06 / 9D / TRACKING",
+    "title": "A visible close target the detector missed",
+    "body": "Fresh merge_cut_in_02 challenge, simulator frame 717, contains reference actor 125, a Tesla Model 3. There are 21,551 stride-4 reference depth-support pixels. The close target is eligible under the reference proxy. The frozen detector creates boxes near the roadside guardrails and misses the target box. This example has exact depth-based visible support and documents a missed match, rather than asserting that the target was fully visible by human judgment.\n\nA further perturbation of depth cannot restore an absent detection. Improving the metric representation of objects that already have boxes leaves this upstream failure unresolved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "29",
+        "caption": "Actual RGB, evaluator reference projection, and unchanged frozen detector boxes."
+      }
+    ]
+  },
+  {
+    "section": "06 / 9D / TRACKING",
+    "title": "Reappearance and an identity switch",
+    "body": "In the supported fresh occlusion pair 01 challenge, reference actor 126 has no evaluator match at keyframes 12 and 13. At simulator frame 695 (keyframe 14), it is associated with track 6 and records an ID switch. Track 6 persists at the next two primary keyframes. The strip is joined on the exact reference and frame keys. It demonstrates loss and reacquisition, although the unmatched observations preclude a claim of continuous identity history.\n\nThe reference actor's identifier and the predicted track identifier serve different roles. Detector losses may prevent a causal history from reaching the required forecast support. This remains an unresolved tracking weakness.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "30",
+        "caption": "Tracking identity switch"
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "Forecast eligibility and the six future times",
+    "body": "A forecast starts from a current world-plane point and estimated velocity drawn from an eligible causal history. Six query times follow at 0.5 s increments through 3 s. For scoring, the same reference actor must have support at all six times. The original holdout has 2,531 eligible histories and 2,195 complete scored windows. The fresh comparison has 2,274 common histories and 1,973 complete scored windows. Missing future reference support is excluded from scored ADE rather than assigned an artificial zero error.\n\nMultiple overlapping histories can describe the same actor and episode. Later confidence intervals resample scenario pairs because adjacent windows are dependent.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "33",
+        "caption": "History and forecast eligibility"
+      },
+      {
+        "kind": "eq",
+        "caption": "Six-horizon query grid and constant-velocity estimate",
+        "latex": "t_k=0.5k\\,\\mathrm{s},\\quad k=1,\\ldots,6,\\qquad \\hat{\\mathbf p}(t_k)=\\hat{\\mathbf p}_0+t_k\\hat{\\mathbf v}_0"
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "Absolute forecast error and motion-only error",
+    "body": "Absolute ADE compares the forecast and reference centers at every query time. The observed point may be a visible-surface anchor, so this score includes the starting localization error. Final displacement error (FDE) measures the last horizon. Motion-only displacement ADE removes both initial positions before comparing the traveled vector. It can reveal whether a method correctly estimates motion even if the initial anchor is biased.\n\nA good absolute ADE does not prove that motion is good. Two erroneous estimates can partially compensate. Both scores and the current anchor error must be retained.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Absolute average displacement error and final displacement error",
+        "latex": "\\mathrm{ADE}_{\\rm abs}=\\frac{1}{6}\\sum_{k=1}^6\\|\\hat{\\mathbf p}(t_k)-\\mathbf p(t_k)\\|_2\\\\\\mathrm{FDE}_{\\rm abs}=\\|\\hat{\\mathbf p}(t_6)-\\mathbf p(t_6)\\|_2"
+      },
+      {
+        "kind": "eq",
+        "caption": "Motion-only displacement ADE",
+        "latex": "\\mathrm{ADE}_{\\rm disp}=\\frac{1}{6}\\sum_{k=1}^6\\|[\\hat{\\mathbf p}(t_k)-\\hat{\\mathbf p}_0]-[\\mathbf p(t_k)-\\mathbf p_0]\\|_2"
+      },
+      {
+        "kind": "eq",
+        "caption": "Initial position error",
+        "latex": "E_0=\\|\\hat{\\mathbf p}_0-\\mathbf p_0\\|_2"
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "Original holdout forecast estimator comparison",
+    "body": "The frozen motion estimators are evaluated over the same 2,195 complete original-holdout windows. CV-KF uses constant velocity from a Kalman filter. EMA uses exponential smoothing, WLS weighted least squares, finite difference a direct history displacement estimate, HGB a learned histogram gradient boosted velocity, and zero motion a held-position baseline. CV-KF shows the best displacement ADE while zero motion shows the lowest absolute ADE on the original distorted geometry. That unexpected ordering motivates the error decomposition.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "34",
+        "caption": "Absolute and displacement forecast errors"
+      },
+      {
+        "kind": "table",
+        "caption": "Complete-window forecast metrics (meters)",
+        "headers": [
+          "Estimator",
+          "ADE abs",
+          "FDE abs",
+          "ADE disp"
+        ],
+        "rows": [
+          [
+            "CV-KF",
+            "12.731",
+            "12.884",
+            "1.605"
+          ],
+          [
+            "EMA",
+            "12.895",
+            "13.205",
+            "1.928"
+          ],
+          [
+            "WLS",
+            "12.953",
+            "13.316",
+            "1.982"
+          ],
+          [
+            "Finite difference",
+            "13.159",
+            "13.885",
+            "3.549"
+          ],
+          [
+            "HGB",
+            "10.973",
+            "9.877",
+            "2.971"
+          ],
+          [
+            "Zero motion",
+            "8.694",
+            "7.317",
+            "6.379"
+          ]
+        ],
+        "widths": [
+          0.34,
+          0.22,
+          0.22,
+          0.22
+        ]
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "The error-cancellation mechanism",
+    "body": "Suppose a true vehicle starts at zero and moves 6 m. An estimate begins 8 m too far forward. With exact motion, it ends at 14 m and misses the true end by 8 m. Holding the incorrect starting point fixed ends at 8 m and produces only 2 m end error while missing the entire 6 m displacement.\n\nIn two dimensions the decomposition is exact: absolute error is the sum of the initial anchor error and displacement error. Squaring their norm introduces a dot product. Opposing errors can cancel while aligned errors necessarily reinforce. The teaching example in Figure 9.35 illustrates this arithmetic. It is separate from the measured weather case.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "35",
+        "caption": "Forecast error cancellation schematic"
+      },
+      {
+        "kind": "eq",
+        "caption": "Exact absolute error decomposition",
+        "latex": "\\mathbf e_0=\\hat{\\mathbf p}_0-\\mathbf p_0,\\quad \\mathbf e_d=\\Delta\\hat{\\mathbf p}-\\Delta\\mathbf p,\\quad \\mathbf e_{\\rm abs}=\\mathbf e_0+\\mathbf e_d\\\\ \\|\\mathbf e_{\\rm abs}\\|_2^2=\\|\\mathbf e_0\\|_2^2+\\|\\mathbf e_d\\|_2^2+2\\mathbf e_0^\\top\\mathbf e_d"
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "Replace one variable at a time",
+    "body": "The original transfer geometry is severely biased. A reference-anchor intervention replaces only the starting position while preserving estimated velocity. Replacing only velocity preserves the incorrect initial point. Replacing both gives a diagnostic constant-velocity model using reference inputs. For CV-KF the original absolute ADE 12.731 m falls to 1.605 m with the true starting point. True velocity alone gives 13.029 m. Both true inputs achieve 0.115 m mean error, representing motion mismatch of the simple constant-velocity model under this scripted evaluation.\n\nThese interventions identify a large localization bottleneck in the aggregate. They require simulator truth and therefore cannot run as the real predictor.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "36",
+        "caption": "Oracle forecast interventions"
+      },
+      {
+        "kind": "eq",
+        "caption": "Four diagnostic forecasts",
+        "latex": "\\hat{\\mathbf p}_A=\\hat{\\mathbf p}_0+t\\hat{\\mathbf v}_0,\\quad \\hat{\\mathbf p}_B=\\mathbf p_0+t\\hat{\\mathbf v}_0\\\\\\hat{\\mathbf p}_C=\\hat{\\mathbf p}_0+t\\mathbf v_0,\\quad \\hat{\\mathbf p}_D=\\mathbf p_0+t\\mathbf v_0"
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "HGB: replacing the starting position by family",
+    "body": "Replacing the initial point dramatically improves HGB absolute ADE in lead braking, pedestrian crossing and weather. Occlusion also improves. Merge/cut-in is the counterexample: original ADE 3.408 m becomes 4.200 m when the reference anchor is substituted and the estimated velocity remains fixed. This is consistent with cancellation between initial position and motion error, and motivates separately evaluating velocity for each family.\n\nA pooled improvement can obscure this behavior. Family differences are measured results; neither the oracle nor this visual diagnosis proves a universal mechanism for every frame.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "37",
+        "caption": "Velocity and anchor interventions by family"
+      },
+      {
+        "kind": "table",
+        "caption": "HGB absolute ADE, reference-anchor experiment (m)",
+        "headers": [
+          "Family",
+          "Original",
+          "True anchor",
+          "True velocity",
+          "Both true"
+        ],
+        "rows": [
+          [
+            "Lead braking",
+            "12.760",
+            "1.392",
+            "13.685",
+            "0.283"
+          ],
+          [
+            "Merge/cut-in",
+            "3.408",
+            "4.200",
+            "1.669",
+            "0.367"
+          ],
+          [
+            "Occlusion",
+            "6.202",
+            "3.487",
+            "9.503",
+            "0.014"
+          ],
+          [
+            "Pedestrian",
+            "15.512",
+            "2.542",
+            "16.895",
+            "0.324"
+          ],
+          [
+            "Weather",
+            "20.270",
+            "2.696",
+            "22.876",
+            "0.001"
+          ]
+        ],
+        "widths": [
+          0.26,
+          0.18,
+          0.19,
+          0.19,
+          0.18
+        ]
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "HGB: velocity replacement reveals the cut-in weakness",
+    "body": "Reference velocity alone generally leaves or even increases absolute error when the starting point is displaced. Merge/cut-in differs again: replacing velocity reduces its ADE from 3.408 to 1.669 m, while replacing the starting position alone makes the result worse. Both reference inputs produce low errors in the controlled scripts.\n\nThe per-family result suggests different engineering priorities. Lead braking, weather and pedestrian geometry demand better spatial localization. Cut-ins need additional scrutiny of lateral velocity and cancellation. No model is changed using these oracle results on the consumed holdout.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "38",
+        "caption": "HGB attribution by family"
+      }
+    ]
+  },
+  {
+    "section": "07 / 9E-G / FORECASTS",
+    "title": "Measured cancellation: fresh weather frame 698",
+    "body": "The exact supported fresh weather pair 00 challenge at frame 698, actor 170, was selected because HGB improved original absolute ADE most relative to CV-KF while worsening displacement ADE by more than 0.5 m. Original anchor error is 34.66 m. HGB absolute ADE is 22.17 m versus 31.58 m for CV-KF, but motion-only ADE is 12.49 m versus 3.08 m. HGB's incorrect velocity partially compensates for the displaced starting point.\n\nAfter adaptation the anchor error falls to 4.10 m. HGB absolute ADE becomes 3.49 m versus CV-KF 6.18 m. HGB still has worse displacement ADE, 6.80 m versus 2.08 m. This case is a descriptive diagnostic on a selected matched window.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "39",
+        "caption": "Actual archived three-second paths reconstructed on the common true reference anchor."
+      }
+    ]
+  },
+  {
+    "section": "08 / 9F / UNCERTAINTY",
+    "title": "Why Phase 8 uncertainty is carried forward",
+    "body": "Phase 8 used a fixed circle, a fixed propagated ellipse and a range/history-conditioned propagated ellipse to characterize errors around a deterministic forecast. A circle summarizes error magnitude equally in every ground-plane direction. Ellipses preserve directional patterns. A conditioned method varies scale with causal range and history support. Calibration uses earlier frozen measurements.\n\nPhase 9 asks whether those saved shapes still cover the physical future when the upstream model transfers to simulation. Demanding high joint coverage alongside meaningful area and conflict specificity is necessary. An enormous uncertainty region can cover every future point and make the resulting conflict test nearly unusable.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Signed residual state in two ground-plane dimensions",
+        "latex": "\\boldsymbol\\eta=\\begin{bmatrix}\\mathbf e_p\\\\\\mathbf e_v\\end{bmatrix}\\in\\mathbb R^4,\\qquad M=\\mathbb E[\\boldsymbol\\eta\\boldsymbol\\eta^\\top]"
+      },
+      {
+        "kind": "eq",
+        "caption": "Uncentered second moment and covariance",
+        "latex": "M=\\operatorname{Cov}(\\boldsymbol\\eta)+\\boldsymbol\\mu\\boldsymbol\\mu^\\top,\\qquad \\boldsymbol\\mu=\\mathbb E[\\boldsymbol\\eta]"
+      }
+    ]
+  },
+  {
+    "section": "08 / 9F / UNCERTAINTY",
+    "title": "Propagating position and velocity uncertainty",
+    "body": "Under a constant-velocity projection, the forecast residual at time t is the current residual plus t times the velocity residual. In matrix form, A is a 2×4 transformation. Propagating the uncentered state moment through A gives a 2×2 base shape B. Cross terms between position and velocity can either increase or reduce the directional uncertainty. A regularized positive-definite shape is needed for normalization and the saved ellipse.\n\nThe conditioned method uses causal range groups divided at 15, 30 and 50 m and a history boundary of four observations. A fitted scale times the empirical joint quantile defines the final region scaling. No new calibration is performed on the fresh evaluation.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Linear propagation map",
+        "latex": "A(t)=\\begin{bmatrix}I_2&tI_2\\end{bmatrix},\\qquad \\mathbf e(t)=A(t)\\boldsymbol\\eta"
+      },
+      {
+        "kind": "eq",
+        "caption": "Base shape and its cross terms",
+        "latex": "B(t)=A(t)MA(t)^\\top\\\\ B(t)=M_{pp}+t(M_{pv}+M_{vp})+t^2M_{vv}"
+      },
+      {
+        "kind": "eq",
+        "caption": "Saved scaled ellipse and area",
+        "latex": "S_h=q_h^2 B_h,\\qquad \\mathcal E_h=\\{\\mathbf e:\\mathbf e^\\top S_h^{-1}\\mathbf e\\le1\\}\\\\ \\operatorname{area}(\\mathcal E_h)=\\pi\\sqrt{\\det S_h}"
+      }
+    ]
+  },
+  {
+    "section": "08 / 9F / UNCERTAINTY",
+    "title": "Pointwise coverage and six-point joint coverage",
+    "body": "For each future horizon, the reference position is tested against its own region. The pointwise rate averages those tests across time and across supported windows. Joint coverage requires all six tests to pass for one window. Figure 9.40 shows the elementary distinction: five of six passing gives pointwise coverage 83.33% for that window but joint coverage zero.\n\nA nominal 90% joint target is an empirical design goal, especially under a changed distribution. A measured coverage rate is not a probability of collision or a guarantee for an individual prediction.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "40",
+        "caption": "Six-horizon uncertainty membership"
+      },
+      {
+        "kind": "eq",
+        "caption": "Unit ellipse membership at horizon h",
+        "latex": "I_{w,h}=\\mathbf 1\\!\\left[\\mathbf e_{w,h}^\\top S_{w,h}^{-1}\\mathbf e_{w,h}\\le1\\right]"
+      },
+      {
+        "kind": "eq",
+        "caption": "Pointwise versus simultaneous fraction",
+        "latex": "C_{\\rm point}=\\frac{1}{6W}\\sum_{w=1}^W\\sum_{h=1}^6 I_{w,h},\\quad C_{\\rm joint}=\\frac1W\\sum_{w=1}^W\\prod_{h=1}^6 I_{w,h}"
+      }
+    ]
+  },
+  {
+    "section": "08 / 9F / UNCERTAINTY",
+    "title": "Conflict proxy and synchronized ego motion",
+    "body": "The future actor region is compared against the causal ego projection at the same horizon. The ego projection uses its current state and a 2 m disk proxy. A nominal conflict means the deterministic predicted actor location lies within the ego disk at some matched time. A possible conflict means an uncertainty region intersects that disk. The reference-positive label uses actual recorded actor and ego reference positions with the disk proxy, distinct from exact footprints or physical collisions.\n\nAn exact ellipse-disk intersection can be determined by the closest point on the ellipse to the disk center. An outer bounding circle is easier but can add false flags. These are geometric decision rules with a synchronized time condition.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Nominal and possible time-matched flags",
+        "latex": "F_{\\rm nominal}=\\mathbf1\\!\\left[\\min_h \\|\\hat{\\mathbf p}_{a,h}-\\hat{\\mathbf p}_{e,h}\\|_2\\le r_e\\right]\\\\ F_{\\rm possible}=\\mathbf1\\!\\left[\\min_h\\operatorname{dist}(\\hat{\\mathbf p}_{e,h},\\mathcal E_h+\\hat{\\mathbf p}_{a,h})\\le r_e\\right]"
+      },
+      {
+        "kind": "eq",
+        "caption": "Area and outer radius from eigenvalues",
+        "latex": "S=U\\operatorname{diag}(\\lambda_1,\\lambda_2)U^\\top,\\quad a_i=\\sqrt{\\lambda_i}\\\\A=\\pi a_1a_2,\\qquad r_{\\rm outer}=\\max(a_1,a_2)"
+      }
+    ]
+  },
+  {
+    "section": "08 / 9F / UNCERTAINTY",
+    "title": "Original holdout: sensitivity increases false alarms",
+    "body": "At 2,195 original-holdout windows, the disk reference contains 90 positives and 2,105 negatives. The nominal deterministic test finds 34 positives and produces 27 false alarms. The conditioned possible-conflict test finds 79 positives and produces 1,108 false alarms. This is a clear sensitivity-specificity tradeoff. The increased sensitivity is accompanied by a very large burden of unsupported alerts.\n\nThis confusion matrix concerns time-matched geometric proxy labels. It does not measure collision probability, real-world crash avoidance or performance of a braking policy.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "82",
+        "caption": "Nominal and possible conflict"
+      },
+      {
+        "kind": "table",
+        "caption": "Original holdout conditioned conflict confusion",
+        "headers": [
+          "Rule",
+          "TP",
+          "FP",
+          "FN",
+          "TN"
+        ],
+        "rows": [
+          [
+            "Nominal",
+            "34",
+            "27",
+            "56",
+            "2,078"
+          ],
+          [
+            "Possible exact",
+            "79",
+            "1,108",
+            "11",
+            "997"
+          ]
+        ],
+        "widths": [
+          0.38,
+          0.155,
+          0.155,
+          0.155,
+          0.155
+        ]
+      }
+    ]
+  },
+  {
+    "section": "09 / 9H / ORIGINAL MEDIA",
+    "title": "Original temporal review methodology",
+    "body": "The 9H media export selected two illustrative original held-out episodes per family with lower and higher frame depth error. Ten raw and ten tracking clips were retained. Review sampled the start, midpoint and end of each clip using decoded frame indices, with nominal 10 Hz raw playback and episode timing labels. The sheets pair real RGB and frozen tracking overlay. They are not exhaustive frame-by-frame inspection.\n\nDepth-error extremes select interesting examples. They do not rank every actor, identify a worst possible scene or establish which environmental factor caused the error. Inspect the actual media alongside aggregate distributions.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Media scope",
+        "headers": [
+          "Review material",
+          "Count / interpretation"
+        ],
+        "rows": [
+          [
+            "Original raw clips",
+            "10, lower-/higher-error examples"
+          ],
+          [
+            "Original tracking clips",
+            "10 corresponding overlays"
+          ],
+          [
+            "Fresh raw clips",
+            "80, all matched pairs"
+          ],
+          [
+            "Sample inspection",
+            "100 clips × 3 frames = 300 frames"
+          ],
+          [
+            "Retained original sources",
+            "Full-length clips, raw RGB, hashes and frame keys"
+          ]
+        ],
+        "widths": [
+          0.47,
+          0.53
+        ]
+      }
+    ]
+  },
+  {
+    "section": "09 / 9H / ORIGINAL MEDIA",
+    "title": "Original temporal evidence: lead braking",
+    "body": "The raw and tracking examples show repeated observations over the episode. The vehicle remains visible for much of the sequence while its position and separation evolve. This demonstrates why an image-only tracker can remain plausible through a metric projection error. Lower/higher depth-error labels refer to the selection metric rather than to a full scene score.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "24",
+        "caption": "Original lead braking temporal review"
+      }
+    ]
+  },
+  {
+    "section": "09 / 9H / ORIGINAL MEDIA",
+    "title": "Original temporal evidence: cut-in",
+    "body": "The car changes lateral position relative to ego while foreground and roadside boundaries remain visible. Box association may be confused by broad detection rectangles, especially when the cut-in grows very close. This temporal view complements the isolated missed-target frame 717 from the fresh cohort.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "25",
+        "caption": "Original cut-in temporal review"
+      }
+    ]
+  },
+  {
+    "section": "09 / 9H / ORIGINAL MEDIA",
+    "title": "Original temporal evidence: occlusion",
+    "body": "The orange truck and another target can be visible in changing combinations. A three-frame sheet shows coarse visibility changes but cannot establish the exact onset, duration or resolution of occlusion. The downstream ID-switch strip preserves adjacent primary keyframes specifically for that purpose.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "26",
+        "caption": "Original occlusion temporal review"
+      }
+    ]
+  },
+  {
+    "section": "09 / 9H / ORIGINAL MEDIA",
+    "title": "Original temporal evidence: pedestrian",
+    "body": "Crossings can occur between the coarse frame samples. The thin actor occupies a small part of the image and may be difficult to reconstruct as a stable occupied cluster. Temporal support depends on event timing, detection and metric availability. An apparently quiet still should not be labeled a negative encounter without the independent event record.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "27",
+        "caption": "Original pedestrian temporal review"
+      }
+    ]
+  },
+  {
+    "section": "09 / 9H / ORIGINAL MEDIA",
+    "title": "Original temporal evidence: weather",
+    "body": "The weather sheets include significantly different illumination and visual textures. The selected lower-error night and higher-error daylight examples do not establish that darkness is easier. They show that error is distributed across appearance, distance and geometry rather than being explained by illumination alone.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "28",
+        "caption": "Original weather temporal review"
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "Why train a depth correction?",
+    "body": "The original held-out model geometry was far worse than its image detection matching. Development-only oracle experiments indicated that changing depth could recover substantial grid evidence but also identified persistent filtering and actor-surface limitations. A compact residual mapping was chosen so that the original perception models, detections and downstream interfaces remained fixed.\n\nThe correction learns a local multiplicative adjustment to the frozen depth using development rendered-depth targets. It is deliberately a narrow intervention, allowing a paired fresh replay to trace consequences through geometry, velocity, forecasts and uncertainty. It does not retrain the full depth encoder or learn a new controller.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Isolated changes and frozen interfaces",
+        "headers": [
+          "Component",
+          "Phase 9X treatment"
+        ],
+        "rows": [
+          [
+            "Depth output",
+            "Learn a log-depth residual multiplier"
+          ],
+          [
+            "Segmentation / detector",
+            "Frozen; supply features and masks"
+          ],
+          [
+            "Tracking / state",
+            "Frozen settings; common image associations"
+          ],
+          [
+            "Velocity / forecasts",
+            "Same methods, new metric histories"
+          ],
+          [
+            "Occupancy / reference",
+            "Existing geometry evaluator and supported truth"
+          ],
+          [
+            "Selection",
+            "Development only; fresh seeds frozen before replay"
+          ]
+        ],
+        "widths": [
+          0.38,
+          0.62
+        ]
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "Residual target and network output",
+    "body": "The residual learns how much to multiply the frozen predicted depth. In log space the target becomes the difference between log reference depth and log predicted depth. The network output is clipped to [-2,2] before exponentiation, limiting the multiplier. Corrected depth is clipped to the specified depth range 0.1 to 150 m. Training/evaluation use stride-4 depth samples and the correction field is upsampled bilinearly for the original pipeline.\n\nInput variables are causal geometry and image-derived features. Simulator depth is used for supervised targets on the fit partition and for evaluation, never as a feature at confirmation time.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "42",
+        "caption": "Compact residual MLP. Diagram shows representative units, not the full width."
+      },
+      {
+        "kind": "eq",
+        "caption": "Log-ratio supervision and residual correction",
+        "latex": "y_i=\\log Z_i^{\\rm ref}-\\log \\hat Z_i\\\\ \\hat Z_i^{\\rm new}=\\operatorname{clip}_{[0.1,150]}\\!\\left(\\hat Z_i\\exp[\\operatorname{clip}_{[-2,2]}(f_\\theta(\\mathbf x_i))]\\right)"
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "Feature design and model size",
+    "body": "The semantic-geometry candidate uses twelve inputs: log predicted depth, two normalized camera ray coordinates, log valid plane-intersection depth and its validity bit, box and core-box membership, and five one-hot/binary semantics. The simple candidate uses the smaller depth/ray feature set. A plane cue is valid only for an intersection within the prescribed range of 1 to below 80 m. These features provide imperfect geometric and semantic priors rather than exact ground truth.\n\nThe expanded MLP comprises three hidden layers (64, 64, 32) with SiLU activations and a scalar residual output. The 12-input semantic candidate contains 7,105 trainable parameters. It is inexpensive relative to replacing the original dense image backbone.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Fully connected residual network parameter count",
+        "latex": "P=(12+1)64+(64+1)64+(64+1)32+(32+1)1=7105"
+      },
+      {
+        "kind": "eq",
+        "caption": "SiLU hidden activation",
+        "latex": "\\operatorname{SiLU}(x)=x\\sigma(x)=\\frac{x}{1+e^{-x}}"
+      },
+      {
+        "kind": "table",
+        "caption": "Candidate feature categories",
+        "headers": [
+          "Feature category",
+          "Count"
+        ],
+        "rows": [
+          [
+            "Log predicted depth and two ray coordinates",
+            "3"
+          ],
+          [
+            "Plane distance and validity",
+            "2"
+          ],
+          [
+            "Detection box and core membership",
+            "2"
+          ],
+          [
+            "Semantic binary features",
+            "5"
+          ],
+          [
+            "Total",
+            "12"
+          ]
+        ],
+        "widths": [
+          0.76,
+          0.24
+        ]
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "Robust objective in log space",
+    "body": "Smooth L1 loss behaves quadratically for small residual errors, then linearly once the magnitude exceeds beta. This limits the influence of large errors compared with pure squared loss, while supporting continuous gradients near zero. The selected beta is 0.15 in log-depth units. The optimized objective averages sampled valid and core pixels, not a direct actor-surface occupancy or conflict loss. Loss reduction therefore does not guarantee improvement in those downstream objectives.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "43",
+        "caption": "Smooth L1 loss"
+      },
+      {
+        "kind": "eq",
+        "caption": "Smooth L1 with log-depth residual error d",
+        "latex": "d=f_\\theta(\\mathbf x)-y,\\qquad \\ell_\\beta(d)=\\begin{cases}\\frac{d^2}{2\\beta},&|d|<\\beta,\\\\ |d|-\\frac\\beta2,&|d|\\ge\\beta\\end{cases}\\\\\\beta=0.15,\\qquad \\mathcal L(\\theta)=\\frac{1}{N_{\\rm sample}}\\sum_i \\ell_\\beta(d_i)"
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "Training and checkpoint selection",
+    "body": "Existing development pairs 00/01 in each family provide 20 fit episodes. The fit samples 200 frames, using up to 3,000 valid stride-4 pixels and 1,000 box-core pixels per frame. Development pairs 02/03 provide 20 independent validation episodes (800 full primary frames). Both candidates used AdamW, learning rate 0.002, weight decay 0.001, batch size 4,096 and seed 9261700 for 25 epochs.\n\nSampled validation selected epoch 21 for depth/rays with MAE 3.9084 m and epoch 25 for semantic geometry with 3.6910 m. The separate full validation-lattice evaluation is reported on the next page. The training curve is an optimization checkpoint-selection diagnostic.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "44",
+        "caption": "Sampled validation training curves"
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "Development validation on the full lattice",
+    "body": "The held-out development validation lattice includes 49,087,633 common valid samples. Original pixel MAE is 8.285 m. Depth/ray adaptation gives 4.080 m, semantic geometry 3.844 m. Semantic geometry also has better supported recall and lower false FREE than the ray-only candidate. These full-lattice figures differ from sampled checkpoint scores because their evaluation samples differ.\n\nThe lowest-MAE semantic-geometry checkpoint was frozen as a research candidate for the fresh study. The development results still fail the complete promotion criteria. Free and occupied recall must each improve while false FREE remains below the frozen ceiling.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "45",
+        "caption": "Full validation depth comparison"
+      },
+      {
+        "kind": "table",
+        "caption": "Development validation candidate comparison",
+        "headers": [
+          "Candidate",
+          "MAE (m)",
+          "FREE recall",
+          "OCC recall",
+          "False FREE"
+        ],
+        "rows": [
+          [
+            "Original lattice",
+            "8.285",
+            "0.009%",
+            "2.79%",
+            "0.054%"
+          ],
+          [
+            "Depth/rays",
+            "4.080",
+            "19.78%",
+            "33.35%",
+            "4.64%"
+          ],
+          [
+            "Semantic geom.",
+            "3.844",
+            "21.54%",
+            "35.44%",
+            "3.99%"
+          ]
+        ],
+        "widths": [
+          0.27,
+          0.17,
+          0.18,
+          0.19,
+          0.19
+        ]
+      }
+    ]
+  },
+  {
+    "section": "10 / 9X / ADAPTATION",
+    "title": "The gate failed before confirmation",
+    "body": "Both candidates lower MAE by at least 10% and improve each spatial recall by at least five percentage points. Yet both exceed the 2% false FREE requirement on the development evaluation. On 14,750 supported actor-surface cells, at most 295 incorrect FREE labels meet that limit. The original lattice has eight wrong free cells, the correction candidates produce hundreds.\n\nThe development decision was to preserve the best-MAE candidate as a diagnostic research intervention, not to qualify it. A distinct fresh capture was already needed to evaluate transfer of any frozen intervention. Model, selection criterion and gate were frozen before fresh replay.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "46",
+        "caption": "Guard threshold comparison"
+      },
+      {
+        "kind": "eq",
+        "caption": "A conjunction of separate acceptance requirements",
+        "latex": "\\frac{\\mathrm{MAE}_{\\rm orig}-\\mathrm{MAE}_{\\rm new}}{\\mathrm{MAE}_{\\rm orig}}\\ge0.10,\\\\\\Delta R_F\\ge0.05,\\quad\\Delta R_O\\ge0.05,\\quad R_{FF}\\le0.02"
+      }
+    ]
+  },
+  {
+    "section": "11 / 9X / FRESH CAPTURE",
+    "title": "Fresh frozen confirmation and failed event support",
+    "body": "A new 80-episode CARLA collection used 40 matched pairs, eight per family. All 80 episodes passed sensor integrity and produced 3,200 primary keyframes. Five occlusion pair IDs 02, 04, 05, 06 and 07 failed intended-event support, leaving 70 supported episodes and 35 complete supported pairs. The primary aggregate retains all 80. A separately labeled supported subset tests whether these failures drive the result.\n\nCapture encountered bounded pre-tick spawn failures, which were handled using a recovery process without changing the frozen confirmation outcomes. Later guard replay hit a missing standard-library JSON binding. A wrapper repaired execution of the preselected rule. It did not select a new rule using fresh metrics. The full logs preserve these events.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "47",
+        "caption": "Event support across matched pairs"
+      },
+      {
+        "kind": "table",
+        "caption": "Fresh scenario support accounting",
+        "headers": [
+          "Quantity",
+          "Count"
+        ],
+        "rows": [
+          [
+            "Planned and captured episodes",
+            "80 / 80"
+          ],
+          [
+            "Matched challenge/control pairs",
+            "40"
+          ],
+          [
+            "Sensor-integrity pass",
+            "80 / 80"
+          ],
+          [
+            "Event-supported episodes",
+            "70 / 80"
+          ],
+          [
+            "Full supported event pairs",
+            "35 / 40"
+          ],
+          [
+            "Unsupported occlusion pairs",
+            "02, 04, 05, 06, 07"
+          ]
+        ],
+        "widths": [
+          0.55,
+          0.45
+        ]
+      }
+    ]
+  },
+  {
+    "section": "11 / 9X / FRESH CAPTURE",
+    "title": "All fresh lead-braking pairs",
+    "body": "Rows represent all eight matched pairs in this family. The left three columns sample challenge at start, middle and end. The right three sample the corresponding control. Coarse views expose appearance and route diversity but cannot show every moment of braking or overlap. The per-frame event ledger, referenced by the exact case plates, establishes timing.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "48",
+        "caption": "Actual RGB contact sheet of all eight fresh lead-braking pairs."
+      }
+    ]
+  },
+  {
+    "section": "11 / 9X / FRESH CAPTURE",
+    "title": "All fresh merge/cut-in pairs",
+    "body": "Each pair follows the highway scene with the intended merge contrast. Some challenges visibly bring a target extremely close to the camera. These very close examples help explain why a large number of visible reference pixels can coexist with severe box and metric failures. Both challenge and control use matched conditions. All primary frames enter the paired statistics.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "49",
+        "caption": "Actual RGB contact sheet of all eight fresh cut-in pairs."
+      }
+    ]
+  },
+  {
+    "section": "11 / 9X / FRESH CAPTURE",
+    "title": "All fresh occlusion/reappearance pairs",
+    "body": "Five rows explicitly carry the unsupported-event designation. The truck appears consistent across many views, but the desired reveal of a secondary actor was not sufficiently supported under the frozen evaluator in these pairs. The failure is reported as an experimental scenario-design limitation. Removing the ten episodes would change the cohort. Both complete-cohort and supported-only summaries are retained.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "50",
+        "caption": "Actual RGB contact sheet including the failed event-support pairs; no rerolling."
+      }
+    ]
+  },
+  {
+    "section": "11 / 9X / FRESH CAPTURE",
+    "title": "All fresh pedestrian crossing pairs",
+    "body": "Pedestrian interactions often occur within a short window. The contact sheet uses coarse time samples, and small human targets can be hard to see at this scale. The three selected per-family plates show exact event-indexed frames with reference counts. The original video and sensor records remain available for additional contextual inspection.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "51",
+        "caption": "Actual RGB contact sheet of all eight fresh pedestrian pairs."
+      }
+    ]
+  },
+  {
+    "section": "11 / 9X / FRESH CAPTURE",
+    "title": "All fresh weather pairs",
+    "body": "The challenge clips use altered illumination and wet-road appearance, while controls use related daytime views. Streets, fences, houses and vehicles recur under different rendering conditions. The learned correction is evaluated over the same fresh frames for both pipeline variants. The scenario family label distinguishes conditions but cannot isolate every factor in the appearance shift.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "52",
+        "caption": "Actual RGB contact sheet of all eight fresh weather pairs."
+      }
+    ]
+  },
+  {
+    "section": "12 / 9X / DEPTH RESULTS",
+    "title": "Fresh paired transfer: a mixed headline",
+    "body": "Across 3,200 fresh primary frames, original and adapted share exactly 196,780,205 valid depth pixels. Pooled MAE improves 21.23%, from 6.9633 to 5.4853 m, while RMSE worsens 18.20%, from 10.1847 to 12.0387 m. Absolute relative error falls from 59.17% to 28.28%. Median matched near-surface error decreases from 12.8187 to 1.0411 m, and P90 from 24.4136 to 3.9342 m.\n\nThe apparent contradictory ranking is meaningful. Error concentration shifts strongly toward larger residuals at farther distances. Detection matching is unchanged at 2,497/2,789 (89.53%), below the original holdout rate of 95.78%. A single metric cannot define successful transfer.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Fresh paired pixel and actor metrics",
+        "headers": [
+          "Metric",
+          "Original",
+          "Adapted"
+        ],
+        "rows": [
+          [
+            "Common valid pixels",
+            "196,780,205",
+            "196,780,205"
+          ],
+          [
+            "Depth MAE (m)",
+            "6.9633",
+            "5.4853"
+          ],
+          [
+            "Depth RMSE (m)",
+            "10.1847",
+            "12.0387"
+          ],
+          [
+            "AbsRel",
+            "59.17%",
+            "28.28%"
+          ],
+          [
+            "Surface median (m)",
+            "12.8187",
+            "1.0411"
+          ],
+          [
+            "Surface P90 (m)",
+            "24.4136",
+            "3.9342"
+          ],
+          [
+            "Eligible actor matches",
+            "2,497/2,789",
+            "2,497/2,789"
+          ]
+        ],
+        "widths": [
+          0.46,
+          0.27,
+          0.27
+        ]
+      },
+      {
+        "kind": "eq",
+        "caption": "Relative change in pooled metrics",
+        "latex": "\\Delta_{\\rm MAE}=\\frac{5.4853-6.9633}{6.9633}=-21.23\\%,\\quad\\Delta_{\\rm RMSE}=\\frac{12.0387-10.1847}{10.1847}=+18.20\\%"
+      }
+    ]
+  },
+  {
+    "section": "12 / 9X / DEPTH RESULTS",
+    "title": "Depth MAE by reference range",
+    "body": "When grouped by rendered reference distance, MAE decreases in 1–10, 10–20 and 20–40 m, then worsens beyond 40 m. The most dramatic improvement is in the nearest range (3.377 to 0.825 m). At 60–80 m, adapted MAE reaches 24.702 m from 10.153 m. A model with this shape of error distribution may locate nearby surfaces accurately yet badly distort the distant scene.\n\nThis is measured on the common valid evaluation pixels, weighted by the count in each range. The result is not a direct demonstration that near-range training imbalance alone caused the far-range failure.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "53",
+        "caption": "Depth MAE by range"
+      },
+      {
+        "kind": "table",
+        "caption": "Range support and depth MAE (m)",
+        "headers": [
+          "Truth range",
+          "Common pixels",
+          "Original",
+          "Adapted"
+        ],
+        "rows": [
+          [
+            "1–10 m",
+            "112,695,282",
+            "3.377",
+            "0.825"
+          ],
+          [
+            "10–20 m",
+            "37,258,088",
+            "10.538",
+            "8.177"
+          ],
+          [
+            "20–40 m",
+            "30,244,386",
+            "13.768",
+            "12.278"
+          ],
+          [
+            "40–60 m",
+            "11,052,813",
+            "11.264",
+            "15.728"
+          ],
+          [
+            "60–80 m",
+            "5,529,636",
+            "10.153",
+            "24.702"
+          ]
+        ],
+        "widths": [
+          0.24,
+          0.3,
+          0.23,
+          0.23
+        ]
+      }
+    ]
+  },
+  {
+    "section": "12 / 9X / DEPTH RESULTS",
+    "title": "Squared errors reveal more than the mean",
+    "body": "RMSE decreases only in the closest band. At 10–20 and 20–40 m the average absolute error improves, but RMSE increases. This demonstrates more consequential large residuals even within bands where MAE looks better. The largest RMSE increase occurs in the farthest band. Reporting MAE alone would conceal this change.\n\nA useful follow-up should ask whether the range distribution, loss objective and domain-specific feature support account for the changed residual distribution. Those are hypotheses, because the current range-stratified measurement establishes the outcome rather than each unique mechanism.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "54",
+        "caption": "Depth RMSE by range"
+      },
+      {
+        "kind": "eq",
+        "caption": "Contribution of each range to squared error",
+        "latex": "\\mathrm{RMSE}^2=\\frac{\\sum_b\\mathrm{SSE}_b}{\\sum_b N_b},\\qquad\\mathrm{SSE}_b=\\sum_{i\\in b}e_i^2"
+      }
+    ]
+  },
+  {
+    "section": "12 / 9X / DEPTH RESULTS",
+    "title": "Where the total absolute error improvement comes from",
+    "body": "Variation by range is important because the pooled MAE gives every valid pixel one vote. The nearest 1–10 m band contains 112.7 million observations (57.27% of the common lattice). Its summed absolute error decreases by approximately 287.56 million meters across samples. Net reduction over all bands is 290.84 million meters, making the nearest band responsible for about 98.87% of the net improvement. The 10–40 m improvements are largely offset by 40–80 m degradation.\n\nSummed pixel-wise meters are an arithmetic attribution of an aggregate, not a physical travel distance.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "55",
+        "caption": "Absolute error attribution by range"
+      },
+      {
+        "kind": "eq",
+        "caption": "Pixel-weighted aggregation and range contribution",
+        "latex": "\\mathrm{MAE}=\\frac{\\sum_b N_b\\mathrm{MAE}_b}{\\sum_b N_b}\\\\\\frac{\\Delta\\mathrm{SAE}_{1\\text{--}10}}{\\Delta\\mathrm{SAE}_{\\rm all}}\\approx\\frac{287.56}{290.84}=98.87\\%"
+      }
+    ]
+  },
+  {
+    "section": "12 / 9X / DEPTH RESULTS",
+    "title": "Remove the nearest pixels and the gain nearly disappears",
+    "body": "The additional calculation excludes the dominant nearest band. The 10–80 m pooled MAE changes only from 11.770 to 11.731 m. The far 40–80 m subset degrades from 10.894 to 18.721 m. The aggregate 21.23% advantage therefore comes overwhelmingly from nearby depth correction. A range-balanced evaluation would place a different emphasis on this distribution, and should be specified before any separate validation.\n\nNo retrospective change in the original acceptance metrics is made. The range analysis explains why the original pooled result is incomplete evidence.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "87",
+        "caption": "Range weighted improvement concentration"
+      }
+    ]
+  },
+  {
+    "section": "12 / 9X / DEPTH RESULTS",
+    "title": "Two scenario families lose depth accuracy",
+    "body": "Pooled depth MAE decreases in lead braking, pedestrian crossing and weather. Merge/cut-in and occlusion worsen, despite improvements in some of their individual actor-surface estimates. Different scenario families occupy different portions of the reference-depth and image-feature distributions. The family-level results should remain distinct from the selected 15 cases and from scenario-pair macro measures.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "56",
+        "caption": "Depth MAE by scenario family"
+      },
+      {
+        "kind": "table",
+        "caption": "Pooled family depth MAE (m)",
+        "headers": [
+          "Family",
+          "Original",
+          "Adapted"
+        ],
+        "rows": [
+          [
+            "Lead braking",
+            "8.205",
+            "4.704"
+          ],
+          [
+            "Merge / cut-in",
+            "5.575",
+            "7.444"
+          ],
+          [
+            "Occlusion",
+            "5.290",
+            "6.590"
+          ],
+          [
+            "Pedestrian",
+            "8.206",
+            "4.367"
+          ],
+          [
+            "Weather",
+            "7.618",
+            "4.291"
+          ]
+        ],
+        "widths": [
+          0.48,
+          0.26,
+          0.26
+        ]
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "Spatial recall improves and incorrect FREE increases",
+    "body": "The original fresh grid finds just 518 of 3,063,953 ground-supported cells as FREE. The adapted grid finds 843,450. Occupied surface hits grow from 295 to 19,222 of 54,896. The correction recovers much more spatial evidence. However, incorrectly free actor-surface cells increase from 3,552 to 9,954. This is a larger fraction of cells with independent obstacle evidence.\n\nThe very sparse original map cannot be treated as a reliable free-space map simply because some risky cells are left unknown. Improved completeness must be evaluated against incorrect assertions.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "60",
+        "caption": "Classification of the identical 54,896 supported surface cells. The gray remainder is UNKNOWN."
+      },
+      {
+        "kind": "table",
+        "caption": "Pooled common-reference spatial counts",
+        "headers": [
+          "Quantity",
+          "Original",
+          "Adapted"
+        ],
+        "rows": [
+          [
+            "Ground FREE recall",
+            "518 / 3,063,953 (0.0169%)",
+            "843,450 / 3,063,953 (27.53%)"
+          ],
+          [
+            "Surface OCC recall",
+            "295 / 54,896 (0.537%)",
+            "19,222 / 54,896 (35.02%)"
+          ],
+          [
+            "Surface false FREE",
+            "3,552 / 54,896 (6.47%)",
+            "9,954 / 54,896 (18.13%)"
+          ]
+        ],
+        "widths": [
+          0.3,
+          0.35,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "Occupied recovery by family",
+    "body": "The adapted grid occupies more of the measured actor surface in all five families. Lead braking improves to 44.53%, occlusion to 37.33% and weather to 35.39%. Cut-in is lower at 16.15%, and pedestrian recovery remains extremely poor (6.52%). For pedestrians, the small total support and narrow silhouette create a fragile metric projection. These family-wise recalls demonstrate recovery but substantial missed support remains.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "57",
+        "caption": "Occupied recall by family"
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "The false-free problem grows across families",
+    "body": "The most severe false-free increase occurs in the merge/cut-in family. It changes from four to 3,464 incorrect FREE cells over 7,085 supported surface cells (0.056% to 48.89%). The increase of 3,460 cells accounts for about 54.05% of the total 6,402-cell rise. Lead braking and weather also show large increases from very low original counts. Occlusion has a high original rate and grows further.\n\nPedestrian surface support is only 445 cells across the family. Its 25 incorrect free cells correspond to 5.62%, a useful reminder of why raw numerators accompany every rate.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "58",
+        "caption": "False free by family"
+      },
+      {
+        "kind": "table",
+        "caption": "Family supported actor cell counts",
+        "headers": [
+          "Family",
+          "Support",
+          "Orig FF",
+          "Adapt FF"
+        ],
+        "rows": [
+          [
+            "Lead braking",
+            "8,223",
+            "11",
+            "1,508"
+          ],
+          [
+            "Merge / cut-in",
+            "7,085",
+            "4",
+            "3,464"
+          ],
+          [
+            "Occlusion",
+            "27,568",
+            "3,537",
+            "3,966"
+          ],
+          [
+            "Pedestrian",
+            "445",
+            "0",
+            "25"
+          ],
+          [
+            "Weather",
+            "11,575",
+            "0",
+            "991"
+          ]
+        ],
+        "widths": [
+          0.42,
+          0.2,
+          0.19,
+          0.19
+        ]
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "Known FREE precision can be misleading",
+    "body": "The fresh adapted map has 843,450 supported ground hits and 9,954 actor-surface errors among its reference-supported FREE predictions. The resulting known FREE precision is 98.83%. That impressive number coexists with 18.13% of the supported actor surface incorrectly marked FREE. The denominators answer different questions. Known precision is dominated by the abundance of ground support. Actor-surface false-free rate focuses directly on obstacle evidence.\n\nIn addition, 738,926 of 1,592,330 predicted FREE cells lie outside known reference support. Their correctness is unresolved. This makes a precision-only assessment of map safety particularly misleading.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "88",
+        "caption": "Precision versus false free risk"
+      },
+      {
+        "kind": "eq",
+        "caption": "Two denominators, same error count",
+        "latex": "\\operatorname{Prec}_{F,\\rm known}=\\frac{843450}{843450+9954}=98.83\\%\\\\R_{FF}=\\frac{9954}{54896}=18.13\\%"
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "Pair-level tradeoff",
+    "body": "Each challenge/control pair is treated as one statistical unit. Episode depth and spatial rates are averaged within each pair, and paired changes between frozen original and adapted outputs are computed. The scatter shows that the same pairs often improve depth while increasing false FREE. The merge/cut-in pairs occupy the region with degraded depth and high false-free increase. Multiple occlusion pairs move differently. Family and condition do not receive independent votes for individual pixels.\n\nThe paired macro estimand differs from pooled pixel/cell statistics, because each pair receives equal weight regardless of its valid pixel and surface counts.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "59",
+        "caption": "Paired depth and occupancy tradeoff"
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "No pair improves both chosen measures",
+    "body": "In the 40-pair calculation, 24 pairs have lower depth MAE and more incorrect FREE as a fraction of supported actor cells. Twelve have higher depth MAE and more false FREE. Four have higher depth MAE and a lower false-free rate. None have lower depth MAE together with a lower false-free rate. This matrix is a descriptive sign comparison using the same episode-normalized rate changes as the pair scatter.\n\nThe result is much stronger than a simple pooled statement that one metric improved and another worsened. The tradeoff appears within individual matched pairs. It does not imply that no other metric or actor improved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "86",
+        "caption": "Pair level tradeoff quadrants"
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "Pair-resampled statistical uncertainty",
+    "body": "The fresh evaluation uses 40 matched pairs and 5,000 bootstrap resamples of those pair-level changes. Resampling whole pairs preserves dependence between the challenge and control and avoids treating millions of pixels as independent measurements. Percentile intervals describe variability under that chosen resampling design. The fresh episodes reuse simulation maps and assets, so the bounds cannot establish external real-world generalization.\n\nThe macro MAE change is negative while FREE, OCCUPIED and false-free changes are positive. The 95% intervals show the competing results across pairs. The false-free increase is especially large even after considering scenario-level variation.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Macro pair difference and bootstrap statistic",
+        "latex": "d_i=\\frac{\\Delta m_{i,\\rm ch}+\\Delta m_{i,\\rm ctl}}2,\\qquad \\bar d=\\frac{1}{40}\\sum_{i=1}^{40}d_i\\\\\\bar d^{*(b)}=\\frac{1}{40}\\sum_{j=1}^{40}d_{I_j^{(b)}},\\quad b=1,\\ldots,5000"
+      },
+      {
+        "kind": "table",
+        "caption": "Paired macro mean change and 95% percentile interval",
+        "headers": [
+          "Metric",
+          "Change",
+          "95% interval"
+        ],
+        "rows": [
+          [
+            "Depth MAE (m)",
+            "-1.571",
+            "[-2.471, -0.668]"
+          ],
+          [
+            "FREE recall (pp)",
+            "+50.37",
+            "[40.31, 60.51]"
+          ],
+          [
+            "OCC recall (pp)",
+            "+26.97",
+            "[21.87, 32.09]"
+          ],
+          [
+            "False FREE (pp)",
+            "+16.98",
+            "[11.59, 23.05]"
+          ]
+        ],
+        "widths": [
+          0.42,
+          0.23,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "section": "13 / 9X / OCCUPANCY",
+    "title": "Supported-event subset is a robustness check",
+    "body": "The primary fresh aggregate keeps all 80 collected episodes, including the five failed occlusion event pairs. Removing those ten episodes solely for a predeclared supported-event sensitivity analysis yields 70 episodes and 2,800 keyframes. MAE still improves, recall still grows, and incorrect FREE still worsens. Thus the central tradeoff is present even when the incomplete event pairs are excluded.\n\nThe supported-only subset cannot be substituted for the full frozen aggregate merely because the result looks better. Both are necessary to evaluate capture integrity and experimental event realization.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Full cohort versus supported subset",
+        "headers": [
+          "Metric",
+          "All 80 orig → adapted",
+          "Supported 70 orig → adapted"
+        ],
+        "rows": [
+          [
+            "Depth MAE (m)",
+            "6.963 → 5.485",
+            "7.209 → 5.330"
+          ],
+          [
+            "FREE recall",
+            "0.0169% → 27.53%",
+            "0.0172% → 26.44%"
+          ],
+          [
+            "OCC recall",
+            "0.537% → 35.02%",
+            "0.7505% → 34.88%"
+          ],
+          [
+            "False FREE",
+            "6.47% → 18.13%",
+            "3.52% → 17.43%"
+          ]
+        ],
+        "widths": [
+          0.32,
+          0.34,
+          0.34
+        ]
+      }
+    ]
+  },
+  {
+    "section": "14 / 9X / GUARD TEST",
+    "title": "A conservative visibility guard",
+    "body": "An adapted grid may clear cells that coincide with occupied actor evidence. A guard was tested to withdraw some FREE decisions to UNKNOWN. Two geometric cues were compared: a 1 m clearance around predicted occupied cells, and a projected actor shadow starting 2 m before corrected median center-box depth with a 10% lateral box margin. The shadow rule was selected on development. A 2×2 experiment retains none, clearance, shadow and both for analysis.\n\nThe guard never changes an occupied label into FREE or creates new occupied evidence. It may withdraw correct free space along with errors. The frozen test requires false FREE at most 2% and at least 80% adapted FREE retention.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Mask-based guard restricted to FREE decisions",
+        "latex": "F_{\\rm guard}=F_{\\rm adapted}\\setminus\\mathcal H,\\quad P_{\\rm guard}=P_{\\rm adapted}\\\\\\mathcal H\\in\\{\\varnothing,\\mathcal H_{\\rm clearance},\\mathcal H_{\\rm shadow},\\mathcal H_{\\rm clearance}\\cup\\mathcal H_{\\rm shadow}\\}"
+      },
+      {
+        "kind": "eq",
+        "caption": "Prespecified retention and incorrect FREE constraints",
+        "latex": "\\frac{|F_{\\rm guard}\\cap G|}{|F_{\\rm adapted}\\cap G|}\\ge0.80,\\qquad\\frac{|F_{\\rm guard}\\cap O|}{|O|}\\le0.02"
+      }
+    ]
+  },
+  {
+    "section": "14 / 9X / GUARD TEST",
+    "title": "Every guard misses the acceptance ceiling",
+    "body": "The fresh shadow rule withdraws approximately 1.34% of correctly recovered FREE ground cells. Incorrect FREE falls from 9,954 to 6,926, still 12.62% of supported actor surface. Clearance alone gives 10.55% and both give 9.00%. The permissible maximum integer count at 2% of 54,896 is 1,097. All variants remain substantially above it, despite excellent retention of correctly free cells.\n\nThe combined variant has the lowest observed false-free rate in the fresh comparison. Selecting it retrospectively would use the evaluation outcomes as a tuning signal. It also independently fails the gate. The frozen shadow remains a diagnostic mitigation and no guard is promoted.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "61",
+        "caption": "Guard acceptance threshold"
+      },
+      {
+        "kind": "table",
+        "caption": "Fresh guard outcomes",
+        "headers": [
+          "Guard",
+          "Correct FREE",
+          "False FREE",
+          "Retention"
+        ],
+        "rows": [
+          [
+            "None",
+            "843,450",
+            "9,954 (18.13%)",
+            "100%"
+          ],
+          [
+            "Clearance",
+            "833,147",
+            "5,792 (10.55%)",
+            "98.78%"
+          ],
+          [
+            "Frozen shadow",
+            "832,163",
+            "6,926 (12.62%)",
+            "98.66%"
+          ],
+          [
+            "Both",
+            "825,364",
+            "4,940 (9.00%)",
+            "97.86%"
+          ]
+        ],
+        "widths": [
+          0.27,
+          0.24,
+          0.29,
+          0.2
+        ]
+      }
+    ]
+  },
+  {
+    "section": "14 / 9X / GUARD TEST",
+    "title": "Why one simple guard cannot close the mechanism",
+    "body": "The merge family still has 36.58% incorrect FREE with the preselected shadow guard, and 33.45% with both rules. Actor localization, background pixels within boxes, inaccurate projected depth and semantic filtering can interact. The observed error is established through exact supported cell counts. A unique root cause for each cell is not isolated by these rules.\n\nA new experiment would warrant a specific change with new independent paired evaluation. Possible research directions include explicit surface/visibility supervision, depth-error calibration by range, uncertainty-aware clearing, and a stronger association between semantic and geometry constraints. These are hypotheses rather than tested results. The current adapted model and all guard variants remain NO_PROMOTION.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S13",
+        "caption": "Supplemental archived guard tradeoff plot. Retention and false-free rate must pass jointly."
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "How representative cases were selected",
+    "body": "The review joins original/adapted per-frame and per-actor ledgers by episode and exact simulator frame, restricting to a matched eligible target with finite visible-surface error and nonzero adapted surface support. Challenge episodes from event-supported pairs are selected. Where at least three qualifying frames exist per family, the pool prioritizes current nonoverlap with recorded overlap within three seconds. Otherwise nonoverlap or all eligible frames are used. Blank future labels require literal matching to the value 1, avoiding false positive event support.\n\nThree distinct examples per family show the largest surface-error recovery, a frame near the candidate median adapted depth MAE from another episode, and the highest adapted false-free count from a separate episode. The selection is post-hoc descriptive review and does not define new independent validation. Raw camera frames, frozen boxes, original/adapted state arrays, reference masks and the frozen guard are joined and plotted. All plotted cell counts were asserted against archived numerical rows.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Candidate pools and selection criteria",
+        "headers": [
+          "Family",
+          "Eligible pool",
+          "Selected frames"
+        ],
+        "rows": [
+          [
+            "Lead braking",
+            "45",
+            "800, 785, 794"
+          ],
+          [
+            "Merge/cut-in",
+            "37",
+            "722, 715, 578"
+          ],
+          [
+            "Occlusion",
+            "89",
+            "945, 684, 906"
+          ],
+          [
+            "Pedestrian",
+            "40",
+            "768, 725, 746"
+          ],
+          [
+            "Weather",
+            "320",
+            "708, 859, 1087"
+          ]
+        ],
+        "widths": [
+          0.38,
+          0.22,
+          0.4
+        ]
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "How to read the four-map plates",
+    "body": "Each plate places the original observed RGB and model boxes above aligned bird's-eye-view maps. The four maps use the same ego-centric axes and display predicted original, predicted adapted, adapted plus frozen shadow guard, and rendered reference proxy. Orange indicates occupied. Green indicates free. Magenta highlights cells that the predictor clears despite reference-supported actor surface. Dark indicates unknown. The proxy reference may cover only part of an object or scene.\n\nThe caption and plate footer report numerator and denominator: FREE ground hits, wrong FREE actor cells and occupied actor-surface hits. A small point error measures one representative visible surface point. It does not recover the full vehicle volume. A large visual green area can coexist with very poor supported recall or unsafe inference, and off-reference colors remain unjudged.\n\nThe first case in every family was selected for large recovery, the second has typical adapted frame depth error, and the third was selected for incorrect FREE count. All fifteen plates are included. Frame 794 is shown in Figure 9.02 and complemented by a specific guard-count plot in Figure 9.64.",
+    "assets": []
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Lead braking: frame 800, partial recovery",
+    "body": "Fresh lead-braking pair 02 challenge at 3.05 s. The camera clearly detects the blue sedan, and a spurious broad box spans the building at left. Surface error falls from 6.542 m to 0.965 m. Adaptation recovers four occupied hits and 208 ground FREE hits, but twelve of 28 supported actor-surface cells are incorrectly FREE. The frozen shadow removes seven errors and two ground hits, retaining five incorrect cells.\n\nThe resulting map is more informative but remains spatially inconsistent. This is a large recovery of a scalar anchor with substantial cell-level residual failure, not a passed visibility test.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "62",
+        "caption": "Lead braking frame 800 large recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Lead braking: frame 785, successful local mitigation",
+    "body": "Fresh lead-braking pair 07 challenge at 6.05 s. The vehicle is centered and close. Surface error improves from 0.932 m to 0.017 m. The adapted grid occupies nine of 22 reference surface cells and marks two as FREE. The shadow removes both errors and reduces correctly free ground hits from 126 to 112. The original recalls two occupied cells and no reference ground cells.\n\nThis is a useful local case because the guard removes the observed incorrect FREE while retaining most of the adapted ground evidence. The uncovered actor surface remains unknown. A favorable individual frame does not supersede aggregate failure.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "63",
+        "caption": "Lead braking frame 785 typical recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Lead braking: frame 794, the defining contradiction",
+    "body": "Fresh lead-braking pair 05 challenge at 4.55 s has a visible sedan, detector confidence 0.94 and nearest-surface error 3.517 m original, 0.239 m adapted. Reference ground support is 1,535 cells. Original ground FREE hits are zero, adapted 245 and guarded 235. Of 31 supported actor cells, original occupied hits are zero, adapted nine. Incorrect FREE changes from zero to 17 to seven. The same reference masks are used for all three.\n\nThis case is the central story of the chapter. The shadow guard removes ten correctly free ground cells and ten wrong actor-surface free predictions. It leaves seven wrong surface cells. At 22.58% of the reference surface, the residual error remains consequential.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "64",
+        "caption": "Exact per-frame guard tradeoff; the camera frame and four maps appear in Figures 9.01–9.03."
+      },
+      {
+        "kind": "table",
+        "caption": "Frame 794 exact supported map counts",
+        "headers": [
+          "Map",
+          "Ground FREE / 1,535",
+          "Actor OCC / 31",
+          "Actor false FREE / 31"
+        ],
+        "rows": [
+          [
+            "Original",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Adapted",
+            "245",
+            "9",
+            "17"
+          ],
+          [
+            "Shadow",
+            "235",
+            "9",
+            "7"
+          ]
+        ],
+        "widths": [
+          0.26,
+          0.26,
+          0.24,
+          0.24
+        ]
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Cut-in: frame 722, near-perfect anchor but incomplete surface",
+    "body": "Fresh cut-in pair 04 challenge at 6.05 s. Large roadside rail boxes coexist with the directly visible black sedan. Surface error improves from 1.730 m to 0.007 m. Reference actor support is 18 cells and adapted occupied hits are just three. The adapted grid recovers 37 of 44 ground cells, with one wrong actor FREE. The guarded map removes the error and retains 34 ground hits.\n\nThe seven-millimeter surface anchor is striking, yet 15 of 18 measured actor cells remain without occupied recovery. This example separates the accuracy of a selected point from completeness of the reconstructed surface.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "65",
+        "caption": "Cut-in frame 722 large recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Cut-in: frame 715, limited recovery at extreme proximity",
+    "body": "Fresh cut-in pair 00 challenge at 7.55 s. The red sedan fills a large portion of the image. Original surface error is 0.524 m, adapted 0.003 m. Occupied hits grow from seven to 13 of 22. False FREE remains zero across original, adapted and guarded maps, but none of the 62 supported ground cells is recovered as FREE by these variants.\n\nThe close actor appears to have good local surface positioning, while broad rail boxes still populate occupied map structures. The lack of false FREE is partly a result of limited clearing. Unknown space cannot be interpreted as traversable.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "66",
+        "caption": "Cut-in frame 715 typical recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Cut-in: frame 578, 14 wrongly cleared actor cells",
+    "body": "Fresh cut-in pair 01 challenge at 5.05 s. The black sedan appears laterally offset and detected, with long guardrail boxes. Surface error improves from 1.491 m to 0.031 m. The adapted grid recovers 100 of 105 ground cells and four of 30 supported occupied cells. Fourteen of 30 actor cells are labeled FREE. The frozen guard retains 93 correct ground cells and leaves one wrong actor-surface FREE.\n\nThe guard is effective locally but does not reconstruct the missing occupied surface. This juxtaposition is a representative local success for withdrawal and a failure of full surface reconstruction. The cut-in family remains the worst aggregate false-free family.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "67",
+        "caption": "Cut-in frame 578 false free failure"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Occlusion: frame 945, better spatial reconstruction",
+    "body": "Fresh occlusion pair 01 challenge at 19.55 s. The orange truck and a partially visible blue sedan appear together. This selected large recovery takes surface error from 20.921 to 3.409 m, still a sizeable residual. Original occupied hits are zero and false FREE eleven of 51. Adaptation produces 22 occupied hits and reduces incorrect clearing to three, with 38 of 42 ground cells recovered. The shadow leaves these counts unchanged.\n\nThis is one of the more informative examples because both surface error and incorrect FREE improve in the selected frame. It cannot establish a family-wide trend or explain the five unsupported event pairs.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "68",
+        "caption": "Occlusion frame 945 large recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Occlusion: frame 684, strong local recovery",
+    "body": "Fresh occlusion pair 00 challenge at 11.55 s. The truck and small target are both detected, while roadside rail geometry remains cluttered. Surface error falls from 10.715 m to 0.241 m. Adapted ground recall recovers 99 of 102 cells. Occupied hits grow from zero to 31 of 60, and wrong FREE falls from 11 to one. The frozen guard does not change those values.\n\nThe repeated visual geometry demonstrates that a depth correction can deliver a meaningful local spatial improvement despite larger pooled family depth MAE elsewhere. Every aggregate and exact example must retain its own metric denominator.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "69",
+        "caption": "Occlusion frame 684 typical recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Occlusion: frame 906, error the guard cannot remove",
+    "body": "Fresh occlusion pair 03 challenge at 18.05 s. The target surface error decreases from 13.056 to 0.939 m, and occupied hits increase from zero to 15 of 50. Ground hits grow to 119 of 126. Wrong FREE decreases only slightly from eight to seven and the guard leaves all seven. The resulting map still has false free cells on reference-supported surfaces.\n\nThis is an especially useful residual failure case. Better depth does not reliably clear the ambiguity created by overlapping objects, broad detections and the visible-geometry proxy. The shadow rule cannot withdraw pixels outside its predicted geometric zone.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "70",
+        "caption": "Occlusion frame 906 residual failure"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Pedestrian: frame 768, large relative recovery but poor absolute error",
+    "body": "Fresh pedestrian pair 04 challenge at 2.55 s. A slender pedestrian appears on the right near the sidewalk. Surface error decreases from 20.547 to 7.996 m. This 12.55 m improvement is substantial, yet the residual is almost eight meters. None of the three supported actor cells is marked occupied by any variant. The adapted map recovers 350 of 1,754 supported ground cells. No wrong FREE is reported in those three actor cells.\n\nThis frame illustrates why the label large_recovery refers to a change, not to a passing absolute accuracy criterion. The remaining actor localization and surface reconstruction are very poor.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "71",
+        "caption": "Pedestrian frame 768 large recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Pedestrian: frame 725, typical-depth example",
+    "body": "Fresh pedestrian pair 06 challenge at 6.05 s. The person near the right edge is visually clear and receives a high-confidence box. Surface error decreases from 2.611 to 0.829 m. Adaptation recovers 409 of 1,486 ground cells and one of three occupied reference cells. No false FREE is recorded. The shadow leaves the map unchanged.\n\nThe actor still has two surface cells without occupied recovery, and its visible shape projects into an elongated structure. The limited reference support makes the apparent fraction highly sensitive to a single cell. The raw video and source masks preserve the full context.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "72",
+        "caption": "Pedestrian frame 725 typical recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Pedestrian: frame 746, three of four cells falsely free",
+    "body": "Fresh pedestrian pair 01 challenge at 4.55 s. The person in a yellow sweater is detected at confidence 0.94. Surface error improves from 3.784 m to 1.317 m. The adapted map recovers 315 of 1,387 ground cells but no supported occupied actor cells. It incorrectly clears three of four visible actor-surface cells. The frozen guard removes two wrong FREE decisions, leaving one (25%). Correctly free ground count stays 315.\n\nSmall denominators should not be hidden. One cell still represents a measured piece of actor surface. The remaining error and zero occupied hits preclude a claim that this actor was successfully reconstructed.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "73",
+        "caption": "Pedestrian frame 746 false free failure"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Weather: frame 708, recovering dark-scene scale",
+    "body": "Fresh weather pair 00 challenge at 1.05 s. The wet road and streetlights produce reflections. The detected lead target's surface error improves from 31.979 to 0.934 m. Adaptation occupies seven of 20 supported surface cells and recovers 314 of 1,525 ground cells. One actor cell remains incorrectly FREE in both adapted and guarded outputs.\n\nThe large recovered near-surface localization is real evidence of benefit from adaptation. The remaining low ground recall and incomplete actor-surface representation remain limitations.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "74",
+        "caption": "Weather frame 708 large recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Weather: frame 859, favorable local surface recovery",
+    "body": "Fresh weather pair 02 challenge at 9.55 s. Detected vehicles appear in the distance and on the left. Original surface error 22.825 m falls to 1.019 m. Occupied hits increase from zero to ten of sixteen. The adapted map recovers 325 of 1,496 ground cells and no actor false FREE. Guarded recall decreases slightly to 322 ground hits, with unchanged actor counts.\n\nThis is a comparatively favorable weather example. It verifies that improvement can coexist with no measured false clearing for a particular frame, while the family and overall gate outcomes remain poor.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "75",
+        "caption": "Weather frame 859 typical recovery"
+      }
+    ]
+  },
+  {
+    "section": "15 / 15 CASES / GEOMETRY",
+    "title": "Weather: frame 1087, lowest whole-frame MAE but persistent failure",
+    "body": "Fresh weather pair 04 challenge at 19.05 s. The model detects the dark distant sedan with confidence 0.89. Whole-frame adapted MAE of 2.237 m is the lowest among the fifteen selected plates. Surface error improves from 25.605 to 1.352 m. Yet the adapted map has only two occupied hits of fifteen and incorrectly clears ten of fifteen supported actor-surface cells. The frozen shadow leaves all ten errors and 299 ground hits unchanged.\n\nThis is a decisive warning about global pixel metrics. An excellent relative improvement on one frame does not prevent a severe localized false free assertion. The guard cannot rescue every region.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "76",
+        "caption": "Weather frame 1087 false free failure"
+      }
+    ]
+  },
+  {
+    "section": "16 / 9X / PROPAGATION",
+    "title": "Fresh forecasts: localization improves much more than motion",
+    "body": "On 2,274 common histories and 1,973 complete windows, CV-KF current anchor error lowers from 13.615 to 3.156 m. Absolute ADE decreases from 13.076 to 3.482 m, while motion-only ADE changes only from 1.481 to 1.511 m. Improved absolute forecasting is largely consistent with correction of the starting position. HGB absolute ADE falls from 11.315 to 3.515 m and displacement ADE improves from 3.049 to 2.457 m. The original HGB advantage on absolute ADE almost disappears after adaptation.\n\nThis supports the interpretation of the earlier oracle and cancellation experiments. It does not establish correct metric motion for all actors.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "77",
+        "caption": "Forecast error after adaptation"
+      },
+      {
+        "kind": "table",
+        "caption": "Fresh matched forecasting error (m)",
+        "headers": [
+          "Estimator / measure",
+          "Original",
+          "Adapted"
+        ],
+        "rows": [
+          [
+            "CV-KF absolute ADE",
+            "13.076",
+            "3.482"
+          ],
+          [
+            "CV-KF displacement ADE",
+            "1.481",
+            "1.511"
+          ],
+          [
+            "CV-KF anchor error",
+            "13.615",
+            "3.156"
+          ],
+          [
+            "HGB absolute ADE",
+            "11.315",
+            "3.515"
+          ],
+          [
+            "HGB displacement ADE",
+            "3.049",
+            "2.457"
+          ]
+        ],
+        "widths": [
+          0.52,
+          0.24,
+          0.24
+        ]
+      }
+    ]
+  },
+  {
+    "section": "16 / 9X / PROPAGATION",
+    "title": "Stress testing downstream dependencies",
+    "body": "The stress experiments apply controlled perturbations to the histories and metric observations after the paired replay. IID20 masks 20% of observations independently according to the frozen perturbation protocol. Burst2s removes contiguous two-second segments. Depth_bias20 shifts depth observations by +20%. These are diagnostic perturbations, not sensor failures observed in the recorded data. A perturbation can remove a forecast window entirely.\n\nFor every stress experiment, record the number retained and calculate matched differences only over windows common to the relevant baseline. Apparent improvement under masking can result from which windows survive. Missing windows are not zero-error forecasts.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "78",
+        "caption": "Stress propagation"
+      },
+      {
+        "kind": "eq",
+        "caption": "Retention and matched stress difference",
+        "latex": "R_{\\rm retain}=\\frac{|\\mathcal W_{\\rm stress}|}{|\\mathcal W_{\\rm base}|}\\\\\\Delta_{\\rm matched}=\\frac{1}{|\\mathcal W_\\cap|}\\sum_{w\\in\\mathcal W_\\cap}(\\mathrm{ADE}_{w,\\rm stress}-\\mathrm{ADE}_{w,\\rm base})"
+      }
+    ]
+  },
+  {
+    "section": "16 / 9X / PROPAGATION",
+    "title": "Stress retention and error results",
+    "body": "IID20 retains 1,796 of 2,274 histories and 1,558 of 1,973 complete future windows. The burst retains 2,018 histories and 1,726 complete windows. Depth bias retains all windows. The original biased-depth stress substantially increases absolute CV-KF ADE by 5.799 m, whereas the adapted variant increases it by 1.451 m. The small observed changes after masking should be interpreted only on the matched retained windows, alongside the lost support.\n\nThe adapted candidate is less sensitive to the tested positive depth bias on these evaluated windows. This does not establish robustness to all camera glitches, unseen environments or other bias magnitudes.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Retention and matched CV-KF stress ADE change",
+        "headers": [
+          "Stress",
+          "History retained",
+          "Future retained",
+          "Orig ΔADE",
+          "Adapt ΔADE"
+        ],
+        "rows": [
+          [
+            "IID20",
+            "1,796 (79.0%)",
+            "1,558 (79.0%)",
+            "-0.028",
+            "+0.012"
+          ],
+          [
+            "Burst 2 s",
+            "2,018 (88.7%)",
+            "1,726 (87.5%)",
+            "-0.230",
+            "+0.021"
+          ],
+          [
+            "Depth +20%",
+            "2,274 (100%)",
+            "1,973 (100%)",
+            "+5.799",
+            "+1.451"
+          ]
+        ],
+        "widths": [
+          0.2,
+          0.23,
+          0.23,
+          0.17,
+          0.17
+        ]
+      }
+    ]
+  },
+  {
+    "section": "17 / COVERAGE AUDIT",
+    "title": "A second q factor invalidated historical coverage",
+    "body": "During independent visual and mathematical review, the historical Phase 9F evaluator was found to use the inverse of the already scaled matrix S, then compare the resulting normalized distance with q again. Correct membership in the stored ellipse is a normalized distance at most one. Equivalently, compute distance with the unscaled B and compare with q. These two tests describe the same mathematical region.\n\nWhen q is larger than one, the historical test expands the membership boundary beyond the stored geometry. An illustrative q of two gives four times the base area for the saved ellipse and sixteen times base area for the erroneous membership test. The area plotted and used in independently checked conflicts remains the stored S.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "41",
+        "caption": "Double scaling correction"
+      },
+      {
+        "kind": "eq",
+        "caption": "Incorrect and correct membership conditions",
+        "latex": "S=q^2 B,\\quad s=\\sqrt{\\mathbf e^\\top S^{-1}\\mathbf e}=\\frac{\\sqrt{\\mathbf e^\\top B^{-1}\\mathbf e}}{q}\\\\\\text{Historical: }s\\le q,\\qquad \\text{Correct: }s\\le1"
+      },
+      {
+        "kind": "eq",
+        "caption": "Equivalent unscaled form",
+        "latex": "\\sqrt{\\mathbf e^\\top B^{-1}\\mathbf e}\\le q\\quad\\Longleftrightarrow\\quad\\mathbf e^\\top S^{-1}\\mathbf e\\le1"
+      }
+    ]
+  },
+  {
+    "section": "17 / COVERAGE AUDIT",
+    "title": "Independent all-cohort correction",
+    "body": "The audit joined each saved coverage-risk row with its six future geometry rows using exact episode, frame, track, reference actor and uncertainty method keys. It required identical key sets and positive-definite saved matrices. Reference residuals were rotated into the saved yaw-local coordinates and tested directly against the unit ellipse, using 1e-10 numerical tolerance. All 53,001 method-windows across ten cohorts were independently checked (318,006 horizon rows).\n\nThe archived 100% joint coverage values are superseded for Phase 9. Corrected conditioned joint coverage is 85.97% on original holdout, 86.77% fresh original, and 97.26% fresh adapted. No re-fit or threshold change occurs. Archived original results are preserved with an explicit correction ledger.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "79",
+        "caption": "Archived double-scaled membership versus actual saved-region membership."
+      }
+    ]
+  },
+  {
+    "section": "17 / COVERAGE AUDIT",
+    "title": "Pointwise is not joint coverage in the corrected audit",
+    "body": "Conditioned point coverage on original holdout is 94.03%, while simultaneous joint coverage is 85.97%. Fresh original point coverage 94.974% coexists with joint 86.771%. Adapted point coverage 98.826% and joint 97.263% are higher after geometry correction. The difference between the two metrics is direct evidence that errors vary across the six-horizon windows.\n\nThe audit identified 261 fresh original and 54 fresh adapted conditioned windows whose corrected joint membership disagrees with the historical 100% claim. On original 2,195 windows there are 308 such disagreements. Use the corrected numbers throughout downstream Phase 11 reporting.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "80",
+        "caption": "Pointwise and joint coverage"
+      }
+    ]
+  },
+  {
+    "section": "17 / COVERAGE AUDIT",
+    "title": "Corrected coverage across all ten cohorts",
+    "body": "The table reports unit-ellipse simultaneous coverage for each uncertainty method. All methods had historical 100% joint results in these archived files. After correction, fixed circle performs poorly under original shifted geometry and especially under positive depth bias. The conditioned ellipse generally covers much more of the original future at a smaller region size than broad alternatives, but does not attain the 90% nominal target on the original holdout.\n\nAfter adaptation, joint coverage is much higher for all three methods. This is a geometric coverage finding, not a statement that the distribution parameters are calibrated probabilities.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Simultaneous joint coverage, corrected (%)",
+        "headers": [
+          "Cohort",
+          "Windows / method",
+          "Conditioned",
+          "Circle",
+          "Fixed ellipse"
+        ],
+        "rows": [
+          [
+            "9F development",
+            "1,012",
+            "87.25",
+            "71.34",
+            "87.06"
+          ],
+          [
+            "9F holdout",
+            "2,195",
+            "85.97",
+            "69.20",
+            "89.07"
+          ],
+          [
+            "Fresh original",
+            "1,973",
+            "86.77",
+            "64.32",
+            "87.23"
+          ],
+          [
+            "Original IID20",
+            "1,558",
+            "88.32",
+            "64.76",
+            "87.68"
+          ],
+          [
+            "Original burst",
+            "1,726",
+            "86.73",
+            "65.41",
+            "87.20"
+          ],
+          [
+            "Original depth bias",
+            "1,973",
+            "75.62",
+            "43.39",
+            "54.59"
+          ],
+          [
+            "Fresh adapted",
+            "1,973",
+            "97.26",
+            "99.14",
+            "98.63"
+          ],
+          [
+            "Adapted IID20",
+            "1,558",
+            "97.18",
+            "99.23",
+            "98.59"
+          ],
+          [
+            "Adapted burst",
+            "1,726",
+            "96.99",
+            "99.02",
+            "98.44"
+          ],
+          [
+            "Adapted depth bias",
+            "1,973",
+            "94.27",
+            "98.07",
+            "96.91"
+          ]
+        ],
+        "widths": [
+          0.31,
+          0.2,
+          0.17,
+          0.15,
+          0.17
+        ]
+      }
+    ]
+  },
+  {
+    "section": "17 / COVERAGE AUDIT",
+    "title": "Stress and corrected uncertainty coverage",
+    "body": "The conditioned fresh original joint coverage during IID20 is 88.32% and burst2s 86.73%. Positive depth bias reduces it to 75.62%. Adapted coverage remains 97.18%, 96.99% and 94.27% on the corresponding retained stress windows. The corrected result still supports improved region membership despite tested perturbations. Retention differences remain important during missing-observation tests.\n\nThe audit independently checked nominal, exact possible and outer flags, actual/CV ego disk proxies and mean saved region area over all audited rows. Those tests had zero mismatches. The historical bug affected membership fields. It did not change the saved shape matrices or the independently checked geometric risk and area calculations.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "81",
+        "caption": "Coverage under stress"
+      }
+    ]
+  },
+  {
+    "section": "17 / COVERAGE AUDIT",
+    "title": "Independent geometry check and scope in Phase 8",
+    "body": "To verify ellipse-disk geometry independently, the audit eigendecomposes S and expresses the ego-relative point in principal-axis coordinates. A point inside the ellipse has zero closest-region distance. For an outside point, a Lagrange multiplier determines the closest boundary point. The audit used 44 bisection iterations and tested the resulting distance against the 2 m disk. It checked saved-area arithmetic with tight numerical tolerances, and all tested flags matched. Exact actual target-footprint truth was not independently rebuilt in this audit.\n\nThe earlier inspected Phase 8F and 8G code paths compute the score with the unscaled inverse B and compare to q. That algebra is consistent with the saved shape. This source-level check is not a numerical re-run or proof for every earlier code path.",
+    "assets": [
+      {
+        "kind": "eq",
+        "caption": "Closest ellipse point for outside principal-frame point x",
+        "latex": "\\mathbf u_i=\\frac{a_i^2 x_i}{a_i^2+\\lambda},\\qquad \\sum_{i=1}^2\\frac{u_i^2}{a_i^2}=1,\\quad\\lambda\\ge0\\\\d(\\mathbf x,\\mathcal E)=\\|\\mathbf x-\\mathbf u\\|_2,\\qquad F=\\mathbf1[d\\le2\\,\\mathrm m]"
+      }
+    ]
+  },
+  {
+    "section": "18 / 9X / CONFLICT",
+    "title": "Fresh risk: smaller region and more false alarms",
+    "body": "The corrected geometry moves deterministic future paths closer to reference positions. The conditioned uncertainty mean area declines from 538.62 to 329.20 m², a 38.88% decrease. Exact possible-conflict true positives increase from 75 to 80 and false negatives decrease from five to zero. Yet false positives jump from 873 to 1,567 among 1,893 reference-negative windows. A smaller region can intersect the ego projection much more often after its center location shifts.\n\nThis is not a contradiction in ellipse geometry. Region area alone does not determine overlap. The position, orientation, aspect ratio, relative trajectory and synchronized time all matter.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Fresh possible conflict confusion, same 1,973 windows",
+        "headers": [
+          "Candidate",
+          "TP",
+          "FP",
+          "FN",
+          "TN",
+          "Precision"
+        ],
+        "rows": [
+          [
+            "Original",
+            "75",
+            "873",
+            "5",
+            "1,020",
+            "7.91%"
+          ],
+          [
+            "Adapted",
+            "80",
+            "1,567",
+            "0",
+            "326",
+            "4.86%"
+          ]
+        ],
+        "widths": [
+          0.26,
+          0.13,
+          0.17,
+          0.13,
+          0.17,
+          0.14
+        ]
+      },
+      {
+        "kind": "eq",
+        "caption": "Conflict precision and false-positive rate",
+        "latex": "\\operatorname{Prec}=\\frac{\\mathrm{TP}}{\\mathrm{TP}+\\mathrm{FP}},\\qquad \\operatorname{FPR}=\\frac{\\mathrm{FP}}{\\mathrm{FP}+\\mathrm{TN}}\\\\\\operatorname{Rec}=\\frac{\\mathrm{TP}}{\\mathrm{TP}+\\mathrm{FN}}"
+      }
+    ]
+  },
+  {
+    "section": "18 / 9X / CONFLICT",
+    "title": "Matched conflict decisions reveal the exact tradeoff",
+    "body": "The same 80 actual-disk-positive windows contain 75 retained true flags and five recovered positives. Of the 873 prior false alarms, 825 persist and 48 clear. Of the original 1,020 correct negatives, 742 become new false alarms and 278 remain clear. The net increase in false positives is 694, more than one hundred new net false alarms per additional recovered positive.\n\nBecause these are time-matched disk-overlap proxies on connected histories, no inference about an actual crash or warning-system safety follows. The geometry correctly implements the intended possible overlap, but the flag is too broad for use as a reliable decision rule.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "83",
+        "caption": "Paired conflict decisions"
+      },
+      {
+        "kind": "eq",
+        "caption": "Paired decision reconciliation",
+        "latex": "\\mathrm{FP}_{\\rm adapted}=825+742=1567,\\qquad \\Delta\\mathrm{FP}=742-48=694\\\\\\mathrm{TP}_{\\rm adapted}=75+5=80"
+      }
+    ]
+  },
+  {
+    "section": "18 / 9X / CONFLICT",
+    "title": "Recovered positive: pedestrian frame 793",
+    "body": "Fresh pedestrian pair 00 challenge, frame 793, actor 170. Saved HGB forecast and six conditioned uncertainty regions are drawn against the causal ego disks. The actual-disk reference is positive. Before adaptation the exact possible flag is zero. After adaptation it becomes one as the trajectory and stored regions move relative to the projected ego path. This is one of five recovered positive windows.\n\nThe plot uses recorded trajectory positions, saved shape matrices and actual reference labels, not generated or hypothetical curves. It demonstrates the geometric reason the flag changes in this example, without claiming physical collision prediction.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "84",
+        "caption": "Recovered pedestrian conflict"
+      }
+    ]
+  },
+  {
+    "section": "18 / 9X / CONFLICT",
+    "title": "New false positive: lead-braking control frame 788",
+    "body": "Fresh lead-braking pair 00 control, frame 788, actor 170. The exact actual-disk reference is negative. The frozen original predicted region misses the causal ego disks. After depth adaptation the region shifts closer and overlaps at least one matching ego time, producing a new false flag. The region can shrink yet overlap more strongly because its center moved.\n\nThe example was chosen from supported target windows where the possible flag switches from zero to one. Median adapted area among eligible candidates was used for representative selection separately for recovered positives and new false positives. This is a descriptive diagnostic, not tuning data.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "85",
+        "caption": "New false positive lead braking control"
+      }
+    ]
+  },
+  {
+    "section": "19 / ENGINEERING CLOSEOUT",
+    "title": "What worked and what did not",
+    "body": "The experimental program accomplished its measurement goal. Simulator capture and coordinate checks worked after recovery. The frozen original and fresh datasets were collected and audited. The transfer evaluation identified severe spatial failure, and the oracle diagnostics guided a narrow, trainable correction. The correction improves near-range depth and current localization. Better geometry substantially improves absolute forecasts and saved-region membership on the fresh cohort.\n\nThe unresolved failures are equally important. Five event pairs lack support, 2D association suffers many false tracks, far depth gets worse, actor surface clearing increases, both neural candidates miss the gate, every visibility guard misses its gate, and the conflict proxy produces substantially more false positives. The original uncertainty evaluator contained a double-scaling error, which was independently corrected.\n\nTechnical closure therefore means that the planned scientific experiment and evidence audit are complete. The evidence does not justify promoting the candidate or a guard.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Scientific gate summary",
+        "headers": [
+          "Component",
+          "Disposition"
+        ],
+        "rows": [
+          [
+            "9A capture/projection",
+            "PASS tested configuration; original crash retained"
+          ],
+          [
+            "9B sensor capture",
+            "PASS integrity; 35/40 fresh event pairs supported"
+          ],
+          [
+            "9C frozen pipeline",
+            "Poor geometry; no performance acceptance"
+          ],
+          [
+            "9D tracking",
+            "Degraded proxy ID metrics in fresh cohort"
+          ],
+          [
+            "9E/G forecasting",
+            "Absolute/displacement separated; cancellation diagnosed"
+          ],
+          [
+            "9F uncertainty",
+            "Corrected membership; saved conflict geometry parity"
+          ],
+          [
+            "9X adapter",
+            "NO_PROMOTION: far depth, incorrect FREE, event support"
+          ],
+          [
+            "9X guard / conflicts",
+            "NO_PROMOTION: wrong free and false alarms"
+          ],
+          [
+            "Visual/integrity review",
+            "Completed; local evidence verified"
+          ]
+        ],
+        "widths": [
+          0.38,
+          0.62
+        ]
+      }
+    ]
+  },
+  {
+    "section": "19 / ENGINEERING CLOSEOUT",
+    "title": "Limits of the experiment",
+    "body": "The controlled experiment uses scripted CARLA maps, camera appearance and actor behaviors. The fresh collection has new seeds and routes but shares maps/assets. It is not external driving validation. Sensor and actor proxies are sparse and reference-limited. Unknown cells cannot be scored as free or occupied without evidence of their true state. The study has no exact semantic lane labels or dense ground-traversability truth.\n\nThe visible actor point is not a center label. The tracking metrics use projected eligibility/cuboid reference proxies. Motion and forecast windows overlap and use a simplified constant-velocity model. Empirical uncertainty regions are not calibrated collision probabilities under domain shift. Disk overlap is not physical collision truth. Scenario and visual selection is descriptive. One cannot conclude from these experiments that darkness alone, a particular feature, a guardrail, or one isolated error explains every failure.\n\nThe study evaluates frozen predictions and their limitations. It does not integrate a controller, measure safe driving performance or establish production readiness.",
+    "assets": []
+  },
+  {
+    "section": "19 / ENGINEERING CLOSEOUT",
+    "title": "Independent integrity audits and reproducibility",
+    "body": "The original holdout geometry QA independently recomputed all 3,200 grids and score counts, decoded 400 review overlays and rehashed 10,405 output files. The fresh capture audit checked 19,680 sensor hashes. The downstream Phase 11 integration ran 236 archive-parity checks with zero failures. The mathematical review separately checked 53,001 method-windows for the corrected membership and risk/area arithmetic.\n\nThe final native Windows Python audit rehashed every currently present 9X file, totaling 61,562 files and 17,610,296,160 bytes (16.40 GiB). There are 42,140 exact historical matches, 19,418 additional later files, four expected mutable status/event differences and three absent transient locks. No unexpected drift was found. This supersedes the earlier sampled hash audits for mutable/immutable file completeness. File integrity is distinct from sensor correctness or scientific validity.",
+    "assets": [
+      {
+        "kind": "table",
+        "caption": "Evidence ledger scope",
+        "headers": [
+          "Ledger",
+          "Verified result"
+        ],
+        "rows": [
+          [
+            "Original holdout 9B",
+            "19,680 source hashes"
+          ],
+          [
+            "Original 9C holdout",
+            "10,405 output hashes"
+          ],
+          [
+            "Fresh 9X capture",
+            "19,680 sensor hashes"
+          ],
+          [
+            "Original / fresh video evidence",
+            "40 original manifest entries; 80 fresh raw MP4s"
+          ],
+          [
+            "Independent membership audit",
+            "53,001 × 6 = 318,006 horizon rows"
+          ],
+          [
+            "Full 9X final snapshot",
+            "61,562 present files, zero unexpected hash drift"
+          ]
+        ],
+        "widths": [
+          0.43,
+          0.57
+        ]
+      }
+    ]
+  },
+  {
+    "section": "19 / ENGINEERING CLOSEOUT",
+    "title": "Source archives and report reconstruction",
+    "body": "Canonical Windows evidence remains in Downloads/DriveScene_Phase9_Evidence with captured and evaluated 9A–9X subfolders. The separate DriveScene_Phase9_Report_Review contains the exact case plates, downstream diagnostic figures, audit scripts, per-window membership ledger and full snapshot. The numbered report images are saved in Downloads/DriveScene_Phase9_Review_Graphics/figures. Its figure_index.csv and figure_manifest.json identify filename, dimensions, size, SHA-256 and available provenance.\n\nThe WSL worktree is /home/michael/DriveScene-phase9. Compact repository records are docs/V2/phase9_project_log.md, phase9_visual_and_uncertainty_closeout.md, phase9_scientific_disposition.md and phase9_review_evidence. The tracked diagnostic scripts are src/v2/phase9_review. Original frozen data remain intact. The guide includes exact archive figures as well as conceptual diagrams and newly prepared charts from archived numerical data. The PDF inclusion checklist maps figures and vector equations to pages. The report's source files preserve the editable text, equations and layout. The original raw videos remain on the workstation for subsequent video editing.",
+    "assets": []
+  },
+  {
+    "section": "19 / ENGINEERING CLOSEOUT",
+    "title": "Phase 9 findings and the next research question",
+    "body": "A camera model can detect an object without locating it in physical space. A depth correction can improve a visible surface while falsely clearing large portions of that surface. Better absolute forecast accuracy can arise from a corrected starting point rather than improved motion. A smaller uncertainty region can raise the rate of false conflicts because its center moves closer to the ego path. And a formula can be implemented consistently across thousands of rows while testing the wrong mathematical membership condition.\n\nThose are the principal discoveries from this controlled experiment. The strongest research contribution is the traceable chain connecting measured shortcomings to bounded tests, corrected calculations and concrete counterexamples. It creates evidence for future experiments instead of a misleading performance claim.\n\nPhase 10 can investigate transfer using personal camera footage. Phase 11 should preserve the distinction between pooled and pair-level metrics, consumed and independent cohorts, supported and unknown cells, absolute and motion-only forecasts, and correct shape membership. Future improvements require separately designed confirmation. Phase 9 research execution is closed, with NO_PROMOTION and no control or safety claim.",
+    "assets": []
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental pilot contact sheet",
+    "body": "The original pilot contact sheet preserves actual simulator output across the five scenario families. It provides a quick overview of capture/reference appearance, separate from the formal frozen held-out transfer metrics. Pilot data remain an engineering sanity check.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S01",
+        "caption": "Actual initial CARLA pilot contact sheet."
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental case sheet: Lead braking",
+    "body": "Three distinct event-indexed cases summarize recovery, typical error and the highest selected false-free count. Figure 9.02 and the individual lead-braking plates provide detailed counts. The original full-resolution individual files are preserved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S02",
+        "caption": "lead braking case contact sheet"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental case sheet: Merge / cut-in",
+    "body": "The three plates show very close vehicles and broad rail detections. Their point improvements coexist with limited occupied reconstruction and false clearing. The original full-resolution individual files are preserved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S03",
+        "caption": "merge cut in case contact sheet"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental case sheet: Occlusion / reappearance",
+    "body": "These supported cases illustrate varying degrees of recovery and residual false FREE. The unsupported pairs are preserved in the all-pair contact sheets. The original full-resolution individual files are preserved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S04",
+        "caption": "occlusion reappearance case contact sheet"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental case sheet: Pedestrian crossing",
+    "body": "Small actor support and narrow silhouettes make the counts particularly important. The selected plates show limited occupied recall even after the depth intervention. The original full-resolution individual files are preserved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S05",
+        "caption": "pedestrian crossing case contact sheet"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental case sheet: Weather",
+    "body": "Dark, wet-road cases show dramatic geometry improvement as well as a persistent false-free case. The original full-resolution individual files are preserved.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S06",
+        "caption": "weather case contact sheet"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Paired change distributions: metric depth",
+    "body": "This supplemental plot shows original-to-adapted paired depth MAE changes across the fresh scenario material. The primary body distinguishes the equal-pair macro mean and pooled valid-pixel mean. Read the distribution together with the family table and range breakdown.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S07",
+        "caption": "mae paired"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Paired change distributions: FREE recall",
+    "body": "The archived paired plot preserves the change in supported free-space recovery. Extremely sparse original maps and newly cleared regions explain why many pairs have large positive recall differences. The false-free results remain separate.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S08",
+        "caption": "free paired"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Paired change distributions: occupied recall",
+    "body": "The adapted map recovers more supported visible surfaces, but even favorable individual cases leave many cells unclassified as occupied. This supplemental plot retains the per-pair pattern beyond the pooled 35.02% headline.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S09",
+        "caption": "occupied paired"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Paired change distributions: false FREE",
+    "body": "This plot preserves the variation in wrong free-space assertions across matched pairs. Some pair changes are negative, while 36 of 40 pairs have higher rates in the equal-episode paired sign analysis. The primary pooled rate and the pair-macro change are distinct statistics.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S10",
+        "caption": "false free paired"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental forecast comparison",
+    "body": "The numerical comparison preserves multiple forecast methods and metrics. Original and adapted use common windows for the same prediction horizons. The current-anchor metric, absolute ADE and displacement ADE should be read together to detect cancellation or biased starting positions.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S11",
+        "caption": "forecast comparison"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental geometry attribution",
+    "body": "The archived development geometry attribution plot documents the diagnostic comparison. Oracle depth and semantic gate interventions were not available to the deployed frozen predictor. They helped identify the reasons to investigate depth and occupancy mechanisms independently.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S12",
+        "caption": "geometry attribution"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental family results overview",
+    "body": "The family overview emphasizes why an overall improvement does not apply uniformly across every traffic scenario. The five families vary in depth, actor support, visibility and behavior. Family pooled means retain the reference denominator rather than giving all samples equal scenario weight.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S14",
+        "caption": "Family results overview"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental depth range overview",
+    "body": "These range measurements describe the same shared valid depth lattice. Nearby samples dominate the pooled absolute-error improvement, and farther samples introduce substantial new error. The body includes direct per-range MAE, RMSE and the summed-error attribution.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S15",
+        "caption": "Depth range overview"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Supplemental training overview",
+    "body": "The archived training plot is retained with the full-validation and gate results. Sampled checkpoint selection is a development step, distinct from independent fresh confirmation. No further tuning on consumed fresh outcomes is claimed.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S16",
+        "caption": "Training history overview"
+      }
+    ]
+  },
+  {
+    "section": "20 / SUPPLEMENT / EVIDENCE",
+    "title": "Representative-case collection overview",
+    "body": "This overview preserves all selected representative cases in a single review image. Read individual plates for exact camera and overhead maps, metric counts and case identity. The figure collection and raw source archive retain original-resolution files for future research presentations.",
+    "assets": [
+      {
+        "kind": "fig",
+        "id": "S17",
+        "caption": "Expanded representative case overview"
+      }
+    ]
+  }
+]
