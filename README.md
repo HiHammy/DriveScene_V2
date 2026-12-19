@@ -31,6 +31,7 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 
 ## Repository map
 
+- **[Artifact coverage and inventory](ARTIFACT_INVENTORY.md)** — code and data retention scope, counts, verification limits.
 - **[Editable report sources](REPORT_SOURCES.md)** — report-building Python and LaTeX source organized by phase.
 - **docs/phases/** — canonical phase-by-phase guides, reports and selected evidence.
 - **docs/V2/** — historical protocol/compatibility paths retained for code and results; see [archive notes](docs/V2/README.md).
