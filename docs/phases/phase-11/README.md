@@ -31,3 +31,7 @@
 **Public-edition disclosure:** original 142 page positions preserved; images withheld on 11 pages. Local filesystem path text redacted. The local full original remains the authoritative visual record.
 
 - [Figure index](Figure_Index.csv) — figure identifiers, physical page numbers, and whether visual evidence was withheld in this public edition.
+
+## Portable numerical replay
+
+[Phase 11A sufficient-statistics replay](../../V2/phase11_A_preliminary/portable_metric_reproduction/) — the 45 recorded paired contrasts can be checked without camera data. Run the included verify.py with NumPy; this does not reproduce upstream inference or independently validate labels.

@@ -1,0 +1,10 @@
+{
+  "failure_counts.csv": "e2f308073cc371b607d505339ea8d168a3f5d9fdca5e7c67f22d59c0970c1ff6",
+  "numeric_parity_checks.csv": "ed9b8c47df944b17a1adfaf0c86b5a36295e107c8f7d89e840de3826881c480c",
+  "paired_ablation_metrics.csv": "3a56063fcab1c7759495baf18ddba8697f34aa3be46cd808e9263156e2633790",
+  "paired_cluster_inputs.csv": "14b82a0fbc7218e340fb41d9590c4256cbf73dc5bb5b1207fd0feb729278c365",
+  "README.md": "a88e4da2fe7895edd495b1996783aad05cabf903d4f88693fcfdc83690d32c25",
+  "requirements.txt": "105a25c9a24a53a42b52ccc93f930e1ea4a88b42372d440ae7c1b82c3a8b2c64",
+  "verification.json": "5005c545fe758fec9d0293c9f23f2e43ef85b2580652a898578da825757c9f51",
+  "verify.py": "a89f21aae0c0a83eaaf9271a53ae47b935b8f363e91d50075ed980ccdfe4a968"
+}

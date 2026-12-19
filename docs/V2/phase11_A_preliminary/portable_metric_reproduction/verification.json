@@ -1,0 +1,233 @@
+{
+  "status": "PASS",
+  "contrasts": 45,
+  "scalar_checks": 315,
+  "max_abs_difference": 0.0,
+  "results": [
+    {
+      "id": "3:point -> surface_1:free_recall",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:point -> surface_1:occupied_recall",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:point -> surface_1:false_free",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:point -> surface_1:false_occupied",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:surface_1 -> aligned_carry:free_recall",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:surface_1 -> aligned_carry:occupied_recall",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:surface_1 -> aligned_carry:false_free",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:surface_1 -> aligned_carry:false_occupied",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:unaligned_carry -> aligned_carry:free_recall",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:unaligned_carry -> aligned_carry:occupied_recall",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:unaligned_carry -> aligned_carry:false_free",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "3:unaligned_carry -> aligned_carry:false_occupied",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "4:classical_raw -> ds_track_a:IDF1",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "4:classical_raw -> ds_track_a:ID_switches_per_gt",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "4:classical_raw -> ds_track_a:MOTA_errors_per_gt",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "4:large_full -> large_full_gmc:IDF1",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "4:large_full -> large_full_gmc:ID_switches_per_gt",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "4:large_full -> large_full_gmc:MOTA_errors_per_gt",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:observed_only -> ttl_10:supported_coverage",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:observed_only -> ttl_10:annotation_absent_per_observed",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:observed_only -> ttl_10:unanchored_per_observed",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:ttl_10 -> ttl_20:supported_coverage",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:ttl_10 -> ttl_20:annotation_absent_per_observed",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:ttl_10 -> ttl_20:unanchored_per_observed",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:ttl_10 -> learned_selected:supported_coverage",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:ttl_10 -> learned_selected:annotation_absent_per_observed",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "5:ttl_10 -> learned_selected:unanchored_per_observed",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "6:zero -> hgb_l1:vector_error_mps",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "6:zero -> hgb_l1:closing_error_mps",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "6:cv_kf -> hgb_l1:vector_error_mps",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "6:cv_kf -> hgb_l1:closing_error_mps",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:cv_kf -> cv_hgb:absolute_ade_m_1.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:cv_kf -> cv_hgb:displacement_ade_m_1.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:cv_kf -> cv_hgb:absolute_ade_m_2.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:cv_kf -> cv_hgb:displacement_ade_m_2.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:cv_kf -> cv_hgb:absolute_ade_m_3.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:cv_kf -> cv_hgb:displacement_ade_m_3.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:lstm -> cv_hgb:absolute_ade_m_1.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:lstm -> cv_hgb:displacement_ade_m_1.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:lstm -> cv_hgb:absolute_ade_m_2.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:lstm -> cv_hgb:displacement_ade_m_2.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:lstm -> cv_hgb:absolute_ade_m_3.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "7:lstm -> cv_hgb:displacement_ade_m_3.0s",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "8:fixed_circle -> conditioned_propagated_ellipse:covered",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    },
+    {
+      "id": "8:fixed_circle -> conditioned_propagated_ellipse:mean_area_m2",
+      "pass_check": true,
+      "max_abs_difference": 0.0
+    }
+  ]
+}

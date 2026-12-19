@@ -1,0 +1,11 @@
+phase,failure_type,severity,count
+3,false_free_visible_support,high,149
+3,false_free_visible_support,medium,904
+4,cross_view_duplicate_global_id,high,80
+4,scene_identity_switch,high,32
+5,annotation_absent_hypothesis,medium,2
+6,velocity_or_closing_error,high,233
+6,velocity_or_closing_error,medium,194
+7,trajectory_anchor_or_motion_error,high,734
+7,trajectory_anchor_or_motion_error,medium,725
+8,trajectory_region_miss,high,550
