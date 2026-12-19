@@ -42,20 +42,27 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 | 11 | Cross-phase evidence synthesis | [Gallery](docs/phases/phase-11/Visuals.md) | [Guide](docs/phases/phase-11/README.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
 | 12 | Integration and reproducibility | [Gallery](docs/phases/phase-12/Visuals.md) | [Guide](docs/phases/phase-12/README.md) | Not final |
 
-## Repository map
+## Find code, data and documentation
 
-- **[Artifact coverage and inventory](ARTIFACT_INVENTORY.md)** — code and data retention scope, counts, verification limits.
-- **[Editable report sources](REPORT_SOURCES.md)** — report-building Python and LaTeX source organized by phase.
-- **docs/phases/** — canonical phase-by-phase guides, reports and selected evidence.
-- **docs/V2/** — historical protocol/compatibility paths retained for code and results; see [archive notes](docs/V2/README.md).
-- **[Historical workstation source archive](archive/workstation_source/README.md)** — local-only research utilities preserved separately from active code.
-- **[Source code by phase](SOURCE_CODE.md)** — detailed code and configuration navigators, including the purpose of each script; original implementations remain in src/v2/.
-- **[Numerical data and results by phase](DATA_AND_RESULTS.md)** — original plot-input files, matched numerical results, and calibration/analysis tables.
-- **configs/v2/** — experiment configuration; **scripts/** — run/utility scripts.
-- **[Reproducibility](REPRODUCIBILITY.md)** — a dependency-light arithmetic replay and explicit limitations.
-- **[Historical checkpoints](CHECKPOINTS.md)** — archived tags for prior experimental work; use main for current research.
-- **[Roadmap](ROADMAP.md)** — dependency sequence and research scope.
-- **[DriveScene V1](https://github.com/HiHammy/DriveScene_V1)** — separate predecessor repository.
+Use the phase table above for individual research reports and explanations. The links below bring together supporting materials across all phases.
+
+| What you are looking for | Where to find it |
+|---|---|
+| Algorithm implementations, scripts and experiment settings | [Source code by phase](SOURCE_CODE.md) — explains what each file does and where its configuration lives. |
+| Experimental measurements, chart inputs and result tables | [Raw data (numerical data, plot inputs and results)](DATA_AND_RESULTS.md) — the numerical files behind the reports, not the original camera recordings or full datasets. |
+| Code used to create the PDFs and research figures | [PDF and figure generation code](REPORT_SOURCES.md) — Python, plotting scripts and LaTeX used to construct the reports. |
+| Repeat a calculation or learn what is needed to rerun an experiment | [How to reproduce results](REPRODUCIBILITY.md) — tested numerical checks and the requirements and limits of a full rerun. |
+| What is on GitHub and what remains on the research PC | [Files and data inventory](ARTIFACT_INVENTORY.md) — counts, storage sizes and what was verified. |
+| Why the phases are arranged in this order and what remains unfinished | [Research roadmap](ROADMAP.md) — the research progression, decisions and remaining integration work. |
+
+### Older development files
+
+These are preserved for research history or compatibility, not required for reading the current reports.
+
+- [Archived research and utility scripts](archive/workstation_source/README.md) — older experiment helpers, data preparation, troubleshooting and figure-building scripts recovered from the research PC.
+- [Archived Git versions](CHECKPOINTS.md) — snapshots of former development branches; not a list of completed phases.
+- [Older V2 files](docs/V2/README.md) — original protocols and result paths kept so existing scripts and references continue to work.
+- [DriveScene V1](https://github.com/HiHammy/DriveScene_V1) — the separate predecessor project.
 
 ## Data and privacy
 

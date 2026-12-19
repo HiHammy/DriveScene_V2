@@ -1,4 +1,4 @@
-# Phase 9 — Editable report source
+# Phase 9 — PDF and figure generation code
 
 - [Python report guide builder](report_source/build_guide.py)
 - [All preserved report source, build receipts and content files](report_source/)

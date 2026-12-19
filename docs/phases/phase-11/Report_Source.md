@@ -1,4 +1,4 @@
-# Phase 11 — Editable report source
+# Phase 11 — PDF and figure generation code
 
 - [Modular LaTeX document (main.tex, preamble.tex, sections and compile script)](report_source/main.tex)
 - [All preserved report source, build receipts and content files](report_source/)

@@ -1,4 +1,4 @@
-# Phase 11 — Numerical evidence and data
+# Phase 11 — Raw data (numerical data, plot inputs and results)
 
 [Phase guide](README.md) · [All data](../../../DATA_AND_RESULTS.md)
 

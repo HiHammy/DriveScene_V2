@@ -1,4 +1,4 @@
-# Phase 9 — Numerical evidence and data
+# Phase 9 — Raw data (numerical data, plot inputs and results)
 
 [Phase guide](README.md) · [All data](../../../DATA_AND_RESULTS.md)
 

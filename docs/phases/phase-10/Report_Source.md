@@ -1,4 +1,4 @@
-# Phase 10 — Editable report source
+# Phase 10 — PDF and figure generation code
 
 - [Python/Matplotlib PdfPages document builder](report_source/build_phase10_report_v2.py)
 - [All preserved report source, build receipts and content files](report_source/)

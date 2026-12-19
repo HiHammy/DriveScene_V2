@@ -1,4 +1,4 @@
-# Phase 6 — Editable report source
+# Phase 6 — PDF and figure generation code
 
 The original PDF is the frozen document. These are the retained report builders and supporting scripts; they may require the original local evidence, fonts, Python packages and paths. A clean report rebuild has not been verified.
 

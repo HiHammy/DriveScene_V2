@@ -1,24 +1,24 @@
-# Editable technical report sources
+# PDF and figure generation code
 
-The frozen PDFs are the authoritative research documents. Report-generation and figure-generation code is also retained; use this index to find the exact builder, helper scripts and numerical inputs, instead of reconstructing the reports from chat.
+This is the **document construction code**, not the perception or forecasting algorithms themselves. It is the Python and LaTeX source used to turn research text, numerical results and figures into the finished PDF reports. Use this page when you want to change a section, regenerate a chart, or rebuild a report. The existing PDFs remain the authoritative reports; use [source code by phase](SOURCE_CODE.md) for algorithm implementations.
 
-**11 primary report builders** are present. The earlier report-source preservation manifest contains **106 byte-verified support files**, including **61 source scripts/LaTeX/build files**. The expanded code navigator identifies 115 report/visual entries (111 distinct file contents), including 102 Python files importing Matplotlib ; most older reports were created using Matplotlib, not ReportLab. These wider plotting counts include diagnostics that are not necessarily PDF dependencies.
+**11 primary report builders** are present. The earlier report-source preservation manifest contains **106 byte-verified support files**, including **61 source scripts/LaTeX/build files**. The expanded code navigator identifies 115 report/visual entries (111 distinct file contents), including 102 Python files importing Matplotlib; most older reports were created using Matplotlib, not ReportLab. These wider plotting counts include diagnostics that are not necessarily PDF dependencies.
 
-| Phase | Primary editable builder | Detailed report source | Numeric inputs |
+| Phase | Main PDF-building file | Supporting files | Raw numerical data |
 |---:|---|---|---|
-| 1 | [export_phase1_study_guide.py](src/v2/export_phase1_study_guide.py) | [Source details](docs/phases/phase-01/Report_Source.md) | [Numerical evidence](docs/phases/phase-01/Data_and_Results.md) |
-| 2 | [export_phase2_study_guide.py](src/v2/export_phase2_study_guide.py) | [Source details](docs/phases/phase-02/Report_Source.md) | [Numerical evidence](docs/phases/phase-02/Data_and_Results.md) |
-| 3 | [export_phase3_study_guide.py](src/v2/export_phase3_study_guide.py) | [Source details](docs/phases/phase-03/Report_Source.md) | [Numerical evidence](docs/phases/phase-03/Data_and_Results.md) |
-| 4 | [export_phase4_study_guide.py](src/v2/export_phase4_study_guide.py) | [Source details](docs/phases/phase-04/Report_Source.md) | [Numerical evidence](docs/phases/phase-04/Data_and_Results.md) |
-| 5 | [export_phase5_approved_study_guide.py](src/v2/export_phase5_approved_study_guide.py) | [Source details](docs/phases/phase-05/Report_Source.md) | [Numerical evidence](docs/phases/phase-05/Data_and_Results.md) |
-| 6 | [export_phase6_approved_study_guide.py](src/v2/export_phase6_approved_study_guide.py) | [Source details](docs/phases/phase-06/Report_Source.md) | [Numerical evidence](docs/phases/phase-06/Data_and_Results.md) |
-| 7 | [export_phase7_approved_study_guide.py](src/v2/export_phase7_approved_study_guide.py) | [Source details](docs/phases/phase-07/Report_Source.md) | [Numerical evidence](docs/phases/phase-07/Data_and_Results.md) |
-| 8 | [export_phase8_study_guide.py](src/v2/export_phase8_study_guide.py) | [Source details](docs/phases/phase-08/Report_Source.md) | [Numerical evidence](docs/phases/phase-08/Data_and_Results.md) |
-| 9 | [build_guide.py](docs/phases/phase-09/report_source/build_guide.py) | [Source details](docs/phases/phase-09/Report_Source.md) | [Numerical evidence](docs/phases/phase-09/Data_and_Results.md) |
-| 10 | [build_phase10_report_v2.py](docs/phases/phase-10/report_source/build_phase10_report_v2.py) | [Source details](docs/phases/phase-10/Report_Source.md) | [Numerical evidence](docs/phases/phase-10/Data_and_Results.md) |
-| 11 | [main.tex](docs/phases/phase-11/report_source/main.tex) | [Source details](docs/phases/phase-11/Report_Source.md) | [Numerical evidence](docs/phases/phase-11/Data_and_Results.md) |
+| 1 | [export_phase1_study_guide.py](src/v2/export_phase1_study_guide.py) | [Generation code](docs/phases/phase-01/Report_Source.md) | [Raw data](docs/phases/phase-01/Data_and_Results.md) |
+| 2 | [export_phase2_study_guide.py](src/v2/export_phase2_study_guide.py) | [Generation code](docs/phases/phase-02/Report_Source.md) | [Raw data](docs/phases/phase-02/Data_and_Results.md) |
+| 3 | [export_phase3_study_guide.py](src/v2/export_phase3_study_guide.py) | [Generation code](docs/phases/phase-03/Report_Source.md) | [Raw data](docs/phases/phase-03/Data_and_Results.md) |
+| 4 | [export_phase4_study_guide.py](src/v2/export_phase4_study_guide.py) | [Generation code](docs/phases/phase-04/Report_Source.md) | [Raw data](docs/phases/phase-04/Data_and_Results.md) |
+| 5 | [export_phase5_approved_study_guide.py](src/v2/export_phase5_approved_study_guide.py) | [Generation code](docs/phases/phase-05/Report_Source.md) | [Raw data](docs/phases/phase-05/Data_and_Results.md) |
+| 6 | [export_phase6_approved_study_guide.py](src/v2/export_phase6_approved_study_guide.py) | [Generation code](docs/phases/phase-06/Report_Source.md) | [Raw data](docs/phases/phase-06/Data_and_Results.md) |
+| 7 | [export_phase7_approved_study_guide.py](src/v2/export_phase7_approved_study_guide.py) | [Generation code](docs/phases/phase-07/Report_Source.md) | [Raw data](docs/phases/phase-07/Data_and_Results.md) |
+| 8 | [export_phase8_study_guide.py](src/v2/export_phase8_study_guide.py) | [Generation code](docs/phases/phase-08/Report_Source.md) | [Raw data](docs/phases/phase-08/Data_and_Results.md) |
+| 9 | [build_guide.py](docs/phases/phase-09/report_source/build_guide.py) | [Generation code](docs/phases/phase-09/Report_Source.md) | [Raw data](docs/phases/phase-09/Data_and_Results.md) |
+| 10 | [build_phase10_report_v2.py](docs/phases/phase-10/report_source/build_phase10_report_v2.py) | [Generation code](docs/phases/phase-10/Report_Source.md) | [Raw data](docs/phases/phase-10/Data_and_Results.md) |
+| 11 | [main.tex](docs/phases/phase-11/report_source/main.tex) | [Generation code](docs/phases/phase-11/Report_Source.md) | [Raw data](docs/phases/phase-11/Data_and_Results.md) |
 
-## Report and figure script inventory
+## Supporting code and build requirements
 
 [Complete phase-specific source navigator](SOURCE_CODE.md) includes report builders, figure-generation scripts, chart helpers and archived variants, grouped by stage. [Exact report source manifest](docs/REPORT_SOURCE_MANIFEST.csv) and [complete source catalog](docs/SOURCE_INDEX.csv).
 

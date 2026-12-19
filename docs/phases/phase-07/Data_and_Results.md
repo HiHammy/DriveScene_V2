@@ -1,4 +1,4 @@
-# Phase 7 — Numerical evidence and data
+# Phase 7 — Raw data (numerical data, plot inputs and results)
 
 [Phase guide](README.md) · [All data](../../../DATA_AND_RESULTS.md)
 

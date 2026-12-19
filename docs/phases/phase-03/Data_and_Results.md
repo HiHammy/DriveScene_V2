@@ -1,4 +1,4 @@
-# Phase 3 — Numerical evidence and data
+# Phase 3 — Raw data (numerical data, plot inputs and results)
 
 [Phase guide](README.md) · [All data](../../../DATA_AND_RESULTS.md)
 

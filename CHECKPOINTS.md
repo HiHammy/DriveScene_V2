@@ -1,6 +1,16 @@
-# Historical development checkpoints
+# Archived Git versions
 
-Use **main** for the current organized DriveScene V2 research. The v2 branch is kept synchronized as a compatibility alias. Older work and audit branch tips are preserved under immutable-by-convention tags instead of cluttering the branch selector. Tags are snapshots, not phase guides.
+The purpose of this page is to preserve older **versions of the code in Git**, not to document which research phases are finished. A Git tag is a named reference to a past commit: it lets you view the repository as it existed when that version was saved. It is not a model-weight checkpoint, a separate phase report, or a claim that the algorithms passed their tests.
+
+Use **main** for the current organized project; the **v2** branch is kept synchronized as a compatibility alias. Start with the [current phase reports and guides](README.md#research-phases-and-reports) for all research material.
+
+## Why do the archived work branches stop at Phase 8?
+
+When the GitHub branches were cleaned up, the former remote work and audit branches for Phases 3–8 (and the former V1 publication branch) were saved as tags rather than left in the branch selector. This is a list of the branches that were archived at that time, not a complete phase-by-phase release history. Phase 1 and Phase 2 have no dedicated tags in this list. Phase 9 and Phase 10 development branches still exist on the local WSL workstation, but their historical tips are not published as tags. Phase 11 also has no dedicated historical tag in this list. Their organized reports, source navigators and selected evidence are available in the current main branch.
+
+The Phase 9 and 10 historical branches have separate local commit histories; this navigation update does not publish those histories or create new tags. A separate review would be needed before publishing them. No new tags are needed to access the finished phase documentation. Phase 12 is unfinished.
+
+## Previously archived GitHub branches
 
 | Former branch | Archived tag | Original commit |
 |---|---|---|

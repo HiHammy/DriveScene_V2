@@ -17,6 +17,10 @@ The working source paths are deliberately stable: moving these files would break
 | 11 | Cross-phase evidence synthesis | 56 | [Source and configurations](docs/phases/phase-11/Source_Code.md) |
 | 12 | Integration and reproducibility | 1 | [Source and configurations](docs/phases/phase-12/Source_Code.md) |
 
+## Where the files live
+
+The main algorithm implementations are in [src/v2](src/v2), experiment settings are in [configs/v2](configs/v2), and run or reproduction helpers are in [scripts](scripts). Use the phase links above to understand their roles before opening those folders directly.
+
 ## Shared and unclassified helpers
 
 Shared scripts may support multiple phases. Unclassified historical files are preserved here rather than guessed into a phase.
