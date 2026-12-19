@@ -1,6 +1,6 @@
 # DriveScene V2 - 2027
 
-[![Illustrated camera-to-scene perception pipeline](docs/assets/drivescene-banner.jpg)](VISUALS.md)
+[![Illustrated camera-to-scene perception pipeline](docs/assets/drivescene-banner.jpg)](docs/VISUALS.md)
 
 
 Independent camera-centric perception research by **Michael Arrant**. DriveScene explores segmentation, depth, occupancy, tracking, temporal memory, velocity, forecasting and uncertainty using BDD100K, nuScenes, CARLA and private real-world transfer recordings. It is a modular research project, **not a road-ready driving system or safety certification**.
@@ -19,11 +19,11 @@ DriveScene V2 was organized into four major research stages, followed by an unfi
 
 Start with a phase guide, then open its technical report. Phases 1–11 are documented research investigations; Phase 12 remains unfinished.
 
-Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minute lesson per phase.
+Start with the [structured study plan](docs/STUDY_PLAN.md) for a guided 15–30 minute lesson per phase.
 
 ## See DriveScene in action
 
-**[Visual galleries — screenshots and annotated videos by phase](VISUALS.md)**
+**[Visual galleries — screenshots and annotated videos by phase](docs/VISUALS.md)**
 
 ## Research phases and reports
 
@@ -44,23 +44,23 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 
 ## Find code, data and documentation
 
-Use the phase table above for individual research reports and explanations. The links below bring together supporting materials across all phases.
+Use the phase table above for individual research reports and explanations. The links below bring together supporting materials across all phases. [Browse all documentation](docs/README.md).
 
 | Research material | Location and purpose |
 |---|---|
-| Algorithm implementations, scripts and experiment settings | [Source code by phase](SOURCE_CODE.md) — explains what each file does and where its configuration lives. |
-| Experimental measurements, chart inputs and result tables | [Raw data (numerical data, plot inputs and results)](DATA_AND_RESULTS.md) — the numerical files behind the reports, not the original camera recordings or full datasets. |
-| Code used to create the PDFs and research figures | [PDF and figure generation code](REPORT_SOURCES.md) — Python, plotting scripts and LaTeX used to construct the reports. |
-| Repeat a calculation or learn what is needed to rerun an experiment | [How to reproduce results](REPRODUCIBILITY.md) — tested numerical checks and the requirements and limits of a full rerun. |
-| What is on GitHub and what remains on the research PC | [Files and data inventory](ARTIFACT_INVENTORY.md) — counts, storage sizes and what was verified. |
-| Why the phases are arranged in this order and what remains unfinished | [Research roadmap](ROADMAP.md) — the research progression, decisions and remaining integration work. |
+| Algorithm implementations, scripts and experiment settings | [Source code by phase](docs/SOURCE_CODE.md) — explains what each file does and where its configuration lives. |
+| Experimental measurements, chart inputs and result tables | [Raw data (numerical data, plot inputs and results)](docs/DATA_AND_RESULTS.md) — the numerical files behind the reports, not the original camera recordings or full datasets. |
+| Code used to create the PDFs and research figures | [PDF and figure generation code](docs/REPORT_SOURCES.md) — Python, plotting scripts and LaTeX used to construct the reports. |
+| Repeat a calculation or learn what is needed to rerun an experiment | [How to reproduce results](docs/REPRODUCIBILITY.md) — tested numerical checks and the requirements and limits of a full rerun. |
+| What is on GitHub and what remains on the research PC | [Files and data inventory](docs/ARTIFACT_INVENTORY.md) — counts, storage sizes and what was verified. |
+| Why the phases are arranged in this order and what remains unfinished | [Research roadmap](docs/ROADMAP.md) — the research progression, decisions and remaining integration work. |
 
 ### Older development files
 
 These are preserved for research history or compatibility, not required for reading the current reports.
 
 - [Archived research and utility scripts](archive/workstation_source/README.md) — older experiment helpers, data preparation, troubleshooting and figure-building scripts recovered from the research PC.
-- [Archived Git versions](CHECKPOINTS.md) — snapshots of former development branches; not a list of completed phases.
+- [Archived Git versions](docs/CHECKPOINTS.md) — snapshots of former development branches; not a list of completed phases.
 - [Older V2 files](docs/V2/README.md) — original protocols and result paths kept so existing scripts and references continue to work.
 - [DriveScene V1](https://github.com/HiHammy/DriveScene_V1) — the separate predecessor project.
 

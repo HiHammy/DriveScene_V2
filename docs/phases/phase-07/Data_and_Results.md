@@ -1,6 +1,6 @@
 # Phase 7 — Raw data (numerical data, plot inputs and results)
 
-[Phase guide](README.md) · [All data](../../../DATA_AND_RESULTS.md)
+[Phase guide](README.md) · [All data](../../DATA_AND_RESULTS.md)
 
 These are original compact numerical outputs, plot-input tables, per-frame/matched rows, calibration or protocol files retained from the experiments. They are not a complete raw sensor dataset; BDD100K/nuScenes/CARLA source inputs, full Tesla recordings, full caches and checkpoint archives are not duplicated here. A value in an archived file is not an independent validation claim.
 

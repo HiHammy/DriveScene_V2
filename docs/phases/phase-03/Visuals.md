@@ -1,6 +1,6 @@
 # Phase 3 — Occupancy evidence: visual gallery
 
-[Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
+[Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** build a map of what the car sees from above. Camera detections, road/lane segmentation and metric depth are three inputs to **one predicted occupancy map**. A sparse reference map is a separate evaluation source, not a fourth model input.
 

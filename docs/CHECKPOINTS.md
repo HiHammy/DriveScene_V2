@@ -2,7 +2,7 @@
 
 The purpose of this page is to preserve older **versions of the code in Git**, not to document which research phases are finished. A Git tag is a named reference to a past commit: it lets you view the repository as it existed when that version was saved. It is not a model-weight checkpoint, a separate phase report, or a claim that the algorithms passed their tests.
 
-Use **main** for the current organized project; the **v2** branch is kept synchronized as a compatibility alias. Start with the [current phase reports and guides](README.md#research-phases-and-reports) for all research material.
+Use **main** for the current organized project; the **v2** branch is kept synchronized as a compatibility alias. Start with the [current phase reports and guides](../README.md#research-phases-and-reports) for all research material.
 
 ## Why do the archived work branches stop at Phase 8?
 

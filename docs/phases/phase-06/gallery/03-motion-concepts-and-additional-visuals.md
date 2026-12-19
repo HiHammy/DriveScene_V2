@@ -1,6 +1,6 @@
 # Phase 6 — Motion concepts and additional visuals
 
-[Back to phase gallery](../Visuals.md) · [All phases](../../../../VISUALS.md)
+[Back to phase gallery](../Visuals.md) · [All phases](../../../VISUALS.md)
 
 Archived evidence. Every image is separately clickable; filenames/IDs follow the original analysis. These are selected viewing copies, not newly measured results.
 

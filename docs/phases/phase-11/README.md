@@ -25,7 +25,7 @@
 - [Source code](Source_Code.md) — file-by-file purpose, interface and research roles.
 - [Raw data (numerical data, plot inputs and results)](Data_and_Results.md) — saved experimental measurements and plot inputs; raw sensor recordings are not included.
 - [Experiment comparison summary](../phase-11/evidence/selected_controlled_ablation_register.csv) — selected controlled comparisons from across the research phases; aggregate results, not separate raw trials.
-- [Portable arithmetic replay](../../../REPRODUCIBILITY.md)
+- [Portable arithmetic replay](../../REPRODUCIBILITY.md)
 
 - [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.
 

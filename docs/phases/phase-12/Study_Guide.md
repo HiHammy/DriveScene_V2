@@ -22,7 +22,7 @@ Use predeclared reproducibility tolerances. Exact hashes are appropriate for fro
 
 ## Preparation exercise (3 min)
 
-The [portable AB08 summary replay](../../../REPRODUCIBILITY.md) is a bounded example: read a selected aggregate register, recompute the before/after difference, verify the frozen 2% rule. It ran in a fresh exported repository in the previous packaging work. It is **not** raw-cell reconstruction, actual perception inference, or Phase 12 end-to-end qualification.
+The [portable AB08 summary replay](../../REPRODUCIBILITY.md) is a bounded example: read a selected aggregate register, recompute the before/after difference, verify the frozen 2% rule. It ran in a fresh exported repository in the previous packaging work. It is **not** raw-cell reconstruction, actual perception inference, or Phase 12 end-to-end qualification.
 
 Design a future clean test: choose one frozen input cohort, one model checkpoint, one config, a documented command, outputs, and expected checks. State which stages are reproduced and which are replayed. Explain why one good report is not road-ready evidence.
 
@@ -46,5 +46,5 @@ Design a future clean test: choose one frozen input cohort, one model checkpoint
 
 - [Phase 11 research gaps](../phase-11/Technical_Report.pdf#page=46).
 - [Phase 10 timing scope](../phase-10/Technical_Report.pdf#page=78).
-- [V2 reproducibility instructions](../../../REPRODUCIBILITY.md).
+- [V2 reproducibility instructions](../../REPRODUCIBILITY.md).
 - [Phase 12 status](README.md): no final PDF is claimed.

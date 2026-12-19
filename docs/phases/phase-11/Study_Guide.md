@@ -71,4 +71,4 @@ An architecture decision names the component kept for *research*, the rejected a
 - [Report pp. 39–43](Technical_Report.pdf#page=39): failure-evidence register and exact error decomposition.
 - [Report pp. 44–47](Technical_Report.pdf#page=44): robustness, decision register and gaps.
 - [Individual evidence appendix](Technical_Report.pdf#page=48): figure plates.
-- [Figure index](Figure_Index.csv), [selected comparison register](evidence/selected_controlled_ablation_register.csv), [architecture register](evidence/architecture_decision_register.csv), [portable replay](../../../REPRODUCIBILITY.md).
+- [Figure index](Figure_Index.csv), [selected comparison register](evidence/selected_controlled_ablation_register.csv), [architecture register](evidence/architecture_decision_register.csv), [portable replay](../../REPRODUCIBILITY.md).

@@ -14,6 +14,6 @@ This folder preserves **older Python, PowerShell and other research helpers copi
 
 ## Should I run these?
 
-Generally, no. Some scripts have machine-specific paths, obsolete APIs, incomplete tests or destructive maintenance operations. Start from [the current source code index](../../SOURCE_CODE.md) and phase guides instead. Only run an archived script after checking exactly what it does.
+Generally, no. Some scripts have machine-specific paths, obsolete APIs, incomplete tests or destructive maintenance operations. Start from [the current source code index](../../docs/SOURCE_CODE.md) and phase guides instead. Only run an archived script after checking exactly what it does.
 
 The [file inventory](MANIFEST.csv) records the original workstation-relative paths and exact file-content identifiers. No bulk recordings, datasets, checkpoint weights or generated media are added here.

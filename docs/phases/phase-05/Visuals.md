@@ -1,6 +1,6 @@
 # Phase 5 — Persistent state: visual gallery
 
-[Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
+[Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** if a tracked car is not observed for a moment, the world model needs a way to remember where it might be without pretending it is still directly measured. Phase 5 keeps current observations separate from time-limited memory hypotheses.
 

@@ -1,6 +1,6 @@
 # Phase 1 — Semantic perception: visual gallery
 
-[Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
+[Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** from an ordinary camera photo, identify the drivable road region and thin lane markings. The model predicts a class for each pixel.
 

@@ -16,4 +16,4 @@ The original code and configs are research scripts, some with workstation-specif
 
 ## Check 45 additional Phase 11 comparisons
 
-[Self-contained sufficient-statistics bundle](docs/V2/phase11_A_preliminary/portable_metric_reproduction/README.md). A fresh-folder run on the Windows WSL workstation passed all 45 contrasts / 315 scalar comparisons. It is a numerical replay, not a full pipeline reproduction.
+[Self-contained sufficient-statistics bundle](V2/phase11_A_preliminary/portable_metric_reproduction/README.md). A fresh-folder run on the Windows WSL workstation passed all 45 contrasts / 315 scalar comparisons. It is a numerical replay, not a full pipeline reproduction.

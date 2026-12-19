@@ -1,6 +1,6 @@
 # Phase 2 — Source code and configuration
 
-[Phase guide](README.md) · [All phase code](../../../SOURCE_CODE.md) · [Data and results](Data_and_Results.md) · [Editable reports](Report_Source.md)
+[Phase guide](README.md) · [All phase code](../../SOURCE_CODE.md) · [Data and results](Data_and_Results.md) · [Editable reports](Report_Source.md)
 
 ## How these files fit together
 
@@ -82,4 +82,4 @@ The roles below are an index, not an execution order. Start with the research gu
 
 ## Common helpers
 
-[Shared source and configuration](../../../SOURCE_CODE.md#shared-and-unclassified-helpers).
+[Shared source and configuration](../../SOURCE_CODE.md#shared-and-unclassified-helpers).

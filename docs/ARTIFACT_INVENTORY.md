@@ -6,8 +6,8 @@ This page answers three questions: **What did we put on GitHub? What remains on 
 
 - [Visual gallery](VISUALS.md) — individual screenshots and selected annotated videos.
 - [PDF and figure generation code](REPORT_SOURCES.md) — scripts used to create the research documents and plots.
-- [Archived research and utility scripts](archive/workstation_source/README.md) — older data preparation, experiment, plotting and troubleshooting helpers.
-- [Report verification index](docs/REPORT_INDEX.csv) — all eleven original PDFs, byte-verified.
+- [Archived research and utility scripts](../archive/workstation_source/README.md) — older data preparation, experiment, plotting and troubleshooting helpers.
+- [Report verification index](REPORT_INDEX.csv) — all eleven original PDFs, byte-verified.
 
 ## Source code: what was checked
 
@@ -49,7 +49,7 @@ All 11 original phase reports were opened and SHA-256 matched against the local 
 ## Additional images and numerical files added to GitHub
 
 - **1,015 separately indexed gallery images** and nine annotated videos; complete Phase 10 and 11 atlas coverage by source entry. Gallery JPEG viewing copies are not byte-identical originals.
-- **785** numeric source records, **705** distinct repository data paths, **509** newly staged files (268.78 MB stored). Includes plot tables and row-level derived experimental evidence. [Data navigation](DATA_AND_RESULTS.md) and [provenance ledger](docs/DATA_MANIFEST.csv).
+- **785** numeric source records, **705** distinct repository data paths, **509** newly staged files (268.78 MB stored). Includes plot tables and row-level derived experimental evidence. [Data navigation](DATA_AND_RESULTS.md) and [provenance ledger](DATA_MANIFEST.csv).
 - Windows inventory totals remain gross logical bytes and include copied/repeated files. Source recordings, raw corpus and full caches are not backed up by Git.
 
 ## Gallery readability update

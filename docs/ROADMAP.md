@@ -1,6 +1,6 @@
 # Research roadmap
 
-This is the **technical progression of DriveScene V2**: the question each phase was designed to answer, how it builds on the earlier phases, and what decision the evidence supported. It is a retrospective outline plus the remaining integration work, not a calendar or a promise that every candidate was successful. For measurements, experiments, code and limitations, open the [individual phase guides](README.md#research-phases-and-reports). A retained research method is a baseline selected for further research; it does not imply road-ready performance. A candidate that was not promoted remains experimental rather than replacing the baseline.
+This is the **technical progression of DriveScene V2**: the question each phase was designed to answer, how it builds on the earlier phases, and what decision the evidence supported. It is a retrospective outline plus the remaining integration work, not a calendar or a promise that every candidate was successful. For measurements, experiments, code and limitations, open the [individual phase guides](../README.md#research-phases-and-reports). A retained research method is a baseline selected for further research; it does not imply road-ready performance. A candidate that was not promoted remains experimental rather than replacing the baseline.
 
 ## Phases 1–8 — Develop the individual algorithms
 

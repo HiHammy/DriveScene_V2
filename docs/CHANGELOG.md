@@ -20,3 +20,8 @@ Restored full original Phase 9–11 PDFs; checked all 11 against local originals
 ## 2026-12-19 — Phase research navigation and expanded evidence
 
 Reorganized the front page around algorithm development, simulation, real-world transfer and research synthesis; added a conceptual banner, phase-specific code/data navigators, expanded figure collections, numerical source evidence, and checkpoint tags.
+
+
+## 2026-12-19 — Root documentation organization
+
+Moved cross-phase navigation files under docs/, updated repository-relative links and the gallery maintenance script, and retained all phase/source/data/configuration paths. The root README remains the main entry point; [documentation index](README.md) collects the relocated pages. No experiment or report was rerun or altered.

@@ -1,6 +1,6 @@
 # Phase 4 — Source code and configuration
 
-[Phase guide](README.md) · [All phase code](../../../SOURCE_CODE.md) · [Data and results](Data_and_Results.md) · [Editable reports](Report_Source.md)
+[Phase guide](README.md) · [All phase code](../../SOURCE_CODE.md) · [Data and results](Data_and_Results.md) · [Editable reports](Report_Source.md)
 
 ## How these files fit together
 
@@ -159,4 +159,4 @@ These are not the canonical run entry points. They are preserved for traceabilit
 
 ## Common helpers
 
-[Shared source and configuration](../../../SOURCE_CODE.md#shared-and-unclassified-helpers).
+[Shared source and configuration](../../SOURCE_CODE.md#shared-and-unclassified-helpers).
