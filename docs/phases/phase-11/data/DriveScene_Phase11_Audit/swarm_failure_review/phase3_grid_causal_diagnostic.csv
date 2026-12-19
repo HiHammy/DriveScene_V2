@@ -1,0 +1,7 @@
+review_id,scene,token,reference_occupied,baseline_false_free,false_free_with_repeat,unsafe_free_with_repeated_support,false_free_removed,baseline_reference_free,baseline_free_tp,repeat_free_tp,false_free_no_occ_surface_support,false_free_first_time_only
+R001_P3_scene-0630,scene-0630,6a808b09e5f34d33ba1de76cc8dab423,20,20,0,0,20,178,94,0,20,20
+R002_P3_scene-1064,scene-1064,1f73768be216451fa02caa38b04a62b3,21,17,14,14,3,242,68,58,17,3
+R003_P3_scene-0102,scene-0102,bf5592d0c9e54957a9a3c627013ae32d,26,17,8,8,9,232,231,216,17,9
+R004_P3_scene-0562,scene-0562,56b65b676c4a4afba934a7dabb979add,382,88,50,50,38,200,172,162,88,38
+R005_P3_scene-1068,scene-1068,cd4fdfb5d1954149a00bad84e479b014,205,31,2,2,29,165,102,76,31,29
+R006_P3_scene-0268,scene-0268,91cc3d4e0df748fd8f7b2955fa4b549c,179,18,10,10,8,282,112,104,18,8

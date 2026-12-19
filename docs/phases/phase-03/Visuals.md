@@ -23,3 +23,16 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 ## Annotated video
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
+
+## Expanded figure collections
+
+**66 separate archived figures** in the categorized collections below (some are the preview figures above). Click a collection and then any individual figure. The full-resolution originals remain in their phase archive.
+
+| Collection | Figures |
+|---|---:|
+| [Measured occupancy case reviews](gallery/01-measured-occupancy-case-reviews.md) | 5 |
+| [Quantitative plots](gallery/02-quantitative-plots.md) | 16 |
+| [Occupancy geometry concepts](gallery/03-occupancy-geometry-concepts.md) | 15 |
+| [Independent validation cases](gallery/04-independent-validation-cases.md) | 18 |
+| [Expanded diagnostic cases](gallery/05-expanded-diagnostic-cases.md) | 12 |
+

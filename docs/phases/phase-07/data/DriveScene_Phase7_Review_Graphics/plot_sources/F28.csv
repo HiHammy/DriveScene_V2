@@ -1,0 +1,4 @@
+model,parameters
+MLP,5554
+GRU,10834
+LSTM,12082

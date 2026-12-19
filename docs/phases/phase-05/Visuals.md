@@ -23,3 +23,16 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 ## Annotated video
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
+
+## Expanded figure collections
+
+**64 separate archived figures** in the categorized collections below (some are the preview figures above). Click a collection and then any individual figure. The full-resolution originals remain in their phase archive.
+
+| Collection | Figures |
+|---|---:|
+| [Measured memory cases](gallery/01-measured-memory-cases.md) | 9 |
+| [Measured temporal-memory plots](gallery/02-measured-temporal-memory-plots.md) | 11 |
+| [Review figures — part 1](gallery/03-review-figures-01.md) | 24 |
+| [Review figures — part 2](gallery/03-review-figures-02.md) | 4 |
+| [Additional concepts and diagrams](gallery/04-additional-concepts-and-diagrams.md) | 16 |
+

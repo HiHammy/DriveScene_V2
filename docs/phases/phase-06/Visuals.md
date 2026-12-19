@@ -19,3 +19,15 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 ## Annotated video
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
+
+## Expanded figure collections
+
+**65 separate archived figures** in the categorized collections below (some are the preview figures above). Click a collection and then any individual figure. The full-resolution originals remain in their phase archive.
+
+| Collection | Figures |
+|---|---:|
+| [Measured motion overlays](gallery/01-measured-motion-overlays.md) | 9 |
+| [Velocity results and diagrams — part 1](gallery/02-velocity-results-and-diagrams-01.md) | 24 |
+| [Velocity results and diagrams — part 2](gallery/02-velocity-results-and-diagrams-02.md) | 23 |
+| [Motion concepts and additional visuals](gallery/03-motion-concepts-and-additional-visuals.md) | 9 |
+

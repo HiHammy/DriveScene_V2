@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "snapshot_files": 1003,
+  "snapshot_bytes": 366581599,
+  "snapshot_sha256": "0b54d8b0ce8d1fc46850cfd43731f2947a2a8d8671ac6620b384035af933bc7e",
+  "selected_sources_rehashed": 30,
+  "verified": {
+    "clips": 30,
+    "frames": 1500,
+    "video_decoded_frames": 1500,
+    "det_rows": 11634,
+    "track_rows": 11431,
+    "embedding_vectors": 11634,
+    "semantic_mask_frames": 1500
+  },
+  "scope": "Snapshot of Phase10 generated run/evidence/scripts, not full 420-file decrypted archives. Selected original front sources independently SHA256 matched. All 30 overlay videos decoded, all masks/embeddings and track-to-detection keys checked. Mutable heartbeat and current audit logs excluded. Not an off-device backup or evidence of accuracy."
+}

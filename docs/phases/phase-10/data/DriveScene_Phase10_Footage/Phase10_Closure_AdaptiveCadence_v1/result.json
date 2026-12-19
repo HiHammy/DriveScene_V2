@@ -1,0 +1,83 @@
+{
+  "status": "COMPLETE",
+  "clips": 73,
+  "eval_clips": 65,
+  "timing_plan": [
+    {
+      "clip": "P10_C050",
+      "group": "candidate_drive_02",
+      "stratum": "low",
+      "score": 0.43815624999999997,
+      "warmup": 8,
+      "timed": 48,
+      "repeats": 2
+    },
+    {
+      "clip": "P10_C018",
+      "group": "candidate_drive_02",
+      "stratum": "high",
+      "score": 22.046497159090908,
+      "warmup": 8,
+      "timed": 48,
+      "repeats": 2
+    },
+    {
+      "clip": "P10_C082",
+      "group": "candidate_drive_03",
+      "stratum": "low",
+      "score": 0.34513920454545455,
+      "warmup": 8,
+      "timed": 48,
+      "repeats": 2
+    },
+    {
+      "clip": "P10_C078",
+      "group": "candidate_drive_03",
+      "stratum": "high",
+      "score": 15.921185606060604,
+      "warmup": 8,
+      "timed": 48,
+      "repeats": 2
+    }
+  ],
+  "threshold": 5.087760416666667,
+  "gate": {
+    "D8": {
+      "pass_development_proxy_and_scoped_timing": false,
+      "loss_vs_D8_pp": 0.0,
+      "measurement_reduction_pct": 0.0,
+      "measured_scoped_saving_pct": 0.0
+    },
+    "D6": {
+      "pass_development_proxy_and_scoped_timing": false,
+      "loss_vs_D8_pp": 2.40359862341815,
+      "measurement_reduction_pct": 25.028935185185187,
+      "measured_scoped_saving_pct": 4.6631066800333905
+    },
+    "D4": {
+      "pass_development_proxy_and_scoped_timing": false,
+      "loss_vs_D8_pp": 5.4683901037856,
+      "measurement_reduction_pct": 49.96463477366255,
+      "measured_scoped_saving_pct": 8.768582404822578
+    },
+    "A4to8": {
+      "pass_development_proxy_and_scoped_timing": false,
+      "loss_vs_D8_pp": 2.273527897460911,
+      "measurement_reduction_pct": 29.09593621399177,
+      "measured_scoped_saving_pct": 5.67114485529453
+    }
+  },
+  "hashes": {
+    "protocol.json": "268fa35266786b94528ee15f64f0e746a792bc664bb40476e2e6fbec26d1897d",
+    "schedule_frozen.json": "c1f53cd40619fb95f4b5b4bd2566d68dfc1edf581692904599e657708e6fee27",
+    "proxy_summary.csv": "75e0cb6b3140f2a13d327398ac09e0176c037c7f807227999c420e6d4d281d5b",
+    "proxy_per_clip.csv": "71084eb7b6fe07884f6fa5ec436500fce6266b88ad5a4ab6f7abec7d09b371a0",
+    "replay_result.json": "6ff3838b36610bb2a2ee23373f30cd2b21c3f2b1e3b059c28c596d879cf2c49d",
+    "timing_environment.json": "6f5725d229a4375c6368836842f530ff53ad64f02134cce6f0521e1ff69642b4",
+    "timing_runs.csv": "fa6f4ebf2583e94eacb2a8ca0629219a3b18b56227dcfa10b7998654525d9001",
+    "timing_frames.csv": "14f1c37360d343ddf307d59d74d4b0a64a2c177ae311db1da388c0f45fa4742a",
+    "timing_summary.csv": "5a912e3337dd51f542e1d1d28e52d01706f8aa308a469e4c6830ebc63087aac0",
+    "adaptive_cadence.png": "dad5e64ab4fc3c568330c7dc837555c8300bfd937e86f1c3bdf4cf63a4563a5d"
+  },
+  "limits": "Dense detector proxy from previously used development drives; not independent. Actual timing of scoped compute only; not full original end-to-end pipeline. No model promotion or physical safety accuracy."
+}

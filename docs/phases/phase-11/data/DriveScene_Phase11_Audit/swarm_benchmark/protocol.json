@@ -1,0 +1,54 @@
+{
+  "status": "FROZEN_BEFORE_TIMING",
+  "benchmark_scope": "Resident-memory offline forecast stage, single CPU thread. All variants output six 2D future positions per window. Identical pre-sliced archived input cases; cv_kf consumes archived KF state, cv_hgb includes velocity prediction, direct includes horizon broadcast, neural includes feature normalization and world-coordinate output. Excludes model load/disk, perception, depth, tracking, feature construction, batching/queue and scoring; no end-to-end fps claim.",
+  "methods": [
+    "hold",
+    "cv_kf",
+    "cv_hgb",
+    "mlp",
+    "gru",
+    "lstm",
+    "direct"
+  ],
+  "batch_sizes": [
+    1,
+    128
+  ],
+  "blocks": 6,
+  "repeats_per_block": 6,
+  "warmups_per_method_size": 3,
+  "order": "Cyclic Latin-style rotation and alternating reverse across repeat blocks; each method at each repeat uses identical windows.",
+  "sample_rule": "For B=1, six equally spaced archival rows, for B=128, floor(i*N/128)+block index; six disjoint blocks sampled across full archived 58 scenes, no labels used for selection.",
+  "timing": "perf_counter_ns and process_time_ns per invocation, after warmup; no output comparison in timed interval.",
+  "contended_rule": "For each group median CPU/wall fraction must be >=0.90 and >=80% of intervals must be >=0.80. If failed no reliable wall-clock claim; retain rows and flag for rerun. The foreground job was CAPTURE before benchmarking; not an idle machine certification.",
+  "parity_tolerance": {
+    "rtol": 0,
+    "atol_m": 0.0001
+  },
+  "cpu": "Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "logical_cpu": 0,
+  "nice": 10,
+  "torch": "2.5.0+cu121",
+  "numpy": "1.26.4",
+  "sklearn": "1.7.2",
+  "joblib": "1.5.3",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "threads": 1,
+  "selection_sha256": "4e2968cd08e47a6b94848490f1c04f6c545a220c2e4f6709c675b181b673899a",
+  "archive_summary_sha256": "0f05063579ba075a510349dc246135bb54bdee589599a928150deb3d34a5f7d7",
+  "source_sha256": "2cfd763b50837f0d7f9ac1f3c0bcea0eb746b09af0d9c2171964eef6b743ff5e",
+  "inputs_sha256": {
+    "trajectory.npz": "f12626e77318e193b1af4a53881d15a26c65b2aebaf47eceaeea34c1fecfc18a",
+    "velocity.npz": "20e417d2cdde531e9e7550ab07aebe4edde772fe2b00a15d97110c37f44f85ff",
+    "trajectory_index.csv": "f24c031f7f2fbadee0479128d9acb5595249292be9a8b2971e204c02aee86d52"
+  },
+  "confirmed_model_hashes": {
+    "mlp_194.pt": "06c5dd5e56bf2ffa76bff50ac1a34053789ef15428b3d5adbffc986f0751bd5a",
+    "lstm_194.pt": "bcc31bd164ffc6d0f62234e1cebfef25b25e43f89f7549cb8ce0c977451e1ebf",
+    "gru_194.pt": "0c6dfbe950ec765190cba7c2dcc085abab6c4cce7ec794b20f3692f9da3e9110",
+    "residual_194.joblib": "96be60b329018ee106daae6c80e46d6f8447f9ac2804db488bb893eceaf8a09c",
+    "velocity_194.joblib": "ebe86b15c292220e38d3e0d09bd58c8fac6a273d4431f2e5fa510ab2357b40dd",
+    "direct_194.joblib": "749276ff91891cedfdf87ec2686455bb7589074527f003ce0aa6f9392d0a2c6d"
+  }
+}

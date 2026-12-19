@@ -2,20 +2,20 @@
 
 Representative **archived research outputs**, not new experiments or evidence of road readiness. Better and worse cases are retained. Click any phase for individual screenshots and available annotated videos.
 
-| Phase | Demonstration | Gallery |
-|---:|---|---|
-| 1 | Semantic perception | [Open gallery](docs/phases/phase-01/Visuals.md) |
-| 2 | Metric geometry and depth | [Open gallery](docs/phases/phase-02/Visuals.md) |
-| 3 | Occupancy evidence | [Open gallery](docs/phases/phase-03/Visuals.md) |
-| 4 | Temporal object tracking | [Open gallery](docs/phases/phase-04/Visuals.md) |
-| 5 | Persistent state | [Open gallery](docs/phases/phase-05/Visuals.md) |
-| 6 | Causal velocity | [Open gallery](docs/phases/phase-06/Visuals.md) |
-| 7 | Future trajectories | [Open gallery](docs/phases/phase-07/Visuals.md) |
-| 8 | Uncertainty regions | [Open gallery](docs/phases/phase-08/Visuals.md) |
-| 9 | Simulation transfer | [Open gallery](docs/phases/phase-09/Visuals.md) |
-| 10 | Real-world transfer | [Open gallery](docs/phases/phase-10/Visuals.md) |
-| 11 | Cross-phase evidence synthesis | [Open gallery](docs/phases/phase-11/Visuals.md) |
-| 12 | Integration and reproducibility | [Open gallery](docs/phases/phase-12/Visuals.md) |
+| Phase | Demonstration | Figures in collections | Gallery |
+|---:|---|---:|---|
+| 1 | Semantic perception | 43 | [Open gallery](docs/phases/phase-01/Visuals.md) |
+| 2 | Metric geometry and depth | 61 | [Open gallery](docs/phases/phase-02/Visuals.md) |
+| 3 | Occupancy evidence | 66 | [Open gallery](docs/phases/phase-03/Visuals.md) |
+| 4 | Temporal object tracking | 99 | [Open gallery](docs/phases/phase-04/Visuals.md) |
+| 5 | Persistent state | 64 | [Open gallery](docs/phases/phase-05/Visuals.md) |
+| 6 | Causal velocity | 65 | [Open gallery](docs/phases/phase-06/Visuals.md) |
+| 7 | Future trajectories | 54 | [Open gallery](docs/phases/phase-07/Visuals.md) |
+| 8 | Uncertainty regions | 58 | [Open gallery](docs/phases/phase-08/Visuals.md) |
+| 9 | Simulation transfer | 99 | [Open gallery](docs/phases/phase-09/Visuals.md) |
+| 10 | Real-world transfer | 277 | [Open gallery](docs/phases/phase-10/Visuals.md) |
+| 11 | Cross-phase evidence synthesis | 127 | [Open gallery](docs/phases/phase-11/Visuals.md) |
+| 12 | Integration and reproducibility | 0 | [Open gallery](docs/phases/phase-12/Visuals.md) |
 
 ## Preview
 

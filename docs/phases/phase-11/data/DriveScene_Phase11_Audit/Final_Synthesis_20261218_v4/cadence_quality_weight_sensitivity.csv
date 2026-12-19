@@ -1,0 +1,10 @@
+arm,group,clips,references,pooled_loss_pp,equal_clip_loss_pp,clips_with_nonzero_reference,clips_without_reference,clips_loss_over_2pp,scope
+A4to8,ALL,65,147612,2.273527897460911,2.073407480372785,64,1,31,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+A4to8,candidate_drive_02,25,50525,3.0064324591786242,2.3521760857816365,24,1,14,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+A4to8,candidate_drive_03,40,97087,1.892117379257779,1.9061463171274746,40,0,17,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+D4,ALL,65,147612,5.4683901037856,7.831752417158823,64,1,46,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+D4,candidate_drive_02,25,50525,6.636318654131618,11.322987511619685,24,1,21,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+D4,candidate_drive_03,40,97087,4.8605889562969296,5.737011360482306,40,0,25,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+D6,ALL,65,147612,2.40359862341815,4.2028387360123025,64,1,38,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+D6,candidate_drive_02,25,50525,3.046016823354775,7.202401656629789,24,1,19,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only
+D6,candidate_drive_03,40,97087,2.0692780701844735,2.4031009836418114,40,0,19,2pp gate applies to pooled eval cohort; per-clip exceedance is descriptive only

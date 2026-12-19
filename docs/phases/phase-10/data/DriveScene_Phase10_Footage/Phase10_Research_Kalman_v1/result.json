@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "clips": 73,
+  "frames": 34929,
+  "residual_values": 298712,
+  "max_residual_diff": 0.0,
+  "fixed_state_checks": 252420,
+  "max_fixed_state_diff": 0.0,
+  "summary_sha": "0d1b3b5d7f2b25af97c6291cef3960dcee8a521d3d8bf322a85bef8188cfdc90"
+}

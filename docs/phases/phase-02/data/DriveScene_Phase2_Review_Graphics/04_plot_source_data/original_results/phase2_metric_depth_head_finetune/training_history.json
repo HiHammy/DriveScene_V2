@@ -1,0 +1,291 @@
+{
+  "configuration": {
+    "epochs": 3,
+    "head_lr": 5e-05,
+    "weight_decay": 0.01,
+    "global_loss_weight": 0.5,
+    "balanced_loss_weight": 0.5,
+    "encoder_frozen": true,
+    "final_holdout_scenes_touched": 0
+  },
+  "baseline": {
+    "overall": {
+      "count": 244639,
+      "mae_m": 6.015164118085133,
+      "median_ae_m": 3.768024444580078,
+      "rmse_m": 8.43896408502087,
+      "mean_relative_error": 0.42377552211398967,
+      "delta1": 0.1986886800551016
+    },
+    "depth_bins": [
+      {
+        "min_depth_m": 1.0,
+        "max_depth_m": 10.0,
+        "count": 107496,
+        "mae_m": 3.2158825639755926,
+        "median_ae_m": 2.772441864013672,
+        "rmse_m": 3.815066951410658,
+        "mean_relative_error": 0.4784914297480478,
+        "delta1": 0.016233162164173552
+      },
+      {
+        "min_depth_m": 10.0,
+        "max_depth_m": 20.0,
+        "count": 67638,
+        "mae_m": 6.700527549702932,
+        "median_ae_m": 4.877482891082764,
+        "rmse_m": 8.521683541845348,
+        "mean_relative_error": 0.4769480790910997,
+        "delta1": 0.1487773145273367
+      },
+      {
+        "min_depth_m": 20.0,
+        "max_depth_m": 40.0,
+        "count": 45904,
+        "mae_m": 8.87540228929242,
+        "median_ae_m": 6.410250663757324,
+        "rmse_m": 11.435353122361425,
+        "mean_relative_error": 0.3270045584837047,
+        "delta1": 0.4966233879400488
+      },
+      {
+        "min_depth_m": 40.0,
+        "max_depth_m": 60.0,
+        "count": 17708,
+        "mae_m": 10.082153630951389,
+        "median_ae_m": 8.29587173461914,
+        "rmse_m": 12.878776869654788,
+        "mean_relative_error": 0.20877655016501914,
+        "delta1": 0.6109667946690761
+      },
+      {
+        "min_depth_m": 60.0,
+        "max_depth_m": 80.0,
+        "count": 5893,
+        "mae_m": 14.710282877267126,
+        "median_ae_m": 12.58285903930664,
+        "rmse_m": 18.450087171191768,
+        "mean_relative_error": 0.21524837022335203,
+        "delta1": 0.540132360427626
+      }
+    ]
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "training": {
+        "total_loss": 0.2535678465689017,
+        "global_silog": 0.25112174636076307,
+        "balanced_silog": 0.256013945052939,
+        "runtime_seconds": 40.03324294090271
+      },
+      "validation": {
+        "overall": {
+          "count": 244639,
+          "mae_m": 3.709234629908293,
+          "median_ae_m": 1.1477184295654297,
+          "rmse_m": 7.230560615752147,
+          "mean_relative_error": 0.1955958711060686,
+          "delta1": 0.8050229113101345
+        },
+        "depth_bins": [
+          {
+            "min_depth_m": 1.0,
+            "max_depth_m": 10.0,
+            "count": 107496,
+            "mae_m": 1.1171862385857094,
+            "median_ae_m": 0.7719850540161133,
+            "rmse_m": 2.1428910656094544,
+            "mean_relative_error": 0.16089768522368247,
+            "delta1": 0.9212714891716901
+          },
+          {
+            "min_depth_m": 10.0,
+            "max_depth_m": 20.0,
+            "count": 67638,
+            "mae_m": 3.0679195531739456,
+            "median_ae_m": 1.443162441253662,
+            "rmse_m": 6.036601921016446,
+            "mean_relative_error": 0.21363854464306103,
+            "delta1": 0.7966231999763447
+          },
+          {
+            "min_depth_m": 20.0,
+            "max_depth_m": 40.0,
+            "count": 45904,
+            "mae_m": 6.822027042928827,
+            "median_ae_m": 3.8223485946655273,
+            "rmse_m": 10.211309437590915,
+            "mean_relative_error": 0.24196334874786501,
+            "delta1": 0.6533853258975253
+          },
+          {
+            "min_depth_m": 40.0,
+            "max_depth_m": 60.0,
+            "count": 17708,
+            "mae_m": 10.1415774826005,
+            "median_ae_m": 8.003437042236328,
+            "rmse_m": 13.008779945660102,
+            "mean_relative_error": 0.2105735173140672,
+            "delta1": 0.6114185678789248
+          },
+          {
+            "min_depth_m": 60.0,
+            "max_depth_m": 80.0,
+            "count": 5893,
+            "mae_m": 14.776357126260237,
+            "median_ae_m": 12.424640655517578,
+            "rmse_m": 18.64419569083713,
+            "mean_relative_error": 0.21525800994835798,
+            "delta1": 0.5438656032581028
+          }
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "training": {
+        "total_loss": 0.2104271438034359,
+        "global_silog": 0.20739752679201198,
+        "balanced_silog": 0.21345676221569215,
+        "runtime_seconds": 38.45059108734131
+      },
+      "validation": {
+        "overall": {
+          "count": 244639,
+          "mae_m": 3.311570230763033,
+          "median_ae_m": 0.6217489242553711,
+          "rmse_m": 6.945081163505389,
+          "mean_relative_error": 0.14837621243030927,
+          "delta1": 0.8184794738369597
+        },
+        "depth_bins": [
+          {
+            "min_depth_m": 1.0,
+            "max_depth_m": 10.0,
+            "count": 107496,
+            "mae_m": 0.6320037407991991,
+            "median_ae_m": 0.15830111503601074,
+            "rmse_m": 2.0021873775027186,
+            "mean_relative_error": 0.08681860306816919,
+            "delta1": 0.9328719208156583
+          },
+          {
+            "min_depth_m": 10.0,
+            "max_depth_m": 20.0,
+            "count": 67638,
+            "mae_m": 2.569984431918049,
+            "median_ae_m": 0.9296798706054688,
+            "rmse_m": 5.350460063450093,
+            "mean_relative_error": 0.1779926418136242,
+            "delta1": 0.8231911055915314
+          },
+          {
+            "min_depth_m": 20.0,
+            "max_depth_m": 40.0,
+            "count": 45904,
+            "mae_m": 5.8105143004175925,
+            "median_ae_m": 3.469827651977539,
+            "rmse_m": 8.490165618364896,
+            "mean_relative_error": 0.2048726421332101,
+            "delta1": 0.6977169745555943
+          },
+          {
+            "min_depth_m": 40.0,
+            "max_depth_m": 60.0,
+            "count": 17708,
+            "mae_m": 10.647718095337803,
+            "median_ae_m": 8.728221893310547,
+            "rmse_m": 13.44252310761436,
+            "mean_relative_error": 0.21868116379094274,
+            "delta1": 0.5690648294556133
+          },
+          {
+            "min_depth_m": 60.0,
+            "max_depth_m": 80.0,
+            "count": 5893,
+            "mae_m": 19.191771267266745,
+            "median_ae_m": 17.362125396728516,
+            "rmse_m": 22.2750391599524,
+            "mean_relative_error": 0.2799948341150014,
+            "delta1": 0.3678941116578992
+          }
+        ]
+      }
+    },
+    {
+      "epoch": 3,
+      "training": {
+        "total_loss": 0.1944051525624823,
+        "global_silog": 0.19027903766856213,
+        "balanced_silog": 0.19853126759494633,
+        "runtime_seconds": 37.308518409729004
+      },
+      "validation": {
+        "overall": {
+          "count": 244639,
+          "mae_m": 3.3226296128613053,
+          "median_ae_m": 0.6059722900390625,
+          "rmse_m": 6.919942083487603,
+          "mean_relative_error": 0.14723470647855488,
+          "delta1": 0.8138808611873005
+        },
+        "depth_bins": [
+          {
+            "min_depth_m": 1.0,
+            "max_depth_m": 10.0,
+            "count": 107496,
+            "mae_m": 0.6520557231164772,
+            "median_ae_m": 0.1736288070678711,
+            "rmse_m": 1.9841733786278632,
+            "mean_relative_error": 0.0904530674106951,
+            "delta1": 0.9334207784475701
+          },
+          {
+            "min_depth_m": 10.0,
+            "max_depth_m": 20.0,
+            "count": 67638,
+            "mae_m": 2.4545156150838627,
+            "median_ae_m": 0.8525104522705078,
+            "rmse_m": 5.07867306059685,
+            "mean_relative_error": 0.17046661969197135,
+            "delta1": 0.8243443034980337
+          },
+          {
+            "min_depth_m": 20.0,
+            "max_depth_m": 40.0,
+            "count": 45904,
+            "mae_m": 5.463089406656529,
+            "median_ae_m": 3.4604711532592773,
+            "rmse_m": 7.776520281036157,
+            "mean_relative_error": 0.19276085764398737,
+            "delta1": 0.7113541303590101
+          },
+          {
+            "min_depth_m": 40.0,
+            "max_depth_m": 60.0,
+            "count": 17708,
+            "mae_m": 11.215990396339791,
+            "median_ae_m": 9.67881965637207,
+            "rmse_m": 13.794911533025292,
+            "mean_relative_error": 0.22921909897334866,
+            "delta1": 0.5101084255703637
+          },
+          {
+            "min_depth_m": 60.0,
+            "max_depth_m": 80.0,
+            "count": 5893,
+            "mae_m": 21.609106162236458,
+            "median_ae_m": 20.477375030517578,
+            "rmse_m": 24.023652851699108,
+            "mean_relative_error": 0.31537094640962127,
+            "delta1": 0.22467334125233326
+          }
+        ]
+      }
+    }
+  ],
+  "best_epoch": 2,
+  "best_validation_mae_m": 3.311570230763033,
+  "runtime_seconds": 146.76319813728333
+}

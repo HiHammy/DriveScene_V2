@@ -23,3 +23,15 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 ## Annotated video
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
+
+## Expanded figure collections
+
+**54 separate archived figures** in the categorized collections below (some are the preview figures above). Click a collection and then any individual figure. The full-resolution originals remain in their phase archive.
+
+| Collection | Figures |
+|---|---:|
+| [Camera forecast overlays](gallery/01-camera-forecast-overlays.md) | 3 |
+| [Forecast and error plots — part 1](gallery/02-forecast-and-error-plots-01.md) | 24 |
+| [Forecast and error plots — part 2](gallery/02-forecast-and-error-plots-02.md) | 21 |
+| [Forecast stills and actor trajectories](gallery/03-forecast-stills-and-actor-trajectories.md) | 6 |
+

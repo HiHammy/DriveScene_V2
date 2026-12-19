@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "files_checked": 39,
+  "verified": 39,
+  "audit_sha": "a2e7bec430274423c449db25eb7e954cbea5be8dbb79bc5abc658afb727e3123",
+  "scope": "Aggregate baseline receipts and their named outputs only; prior per-clip audits preserved; not an independent ground truth check."
+}

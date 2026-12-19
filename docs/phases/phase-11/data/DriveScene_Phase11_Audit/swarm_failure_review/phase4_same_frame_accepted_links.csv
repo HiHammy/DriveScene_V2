@@ -1,0 +1,2 @@
+review_id,variant,frame,kind,source_camera,source_id,target_camera,target_id,score,label,accepted
+R011_P4_scene-0076,metric,22,overlap,CAM_FRONT,7,CAM_FRONT_RIGHT,13,0.8729123508735165,1,1

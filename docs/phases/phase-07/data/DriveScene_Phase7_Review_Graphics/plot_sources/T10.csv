@@ -1,0 +1,4 @@
+Partition,Scenes,Frames,History,Complete,Supported
+train,194,7818,29764,24812,15238
+development,19,768,3073,2568,1398
+test,58,2327,6878,5889,3370

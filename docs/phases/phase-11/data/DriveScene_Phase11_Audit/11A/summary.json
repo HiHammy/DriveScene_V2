@@ -1,0 +1,10 @@
+{
+  "status": "PASS_EXECUTION_REVIEW_PENDING",
+  "elapsed_s": 2.7243017310102005,
+  "contrasts": 45,
+  "failure_records": 3603,
+  "source_files": 160,
+  "parity_checks": 62,
+  "failed_parity_checks": [],
+  "scope": "Phase 11A retrospective evidence only; preliminary Phase3-8. No training, tuning, new inference, fresh Phase9 access, or phase10 footage. Metrics pooled over matching evaluation clusters, 3000 cluster bootstrap draws descriptive and not independent-frame intervals. Multiple comparisons exploratory; no significance-based promotion. No causal attribution from file joins; thresholds used for prioritization, not safety or performance certification. Phase1/2 provenance, Phase9/10 integration and final visual review outstanding."
+}

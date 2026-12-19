@@ -1,0 +1,11 @@
+{
+  "status": "DESIGNED_BEFORE_OWN_ANALYSIS",
+  "hypothesis": "Upstream surface-to-reference-center anchor error can remain in world-coordinate trajectory error even if predicted displacement improves; downstream uncertainty coverage may degrade for large anchor errors.",
+  "formula": "e=P-Y; a=A-R0; d=(P-A)-(Y-R0); e=a+d; mean_t ||e||^2=||a||^2+mean_t||d||^2+2 mean_t a dot d. Means of Euclidean distances are NOT additive.",
+  "cohorts": "Phase7 frozen 58-scene confirmation and Phase8G frozen transfer (separate, never pooled).",
+  "models": "Primary Phase7 CV-KF to CV-HGB; LSTM shown as archived frozen alternative, no re-selection; Phase8G uses the existing CV-HGB only.",
+  "bands": "Anchor norm: [0,2), [2,5), [5,10), [10,infinity) m (descriptive physical-distance strata, reference-dependent, not deployable filters). Motion strata from archived labels.",
+  "uncertainty": "Compare frozen conditioned ellipse against fixed propagated ellipse, plus fixed circle reference, at nominal joint 90%; same supported rows.",
+  "boot": "3000 recording-log cluster bootstrap draws, weighted by supported windows; descriptive intervals, not IID frame uncertainty; fixed seed.",
+  "limits": "Prior matched records only; geometric anchor includes surface-vs-center reference semantics and localization error. Oracle anchor subtraction is an identity diagnostic, never a deployable method. No physical collision probability, causal attribution, calibration tuning, or out-of-sample guarantee."
+}

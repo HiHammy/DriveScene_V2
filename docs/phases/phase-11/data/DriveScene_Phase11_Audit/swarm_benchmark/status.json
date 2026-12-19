@@ -1,0 +1,15 @@
+{
+  "status": "PASS_BOUNDED_INFERENCE_MICROBENCHMARK",
+  "rows": 504,
+  "parity_checks": 84,
+  "parity_max_abs_error_m": 4.830846137338085e-06,
+  "all_parity_pass": true,
+  "benchmark_seconds": 1.0396065630193334,
+  "archived_windows": 5889,
+  "archive_scenes": 58,
+  "unique_sample_windows": 773,
+  "selected_sample_scenes": 51,
+  "groups_passing_contention": 14,
+  "groups": 14,
+  "scope": "Resident-memory offline forecast stage, single CPU thread. All variants output six 2D future positions per window. Identical pre-sliced archived input cases; cv_kf consumes archived KF state, cv_hgb includes velocity prediction, direct includes horizon broadcast, neural includes feature normalization and world-coordinate output. Excludes model load/disk, perception, depth, tracking, feature construction, batching/queue and scoring; no end-to-end fps claim."
+}

@@ -1,0 +1,7 @@
+review_id,scene,independent_audit_switches,archived_event_flags,event_flags_with_prior_changed_track,known_difference
+R013_P4_scene-0074,scene-0074,36,36,36,0
+R014_P4_scene-0180,scene-0180,18,18,18,0
+R015_P4_scene-0065,scene-0065,15,15,15,0
+R016_P4_scene-0002,scene-0002,4,4,4,0
+R017_P4_scene-0069,scene-0069,2,2,2,0
+R018_P4_scene-0980,scene-0980,1,1,1,0

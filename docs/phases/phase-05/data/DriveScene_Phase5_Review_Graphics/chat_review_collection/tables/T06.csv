@@ -1,0 +1,5 @@
+Layer,Calculation,Parameters
+Input → hidden 1,30 × 32 + 32,992
+Hidden 1 → hidden 2,32 × 16 + 16,528
+Hidden 2 → output,16 × 1 + 1,17
+Total,,1537

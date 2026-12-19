@@ -16,3 +16,7 @@
 ## 2026-12-19 — Full report originals and galleries
 
 Restored full original Phase 9–11 PDFs; checked all 11 against local originals. Added phase-linked gallery, selected annotated exports, report-source index and provenance manifests. No raw dataset or checkpoint archives were moved or duplicated. Phase 12 remains incomplete.
+
+## 2026-12-19 — Phase research navigation and expanded evidence
+
+Reorganized the front page around algorithm development, simulation, real-world transfer and research synthesis; added a conceptual banner, phase-specific code/data navigators, expanded figure collections, numerical source evidence, and checkpoint tags.

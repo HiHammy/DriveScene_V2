@@ -1,0 +1,6 @@
+Metric,Gate
+Motion ADE,≥ 5% lower than best hold / CV-HGB
+Motion FDE,≥ 5% lower than best hold / CV-HGB
+Absolute ADE,≤ 102% of CV-HGB
+Absolute FDE,≤ 102% of CV-HGB
+Moving FDE,≤ 105% of best CV-KF / CV-HGB

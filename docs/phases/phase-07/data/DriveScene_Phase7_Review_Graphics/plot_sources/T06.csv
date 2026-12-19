@@ -1,0 +1,10 @@
+Parameter,Value
+Optimizer,AdamW
+Learning rate,0.002
+Weight decay,0.001
+Epochs,30
+Max batch,128
+Gradient clip,5
+Seed,42
+Smooth L1 beta,1
+Endpoint weight,0.5

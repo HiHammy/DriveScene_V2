@@ -1,0 +1,94 @@
+{
+  "status": "ANALYTIC_CHECKPOINT_VERIFIED_OWNER_REVIEW_PENDING",
+  "numerical_summary": {
+    "integrity": {
+      "provenance_entries": 901,
+      "unique_files": 872,
+      "unique_bytes": 374438337,
+      "status_counts": {
+        "PASS": 901
+      },
+      "phase10_rows": 416,
+      "phase10_snapshot_rows": 32,
+      "scope": "Current hashes compared against archived provenance, not new accuracy certification; duplicated references not independent files. Sources outside these selected manifests are not exhaustively rehashed."
+    },
+    "artifact_inventory_rows": 108,
+    "matrix_rows": 338,
+    "matrix_by_phase": {
+      "2": 21,
+      "3": 12,
+      "4": 6,
+      "5": 9,
+      "6": 4,
+      "7": 12,
+      "8": 2,
+      "9": 155,
+      "10": 117
+    },
+    "original_paired_contrasts": 45,
+    "historical_failure_flags": 3603,
+    "targeted_review_cases": 38,
+    "exact_visual_rows": 24,
+    "trajectory_rows_reconciled": 18002,
+    "max_squared_identity_residual_m2": 1.3642420526593924e-12,
+    "measurement_log_rows": 28,
+    "measurement_leave_one_log_rows": 28,
+    "metric_forecast_leave_one_log_rows": 120,
+    "tesla_matched_anchors": 15941,
+    "tesla_clip_rows": 63,
+    "cadence_quality_pairs": 195,
+    "cadence_timing_pairs": 24,
+    "phase10_frame_arm_diagnostic_rows": 4608,
+    "analysis_inputs": 122,
+    "scope": "Retrospective analysis only; no new inference, training, calibration or independent data. No pooling unlike units or cohorts; no new promotion. Final interpretation and visual QA are separate."
+  },
+  "editorial_summary": {
+    "selected_ablation_count": 10,
+    "architecture_decisions": 10,
+    "research_gaps": 8,
+    "additional_historical_phase10_contrasts": 330,
+    "historical_summary_files": 6,
+    "individual_figures": 17,
+    "scope": "No new model execution, no PDF. Source-backed retrospective decision register; provisional scientific/editorial review."
+  },
+  "cross_phase_failure_register": {
+    "rows": 4658,
+    "records_by_phase": {
+      "1": 31,
+      "2": 1,
+      "3": 1053,
+      "4": 112,
+      "5": 2,
+      "6": 427,
+      "7": 1459,
+      "8": 550,
+      "9": 25,
+      "10": 998
+    },
+    "scope": "Multiple types, cohorts, duplicated reference support and purposes; not a total of distinct failures."
+  },
+  "additional_reconciliation_checks": 184,
+  "verified_historical_visual_cases": 24,
+  "verified_phase9_case_plates": 15,
+  "key_synthesis_findings": {
+    "D2_proxy_minus_reference_loo_min_pp": 35.67171744136795,
+    "D2_proxy_minus_reference_loo_max_pp": 39.02106996420659,
+    "D2_gap_exploratory_7_log_bootstrap_interval_pp": [
+      32.23694296414205,
+      41.19041287390832
+    ],
+    "metric_robust_gate_minus_lstm_loo_min_m": 1.0335437802908374,
+    "metric_robust_gate_minus_lstm_loo_max_m": 1.5336579943355322,
+    "Tesla_coordinate_minus_raw_loo_min_px": 2.7873821226870152,
+    "Tesla_coordinate_minus_raw_loo_max_px": 3.1734438990326868,
+    "Tesla_candidate_worse_clip_count": 54,
+    "adaptive_pooled_loss_pp": 2.273527897460911,
+    "adaptive_equal_eligible_clip_loss_pp": 2.073407480372785,
+    "cadence_zero_reference_clips": 1,
+    "adaptive_clip_loss_over_2pp": 31,
+    "scope": "Retrospective leave-one-log/clip diagnostics, not independent generalization or promotion. One zero-reference clip processed, excluded from equal-clip rates."
+  },
+  "pdf_generated": false,
+  "new_model_training_or_inference": false,
+  "scientific_disposition": "Retain bounded historical research choices; no new promotion. New data acquisition and exact-media/human review remain explicit gaps."
+}

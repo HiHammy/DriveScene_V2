@@ -1,0 +1,42 @@
+{
+  "integrity": {
+    "provenance_entries": 901,
+    "unique_files": 872,
+    "unique_bytes": 374438337,
+    "status_counts": {
+      "PASS": 901
+    },
+    "phase10_rows": 416,
+    "phase10_snapshot_rows": 32,
+    "scope": "Current hashes compared against archived provenance, not new accuracy certification; duplicated references not independent files. Sources outside these selected manifests are not exhaustively rehashed."
+  },
+  "artifact_inventory_rows": 108,
+  "matrix_rows": 338,
+  "matrix_by_phase": {
+    "2": 21,
+    "3": 12,
+    "4": 6,
+    "5": 9,
+    "6": 4,
+    "7": 12,
+    "8": 2,
+    "9": 155,
+    "10": 117
+  },
+  "original_paired_contrasts": 45,
+  "historical_failure_flags": 3603,
+  "targeted_review_cases": 38,
+  "exact_visual_rows": 24,
+  "trajectory_rows_reconciled": 18002,
+  "max_squared_identity_residual_m2": 1.3642420526593924e-12,
+  "measurement_log_rows": 28,
+  "measurement_leave_one_log_rows": 28,
+  "metric_forecast_leave_one_log_rows": 120,
+  "tesla_matched_anchors": 15941,
+  "tesla_clip_rows": 63,
+  "cadence_quality_pairs": 195,
+  "cadence_timing_pairs": 24,
+  "phase10_frame_arm_diagnostic_rows": 4608,
+  "analysis_inputs": 122,
+  "scope": "Retrospective analysis only; no new inference, training, calibration or independent data. No pooling unlike units or cohorts; no new promotion. Final interpretation and visual QA are separate."
+}

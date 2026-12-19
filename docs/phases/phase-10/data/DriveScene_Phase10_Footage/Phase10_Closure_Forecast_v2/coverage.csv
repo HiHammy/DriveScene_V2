@@ -1,0 +1,4 @@
+partition,frozen_scenes,represented_scenes,supported_scenes,logs,metric_rows,history_rows,complete_query_window,reference_supported,no_anchor_reference,no_complete_query_window,incomplete_future_reference,no_history,reference_support_pct,rotation_roundtrip_mps,target_rotation_max_m
+train,194,192,189,12,33866,29764,24812,15238,9004,4952,570,4102,61.41383201676608,7.105427357601002e-15,1.9057620903595307e-06
+development,19,19,18,4,3456,3073,2568,1398,1118,505,52,383,54.4392523364486,3.552713678800501e-15,1.884921275063789e-06
+test,58,57,56,7,7835,6878,5889,3370,2414,989,105,957,57.22533537103074,3.552713678800501e-15,1.8853510042049493e-06

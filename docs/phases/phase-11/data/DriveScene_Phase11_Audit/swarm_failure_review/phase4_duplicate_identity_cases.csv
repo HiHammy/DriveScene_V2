@@ -1,0 +1,7 @@
+review_id,scene,variant,frame,camera,global_id,local_ids,reference_ids,distinct_known_reference_ids,unknown_reference_count,accepted_links_touching_records,reference_conflict_proven
+R007_P4_scene-0064,scene-0064,metric_appearance,8,CAM_FRONT_RIGHT,2,3;27,;2d6ca7bf29ec4c00a2433ff6a44f8f52,1,1,0,False
+R008_P4_scene-0065,scene-0065,small_overlap,32,CAM_FRONT_RIGHT,3,3;46,;9c4d2dbb7a7445f690f653493066da17,1,1,0,False
+R009_P4_scene-0068,scene-0068,intermediate_handoff,5,CAM_FRONT_RIGHT,2,3;7,8015adc66e1b44e8b212dadd815b3efb;7105578a8fe541fca999b85babc87f54,2,0,0,True
+R010_P4_scene-0074,scene-0074,intermediate_handoff,29,CAM_FRONT_RIGHT,37,38;44,d4ddc23c8cc241a4a885115ad10438ac;969d71818ec74773a6e5949333402e54,2,0,0,True
+R011_P4_scene-0076,scene-0076,metric,22,CAM_FRONT_RIGHT,10,13;19,b07f14d375a940faa362978bfeb5ee93;,1,1,1,False
+R012_P4_scene-0385,scene-0385,intermediate_handoff,11,CAM_FRONT_RIGHT,2,19;23,;,0,2,0,False

@@ -1,0 +1,81 @@
+{
+  "status": "FROZEN",
+  "source_sha": "3826440cbce859ea2290dbbc41282e75f6a002e08708aca35635e5f9f4ad6906",
+  "kalman_result_sha": "003bfa70e6fb52eb3965c3b1103834f54e219895af3d1b037610b88d4b67e473",
+  "manifest_sha": "5dc58cdf88915755edc1d3c73f0253176c0dba85eacb10d98dc590898f74c8eb",
+  "arms": [
+    {
+      "name": "D8_M0_age2",
+      "detector_hz": 8.0,
+      "motion_hz": 0,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D8_M8_age2",
+      "detector_hz": 8.0,
+      "motion_hz": 8,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D2_M0_age2",
+      "detector_hz": 2.0,
+      "motion_hz": 0,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D2_M8_age2",
+      "detector_hz": 2.0,
+      "motion_hz": 8,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D1_M0_age2",
+      "detector_hz": 1.0,
+      "motion_hz": 0,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D1_M8_age2",
+      "detector_hz": 1.0,
+      "motion_hz": 8,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D0.5_M0_age2",
+      "detector_hz": 0.5,
+      "motion_hz": 0,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D0.5_M8_age2",
+      "detector_hz": 0.5,
+      "motion_hz": 8,
+      "prediction_hz": 8,
+      "max_age_s": 2.0
+    },
+    {
+      "name": "D0.5_M0_age2.25",
+      "detector_hz": 0.5,
+      "motion_hz": 0,
+      "prediction_hz": 8,
+      "max_age_s": 2.25
+    },
+    {
+      "name": "D0.5_M8_age2.25",
+      "detector_hz": 0.5,
+      "motion_hz": 8,
+      "prediction_hz": 8,
+      "max_age_s": 2.25
+    }
+  ],
+  "method": "Same 8 Hz timestamps and Kalman prediction in all arms; measurement correction at indices divisible by stride; skip without resetting confirmation streak; genuine empty observations handled by original step. Fixed 2s expiry, separate 2.25s sensitivity at .5 Hz. D8 track associations replay exactly. Reference is same high confidence (>=.4) dense cached detections, class compatible max-cardinality IoU>=.5 assignment to confirmed posterior/coasting boxes. Common unseen detector frames i%4 !=0 for sparse arms, and shared measured endpoints i%16==0. Report coverage separately from common supported center errors; no identity or true accuracy claims.",
+  "limits": "M8 masks used frozen dense detections: optimistic oracle-mask replay, not proof of compute savings. Full detector streams are proxy targets (not labels). No runtime improvement or deployment claim.",
+  "deadline_unix": 1797643131.4879243
+}

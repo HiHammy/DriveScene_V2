@@ -1,0 +1,4 @@
+Case,Scene / frame,CV-HGB ADE,LSTM ADE
+Improved,scene-1108 / 28,18.218,3.643
+Near parity,scene-0369 / 18,5.455,5.451
+Regressed,scene-0371 / 17,1.655,16.755

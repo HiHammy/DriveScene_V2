@@ -1,0 +1,84 @@
+{
+  "status": "PASS_TARGETED_NUMERICAL_REVIEW_NOT_CAUSAL_PIPELINE_CERTIFICATION",
+  "shortlist_cases": 38,
+  "verified_visual_hashes": 24,
+  "verified_camera_hashes": 18,
+  "source_files": 96,
+  "phase3": {
+    "reference_occupied": 833,
+    "baseline_false_free": 191,
+    "false_free_with_repeat": 84,
+    "false_free_removed": 107,
+    "baseline_reference_free": 1299,
+    "baseline_free_tp": 779,
+    "repeat_free_tp": 616,
+    "false_free_no_occ_surface_support": 191
+  },
+  "phase4": {
+    "duplicates": 6,
+    "distinct_known_reference_merges": 2,
+    "unknown_reference_count": 5,
+    "scene_switch_audit_total": 76,
+    "archived_event_flags": 76,
+    "flags_with_prior_changed_track": 76
+  },
+  "phase5": {
+    "absent_events": 6,
+    "age_s": [
+      0.5,
+      1.0,
+      1.0,
+      1.3999999999999995,
+      1.5,
+      1.9000000000000004
+    ]
+  },
+  "phase6": {
+    "cases": 6,
+    "same_reference_prev": 3,
+    "raw_offset_m": [
+      2.5116409998643685,
+      1.6808421485026857,
+      0.11311707569475837,
+      6.3524397714494585,
+      1.0637489948106886,
+      2.3329015391756895
+    ],
+    "hgb_error": [
+      19.91274378135383,
+      15.628320175105404,
+      14.216911395075567,
+      9.187534745232929,
+      5.987422938260165,
+      3.405484265794203
+    ],
+    "zero_error": [
+      16.11018724943007,
+      15.32090198884777,
+      14.445101120208086,
+      9.087096267521117,
+      5.788292225501747,
+      3.702630440843349
+    ]
+  },
+  "phase7": {
+    "cases": 6,
+    "mean_absolute_ade": 25.359658680662278,
+    "mean_oracle_ade": 2.8695051203545496,
+    "anchor_error_m": [
+      38.435569747192964,
+      36.35745056891389,
+      36.34293563406433,
+      8.106488116728377,
+      16.253339677339323,
+      6.180133344353478
+    ]
+  },
+  "phase8": {
+    "cases": 6,
+    "covered_by_fixed_circle": 2,
+    "covered_by_fixed_propagated": 2,
+    "covered_by_conditioned": 0
+  },
+  "scope": "Retrospective frozen shortlist; worst-case selection is not frequency estimation, no new inference or training, no raw images exported, no complete physical causal attribution. Hash validation is provenance, not human pixel review. All references and predictions remain on the authorized workstation."
+}

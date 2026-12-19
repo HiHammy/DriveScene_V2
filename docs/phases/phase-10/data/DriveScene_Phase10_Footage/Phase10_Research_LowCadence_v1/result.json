@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "clips": 73,
+  "endpoints": 511,
+  "new_pairs": 1022,
+  "new_rows": 9198,
+  "combined_rows": 22995,
+  "hashes": {
+    "protocol.json": "a9b8cc9b7c0d59315990a8b9053209b9986f48a3249005df784195d0ac9f16d4",
+    "anchor_cohort.csv": "3a1360b5b2d65d7498e63c6a3fd4dbae65b9d1c31495567b83c7ec17912d5b13",
+    "new_pair_metrics.csv": "b208319638ae928d750dc267c9298dea7c1557d8787bb160e3f5090fab6506fb",
+    "all_matched_endpoint_metrics.csv": "baf375a837a2447c0f72fa689b1fc6a24eeecefac580b83fa58ce5f6db35a59e",
+    "summary.csv": "1d9706cdd885ea58aa78424e612a856d06abac2d08fa47237da2012aa97c4e7b",
+    "per_clip_summary.csv": "f26f261793a474378895b7afa1a2183278217e048a49449ae33b7dcada1a55f3",
+    "per_group_summary.csv": "768c3ba63b7886fe18587a5a285116336de0e331a3458c141a504c7c52dde962",
+    "cadence_acceptance_residual.png": "e35a85ca647af2e78d34f32743e8f42ea8a200e51fc9ab14edcf46c15af19710",
+    "all_rates_common_anchors.csv": "c9b31ddc51db9db56a04c3019b5279e4e629264fabfffea7a9f98dc49cd68d95"
+  },
+  "limitations": "73 development clips; long-gap LK proxy may fail or be misassociated; acceptance is not accuracy; no ground truth or safety claim."
+}

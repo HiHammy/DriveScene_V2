@@ -1,0 +1,207 @@
+{
+  "status": "COMPLETE",
+  "selected": "robust_gate",
+  "development_gates": {
+    "disp_ADE_5pct": false,
+    "disp_FDE_5pct": false,
+    "abs_ADE_2pct": false,
+    "abs_FDE_2pct": false,
+    "moving_FDE_5pct": false
+  },
+  "historical_confirmation_gates": {
+    "disp_ADE_5pct": false,
+    "disp_FDE_5pct": false,
+    "abs_ADE_2pct": false,
+    "abs_FDE_2pct": false,
+    "moving_FDE_5pct": false
+  },
+  "development_scores": {
+    "hold": {
+      "macro_FDE_m": 9.882923011108698,
+      "pooled_FDE_m": 9.357837966043578
+    },
+    "kf": {
+      "macro_FDE_m": 9.433793191025984,
+      "pooled_FDE_m": 9.821387339032528
+    },
+    "cv_ls": {
+      "macro_FDE_m": 11.33971671985325,
+      "pooled_FDE_m": 11.625544685730492
+    },
+    "robust_median": {
+      "macro_FDE_m": 11.156524227870166,
+      "pooled_FDE_m": 11.513007583019634
+    },
+    "old_gated_kf": {
+      "macro_FDE_m": 7.693361952695356,
+      "pooled_FDE_m": 7.520802745637091
+    },
+    "prior_cv_hgb": {
+      "macro_FDE_m": 5.46589974534236,
+      "pooled_FDE_m": 4.905970706230887
+    },
+    "prior_lstm": {
+      "macro_FDE_m": 4.832394691771975,
+      "pooled_FDE_m": 4.204147206689491
+    },
+    "robust_gate": {
+      "macro_FDE_m": 7.1693106178878905,
+      "pooled_FDE_m": 7.0625538076967915
+    },
+    "regime_mixture": {
+      "macro_FDE_m": 7.2815475975352655,
+      "pooled_FDE_m": 6.977147781804831
+    }
+  },
+  "historical_confirmation_scores": {
+    "hold": {
+      "macro_FDE_m": 7.651098089574616,
+      "pooled_FDE_m": 3.778510813248225
+    },
+    "kf": {
+      "macro_FDE_m": 8.381137387206609,
+      "pooled_FDE_m": 7.181932324354419
+    },
+    "cv_ls": {
+      "macro_FDE_m": 10.308802511873862,
+      "pooled_FDE_m": 9.452624849086991
+    },
+    "robust_median": {
+      "macro_FDE_m": 10.135728171979165,
+      "pooled_FDE_m": 9.270423019045326
+    },
+    "old_gated_kf": {
+      "macro_FDE_m": 6.650344331109882,
+      "pooled_FDE_m": 4.110175749852401
+    },
+    "prior_cv_hgb": {
+      "macro_FDE_m": 4.854103269603581,
+      "pooled_FDE_m": 2.8497860859461026
+    },
+    "prior_lstm": {
+      "macro_FDE_m": 4.670250974121861,
+      "pooled_FDE_m": 2.7107609122449428
+    },
+    "robust_gate": {
+      "macro_FDE_m": 6.402653594179649,
+      "pooled_FDE_m": 4.044587688760899
+    }
+  },
+  "coverage": [
+    {
+      "partition": "train",
+      "frozen_scenes": 194,
+      "represented_scenes": 192,
+      "supported_scenes": 189,
+      "logs": 12,
+      "metric_rows": 33866,
+      "history_rows": 29764,
+      "complete_query_window": 24812,
+      "reference_supported": 15238,
+      "no_anchor_reference": 9004,
+      "no_complete_query_window": 4952,
+      "incomplete_future_reference": 570,
+      "no_history": 4102,
+      "reference_support_pct": 61.41383201676608,
+      "rotation_roundtrip_mps": 7.105427357601002e-15,
+      "target_rotation_max_m": 1.9057620903595307e-06
+    },
+    {
+      "partition": "development",
+      "frozen_scenes": 19,
+      "represented_scenes": 19,
+      "supported_scenes": 18,
+      "logs": 4,
+      "metric_rows": 3456,
+      "history_rows": 3073,
+      "complete_query_window": 2568,
+      "reference_supported": 1398,
+      "no_anchor_reference": 1118,
+      "no_complete_query_window": 505,
+      "incomplete_future_reference": 52,
+      "no_history": 383,
+      "reference_support_pct": 54.4392523364486,
+      "rotation_roundtrip_mps": 3.552713678800501e-15,
+      "target_rotation_max_m": 1.884921275063789e-06
+    },
+    {
+      "partition": "test",
+      "frozen_scenes": 58,
+      "represented_scenes": 57,
+      "supported_scenes": 56,
+      "logs": 7,
+      "metric_rows": 7835,
+      "history_rows": 6878,
+      "complete_query_window": 5889,
+      "reference_supported": 3370,
+      "no_anchor_reference": 2414,
+      "no_complete_query_window": 989,
+      "incomplete_future_reference": 105,
+      "no_history": 957,
+      "reference_support_pct": 57.22533537103074,
+      "rotation_roundtrip_mps": 3.552713678800501e-15,
+      "target_rotation_max_m": 1.8853510042049493e-06
+    }
+  ],
+  "historical_probability_diagnostics": {
+    "log_loss": 0.6608209995384986,
+    "accuracy": 0.7258160237388724,
+    "confusion": {
+      "stationary": {
+        "stationary": 2156,
+        "slow": 26,
+        "moving": 167
+      },
+      "slow": {
+        "stationary": 376,
+        "slow": 40,
+        "moving": 49
+      },
+      "moving": {
+        "stationary": 295,
+        "slow": 11,
+        "moving": 250
+      }
+    }
+  },
+  "control_replay_historical": {
+    "cache": "/home/michael/DriveScene-phase7/results/v2/phase67_scaling_confirmation/predictions.npz",
+    "cache_sha": "ebc1f068bf4ce67f27ceed7435ae391a3520e8232408c574361394611de22e1c",
+    "metrics_sha": "06e55a4f61b048fab256f5519d0788a7e768736a570a54dace9de98dc4466487",
+    "max_prior_metric_diff_m": {
+      "kf": 3.2548763684303594e-09,
+      "prior_cv_hgb": 1.8053825101560506e-09,
+      "prior_lstm": 2.9315976313171177e-09,
+      "old_gated_kf": 0.0
+    }
+  },
+  "source_hashes_historical": {
+    "source_manifest.csv": "c7a94aa3316ea293e0f12816c052f630b138fea61497696a3e5da90e6be297b9",
+    "eligibility.csv": "db399161a9539a3b3bd8c21674433b82584d94a4cefcc58c79bd9e303cf95b12",
+    "trajectory.npz": "f12626e77318e193b1af4a53881d15a26c65b2aebaf47eceaeea34c1fecfc18a",
+    "trajectory_index.csv": "f24c031f7f2fbadee0479128d9acb5595249292be9a8b2971e204c02aee86d52",
+    "velocity_index.csv": "fff66afce0e9abd8a014686500921c9ed142d9296e4dee034b5f266c16877b1f",
+    "velocity.npz": "20e417d2cdde531e9e7550ab07aebe4edde772fe2b00a15d97110c37f44f85ff"
+  },
+  "source_sha": "f228260f61852cd133c3bd7d6e888523105efefcd895fd5ffbc9ef6c03cbb012",
+  "runtime_s": 5.620416229998227,
+  "hashes": {
+    "conditional_expert_weights.joblib": "f964a1abffd9b46a0c947e912da8e4b493d6617514464ef2379a87db2dc7f1d1",
+    "coverage.csv": "22ca9b99fc6355df261212900c2f0ba56c1a83ac7481e3a40c2ece0ba420d423",
+    "development_anchor_metrics.csv": "53ff90d390341336bd171e6f6098546ea86528e89bfea31753e804340e49a374",
+    "development_metrics.csv": "2676abdecc5f8bc06c0c384ded3827c078b10feaf9e05dc34d25832fc7addc82",
+    "development_predictions.npz": "c677bbc64f0f3d1e697f96632feab4f1c7bc38577c60be8232f8f1d1f38dd4b7",
+    "forecast_reference_comparison.png": "83b78148305a3f769b92212f4081b791d47abbea7a855099c80caca02f07e659",
+    "frozen_selection.json": "e95dd09fa29318d1cd9f9fad3f246f3e80a77f12ce88c7dff5a2de1946f71446",
+    "historical_confirmation_anchor_metrics.csv": "5f558a11fa05076ab442d6c60b024f70eb55029df2f6ab436ba82069bca676fd",
+    "historical_confirmation_metrics.csv": "47ee792cf5b73842f88207ca4bcafd0c1b266ebb52ec6298ede4cc387f13015e",
+    "historical_confirmation_predictions.npz": "c058a65c91ae48544f08369a8d86dc9b76e9b7abe5d11bc060be7b3c5dcad855",
+    "paired_log_bootstrap.csv": "5282d2c4e15dc7ed8e328f1ebd8276454c8a93a29e76743cfe4ff1eb133e912e",
+    "per_log_delta.csv": "53c0316d8694a13e9a50b01d3e9ffa34e8b84883f26a9861acea23bbe7950d7b",
+    "phase10_closure_forecast_v2.py": "f228260f61852cd133c3bd7d6e888523105efefcd895fd5ffbc9ef6c03cbb012",
+    "protocol.json": "a8a41a1291cdcbc2b23bcb17bf64f687c35a8419054aa7f27cd2626e35a5b49e",
+    "regime_classifier.joblib": "f62553bb414580c6ab9892c6003f669c99a50f97a699c190ef359940d49297a8",
+    "robust_gate.joblib": "a817ec396bd2cc4c99474414b183e1e6f8594555927f1173f06d490142395617"
+  },
+  "limits": "No new untouched test or promotion. Metric references exist on retained matched nuScenes tracks, not verified Tesla world trajectories. Historical confirmation previously consumed. Forecast absolute error inherits raw surface anchor."
+}

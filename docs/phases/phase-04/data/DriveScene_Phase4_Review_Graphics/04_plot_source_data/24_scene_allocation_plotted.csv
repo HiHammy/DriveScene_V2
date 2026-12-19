@@ -1,0 +1,5 @@
+cohort,scenes,keyframes
+train,26,1046
+development,6,244
+fresh_development,8,319
+fresh_holdout,20,803

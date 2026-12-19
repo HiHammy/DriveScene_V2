@@ -1,0 +1,13 @@
+cohort,stratum,illumination,clips,sampled_frames,ai_reviewed_frames,provisional_groups
+primary,access_control,daylight,2,100,10,1
+primary,nonroad_control,artificial_indoor,3,150,15,2
+primary,parking_control,daylight,3,150,15,2
+primary,roadway,daylight,14,700,70,2
+primary,roadway,night,2,100,10,1
+supplement,roadway,daylight,3,150,15,2
+supplement,roadway,night,3,150,15,1
+combined_descriptive_only,access_control,daylight,2,100,10,1
+combined_descriptive_only,nonroad_control,artificial_indoor,3,150,15,2
+combined_descriptive_only,parking_control,daylight,3,150,15,2
+combined_descriptive_only,roadway,daylight,17,850,85,2
+combined_descriptive_only,roadway,night,5,250,25,1

@@ -1,0 +1,39 @@
+{
+  "status": "COMPLETE",
+  "unix": 1797572206.4635375,
+  "history": [
+    {
+      "stage": "replay",
+      "attempt": 1,
+      "returncode": 0,
+      "success": true,
+      "reason": "",
+      "log": "replay_attempt_1797571976.log"
+    },
+    {
+      "stage": "summarize",
+      "attempt": 1,
+      "returncode": 0,
+      "success": true,
+      "reason": "",
+      "log": "summarize_attempt_1797572151.log"
+    },
+    {
+      "stage": "plates",
+      "attempt": 1,
+      "returncode": 0,
+      "success": true,
+      "reason": "",
+      "log": "plates_attempt_1797572176.log"
+    },
+    {
+      "stage": "verify",
+      "attempt": 1,
+      "returncode": 0,
+      "success": true,
+      "reason": "",
+      "log": "final_audit_attempt_1797572181.log"
+    }
+  ],
+  "stage": "10F"
+}

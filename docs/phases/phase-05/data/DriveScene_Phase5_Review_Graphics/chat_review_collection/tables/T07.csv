@@ -1,0 +1,9 @@
+Hyperparameter,Value
+Optimizer,AdamW
+Learning rate,0.002
+Weight decay,0.001
+Batch size,128
+Epochs,30
+Seed,42
+Positive-class weight,1.1182
+Checkpoint selection,Minimum internal-validation BCE

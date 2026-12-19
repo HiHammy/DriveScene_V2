@@ -1,0 +1,49 @@
+{
+  "status": "REQUIRES_DIAGNOSIS",
+  "updated_unix": 1797639007.8302236,
+  "baseline": {
+    "status": "PASS",
+    "files_checked": 39,
+    "verified": 39,
+    "audit_sha": "a2e7bec430274423c449db25eb7e954cbea5be8dbb79bc5abc658afb727e3123",
+    "scope": "Aggregate baseline receipts and their named outputs only; prior per-clip audits preserved; not an independent ground truth check."
+  },
+  "runs": {
+    "A_reference": {
+      "folder": "Phase10_Closure_ReferenceValidation_v1",
+      "status": "VERIFIED_COMPLETE",
+      "result_status": "COMPLETE_REFERENCE_PROXY_DIAGNOSTIC_TESLA_TRUTH_BLOCKED",
+      "result_sha": "ce223fa5aa3684fce9792652358983179ec2ebbdcbc6dadf75d909c11dd5042f",
+      "verified_files": 11,
+      "total_files": 11
+    },
+    "B_metric_forecast": {
+      "folder": "Phase10_Closure_Forecast_v2",
+      "status": "VERIFIED_COMPLETE",
+      "result_status": "COMPLETE",
+      "result_sha": "6935491d8c2e0467f4a17f6483eaefa1893ce8ddcb64d0f8b899e926e0d8b12a",
+      "verified_files": 16,
+      "total_files": 16
+    },
+    "B_Tesla_coordinate": {
+      "folder": "Phase10_Closure_Forecast_TeslaCoordinate_v1",
+      "status": "BLOCKED_REQUIRES_DIAGNOSIS",
+      "details": {
+        "status": "BLOCKED_REQUIRES_DIAGNOSIS",
+        "error": "TypeError('Object of type int64 is not JSON serializable')"
+      }
+    },
+    "C_adaptive_cadence": {
+      "folder": "Phase10_Closure_AdaptiveCadence_v1",
+      "status": "RUNNING",
+      "progress": {
+        "stage": "cue_scan",
+        "completed_clips": 64,
+        "total_clips": 73,
+        "elapsed_s": 396.9922756269807
+      }
+    }
+  },
+  "scientific_disposition": "NO_PROMOTION; no independent Tesla human identity/depth/pose reference or sealed drive split. Final human interpretation and report review pending.",
+  "publication": "DEFERRED"
+}

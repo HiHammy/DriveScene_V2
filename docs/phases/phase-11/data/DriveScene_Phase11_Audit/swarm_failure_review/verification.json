@@ -1,0 +1,10 @@
+{
+  "status": "PASS_OUTPUT_SCHEMA_AND_FILE_INTEGRITY",
+  "case_rows": 38,
+  "output_csv_files": 16,
+  "figure_size_px": [
+    2240,
+    1440
+  ],
+  "scope": "File integrity and numerical output review; not human pixel-level causal review."
+}

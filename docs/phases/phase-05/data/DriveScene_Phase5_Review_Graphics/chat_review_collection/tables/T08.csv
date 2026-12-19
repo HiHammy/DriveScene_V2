@@ -1,0 +1,4 @@
+Model,Parameters,Best epoch,Dev AUC,Average precision
+logistic,31,16,0.8945,0.8679
+mlp,1537,3,0.9271,0.8993
+gru,2017,7,0.9319,0.9095

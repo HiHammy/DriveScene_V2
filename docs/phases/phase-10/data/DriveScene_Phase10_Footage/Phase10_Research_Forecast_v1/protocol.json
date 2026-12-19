@@ -1,0 +1,29 @@
+{
+  "status": "FROZEN",
+  "source_sha": "7a8c7e9c20891385a7813b80c38ea97ac60dd6fb54fcaa38b9e5c1d11aa5fc02",
+  "input_receipt_sha": "8aac648bd44f0772e8d7f76134a0aeaa7a2b22be89508034d72d7af18e7e0668",
+  "input_result_sha": "f40846cd2b29390269570a5876d5ddf0e1e24012c2d49df9fc2546373d13cd9a",
+  "clip_roster": 73,
+  "variants": [
+    "D8_M0",
+    "D8_M8"
+  ],
+  "horizons_s": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "methods": [
+    "CP",
+    "CV",
+    "KF",
+    "robust",
+    "CA",
+    "CA_blend25"
+  ],
+  "history": "actual PTS, <=2sec past, >=5 samples for CA; shared both-variant support for all 6 methods",
+  "reference": "Same-class detector IoU>=0.3 assignment on 2Hz endpoints, confidence>=0.4; detector proxies only",
+  "ca": "Anchored quadratic least squares; CA_blend25=0.75*CV+0.25*CA; fixed before evaluation, never selected against test",
+  "checks": "Every consumed input hash, exact CP/CV recomputation tolerance 1e-5 px, pair comparisons only on matched anchors, report clip and chronology-group denominators",
+  "limits": "All groups development only; no independently verified identity/metric target or promotion; no training, no raw footage export"
+}

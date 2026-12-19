@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETE",
+  "clips": 73,
+  "pairs": 1752,
+  "rows": 5256,
+  "hashes": {
+    "summary.csv": "c2911832df948a4967f79c858049bde4fb1d92030b245fbdf7b616de91d6455f",
+    "sift_pair_metrics.csv": "e33a21f2a5728c59de069c12b67ba8981f639da743750aeb4219e92b21abcb30",
+    "protocol.json": "3a33ae17608ff8c1c522180a7fa8275c9372dbb1b28ad608a9db55c274fc7793"
+  }
+}

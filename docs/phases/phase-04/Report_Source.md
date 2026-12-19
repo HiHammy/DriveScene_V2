@@ -3,3 +3,8 @@
 The original PDF is the frozen document. These are the retained report builders and supporting scripts; they may require the original local evidence, fonts, Python packages and paths. A clean report rebuild has not been verified.
 
 - [PDF builder: export_phase4_study_guide.py](../../../src/v2/export_phase4_study_guide.py)
+
+## Figures and numerical inputs
+
+- [Phase-specific code inventory](Source_Code.md) — figure builders, plotting scripts, QA tools and related algorithm code.
+- [Original numerical evidence and plot inputs](Data_and_Results.md).

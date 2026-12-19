@@ -1,0 +1,16 @@
+cohort,status,age_bin,size,median
+development,hypothesis,"(0.01, 0.5]",423,57.169674265149624
+development,hypothesis,"(0.5, 1.0]",341,60.769674265149625
+development,hypothesis,"(1.0, 1.5]",296,61.16977026514964
+development,hypothesis,"(1.5, 2.0]",261,65.16986626514964
+development,hypothesis,"(2.0, 10.0]",6,69.16967426514964
+development,observed,"(-0.01, 0.01]",3456,53.169674265149624
+train,hypothesis,"(0.01, 0.5]",4523,57.169674265149624
+train,hypothesis,"(0.5, 1.0]",3876,60.36967426514963
+train,hypothesis,"(1.0, 1.5]",3237,61.16967426514964
+train,hypothesis,"(1.5, 2.0]",2873,40.55003863424168
+train,hypothesis,"(2.0, 10.0]",104,69.16967426514964
+train,observed,"(-0.01, 0.01]",33865,53.169674265149624
+train,observed,"(0.01, 0.5]",1,410.96113020740086
+train,observed,"(0.5, 1.0]",2,413.1611302074008
+train,observed,"(1.0, 1.5]",2,278.6484521919849

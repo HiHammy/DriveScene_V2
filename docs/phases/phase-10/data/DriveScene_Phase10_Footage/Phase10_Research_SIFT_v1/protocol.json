@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN",
+  "source_sha": "60ffc9dc0766d4fd9ce419843625580e59e717bd91c65cde1a432ff96aeeb8a1",
+  "prior_motion_source_sha": "006760b331c8bea0981a77f60df3a908885c081330f2b954737a150b33cb1f07",
+  "input_result_sha": "19c98824ab3540dbe6b2087b2dae035bbd75f3e9896888f00fdb5ca9411448eb",
+  "pairs": 1752,
+  "method": "OpenCV SIFT max1000, mutual L2 ratio .75, identical actor exclusion / source 80px checker fit cells",
+  "ransac_halfres_px": [
+    1,
+    2,
+    4
+  ],
+  "evaluation": "Exact previously retained spatially disjoint LK holdout correspondences; same pairs and masks, proxy may favor LK; compare all three at common matched support and report acceptance separately",
+  "limits": "Development clips only; no truth pose, no metric or safety claim, no promotion; no downloads.",
+  "deadline_unix": 1797634056.7229314
+}

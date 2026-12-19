@@ -1,0 +1,13 @@
+truth,selector,variant,n,tp,fp,fn,tn,recall,precision,false_positive_rate
+truth_actual_disk,nominal,fixed_circle,2195,34,27,56,2078,0.37777777777777777,0.5573770491803278,0.012826603325415678
+truth_actual_disk,nominal,conditioned_propagated_ellipse,2195,34,27,56,2078,0.37777777777777777,0.5573770491803278,0.012826603325415678
+truth_actual_disk,possible_exact,fixed_circle,2195,90,1062,0,1043,1.0,0.078125,0.5045130641330167
+truth_actual_disk,possible_exact,conditioned_propagated_ellipse,2195,79,1108,11,997,0.8777777777777778,0.06655433866891322,0.5263657957244655
+truth_actual_disk,possible_outer,fixed_circle,2195,90,1062,0,1043,1.0,0.078125,0.5045130641330167
+truth_actual_disk,possible_outer,conditioned_propagated_ellipse,2195,90,1294,0,811,1.0,0.06502890173410404,0.6147268408551069
+truth_target_footprint,nominal,fixed_circle,1729,56,5,75,1593,0.42748091603053434,0.9180327868852459,0.0031289111389236545
+truth_target_footprint,nominal,conditioned_propagated_ellipse,1729,56,5,75,1593,0.42748091603053434,0.9180327868852459,0.0031289111389236545
+truth_target_footprint,possible_exact,fixed_circle,1729,131,555,0,1043,1.0,0.19096209912536444,0.34730913642052563
+truth_target_footprint,possible_exact,conditioned_propagated_ellipse,1729,120,624,11,974,0.916030534351145,0.16129032258064516,0.3904881101376721
+truth_target_footprint,possible_outer,fixed_circle,1729,131,555,0,1043,1.0,0.19096209912536444,0.34730913642052563
+truth_target_footprint,possible_outer,conditioned_propagated_ellipse,1729,131,810,0,788,1.0,0.1392136025504782,0.5068836045056321

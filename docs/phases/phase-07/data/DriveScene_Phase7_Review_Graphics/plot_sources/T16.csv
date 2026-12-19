@@ -1,0 +1,5 @@
+Metric,Meaning
+Absolute ADE,Average position error
+Absolute FDE,Final position error
+Displacement ADE,Average motion-only error
+Displacement FDE,Final motion-only error

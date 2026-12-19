@@ -1,0 +1,38 @@
+[
+  {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libopenblas",
+    "filepath": "/home/michael/DriveScene/.venv-phase2/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+    "version": "0.3.23.dev",
+    "threading_layer": "pthreads",
+    "architecture": "Haswell"
+  },
+  {
+    "user_api": "openmp",
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "prefix": "libgomp",
+    "filepath": "/home/michael/DriveScene/.venv-phase2/lib/python3.10/site-packages/torch/lib/libgomp-a34b3233.so.1",
+    "version": null
+  },
+  {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libscipy_openblas",
+    "filepath": "/home/michael/DriveScene/.venv-phase2/lib/python3.10/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+    "version": "0.3.28",
+    "threading_layer": "pthreads",
+    "architecture": "Haswell"
+  },
+  {
+    "user_api": "openmp",
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "prefix": "libgomp",
+    "filepath": "/home/michael/DriveScene/.venv-phase2/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+    "version": null
+  }
+]

@@ -8,7 +8,7 @@
 - [Report verification index](docs/REPORT_INDEX.csv) — all eleven original PDFs, byte-verified.
 
 ## Code audit
-The scoped audit compared exact Git blob identities of 693 distinct source/config contents across 31 named Windows evidence folders, recognized loose DriveScene download scripts and the WSL project worktree source directories. 654 are in the canonical tree; all 693 are in a GitHub branch-tip snapshot after the archive update. No source/config content in the scoped inventory remains unmatched. Older V1-era source remains in historical branches rather than cluttering active V2. This is not a promise that a dependency, external drive, device or uninspected directory contains no additional source.
+The scoped audit compared exact Git blob identities of 693 distinct source/config contents across 31 named Windows evidence folders, recognized loose DriveScene download scripts and the WSL project worktree source directories. 654 are in the canonical tree; all 693 are in the current branch or archived checkpoint tag after the archive update. No source/config content in the scoped inventory remains unmatched. Older V1-era source remains in historical checkpoint tags rather than cluttering active V2. This is not a promise that a dependency, external drive, device or uninspected directory contains no additional source.
 
 ## Windows evidence (31 named project folders under Downloads)
 
@@ -27,8 +27,8 @@ Gross logical file bytes: **136.27 GB**. These numbers include repeated copies a
 
 ### Exact-file media comparison
 
-- Images: 125 of 60,715 local file copies match a current Git blob byte-for-byte. This excludes images embedded in PDFs and the re-encoded gallery previews.
-- Videos: 11 of 1,436 local file copies match a current Git blob byte-for-byte. Nine distinct selected annotated videos are included in the gallery.
+- Images: 125 of 60,715 local file copies matched the earlier tracked tree byte-for-byte before the expanded-gallery update. This excludes images embedded in PDFs and the re-encoded gallery previews.
+- Videos: 11 of 1,436 local file copies matched the earlier tracked tree byte-for-byte. Nine distinct selected annotated videos are included in the gallery.
 - Full images and videos remain in their existing archives; the gallery is not a bulk data backup.
 
 ### Other large datasets (outside the 31-folder total)
@@ -42,3 +42,9 @@ No bulk dataset, complete media collection, or full checkpoint archive has been 
 ## Verification boundary
 
 All 11 original phase reports were opened and SHA-256 matched against the local copies. Gallery images decoded and all 9 MP4s decoded at least one frame; all gallery/report source links resolved locally. The Phase 11 portable replay passed 45 contrasts / 315 scalar checks. Full raw pipeline and PDF rebuild were not repeated.
+
+## Expanded gallery and numeric evidence update
+
+- **1,015 separately indexed gallery images** and nine annotated videos; complete Phase 10 and 11 atlas coverage by source entry. Gallery JPEG viewing copies are not byte-identical originals.
+- **785** numeric source records, **705** distinct repository data paths, **509** newly staged files (268.78 MB stored). Includes plot tables and row-level derived experimental evidence. [Data navigation](DATA_AND_RESULTS.md) and [provenance ledger](docs/DATA_MANIFEST.csv).
+- Windows inventory totals remain gross logical bytes and include copied/repeated files. Source recordings, raw corpus and full caches are not backed up by Git.

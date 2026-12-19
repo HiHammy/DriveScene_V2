@@ -1,0 +1,24 @@
+{
+  "status": "FROZEN",
+  "source_sha": "11aa754b3fd1b5192d0ac2afde017b10a7f9ec6a64d44cf708ac2f600286783b",
+  "input_protocol_sha": "42bf09e25d8ac2793f14794822a9de4ccc5145ef2bdb08ec47f91bb70e0aff22",
+  "input_result_sha": "f40846cd2b29390269570a5876d5ddf0e1e24012c2d49df9fc2546373d13cd9a",
+  "manifest_sha": "5dc58cdf88915755edc1d3c73f0253176c0dba85eacb10d98dc590898f74c8eb",
+  "arms": [
+    "D8",
+    "D6",
+    "D4",
+    "A4to8"
+  ],
+  "calibration_group": "candidate_drive_01",
+  "eval_groups": [
+    "candidate_drive_02",
+    "candidate_drive_03"
+  ],
+  "freeze": "No outputs consulted to choose motion cue: one threshold, median unmasked 160\u00d7120 inter-sample grayscale mean absolute difference on odd nominal samples in calibration group only. Candidate base 4 Hz plus additional 8 Hz updates when current cue exceeds threshold. Fixed 4/6 use 2/4 and 3/4 cadence respectively on existing nominal 8Hz indexed sample grid (actual media timestamps for tracker). All predict at 8 Hz, M0 no GMC, unchanged expiry 2s. D8 original association exact replay assertion.",
+  "comparison": "Class-compatible max-cardinality IoU>=.5 against dense cached detector confidence >=.4. ALL sampled frames identical support; report reference agreement, unmatched predictions and all-arm and pairwise common matched center residual mean/p95. Compare calibration vs evaluation separately; no threshold selection on evaluation, no identity truth. Dense D8 itself observes reference detector; proxy not independent.",
+  "success_gate": "Evaluation group pooled absolute proxy agreement loss \u22642 pp versus D8 with detector call reduction and actual measured scoped compute saving >0%; report unmatched prediction and tail errors; candidate is not promoted even if met. Compare nearest fixed rate D6 and D4 to quantify scheduling benefit at similar counts.",
+  "timing": "Deterministic low/high motion first-56-sample window by cue within each of two evaluation groups, 2 repeats per clip, cyclic arm order, 8 warmup and 48 timed samples. Decode + cue + live frozen YOLO and appearance only measured + dense segmentation/depth + tracking; exclude verification/image hash, evaluation, forecast, export and writing; scoped sync CPU+GPU time not original end-to-end or closed-loop. Actual invocation counts. CPU workloads concurrent. No full-rate masks.",
+  "limits": "73 previously used development clips, no independent labeling/holdout, no safety/deployment/identity claims. No user footage leaves PC.",
+  "deadline_unix": 1797645840.8384435
+}

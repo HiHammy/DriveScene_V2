@@ -1,0 +1,106 @@
+{
+  "benchmark": {
+    "manifest_files": 284,
+    "all_hashes_match": true,
+    "annotation_templates": {
+      "primary": {
+        "frames": 270,
+        "sequences": 30,
+        "mask_required": 60,
+        "box_status": {
+          "PENDING": 270
+        },
+        "mask_status": {
+          "NOT_REQUIRED": 210,
+          "PENDING": 60
+        },
+        "box_rows": 0,
+        "mask_rows": 0,
+        "attestation": {
+          "reviewer_id": "",
+          "reviewer_name": "",
+          "date_utc": "",
+          "independent_human": false,
+          "no_model_or_ai_labels": false,
+          "not_seen_other_review": false,
+          "signature_or_verification_reference": "",
+          "status": "PENDING"
+        }
+      },
+      "secondary": {
+        "frames": 54,
+        "sequences": 6,
+        "mask_required": 12,
+        "box_status": {
+          "PENDING": 54
+        },
+        "mask_status": {
+          "NOT_REQUIRED": 42,
+          "PENDING": 12
+        },
+        "box_rows": 0,
+        "mask_rows": 0,
+        "attestation": {
+          "reviewer_id": "",
+          "reviewer_name": "",
+          "date_utc": "",
+          "independent_human": false,
+          "no_model_or_ai_labels": false,
+          "not_seen_other_review": false,
+          "signature_or_verification_reference": "",
+          "status": "PENDING"
+        }
+      }
+    }
+  },
+  "still_images": {
+    "rows": 365,
+    "clips": 73,
+    "annotation_status": {
+      "UNLABELED": 365
+    },
+    "all_hashes_match": true
+  },
+  "historical_review_queues": [
+    {
+      "queue": "human_verification_remaining.csv",
+      "rows": 150,
+      "sha256": "88c61217ff423c4e6e173b45f9620db1119dfd03320144a2744fab6f697d563c",
+      "status_counts": {
+        "PENDING": 150
+      },
+      "same_as_initial": true
+    },
+    {
+      "queue": "manual_review_queue.csv",
+      "rows": 120,
+      "sha256": "34ddcd48709c0975a70ceee0c27bf9fa7e940de9d9e62af7d830b00535f9b6ac",
+      "status_counts": {
+        "PENDING_MANUAL_REVIEW": 120
+      },
+      "same_as_initial": true
+    },
+    {
+      "queue": "manual_review_queue.csv",
+      "rows": 30,
+      "sha256": "242b68208ade997130d19966453adc83532f2689213b3fe266845dc6ec7e8b75",
+      "status_counts": {
+        "PENDING_MANUAL_REVIEW": 30
+      },
+      "same_as_initial": true
+    }
+  ],
+  "bdd": {
+    "split_sha": "25ad58fd029b3c3db0fa999e8f2101bd75952eb3658a0b20e742f20098598acd",
+    "rows": 10000,
+    "split_counts": {
+      "train": 8000,
+      "holdout": 1000,
+      "dev": 1000
+    },
+    "unique_sample_ids": 10000,
+    "existing_image_labels": 10000,
+    "scope": "Existing labeled BDD dev/test historical; no new fit or re-selection, no GPU re-inference. Prior results retained."
+  },
+  "ground_truth_disposition": "Frozen template and review queue integrity are not independent human labels. No scoring against unverified annotations. Existing 10M window set is development evidence, not a fresh independent drive holdout."
+}

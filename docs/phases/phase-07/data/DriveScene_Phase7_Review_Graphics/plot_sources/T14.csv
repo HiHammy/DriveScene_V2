@@ -1,0 +1,13 @@
+Phase,Subject
+1,Road and lane perception
+2,Calibration and metric geometry
+3,Occupancy / free space
+4,Custom temporal tracking
+5,Persistent actor world state
+6,Motion-state estimation
+7,Trajectory prediction
+8,Uncertainty and path conflict
+9,CARLA validation
+10,Personal generalization
+11,Ablations / failure database
+12,"Report, demo and defense"

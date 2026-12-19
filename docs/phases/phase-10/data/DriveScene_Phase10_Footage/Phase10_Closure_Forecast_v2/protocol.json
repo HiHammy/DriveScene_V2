@@ -1,0 +1,69 @@
+{
+  "status": "FROZEN",
+  "source_sha": "f228260f61852cd133c3bd7d6e888523105efefcd895fd5ffbc9ef6c03cbb012",
+  "repair": "v1 blocked at old gated KF baseline replay; exact historical float32 expression restores prior development aggregate, no change to new candidate inputs, training, selection or metrics. v1 evidence untouched.",
+  "v1_protocol_sha": "47ac3f5165db92a81c0b19bc1821a52f99fe1eed700f4d419e46939e41549484",
+  "v1_blocked_sha": "1c8fa3a32ac82d65675b07e10e614d1b7bd466d231416b94977c59877dd2ed77",
+  "baseline_diagnosis_sha": "155624689e6ea92aad8ab2967f7fef2240f07e5bf82e652a8fb469fa455b71b2",
+  "split_sha": "515adff2a6086f6bcafe2780287ded98ef374fc35e719fa12cdbe94b60aab1bd",
+  "partition_scene_counts": {
+    "train": 194,
+    "development": 19,
+    "test": 58
+  },
+  "partition_log_counts": {
+    "train": 12,
+    "development": 4,
+    "test": 7
+  },
+  "old_gate_sha": "dd51ac1dc78c00e3b6118ad589820d968c0efb5148f003fe454f0712f83947e1",
+  "learned_features": [
+    "n",
+    "history_span_s",
+    "last_sigma",
+    "last_range",
+    "mean_sigma",
+    "median_sigma",
+    "kf_speed",
+    "robust_speed",
+    "ls_speed",
+    "first_last_speed",
+    "kf_robust_disagreement",
+    "robust_ls_disagreement",
+    "kf_robust_cos",
+    "slope_spread",
+    "robust_position_fit_rmse",
+    "last_step_speed",
+    "last_robust_disagreement",
+    "kf_history_disagreement",
+    "median_step_dt"
+  ],
+  "hyperparameters": {
+    "max_iter": 80,
+    "max_leaf_nodes": 12,
+    "min_samples_leaf": 30,
+    "l2_regularization": 5,
+    "random_state": 42,
+    "early_stopping": false
+  },
+  "controls": [
+    "hold",
+    "kf",
+    "cv_ls",
+    "robust_median",
+    "old_gated_kf",
+    "prior_cv_hgb",
+    "prior_lstm"
+  ],
+  "new_candidates": [
+    "robust_gate",
+    "regime_mixture"
+  ],
+  "targets": "Train-only: projection of labeled future local displacement onto robust history slope, and onto convex hull of hold, robust median slope and KF velocity. Regime classifier train labels from retained motion_group; conditional slow/moving expert weights from train only. Stationary expert hold. Inference motion_group never provided.",
+  "selection": "Choose lowest macro 3s displacement FDE averaged equally over three true motion groups on development; tie-break pooled FDE then name. Diagnostic selected even if development gates fail. Compare prior frozen Phase7 CV-HGB and preselected LSTM, prior Phase10 gate and simple baselines on exact support.",
+  "gates": "Retained Phase7 criteria: >=5% pooled displacement ADE/FDE improvement over better of hold / CV-HGB; abs ADE/FDE within +2% CV-HGB; moving FDE within +5% better of CV-KF/CV-HGB. Report dev/historical confirmation gates but no promotion because confirmation previously consumed.",
+  "uncertainty": "Paired bootstrap by recording log, 10000 draws, descriptive for small cluster count. Class probabilities reported as risk diagnostic, not calibrated uncertainty.",
+  "coordinate": "nuScenes metric local history is Q.T @ (past global measurement - current surface anchor). Explicit orthonormal/rotation/target parity assertions; no Tesla camera compensation applied. Absolute error inherits surface-anchor error.",
+  "limits": "Historical confirmation previously used; no new untouched holdout, no claim end-to-end accuracy or Tesla metric transfer; eligible references only; no new dataset, no neural training, no raw export.",
+  "deadline_s": 3600
+}

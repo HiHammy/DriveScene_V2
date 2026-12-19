@@ -1,0 +1,60 @@
+{
+  "status": "PASS_RECONCILIATION",
+  "checks": {
+    "development": {
+      "episodes": 40,
+      "frames": 1600,
+      "tracking_artifact_hashes_verified": 160,
+      "tracking_checks": {
+        "idf1_vs_classic": true,
+        "mota_within_002": true,
+        "id_switch_no_increase": true
+      },
+      "motion_checks": {
+        "velocity_5pct_vs_zero": true,
+        "velocity_vs_kf": false,
+        "displacement_ade_vs_zero": true,
+        "absolute_ade_vs_zero": false
+      },
+      "uncertainty_checks": {
+        "coverage_088": true,
+        "area_ratio_090": true,
+        "supported_subgroups_ge_080": true,
+        "minimum_supported_group_coverage": 1.0
+      },
+      "risk_checks": {
+        "unique_positive_actors": 12,
+        "positive_support_ge30": false
+      },
+      "scope": "Reference comparison only; no promotion from a previously exposed simulator cohort."
+    },
+    "holdout": {
+      "episodes": 80,
+      "frames": 3200,
+      "tracking_artifact_hashes_verified": 320,
+      "tracking_checks": {
+        "idf1_vs_classic": true,
+        "mota_within_002": true,
+        "id_switch_no_increase": true
+      },
+      "motion_checks": {
+        "velocity_5pct_vs_zero": true,
+        "velocity_vs_kf": false,
+        "displacement_ade_vs_zero": true,
+        "absolute_ade_vs_zero": false
+      },
+      "uncertainty_checks": {
+        "coverage_088": true,
+        "area_ratio_090": true,
+        "supported_subgroups_ge_080": true,
+        "minimum_supported_group_coverage": 1.0
+      },
+      "risk_checks": {
+        "unique_positive_actors": 22,
+        "positive_support_ge30": false
+      },
+      "scope": "Reference comparison only; no promotion from a previously exposed simulator cohort."
+    }
+  },
+  "limits": "Does not establish performance acceptance. No fresh holdout for 9C-B; Phase 9D-G fixed transfer only, missing histories or labels excluded and counted, correlated windows. Neither risk proxy nor simulation establishes safe vehicle behavior."
+}

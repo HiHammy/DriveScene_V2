@@ -1,0 +1,63 @@
+{
+  "status": "TECHNICAL_RUNS_VERIFIED_RESEARCH_CLOSEOUT",
+  "updated_unix": 1797642570.4879196,
+  "baseline": {
+    "status": "PASS",
+    "files_checked": 39,
+    "verified": 39,
+    "audit_sha": "a2e7bec430274423c449db25eb7e954cbea5be8dbb79bc5abc658afb727e3123",
+    "scope": "Aggregate baseline receipts and their named outputs only; prior per-clip audits preserved; not an independent ground truth check."
+  },
+  "runs": {
+    "A_reference": {
+      "folder": "Phase10_Closure_ReferenceValidation_v1",
+      "status": "VERIFIED_COMPLETE",
+      "result_status": "COMPLETE_REFERENCE_PROXY_DIAGNOSTIC_TESLA_TRUTH_BLOCKED",
+      "result_sha": "ce223fa5aa3684fce9792652358983179ec2ebbdcbc6dadf75d909c11dd5042f",
+      "verified_files": 11,
+      "total_files": 11
+    },
+    "B_metric_forecast": {
+      "folder": "Phase10_Closure_Forecast_v2",
+      "status": "VERIFIED_COMPLETE",
+      "result_status": "COMPLETE",
+      "result_sha": "6935491d8c2e0467f4a17f6483eaefa1893ce8ddcb64d0f8b899e926e0d8b12a",
+      "verified_files": 16,
+      "total_files": 16
+    },
+    "B_Tesla_coordinate": {
+      "folder": "Phase10_Closure_Forecast_TeslaCoordinate_v2",
+      "status": "VERIFIED_COMPLETE",
+      "result_status": "COMPLETE",
+      "result_sha": "11d642ed10572442bb5c4d35cf675fb4b1bb6df5f50c1160a626f9068212db48",
+      "verified_files": 9,
+      "total_files": 9
+    },
+    "C_adaptive_cadence": {
+      "folder": "Phase10_Closure_AdaptiveCadence_v1",
+      "status": "VERIFIED_COMPLETE",
+      "result_status": "COMPLETE",
+      "result_sha": "18643eb90738ea553050b801399e7c02c9fc13304c5646b0691201b54814aa93",
+      "verified_files": 10,
+      "total_files": 10
+    }
+  },
+  "verified_checks": 416,
+  "check_counts": {
+    "A_reference": 11,
+    "B_Tesla_coordinate": 9,
+    "B_metric_forecast": 16,
+    "B_serialization_only_reproduction": 6,
+    "C_adaptive_cadence": 10,
+    "C_cues": 73,
+    "C_replay_markers": 73,
+    "C_replay_rows": 146,
+    "C_timing_blocks_integrity_snapshot": 32,
+    "baseline_receipt": 1,
+    "baseline_recheck": 39
+  },
+  "checks_csv_sha": "91bf9586818d0fc481352bb4c22fadcd120c6d537dda96f458307f877460a651",
+  "timing_blocks_rows": 1792,
+  "scientific_disposition": "NO_PROMOTION; Tesla human reference and independent-drive split absent; no eligible candidate passed frozen performance gates. Research closure with explicit scientific limitations.",
+  "publication": "DEFERRED"
+}

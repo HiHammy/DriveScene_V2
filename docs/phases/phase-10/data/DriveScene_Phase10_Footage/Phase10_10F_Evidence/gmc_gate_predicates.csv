@@ -1,0 +1,6 @@
+group,transitions,replay_accepted,archive_parity_count,quality_gate_rejected,insufficient_inliers,low_inlier_ratio,outside_scale,outside_angle,median_ratio_accepted,median_ratio_quality_rejected,median_initial_features
+all,1470,788,1470,612,40,607,3,0,0.9581953533888456,0.37221672439386444,355.5
+roadway,1078,459,1078,600,35,595,3,0,0.7099236641221374,0.3718974358974359,434.0
+roadway/daylight,833,300,833,520,11,518,3,0,0.6938131313131313,0.36623664195629146,600.0
+roadway/night,245,159,245,80,24,77,0,0,0.7954545454545454,0.4158805031446541,132.0
+other_controls,392,329,392,12,5,12,0,0,0.9941860465116279,0.43239795918367346,222.5

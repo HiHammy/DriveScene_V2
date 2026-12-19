@@ -1,0 +1,106 @@
+{
+  "dataset": "nuScenes v1.0-mini",
+  "purpose": "Audit sparse projected LIDAR_TOP supervision for CAM_FRONT metric-depth fine-tuning.",
+  "training_scene_count": 6,
+  "training_frame_count": 242,
+  "internal_validation_scenes_touched": 0,
+  "final_holdout_scenes_touched": 0,
+  "total_projected_metric_labels": 761165,
+  "points_per_frame": {
+    "mean": 3145.309917355372,
+    "median": 3137.0,
+    "min": 2446,
+    "max": 3688
+  },
+  "supervised_pixel_percent_per_frame": {
+    "mean": 0.21842429981634529,
+    "median": 0.21784722222222222
+  },
+  "occupied_grid_cells_per_frame": {
+    "grid_rows": 4,
+    "grid_cols": 8,
+    "mean": 26.074380165289256,
+    "median": 26.0
+  },
+  "depth_percentiles_m": {
+    "p5": 4.916509835439551,
+    "p25": 6.911992336606748,
+    "p50": 12.608148333851517,
+    "p75": 25.29595129762154,
+    "p95": 47.79894412818869
+  },
+  "scene_summary": {
+    "scene-0061": {
+      "frames": 39,
+      "projected_lidar_points": 119162,
+      "mean_points_per_frame": 3055.4358974358975
+    },
+    "scene-0757": {
+      "frames": 41,
+      "projected_lidar_points": 128068,
+      "mean_points_per_frame": 3123.609756097561
+    },
+    "scene-0916": {
+      "frames": 41,
+      "projected_lidar_points": 134803,
+      "mean_points_per_frame": 3287.878048780488
+    },
+    "scene-1077": {
+      "frames": 41,
+      "projected_lidar_points": 120815,
+      "mean_points_per_frame": 2946.7073170731705
+    },
+    "scene-1094": {
+      "frames": 40,
+      "projected_lidar_points": 123990,
+      "mean_points_per_frame": 3099.75
+    },
+    "scene-1100": {
+      "frames": 40,
+      "projected_lidar_points": 134327,
+      "mean_points_per_frame": 3358.175
+    }
+  },
+  "aggregate_grid_percent": [
+    [
+      0.4713826831238956,
+      0.20967858480093016,
+      0.0601709222047782,
+      0.004335459460169609,
+      0.0,
+      0.0011823980345917113,
+      0.005780612613559478,
+      0.09327806717334612
+    ],
+    [
+      2.5136468439825794,
+      3.2046928064217353,
+      3.5944900251588026,
+      3.566900737684996,
+      3.1288879546484667,
+      3.5243344084396946,
+      3.6023726787227472,
+      3.1789428047795156
+    ],
+    [
+      3.3813956238134963,
+      4.283828079325771,
+      5.1291112964994445,
+      5.424842182706771,
+      5.280064112248986,
+      4.957532203924248,
+      4.236400780382703,
+      3.7020882463066482
+    ],
+    [
+      3.645333140646246,
+      4.256895679648959,
+      4.5791648328549,
+      5.281115132724179,
+      5.326965900954458,
+      4.85886765681554,
+      4.681113818948585,
+      3.8152043249492555
+    ]
+  ]
+}

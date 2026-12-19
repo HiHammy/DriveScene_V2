@@ -1,0 +1,22 @@
+{
+  "status": "FIXED_BEFORE_DIAGNOSTIC_REPLAY",
+  "frozen_sources": {
+    "primary/protocol.json": "e244760ead4d52c961a7e818ad399f4f02620df3f6eba5aee2975849780f4185",
+    "primary/clip_manifest_private.csv": "dff5cb79e863bda10b0154f65dcc072b832dbbe35639156110ed27d1351b157a",
+    "primary/frame_schedule.csv": "ec3e4836a21ad6043c0d70a25a53fc60430811090b6710d5eec1c9ee76d26403",
+    "primary/review_frames.csv": "afbc111608bf72e9f301b49df0c78fcae5204a67618659e26d7ad333ba39cd4c",
+    "supplement/protocol.json": "202e36a5523c931fa42257585e1f7428ba49ce68ca836d0ff60014fe4e69b5dd",
+    "supplement/clip_manifest_private.csv": "157b595c033678788dc44764e86ce4954cc611058dc321d1fe2dedb938847283",
+    "supplement/frame_schedule.csv": "68c0be5e64e725dc767f64ff37a9e207b8998e335b466c05ca18768896b23fc2",
+    "supplement/review_frames.csv": "ceb775e8b47f42024fe2198c443eb47fb6ef17eb08f1af073be251ef12169f7d"
+  },
+  "gmc_source_sha": "58099fdebcdde0024ded15c13ebbbb5a67329fb3e2e79da718707f31da78ee5d",
+  "script_sha": "7952567440db48f5f900bc168aa90fa272e02089655813a323d223c1acfccfb1",
+  "scope": "Descriptive post-primary investigation; not a new unseen holdout, no model promotion.",
+  "archived": "All 30 Tesla windows and all Phase9 original development, original holdout and fresh original episode GMC records; exclude first frame; verify available hashes; adapted fresh duplicated image-space observations not treated independent.",
+  "instrumented_replay": "All 49 transitions/window; frozen YOLO boxes at endpoints; exact half-scale frozen gate. Seed each pair 42; archive parity is checked and discrepancies explicitly retained. Detailed ratio, scale, angle and gate predicates; overlapping reason counts non-exclusive.",
+  "cadence": "Every clip: transitions target sample indices 4,8,...,48 (12 per clip). Nested direct 0.5s, 2 x ~0.25s, 4 x ~0.125s; use all-pixel masks for ALL comparator paths, not original detector-masked estimate. Match same endpoints. Chain passes only if EVERY constituent gate accepts. Record per-step and chain acceptance, not pose accuracy. Full-image mask can include dynamic actors; no claim cadence alone fixes tracking or that a chain is accurate.",
+  "case_selection": "Post-hoc diagnostic plates with separate keys: high inlier accepted, low inlier rejected, rejected recovered with 8Hz chain, failed at all cadences. Select deterministic cases with valid ledger keys; no cherry-picked performance metric.",
+  "privacy": "All raw video paths, frames and local diagnostic plates remain in approved local project directory; no publication.",
+  "no_go": "No accuracy claim from GMC acceptance, no GT, no identity switch estimate, no metric occupancy, no calibration, no TTC."
+}

@@ -1,0 +1,7 @@
+{
+  "status": "REVIEW_PENDING",
+  "source_failures": 3603,
+  "selected_records": 38,
+  "failure_types": 7,
+  "rule": "Deterministic distinct-scene shortlist: top three, median, 75th percentile and bottom ranked flagged scene, deduplicated; no cross-type numerical ranking; not a random sample of typical driving or evidence of prevalence. Exact visual review and causal attribution pending."
+}

@@ -1,0 +1,75 @@
+﻿{
+    "status":  "verified",
+    "result_sha256":  "ce223fa5aa3684fce9792652358983179ec2ebbdcbc6dadf75d909c11dd5042f",
+    "artifact_hash_checks":  [
+                                 {
+                                     "File":  "protocol.json",
+                                     "Expected":  "ac3145e5f6e7af203d646060ae2b696e780be9b45a6fa5770230ea0404fe76ff",
+                                     "Observed":  "ac3145e5f6e7af203d646060ae2b696e780be9b45a6fa5770230ea0404fe76ff",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "annotation_readiness_audit.json",
+                                     "Expected":  "284e33abaa7d8a2e4bab5d0df1a6fa640b5090ca8fef5242701fb5ad839b2de8",
+                                     "Observed":  "284e33abaa7d8a2e4bab5d0df1a6fa640b5090ca8fef5242701fb5ad839b2de8",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "frame_metrics.csv",
+                                     "Expected":  "bbf01c5a4dd49d8a20b4805ef57d6d333f08cb629cc5f4f31d04b51549c4b452",
+                                     "Observed":  "bbf01c5a4dd49d8a20b4805ef57d6d333f08cb629cc5f4f31d04b51549c4b452",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "track_predictions.csv",
+                                     "Expected":  "8eba78feba73ff74d34c542b3398d77b295af7395c22ea6f92e0332d61033937",
+                                     "Observed":  "8eba78feba73ff74d34c542b3398d77b295af7395c22ea6f92e0332d61033937",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "truth_target_match_ledger.csv",
+                                     "Expected":  "545f8529ac34b672d2275cd60bbc4ae267f6bfc7824cbf75667b22e5892cfa53",
+                                     "Observed":  "545f8529ac34b672d2275cd60bbc4ae267f6bfc7824cbf75667b22e5892cfa53",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "prediction_match_ledger.csv",
+                                     "Expected":  "5135264ace0ee7c6154943ac3cd9e18e8f9a10d6077bfc2aa00d228b2f3a26ec",
+                                     "Observed":  "5135264ace0ee7c6154943ac3cd9e18e8f9a10d6077bfc2aa00d228b2f3a26ec",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "per_scene_tracking_identity.csv",
+                                     "Expected":  "efe3a542eec252a41c385cbedee9dfe4119f56053b018b1b3b1735cd4446f353",
+                                     "Observed":  "efe3a542eec252a41c385cbedee9dfe4119f56053b018b1b3b1735cd4446f353",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "all_frame_tracking_identity.csv",
+                                     "Expected":  "a7355df5fa7b6015457b73008c1e96d30b901dd3162830b833d8dda58ca2a800",
+                                     "Observed":  "a7355df5fa7b6015457b73008c1e96d30b901dd3162830b833d8dda58ca2a800",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "summary.csv",
+                                     "Expected":  "887abd67d18f4f9ffe1fd62e5040f3347ad78d108d3d182522538c4f01dd03b6",
+                                     "Observed":  "887abd67d18f4f9ffe1fd62e5040f3347ad78d108d3d182522538c4f01dd03b6",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "paired_proxy_truth_diagnostics.json",
+                                     "Expected":  "908f9b42911280b2fbcd3f3158bfa7fa4af451fa50490f3b9ea43a7de7df3d61",
+                                     "Observed":  "908f9b42911280b2fbcd3f3158bfa7fa4af451fa50490f3b9ea43a7de7df3d61",
+                                     "Match":  true
+                                 },
+                                 {
+                                     "File":  "proxy_vs_reference.png",
+                                     "Expected":  "2c859b3fc65f4b727896ed70863710dc6388b6e1b1137a7bdd061f837474e4c1",
+                                     "Observed":  "2c859b3fc65f4b727896ed70863710dc6388b6e1b1137a7bdd061f837474e4c1",
+                                     "Match":  true
+                                 }
+                             ],
+    "human_completion_protocol_sha256":  "f272edda2c0f9b94b746bd8b3cfd7a227e358c5d0bd90d20604e3eb6157cd389",
+    "total":  11,
+    "failed":  0
+}

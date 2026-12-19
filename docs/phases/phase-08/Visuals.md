@@ -23,3 +23,17 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 ## Annotated video
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
+
+## Expanded figure collections
+
+**58 separate archived figures** in the categorized collections below (some are the preview figures above). Click a collection and then any individual figure. The full-resolution originals remain in their phase archive.
+
+| Collection | Figures |
+|---|---:|
+| [Camera uncertainty cases](gallery/01-camera-uncertainty-cases.md) | 12 |
+| [Uncertainty evidence and diagrams — part 1](gallery/02-uncertainty-evidence-and-diagrams-01.md) | 24 |
+| [Uncertainty evidence and diagrams — part 2](gallery/02-uncertainty-evidence-and-diagrams-02.md) | 7 |
+| [Initial uncertainty and TTC](gallery/03-initial-uncertainty-and-ttc.md) | 7 |
+| [Calibration and region analysis](gallery/04-calibration-and-region-analysis.md) | 4 |
+| [Transfer and held-out evidence](gallery/05-transfer-and-held-out-evidence.md) | 4 |
+

@@ -1,0 +1,11 @@
+{
+  "gpu": "NVIDIA GeForce RTX 2080 SUPER, 616.56, 8192 MiB, 2597 MiB, 4 %",
+  "torch": "2.5.0+cu121",
+  "cuda": "12.1",
+  "cv2": "4.10.0",
+  "cpu_threads": 1,
+  "model_startup_s": 1.6804024600423872,
+  "device": "cuda:0",
+  "scope": "Synchronized raw-video decode + policy cue + live YOLOv8m and ReSNet18 on selected samples + SegFormer and relative depth every sample + tracker state update/prediction. Excludes validation match, pixel hashing/audit, forecast, camera compensation, storage/export, graphics; no all-pipeline or deployment latency claim. Sequential, no concurrent GPU workers; CPU closure workers may share CPU.",
+  "nested_schedule": "8-Hz nominal indexed native samples; actual media PTS. 48 timed samples after 8 warmup, 2 repeats per clip, cyclic arm rotation. Model load excluded separately. stage wall times CUDA synchronized."
+}

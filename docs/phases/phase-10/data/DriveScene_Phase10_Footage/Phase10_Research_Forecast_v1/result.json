@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "completed_clips": 73,
+  "common_baseline_rows": 149356,
+  "common_CA_rows": 146262,
+  "replay_values_checked": 598480,
+  "max_replay_difference_px": 0.0,
+  "hashes": {
+    "matched_anchor_baselines.csv": "b1cd6b8c34143d1e988ea7a0bd4993d29a67755addec3576ef880459eabd47fc",
+    "matched_anchor_all_methods.csv": "cfaed189eb0ceb6a37990453791bac3a10f7c4b7f1d0c98a27a47f4019d71381",
+    "coverage.csv": "ce9f0b2b7fe90e70cb3d5a88f5f398ced23aba852da95c0d87a67392a5bc8cab",
+    "summary.csv": "8eeb01c0077470a42d2eb0a73b3ba01300d3472273c768ec335a5f3a91329432",
+    "protocol.json": "d9a974f1cd3c9e9fac6b97f2511b3accef76eac1c81708671fa8a03faf5598ef"
+  },
+  "scope": "All groups development only; no independently verified identity/metric target or promotion; no training, no raw footage export"
+}

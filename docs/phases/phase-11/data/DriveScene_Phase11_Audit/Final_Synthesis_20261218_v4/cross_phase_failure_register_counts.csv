@@ -1,0 +1,20 @@
+phase,record_kind,records,scope
+1,lane_annotation_disagreement,31,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+2,depth_range_regression,1,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+3,false_free_visible_support,1053,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+4,cross_view_duplicate_global_id,80,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+4,scene_identity_switch,32,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+5,annotation_absent_hypothesis,2,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+6,velocity_or_closing_error,427,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+7,trajectory_anchor_or_motion_error,1459,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+8,trajectory_region_miss,550,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,geometry_review_case_false_free_failure,5,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,geometry_review_case_large_recovery,5,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,geometry_review_case_typical_depth,5,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,identity_switch_review,5,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,risk_region_case_new_false_positive,2,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,risk_region_case_recovered_positive,2,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+9,unmatched_eligible_actor,1,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+10,cadence_clip_loss_over_2pp,115,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+10,coordinate_candidate_regression,54,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.
+10,correlated_reference_miss,829,Different diagnostic units and selection rules. Do not sum into distinct failure events or compare prevalence.

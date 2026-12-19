@@ -1,0 +1,6 @@
+baseline,candidate,anchors,mean_delta_px,median_delta_px,p90_delta_px,clips,clips_candidate_worse,candidate_worse_pct,scope
+M0_robust_2s,M8_coordinate_robust_1s,15941,1.9429945298146454,0.1484408234060916,13.824805779584706,63,46,61.915814566212916,"Descriptive only; correlated development footage, no independent GT or inferential interval."
+M8_robust_2s,M8_coordinate_robust_1s,15941,1.720610840903766,0.14930513936469225,13.838516971377715,63,44,62.01618468101123,"Descriptive only; correlated development footage, no independent GT or inferential interval."
+M8_KF,M8_coordinate_robust_1s,15941,-18.45537789041034,-0.3524975595289175,5.380466040673316,63,8,34.345398657549715,"Descriptive only; correlated development footage, no independent GT or inferential interval."
+M8_anchor_restored_KF_1s,M8_coordinate_robust_1s,15941,-4.208650407814662,-0.1653715070256574,3.340285968081485,63,8,38.02772724421303,"Descriptive only; correlated development footage, no independent GT or inferential interval."
+M8_raw_robust_1s,M8_coordinate_robust_1s,15941,3.0416475101304523,0.016551800712674508,11.9603090939532,63,54,60.41653597641302,"Descriptive only; correlated development footage, no independent GT or inferential interval."

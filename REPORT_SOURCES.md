@@ -1,17 +1,25 @@
 # Editable technical report sources
 
-All published PDFs are final frozen artifacts. This index provides the editable sources for modifying reports while keeping historical outputs intact. Full report recompilation has not been tested in a clean checkout; original figures and datasets still need to be available locally.
+The frozen PDFs are the authoritative research documents. Report-generation and figure-generation code is also retained; use this index to find the exact builder, helper scripts and numerical inputs, instead of reconstructing the reports from chat.
 
-| Phase | Source |
-|---:|---|
-| 1 | [Report source and builder](docs/phases/phase-01/Report_Source.md) |
-| 2 | [Report source and builder](docs/phases/phase-02/Report_Source.md) |
-| 3 | [Report source and builder](docs/phases/phase-03/Report_Source.md) |
-| 4 | [Report source and builder](docs/phases/phase-04/Report_Source.md) |
-| 5 | [Report source and builder](docs/phases/phase-05/Report_Source.md) |
-| 6 | [Report source and builder](docs/phases/phase-06/Report_Source.md) |
-| 7 | [Report source and builder](docs/phases/phase-07/Report_Source.md) |
-| 8 | [Report source and builder](docs/phases/phase-08/Report_Source.md) |
-| 9 | [Report source and builder](docs/phases/phase-09/Report_Source.md) |
-| 10 | [Report source and builder](docs/phases/phase-10/Report_Source.md) |
-| 11 | [Report source and builder](docs/phases/phase-11/Report_Source.md) |
+**11 primary report builders** are present. The earlier report-source preservation manifest contains **106 byte-verified support files**, including **61 source scripts/LaTeX/build files**. The expanded code navigator identifies 115 report/visual entries (111 distinct file contents), including 102 Python files importing Matplotlib ; most older reports were created using Matplotlib, not ReportLab. These wider plotting counts include diagnostics that are not necessarily PDF dependencies.
+
+| Phase | Primary editable builder | Detailed report source | Numeric inputs |
+|---:|---|---|---|
+| 1 | [export_phase1_study_guide.py](src/v2/export_phase1_study_guide.py) | [Source details](docs/phases/phase-01/Report_Source.md) | [Numerical evidence](docs/phases/phase-01/Data_and_Results.md) |
+| 2 | [export_phase2_study_guide.py](src/v2/export_phase2_study_guide.py) | [Source details](docs/phases/phase-02/Report_Source.md) | [Numerical evidence](docs/phases/phase-02/Data_and_Results.md) |
+| 3 | [export_phase3_study_guide.py](src/v2/export_phase3_study_guide.py) | [Source details](docs/phases/phase-03/Report_Source.md) | [Numerical evidence](docs/phases/phase-03/Data_and_Results.md) |
+| 4 | [export_phase4_study_guide.py](src/v2/export_phase4_study_guide.py) | [Source details](docs/phases/phase-04/Report_Source.md) | [Numerical evidence](docs/phases/phase-04/Data_and_Results.md) |
+| 5 | [export_phase5_approved_study_guide.py](src/v2/export_phase5_approved_study_guide.py) | [Source details](docs/phases/phase-05/Report_Source.md) | [Numerical evidence](docs/phases/phase-05/Data_and_Results.md) |
+| 6 | [export_phase6_approved_study_guide.py](src/v2/export_phase6_approved_study_guide.py) | [Source details](docs/phases/phase-06/Report_Source.md) | [Numerical evidence](docs/phases/phase-06/Data_and_Results.md) |
+| 7 | [export_phase7_approved_study_guide.py](src/v2/export_phase7_approved_study_guide.py) | [Source details](docs/phases/phase-07/Report_Source.md) | [Numerical evidence](docs/phases/phase-07/Data_and_Results.md) |
+| 8 | [export_phase8_study_guide.py](src/v2/export_phase8_study_guide.py) | [Source details](docs/phases/phase-08/Report_Source.md) | [Numerical evidence](docs/phases/phase-08/Data_and_Results.md) |
+| 9 | [build_guide.py](docs/phases/phase-09/report_source/build_guide.py) | [Source details](docs/phases/phase-09/Report_Source.md) | [Numerical evidence](docs/phases/phase-09/Data_and_Results.md) |
+| 10 | [build_phase10_report_v2.py](docs/phases/phase-10/report_source/build_phase10_report_v2.py) | [Source details](docs/phases/phase-10/Report_Source.md) | [Numerical evidence](docs/phases/phase-10/Data_and_Results.md) |
+| 11 | [main.tex](docs/phases/phase-11/report_source/main.tex) | [Source details](docs/phases/phase-11/Report_Source.md) | [Numerical evidence](docs/phases/phase-11/Data_and_Results.md) |
+
+## Report and figure script inventory
+
+[Complete phase-specific source navigator](SOURCE_CODE.md) includes report builders, figure-generation scripts, chart helpers and archived variants, grouped by stage. [Exact report source manifest](docs/REPORT_SOURCE_MANIFEST.csv) and [complete source catalog](docs/SOURCE_INDEX.csv).
+
+Phase 9 uses PyMuPDF and pdfLaTeX-rendered equation assets; the final Phase 10 builder uses Matplotlib PdfPages. Phase 11 is modular LaTeX: edit the relevant section and recompile the report; Phase 1–10 primary report builders are Python. The earlier builders can still require original figure folders, source data, fonts, packages and hard-coded machine-specific paths. No clean rebuild of all 11 PDFs has been attempted in this packaging change.

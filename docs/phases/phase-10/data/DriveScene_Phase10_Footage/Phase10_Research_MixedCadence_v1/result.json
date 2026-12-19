@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "clips": 73,
+  "arms": 10,
+  "hashes": {
+    "protocol.json": "fe3d14209ee4d8ccdd8805feb5601488c8d9a8b952159c50a57e74168ed99368",
+    "per_clip_summary.csv": "2fa92a6f412e6519ff1e2a26fec2a09a8e54d7b62d24c8b315af8ecdf2853548",
+    "summary.csv": "dbab2e693ebe118bb153432ba2ad0858a187a25f85757d6eed17fa7bb31fd6d1",
+    "frame_summary.csv": "78e3148f0dd9e2ac83cb697f1aef3781dcf989aff476b9281fc443e512df73ae",
+    "mixed_cadence.png": "e7153eea42c8c1b74154205ca79a33e866fdd097180b63a5ddadef4e84c2b7e2"
+  },
+  "limits": "Dense detector agreement proxy, no true labels; full-rate mask oracle for M8, no measured compute savings."
+}

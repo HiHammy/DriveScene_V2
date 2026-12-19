@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "clips": 6,
+  "frames": 300,
+  "tracks": 1157,
+  "diagnostic_flag_rows": 223,
+  "scope": "Unlabeled image-space temporal diagnostics. Warp consistency is not GT IoU; count/lifetime are not HOTA, IDF1 or true failure rates. Luminance proxies are not validated weather/time-of-day categories."
+}

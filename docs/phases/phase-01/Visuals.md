@@ -23,3 +23,14 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 ## Annotated video
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
+
+## Expanded figure collections
+
+**43 separate archived figures** in the categorized collections below (some are the preview figures above). Click a collection and then any individual figure. The full-resolution originals remain in their phase archive.
+
+| Collection | Figures |
+|---|---:|
+| [Measured segmentation cases](gallery/01-measured-segmentation-cases.md) | 14 |
+| [Quantitative plots](gallery/02-quantitative-plots.md) | 11 |
+| [Concepts and algorithm diagrams](gallery/03-concepts-and-algorithm-diagrams.md) | 18 |
+

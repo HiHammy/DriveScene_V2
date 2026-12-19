@@ -1,0 +1,15 @@
+candidate_issue,frames,scope
+no_obvious_coarse_discrepancy,82,Coarse AI-assisted observations; not confirmed failure rate
+lane_edge_vs_paint_ambiguity,12,Coarse AI-assisted observations; not confirmed failure rate
+semantic_fragmentation,11,Coarse AI-assisted observations; not confirmed failure rate
+lane_boundary_ambiguous,8,Coarse AI-assisted observations; not confirmed failure rate
+alternate_area_ambiguity,8,Coarse AI-assisted observations; not confirmed failure rate
+parking_semantics_ambiguous,6,Coarse AI-assisted observations; not confirmed failure rate
+off_edge_mask_ambiguity,5,Coarse AI-assisted observations; not confirmed failure rate
+possible_spurious_lane,4,Coarse AI-assisted observations; not confirmed failure rate
+possible_shoulder_overextension,3,Coarse AI-assisted observations; not confirmed failure rate
+glare_actor_ambiguous,3,Coarse AI-assisted observations; not confirmed failure rate
+possible_road_mask_hole,3,Coarse AI-assisted observations; not confirmed failure rate
+possible_glare_actor_dropout,2,Coarse AI-assisted observations; not confirmed failure rate
+intersection_semantic_fragmentation,2,Coarse AI-assisted observations; not confirmed failure rate
+edge_actor_ambiguous,1,Coarse AI-assisted observations; not confirmed failure rate

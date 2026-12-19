@@ -1,0 +1,7 @@
+{
+  "status": "FROZEN_BEFORE_FRESH_RESULTS",
+  "plan_sha256": "e898fc7125c6a8a42daf76f35e17b3ba57480b33f406dd7be356573cbe67fa46",
+  "source_sha256": "9f2d29e24cdc2540297c8feef4477ce9f94def2fe94760f79bdecb271053987f",
+  "design": "Audit all geometric sufficient statistics against summaries on identical episode-frame sets; count event support failures; descriptive pair-level contrast and supported-pair sensitivity, no exclusions from primary cohort. Independently verify stress matched actor history counts and ADE error for every method and condition; contrast guard retention / false FREE. No fitting, no threshold tuning, no new predictions.",
+  "limits": "Scenario pairs reuse CARLA maps/assets; no real-world safety claim; report unlike metrics separately. Audit stops on upstream failures."
+}

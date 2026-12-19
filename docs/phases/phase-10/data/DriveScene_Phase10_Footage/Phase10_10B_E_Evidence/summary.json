@@ -1,0 +1,186 @@
+{
+  "status": "10B_10C_10D_COMPLETE_10E_AI_ASSISTED_VISUAL_REVIEW_COMPLETE_HUMAN_GT_PENDING",
+  "clips": 30,
+  "roadway_windows": 22,
+  "other_control_windows": 8,
+  "sampled_frames": 1500,
+  "roadway_frames": 1100,
+  "ai_reviewed_frames": 150,
+  "human_verified_gt_frames": 0,
+  "overlay_videos": 30,
+  "track_rows": 11431,
+  "diagnostic_flags": 858,
+  "provisional_groups": 3,
+  "runs": [
+    {
+      "cohort": "primary",
+      "clips": 24,
+      "frames": 1200,
+      "review_frames": 120,
+      "track_rows": 10274,
+      "diagnostic_flags": 635,
+      "protocol_sha256": "e244760ead4d52c961a7e818ad399f4f02620df3f6eba5aee2975849780f4185",
+      "model_provenance_sha256": "15d79896ae3721e689a2b4062b813140c6d909829645c153174d64b877061593",
+      "supervisor": {
+        "status": "AUTOMATED_STAGES_COMPLETE_MANUAL_REVIEW_PENDING",
+        "when": "2026-12-17T23:06:37.490806",
+        "history": [
+          {
+            "stage": "10B",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "select_attempt_1797570101.log",
+            "success": true
+          },
+          {
+            "stage": "10C",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "infer_attempt_1797570149.log",
+            "success": true
+          },
+          {
+            "stage": "10D",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "analyze_attempt_1797570381.log",
+            "success": true
+          },
+          {
+            "stage": "10E_packet",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "review_attempt_1797570389.log",
+            "success": true
+          }
+        ],
+        "stage": "10E",
+        "review_frames": 120
+      }
+    },
+    {
+      "cohort": "supplement",
+      "clips": 6,
+      "frames": 300,
+      "review_frames": 30,
+      "track_rows": 1157,
+      "diagnostic_flags": 223,
+      "protocol_sha256": "202e36a5523c931fa42257585e1f7428ba49ce68ca836d0ff60014fe4e69b5dd",
+      "model_provenance_sha256": "15d79896ae3721e689a2b4062b813140c6d909829645c153174d64b877061593",
+      "supervisor": {
+        "status": "AUTOMATED_STAGES_COMPLETE_MANUAL_REVIEW_PENDING",
+        "when": "2026-12-17T23:08:58.062474",
+        "history": [
+          {
+            "stage": "10B",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "select_attempt_1797570441.log",
+            "success": true
+          },
+          {
+            "stage": "10C",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "infer_attempt_1797570465.log",
+            "success": true
+          },
+          {
+            "stage": "10D",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "analyze_attempt_1797570522.log",
+            "success": true
+          },
+          {
+            "stage": "10E_packet",
+            "attempt": 1,
+            "returncode": 0,
+            "reason": "",
+            "log": "review_attempt_1797570530.log",
+            "success": true
+          }
+        ],
+        "stage": "10E",
+        "review_frames": 30
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "cohort": "combined_descriptive_only",
+      "stratum": "access_control",
+      "illumination": "daylight",
+      "clips": 2,
+      "sampled_frames": 100,
+      "ai_reviewed_frames": 10,
+      "provisional_groups": 1
+    },
+    {
+      "cohort": "combined_descriptive_only",
+      "stratum": "nonroad_control",
+      "illumination": "artificial_indoor",
+      "clips": 3,
+      "sampled_frames": 150,
+      "ai_reviewed_frames": 15,
+      "provisional_groups": 2
+    },
+    {
+      "cohort": "combined_descriptive_only",
+      "stratum": "parking_control",
+      "illumination": "daylight",
+      "clips": 3,
+      "sampled_frames": 150,
+      "ai_reviewed_frames": 15,
+      "provisional_groups": 2
+    },
+    {
+      "cohort": "combined_descriptive_only",
+      "stratum": "roadway",
+      "illumination": "daylight",
+      "clips": 17,
+      "sampled_frames": 850,
+      "ai_reviewed_frames": 85,
+      "provisional_groups": 2
+    },
+    {
+      "cohort": "combined_descriptive_only",
+      "stratum": "roadway",
+      "illumination": "night",
+      "clips": 5,
+      "sampled_frames": 250,
+      "ai_reviewed_frames": 25,
+      "provisional_groups": 1
+    }
+  ],
+  "issue_leads": {
+    "no_obvious_coarse_discrepancy": 82,
+    "lane_boundary_ambiguous": 8,
+    "possible_glare_actor_dropout": 2,
+    "lane_edge_vs_paint_ambiguity": 12,
+    "alternate_area_ambiguity": 8,
+    "semantic_fragmentation": 11,
+    "parking_semantics_ambiguous": 6,
+    "possible_spurious_lane": 4,
+    "possible_shoulder_overextension": 3,
+    "intersection_semantic_fragmentation": 2,
+    "edge_actor_ambiguous": 1,
+    "off_edge_mask_ambiguity": 5,
+    "glare_actor_ambiguous": 3,
+    "possible_road_mask_hole": 3
+  },
+  "limitations": [
+    "30 temporally separated source windows, not 30 independent drives; three provisional chronology groups, two selection cohorts. Supplement selected using only raw thumbnails after nonroad controls discovered and before viewing predictions.",
+    "Five primary frames per window visually assessed using privacy-reduced image derivatives; reviewer was AI, not human. Actual human independent manual labels and verification remain pending. No precision/recall, ID switches, HOTA or true failure rate.",
+    "2Hz sampled image-level processing. No metric depth, occupancy, TTC, calibration or closed-loop driving safety.",
+    "Frozen detector + appearance/GMC tracker and SegFormer; image-space transfer only. No V1 ByteTrack comparison was run in this pass; classical raw is a same-detector comparator.",
+    "Visual QA is diagnostic: possible lane edge/paint confusion, alternate area/shoulder extension, glare actor dropout, intersection mask fragmentation. Avoid claims of confirmed failures without full-resolution human review."
+  ]
+}

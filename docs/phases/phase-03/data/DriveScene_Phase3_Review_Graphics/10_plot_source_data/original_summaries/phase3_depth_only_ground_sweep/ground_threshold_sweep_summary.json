@@ -1,0 +1,251 @@
+{
+  "experiment": "Phase 3 depth-only ground-height sensitivity sweep",
+  "dataset": "nuScenes v1.0-mini",
+  "development_scenes": [
+    "scene-0655",
+    "scene-0796"
+  ],
+  "frames": 81,
+  "pixel_stride": 4,
+  "frozen_metric_depth_checkpoint": "/home/michael/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth",
+  "consumed_phase2_holdout_reused": false,
+  "road_semantics_used": false,
+  "threshold_results": [
+    {
+      "ground_abs_z_max_m": 0.25,
+      "overall": {
+        "free_recall_on_sparse_reference_mean": 0.8554995600467291,
+        "free_recall_on_sparse_reference_median": 0.864406779661017,
+        "false_free_rate_on_reference_occupied_mean": 0.15180565757898104,
+        "false_free_rate_on_reference_occupied_median": 0.14267185473411154,
+        "known_space_free_precision_mean": 0.811764996126564,
+        "known_space_free_precision_median": 0.8217821782178217,
+        "known_space_free_f1_mean": 0.8235742178226014,
+        "known_space_free_f1_median": 0.8337129840546696,
+        "predicted_free_unknown_fraction_mean": 0.8033333519363093,
+        "predicted_free_unknown_fraction_median": 0.8097233864207879,
+        "mean_predicted_free_cells": 1680.79012345679
+      },
+      "range_breakdown": [
+        {
+          "range_min_m": 0.0,
+          "range_max_m": 10.0,
+          "free_recall_on_sparse_reference_mean": 0.9857503286664492,
+          "free_recall_on_sparse_reference_median": 0.9902912621359223,
+          "false_free_rate_on_reference_occupied_mean": 0.2816582179447202,
+          "false_free_rate_on_reference_occupied_median": 0.2,
+          "known_space_free_precision_mean": 0.9791895514489115,
+          "known_space_free_precision_median": 1.0,
+          "known_space_free_f1_mean": 0.9816163898136441,
+          "known_space_free_f1_median": 0.9945945945945946
+        },
+        {
+          "range_min_m": 10.0,
+          "range_max_m": 20.0,
+          "free_recall_on_sparse_reference_mean": 0.9546773094679367,
+          "free_recall_on_sparse_reference_median": 0.9788732394366197,
+          "false_free_rate_on_reference_occupied_mean": 0.38722637677907035,
+          "false_free_rate_on_reference_occupied_median": 0.33630952380952384,
+          "known_space_free_precision_mean": 0.8830958318234117,
+          "known_space_free_precision_median": 0.9365079365079365,
+          "known_space_free_f1_mean": 0.9083041331900157,
+          "known_space_free_f1_median": 0.9407665505226481
+        },
+        {
+          "range_min_m": 20.0,
+          "range_max_m": 40.0,
+          "free_recall_on_sparse_reference_mean": 0.5488400684258257,
+          "free_recall_on_sparse_reference_median": 0.5769230769230769,
+          "false_free_rate_on_reference_occupied_mean": 0.19423600197574245,
+          "false_free_rate_on_reference_occupied_median": 0.1566265060240964,
+          "known_space_free_precision_mean": 0.6921653418648059,
+          "known_space_free_precision_median": 0.7411764705882353,
+          "known_space_free_f1_mean": 0.5637758788103538,
+          "known_space_free_f1_median": 0.5897435897435898
+        },
+        {
+          "range_min_m": 40.0,
+          "range_max_m": 60.0,
+          "free_recall_on_sparse_reference_mean": 0.24697068804211658,
+          "free_recall_on_sparse_reference_median": 0.15476190476190477,
+          "false_free_rate_on_reference_occupied_mean": 0.09547701239053925,
+          "false_free_rate_on_reference_occupied_median": 0.039923954372623575,
+          "known_space_free_precision_mean": 0.2454395959061845,
+          "known_space_free_precision_median": 0.03414351851851852,
+          "known_space_free_f1_mean": 0.1918721828235557,
+          "known_space_free_f1_median": 0.09761904761904763
+        },
+        {
+          "range_min_m": 60.0,
+          "range_max_m": 80.0,
+          "free_recall_on_sparse_reference_mean": 0.00617283950617284,
+          "free_recall_on_sparse_reference_median": 0.0,
+          "false_free_rate_on_reference_occupied_mean": 0.06257441136585726,
+          "false_free_rate_on_reference_occupied_median": 0.0,
+          "known_space_free_precision_mean": 0.037698412698412696,
+          "known_space_free_precision_median": 0.0,
+          "known_space_free_f1_mean": 0.014391534391534391,
+          "known_space_free_f1_median": 0.0
+        }
+      ]
+    },
+    {
+      "ground_abs_z_max_m": 0.5,
+      "overall": {
+        "free_recall_on_sparse_reference_mean": 0.9047951548202086,
+        "free_recall_on_sparse_reference_median": 0.9032258064516129,
+        "false_free_rate_on_reference_occupied_mean": 0.23073975975600639,
+        "false_free_rate_on_reference_occupied_median": 0.20993227990970656,
+        "known_space_free_precision_mean": 0.759538555567695,
+        "known_space_free_precision_median": 0.786833855799373,
+        "known_space_free_f1_mean": 0.8160290477520171,
+        "known_space_free_f1_median": 0.8299319727891156,
+        "predicted_free_unknown_fraction_mean": 0.8367121066770391,
+        "predicted_free_unknown_fraction_median": 0.8494909251881363,
+        "mean_predicted_free_cells": 2307.6666666666665
+      },
+      "range_breakdown": [
+        {
+          "range_min_m": 0.0,
+          "range_max_m": 10.0,
+          "free_recall_on_sparse_reference_mean": 0.987699244162098,
+          "free_recall_on_sparse_reference_median": 0.9903846153846154,
+          "false_free_rate_on_reference_occupied_mean": 0.2842850295389231,
+          "false_free_rate_on_reference_occupied_median": 0.2,
+          "known_space_free_precision_mean": 0.9788401143278166,
+          "known_space_free_precision_median": 1.0,
+          "known_space_free_f1_mean": 0.9824328669346188,
+          "known_space_free_f1_median": 0.9948717948717948
+        },
+        {
+          "range_min_m": 10.0,
+          "range_max_m": 20.0,
+          "free_recall_on_sparse_reference_mean": 0.9926450786570934,
+          "free_recall_on_sparse_reference_median": 1.0,
+          "false_free_rate_on_reference_occupied_mean": 0.4168649154512502,
+          "false_free_rate_on_reference_occupied_median": 0.35296629213483144,
+          "known_space_free_precision_mean": 0.8790166517916931,
+          "known_space_free_precision_median": 0.9365079365079365,
+          "known_space_free_f1_mean": 0.9250023888480782,
+          "known_space_free_f1_median": 0.9642857142857143
+        },
+        {
+          "range_min_m": 20.0,
+          "range_max_m": 40.0,
+          "free_recall_on_sparse_reference_mean": 0.6972484841070408,
+          "free_recall_on_sparse_reference_median": 0.6941176470588235,
+          "false_free_rate_on_reference_occupied_mean": 0.31563921070811857,
+          "false_free_rate_on_reference_occupied_median": 0.26975476839237056,
+          "known_space_free_precision_mean": 0.6529911670938954,
+          "known_space_free_precision_median": 0.6724137931034483,
+          "known_space_free_f1_mean": 0.6240483129350246,
+          "known_space_free_f1_median": 0.6695652173913043
+        },
+        {
+          "range_min_m": 40.0,
+          "range_max_m": 60.0,
+          "free_recall_on_sparse_reference_mean": 0.37299717089633055,
+          "free_recall_on_sparse_reference_median": 0.3333333333333333,
+          "false_free_rate_on_reference_occupied_mean": 0.18590393314613565,
+          "false_free_rate_on_reference_occupied_median": 0.15286624203821655,
+          "known_space_free_precision_mean": 0.20425844764726744,
+          "known_space_free_precision_median": 0.03225806451612903,
+          "known_space_free_f1_mean": 0.21491320455787144,
+          "known_space_free_f1_median": 0.12310606060606061
+        },
+        {
+          "range_min_m": 60.0,
+          "range_max_m": 80.0,
+          "free_recall_on_sparse_reference_mean": 0.033950617283950615,
+          "free_recall_on_sparse_reference_median": 0.0,
+          "false_free_rate_on_reference_occupied_mean": 0.09506885469328373,
+          "false_free_rate_on_reference_occupied_median": 0.0,
+          "known_space_free_precision_mean": 0.036624396135265705,
+          "known_space_free_precision_median": 0.0,
+          "known_space_free_f1_mean": 0.027367890729959696,
+          "known_space_free_f1_median": 0.0
+        }
+      ]
+    },
+    {
+      "ground_abs_z_max_m": 1.0,
+      "overall": {
+        "free_recall_on_sparse_reference_mean": 0.9166949730402074,
+        "free_recall_on_sparse_reference_median": 0.916923076923077,
+        "false_free_rate_on_reference_occupied_mean": 0.34180971935106685,
+        "false_free_rate_on_reference_occupied_median": 0.33992094861660077,
+        "known_space_free_precision_mean": 0.6843491359233053,
+        "known_space_free_precision_median": 0.7086834733893558,
+        "known_space_free_f1_mean": 0.7679967852569031,
+        "known_space_free_f1_median": 0.7943760984182778,
+        "predicted_free_unknown_fraction_mean": 0.8528410395478933,
+        "predicted_free_unknown_fraction_median": 0.8727770177838577,
+        "mean_predicted_free_cells": 2995.320987654321
+      },
+      "range_breakdown": [
+        {
+          "range_min_m": 0.0,
+          "range_max_m": 10.0,
+          "free_recall_on_sparse_reference_mean": 0.9879863911354048,
+          "free_recall_on_sparse_reference_median": 0.9906542056074766,
+          "false_free_rate_on_reference_occupied_mean": 0.35409952285438984,
+          "false_free_rate_on_reference_occupied_median": 0.25,
+          "known_space_free_precision_mean": 0.9732573064644324,
+          "known_space_free_precision_median": 1.0,
+          "known_space_free_f1_mean": 0.9792202380352838,
+          "known_space_free_f1_median": 0.9948717948717948
+        },
+        {
+          "range_min_m": 10.0,
+          "range_max_m": 20.0,
+          "free_recall_on_sparse_reference_mean": 0.9954498044016417,
+          "free_recall_on_sparse_reference_median": 1.0,
+          "false_free_rate_on_reference_occupied_mean": 0.5179819667761077,
+          "false_free_rate_on_reference_occupied_median": 0.49452554744525545,
+          "known_space_free_precision_mean": 0.8579774677375496,
+          "known_space_free_precision_median": 0.9178082191780822,
+          "known_space_free_f1_mean": 0.9124243110003218,
+          "known_space_free_f1_median": 0.9554140127388536
+        },
+        {
+          "range_min_m": 20.0,
+          "range_max_m": 40.0,
+          "free_recall_on_sparse_reference_mean": 0.7376102369091163,
+          "free_recall_on_sparse_reference_median": 0.7297297297297297,
+          "false_free_rate_on_reference_occupied_mean": 0.4524993208655747,
+          "false_free_rate_on_reference_occupied_median": 0.419953596287703,
+          "known_space_free_precision_mean": 0.5980285694534184,
+          "known_space_free_precision_median": 0.6222222222222222,
+          "known_space_free_f1_mean": 0.5992209605371281,
+          "known_space_free_f1_median": 0.6551724137931034
+        },
+        {
+          "range_min_m": 40.0,
+          "range_max_m": 60.0,
+          "free_recall_on_sparse_reference_mean": 0.4754801046292643,
+          "free_recall_on_sparse_reference_median": 0.5,
+          "false_free_rate_on_reference_occupied_mean": 0.3317957126911492,
+          "false_free_rate_on_reference_occupied_median": 0.32407407407407407,
+          "known_space_free_precision_mean": 0.1904690149169802,
+          "known_space_free_precision_median": 0.019736842105263157,
+          "known_space_free_f1_mean": 0.23796218953364426,
+          "known_space_free_f1_median": 0.13333333333333336
+        },
+        {
+          "range_min_m": 60.0,
+          "range_max_m": 80.0,
+          "free_recall_on_sparse_reference_mean": 0.06790123456790123,
+          "free_recall_on_sparse_reference_median": 0.0,
+          "false_free_rate_on_reference_occupied_mean": 0.14469826181591502,
+          "false_free_rate_on_reference_occupied_median": 0.06970824702454095,
+          "known_space_free_precision_mean": 0.052831615098826445,
+          "known_space_free_precision_median": 0.0,
+          "known_space_free_f1_mean": 0.06610060450532824,
+          "known_space_free_f1_median": 0.0
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 9.192028448000201,
+  "claim_boundary": "This is a development sensitivity test of one geometric threshold. It does not convert the sparse reference into dense ground truth and does not use the consumed Phase 2 holdout."
+}

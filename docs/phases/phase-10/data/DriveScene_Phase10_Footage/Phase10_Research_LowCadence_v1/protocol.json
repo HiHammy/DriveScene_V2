@@ -1,0 +1,39 @@
+{
+  "status": "FROZEN",
+  "source_sha": "7c22562facabb863e7ecd84d4c0c2713271b090fd713a5e40f1c5bcc5eecc8dd",
+  "motion_source_sha": "006760b331c8bea0981a77f60df3a908885c081330f2b954737a150b33cb1f07",
+  "sift_source_sha": "60ffc9dc0766d4fd9ce419843625580e59e717bd91c65cde1a432ff96aeeb8a1",
+  "prior_motion_result_sha": "19c98824ab3540dbe6b2087b2dae035bbd75f3e9896888f00fdb5ca9411448eb",
+  "prior_sift_result_sha": "8776cc591b6eb9b9c5e5e49ea3713169b93d06a6d2b1d14ad65b806ac2042075",
+  "manifest_sha": "5dc58cdf88915755edc1d3c73f0253176c0dba85eacb10d98dc590898f74c8eb",
+  "clips": 73,
+  "endpoint_count": 511,
+  "new_pairs": 1022,
+  "gaps_at_8hz": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "nominal_hz": [
+    8,
+    4,
+    2,
+    1,
+    0.5
+  ],
+  "thresholds_halfres_px": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "anchor_selection": "All original fixed motion endpoints with index >=16; no outcome filtering; exclude first anchor for every rate.",
+  "methods": [
+    "LK",
+    "ORB",
+    "SIFT"
+  ],
+  "validation": "Exact decoded pixel hashes and source hashes, same actor masks and spatially disjoint LK holdout; prior results reused on identical endpoint set. Heldout support and method gate acceptance reported separately. Proxy is NOT ground-truth ego motion; long-gap LK references may be wrong or selectively sparse.",
+  "deadline_unix": 1797646554.5087214
+}

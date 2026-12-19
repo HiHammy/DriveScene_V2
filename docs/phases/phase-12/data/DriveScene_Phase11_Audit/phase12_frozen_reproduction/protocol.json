@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_BEFORE_REPLAY",
+  "source_sha256": "45ba04dcbd2ec90ea761756b954c5bea7e81ff021d2f81435c801983ce254bf5",
+  "selection_sha256": "4e2968cd08e47a6b94848490f1c04f6c545a220c2e4f6709c675b181b673899a",
+  "archived_hashes": {
+    "velocity_metrics.csv": "05fb3296a4f92ae298af7bb4058b1cf58ca88562090291fb738f97b0e6830ad3",
+    "paired_log_bootstrap.csv": "a3280b26447aa770cbc2fcc54ef480ba5e87c195dba1da35c8fea0b2b3cfccf9",
+    "trajectory_metrics.csv": "06e55a4f61b048fab256f5519d0788a7e768736a570a54dace9de98dc4466487",
+    "summary.json": "0f05063579ba075a510349dc246135bb54bdee589599a928150deb3d34a5f7d7",
+    "predictions.npz": "ebc1f068bf4ce67f27ceed7435ae391a3520e8232408c574361394611de22e1c"
+  },
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "/home/michael/DriveScene/.venv-phase2/bin/python",
+    "-u",
+    "/home/michael/DriveScene-phase12-frozen-reproduction/src/v2/phase67_scaling_models.py",
+    "--cohort",
+    "test"
+  ],
+  "environment": {
+    "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "scikit_learn": "1.7.2",
+    "torch": "2.5.0+cu121",
+    "joblib": "1.5.3",
+    "cpu_threads": 1
+  },
+  "tolerances": {
+    "prediction_atol": 1e-06,
+    "prediction_rtol": 1e-07,
+    "metric_atol": 1e-08,
+    "metric_rtol": 1e-07
+  },
+  "scope": "Full original frozen Phase7 confirmation evaluation from retained causal features and frozen checkpoints, not RGB-perception replay. No training, independent output, original archive immutable."
+}

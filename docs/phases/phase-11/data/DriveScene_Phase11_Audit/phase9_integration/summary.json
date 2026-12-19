@@ -1,0 +1,1003 @@
+{
+  "status": "PASS_NUMERICAL_AUDIT_REVIEW_PENDING",
+  "checks": 236,
+  "failed": 0,
+  "planned_pairs": 40,
+  "supported_pairs": 35,
+  "unsupported_pairs": [
+    "fresh_occlusion_reappearance_02",
+    "fresh_occlusion_reappearance_04",
+    "fresh_occlusion_reappearance_05",
+    "fresh_occlusion_reappearance_06",
+    "fresh_occlusion_reappearance_07"
+  ],
+  "geometry_contrasts": [
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "depth_mae_m",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 196780205.0,
+      "value": 6.963305279903421
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "free_recall",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 3063953.0,
+      "value": 0.00016906264554319208
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "occupied_surface_recall",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 54896.0,
+      "value": 0.0053737977266103175
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "false_free_visible_surface",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 54896.0,
+      "value": 0.06470416788108423
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38622179.0,
+      "value": 8.20549096796183
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 943993.0,
+      "value": 0.0002552985032727997
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.010093639790830597
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.0013377112975799586
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38488353.0,
+      "value": 5.575005551475766
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 60659.0,
+      "value": 0.0033630623650241515
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.028087508821453777
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.0005645730416372619
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 41203954.0,
+      "value": 5.289541925552529
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 105174.0,
+      "value": 0.00020917717306558655
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 27568.0,
+      "value": 0.00043528728961114336
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 27568.0,
+      "value": 0.1283009286128845
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39191356.0,
+      "value": 8.205905010911351
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 1005576.0,
+      "value": 2.685028282297907e-05
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.0022471910112359553
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.0
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39274363.0,
+      "value": 7.618286033078814
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 948551.0,
+      "value": 2.5301749721417195e-05
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.0
+    },
+    {
+      "variant": "original",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.0
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "depth_mae_m",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 170994757.0,
+      "value": 7.209388654219289
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "free_recall",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 3009569.0,
+      "value": 0.00017211766867614598
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "occupied_surface_recall",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 38906.0,
+      "value": 0.007505269110162957
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "false_free_visible_surface",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 38906.0,
+      "value": 0.035213077674394695
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38622179.0,
+      "value": 8.20549096796183
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 943993.0,
+      "value": 0.0002552985032727997
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.010093639790830597
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.0013377112975799586
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38488353.0,
+      "value": 5.575005551475766
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 60659.0,
+      "value": 0.0033630623650241515
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.028087508821453777
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.0005645730416372619
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "depth_mae_m",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 15418506.0,
+      "value": 5.219511071393273
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "free_recall",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 50790.0,
+      "value": 0.0004331561330970663
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "occupied_surface_recall",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 11578.0,
+      "value": 0.000777336327517706
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "false_free_visible_surface",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 11578.0,
+      "value": 0.11703230264294351
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39191356.0,
+      "value": 8.205905010911351
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 1005576.0,
+      "value": 2.685028282297907e-05
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.0022471910112359553
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.0
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39274363.0,
+      "value": 7.618286033078814
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 948551.0,
+      "value": 2.5301749721417195e-05
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.0
+    },
+    {
+      "variant": "original",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.0
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "depth_mae_m",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 196780205.0,
+      "value": 5.48530326134112
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "free_recall",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 3063953.0,
+      "value": 0.27528163780580184
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "occupied_surface_recall",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 54896.0,
+      "value": 0.3501530166132323
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "all",
+      "metric": "false_free_visible_surface",
+      "frames": 3200,
+      "episodes": 80,
+      "denominator": 54896.0,
+      "value": 0.18132468668026813
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38622179.0,
+      "value": 4.704182838501427
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 943993.0,
+      "value": 0.23947635204922071
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.44533625197616444
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "lead_braking",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.18338805788641616
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38488353.0,
+      "value": 7.444001166381856
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 60659.0,
+      "value": 0.8971793138693351
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.1614678899082569
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "merge_cut_in",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.48892025405786876
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 41203954.0,
+      "value": 6.589936915616787
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 105174.0,
+      "value": 0.869064597714264
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 27568.0,
+      "value": 0.3732951247823564
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "occlusion_reappearance",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 27568.0,
+      "value": 0.1438624492164829
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39191356.0,
+      "value": 4.366674327201821
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 1005576.0,
+      "value": 0.23691197880617676
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.0651685393258427
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "pedestrian_crossing",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.056179775280898875
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39274363.0,
+      "value": 4.291313862048455
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 948551.0,
+      "value": 0.24598361079161796
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.353866090712743
+    },
+    {
+      "variant": "adapted",
+      "cohort": "all_frozen",
+      "family": "weather",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.08561555075593952
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "depth_mae_m",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 170994757.0,
+      "value": 5.3302193803131575
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "free_recall",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 3009569.0,
+      "value": 0.26440496961525056
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "occupied_surface_recall",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 38906.0,
+      "value": 0.3488150927877448
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "all",
+      "metric": "false_free_visible_surface",
+      "frames": 2800,
+      "episodes": 70,
+      "denominator": 38906.0,
+      "value": 0.17434328895286075
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38622179.0,
+      "value": 4.704182838501427
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 943993.0,
+      "value": 0.23947635204922071
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.44533625197616444
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "lead_braking",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 8223.0,
+      "value": 0.18338805788641616
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 38488353.0,
+      "value": 7.444001166381856
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 60659.0,
+      "value": 0.8971793138693351
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.1614678899082569
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "merge_cut_in",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 7085.0,
+      "value": 0.48892025405786876
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "depth_mae_m",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 15418506.0,
+      "value": 6.717377479597639
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "free_recall",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 50790.0,
+      "value": 0.8603662138216184
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "occupied_surface_recall",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 11578.0,
+      "value": 0.4007600621869062
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "occlusion_reappearance",
+      "metric": "false_free_visible_surface",
+      "frames": 240,
+      "episodes": 6,
+      "denominator": 11578.0,
+      "value": 0.06866470893073069
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39191356.0,
+      "value": 4.366674327201821
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 1005576.0,
+      "value": 0.23691197880617676
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.0651685393258427
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "pedestrian_crossing",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 445.0,
+      "value": 0.056179775280898875
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "depth_mae_m",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 39274363.0,
+      "value": 4.291313862048455
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "free_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 948551.0,
+      "value": 0.24598361079161796
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "occupied_surface_recall",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.353866090712743
+    },
+    {
+      "variant": "adapted",
+      "cohort": "supported_pairs_only",
+      "family": "weather",
+      "metric": "false_free_visible_surface",
+      "frames": 640,
+      "episodes": 16,
+      "denominator": 11575.0,
+      "value": 0.08561555075593952
+    }
+  ],
+  "guard": [
+    {
+      "variant": "none",
+      "free_recall": 0.27528163780580184,
+      "false_free": 0.18132468668026813,
+      "occupied_recall": 0.3501530166132323
+    },
+    {
+      "variant": "clearance",
+      "free_recall": 0.271918988313463,
+      "false_free": 0.10550859807636258,
+      "occupied_recall": 0.3501530166132323
+    },
+    {
+      "variant": "shadow",
+      "free_recall": 0.2715978345620837,
+      "false_free": 0.12616584086272223,
+      "occupied_recall": 0.3501530166132323
+    },
+    {
+      "variant": "combined",
+      "free_recall": 0.2693788057453884,
+      "false_free": 0.08998834159137278,
+      "occupied_recall": 0.3501530166132323
+    }
+  ],
+  "scope": "Numerical archive verification and descriptive sensitivity; not phase closure, independent inference reproduction, or safety validation. Stress matched history attrition retained. All original planned scenarios retained."
+}

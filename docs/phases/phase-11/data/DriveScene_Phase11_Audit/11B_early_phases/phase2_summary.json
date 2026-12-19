@@ -1,0 +1,110 @@
+{
+  "scope": "Original frozen final holdout consisted of 81 frames across two nuScenes mini scenes. 212778 projected LiDAR points are not independent samples; no CI or significance asserted. Archive contains aggregates, not matched raw error arrays in these files. Internal validation distinct from holdout; not pooled. Improvements can reverse by range.",
+  "holdout_scenes": [
+    "scene-0103",
+    "scene-0553"
+  ],
+  "holdout_frames": 81,
+  "raw_mae": 4.7141403370779615,
+  "adapted_mae": 2.8560892733949497,
+  "raw_delta1": 0.2341219486977037,
+  "adapted_delta1": 0.8381787590822359,
+  "bin_results": [
+    {
+      "min_depth_m": 1.0,
+      "max_depth_m": 10.0,
+      "count": 102541,
+      "raw_mae_m": 3.0231449899136735,
+      "adapted_mae_m": 0.7685903159911327,
+      "mae_delta_m": -2.2545546739225406,
+      "raw_delta1": 0.018051316058942276,
+      "adapted_delta1": 0.9631659531309428
+    },
+    {
+      "min_depth_m": 10.0,
+      "max_depth_m": 20.0,
+      "count": 57595,
+      "raw_mae_m": 5.353548819928319,
+      "adapted_mae_m": 2.7917116734352114,
+      "mae_delta_m": -2.5618371464931076,
+      "raw_delta1": 0.25891136383366614,
+      "adapted_delta1": 0.7823943050612032
+    },
+    {
+      "min_depth_m": 20.0,
+      "max_depth_m": 40.0,
+      "count": 35453,
+      "raw_mae_m": 5.367918674348592,
+      "adapted_mae_m": 4.632779198009211,
+      "mae_delta_m": -0.7351394763393806,
+      "raw_delta1": 0.6936789552365104,
+      "adapted_delta1": 0.7518404648407752
+    },
+    {
+      "min_depth_m": 40.0,
+      "max_depth_m": 60.0,
+      "count": 13792,
+      "raw_mae_m": 9.925980406197484,
+      "adapted_mae_m": 10.950462160696839,
+      "mae_delta_m": 1.0244817544993552,
+      "raw_delta1": 0.5464037122969838,
+      "adapted_delta1": 0.4966647331786543
+    },
+    {
+      "min_depth_m": 60.0,
+      "max_depth_m": 80.0,
+      "count": 3397,
+      "raw_mae_m": 16.933604776069703,
+      "adapted_mae_m": 15.554199282758756,
+      "mae_delta_m": -1.3794054933109479,
+      "raw_delta1": 0.27200471003826904,
+      "adapted_delta1": 0.29879305269355316
+    }
+  ],
+  "development": [
+    {
+      "method": "raw",
+      "count": 244639,
+      "mae_m": 6.015164119257013,
+      "rmse_m": 8.438964086110271,
+      "delta1": 0.1986886800551016
+    },
+    {
+      "method": "scale_only",
+      "count": 244639,
+      "mae_m": 6.5183724678384865,
+      "rmse_m": 8.923746933926923,
+      "delta1": 0.1604486610883792
+    },
+    {
+      "method": "scale_plus_offset",
+      "count": 244639,
+      "mae_m": 7.287480259112556,
+      "rmse_m": 8.8079734480197,
+      "delta1": 0.16708292627095434
+    },
+    {
+      "method": "monotonic",
+      "count": 244639,
+      "mae_m": 4.582652452870271,
+      "rmse_m": 7.542019234791008,
+      "delta1": 0.632875379641022
+    }
+  ],
+  "parity": [
+    {
+      "method": "raw",
+      "point_weighted_mae_m": 4.7141403370779615,
+      "archived_mae_m": 4.7141403370779615,
+      "equal_bin_mae_m": 8.120839533291553,
+      "archived_equal_bin_mae_m": 8.120839533291553
+    },
+    {
+      "method": "adapted",
+      "point_weighted_mae_m": 2.8560892733949497,
+      "archived_mae_m": 2.8560892733949497,
+      "equal_bin_mae_m": 6.939548526178231,
+      "archived_equal_bin_mae_m": 6.939548526178231
+    }
+  ]
+}

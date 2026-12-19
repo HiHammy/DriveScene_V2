@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "figures": 277,
+  "unique_png_hashes": 277,
+  "sections": {
+    "01_Concepts_and_Roadmap": 15,
+    "02_Intake_and_Original_Pilot": 10,
+    "03_Original_Core_Figures": 24,
+    "04_Individual_Original_Demos": 12,
+    "03B_Expanded_10G_to_10N": 20,
+    "05_Post_Pilot_Motion_and_Cadence": 18,
+    "06_Post_Pilot_Forecasting_and_Campaign": 16,
+    "07_Closure_A_Measurement_Truth": 10,
+    "08_Closure_B_Motion_Forecast": 18,
+    "09_Closure_C_Computational_Cost": 14,
+    "10_Individual_Annotated_Frame_Examples": 60,
+    "11_Individual_Relative_Depth_Examples": 30,
+    "12_Optional_Original_Clip_Review_Plates": 30
+  },
+  "kinds": {
+    "generated_diagram": 14,
+    "generated_plot": 87,
+    "preserved_png": 176
+  },
+  "bytes": 101218841,
+  "manifest_sha": "9f96d8baa0e917a5426ea07032f0722e6f22fb6e9403b2a61a56920a0b5b333f",
+  "index_sha": "ae466ad3680dfa3a68caef83a6a732144aa277530bccf74875a6f47a2d110808",
+  "source_hashes_checked": 209,
+  "elapsed_s": 23.1,
+  "limits": "Visual atlas draft from frozen evidence; images kept locally, no PDF. Technical hash verification does not replace human visual review."
+}

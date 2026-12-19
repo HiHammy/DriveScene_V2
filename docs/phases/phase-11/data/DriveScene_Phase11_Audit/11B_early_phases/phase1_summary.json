@@ -1,0 +1,65 @@
+{
+  "scope": "Recovered checkpoint, 1000 development images; not final independent holdout or original checkpoint parity. Per-image sufficient statistics recomputed; ground truth lane pixels describe annotation support, not necessarily physical road visibility.",
+  "recomputed": {
+    "images": 1000,
+    "gt_pixels": 2008379,
+    "pred_pixels": 3466647,
+    "pixel_iou": 0.3501154559003834,
+    "pixel_recall": 0.7069372862393004,
+    "pixel_precision": 0.40955943884681656,
+    "mean_nonempty_image_iou": 0.3354980776827952,
+    "zero_intersection_gt_positive": 8,
+    "pred_on_gt_absent": 23
+  },
+  "archived_iou": 0.3501154559003834,
+  "strata": [
+    {
+      "gt_lane_pixels": "absent",
+      "images": 55,
+      "gt_pixels": 0,
+      "pred_pixels": 9067,
+      "pixel_iou": 0.0,
+      "pixel_recall": null,
+      "pixel_precision": 0.0,
+      "mean_nonempty_image_iou": 0.0,
+      "zero_intersection_gt_positive": 0,
+      "pred_on_gt_absent": 23
+    },
+    {
+      "gt_lane_pixels": "1-999",
+      "images": 209,
+      "gt_pixels": 116177,
+      "pred_pixels": 212829,
+      "pixel_iou": 0.29945850300370874,
+      "pixel_recall": 0.6526162665587854,
+      "pixel_precision": 0.3562437449783629,
+      "mean_nonempty_image_iou": 0.3048573910010966,
+      "zero_intersection_gt_positive": 8,
+      "pred_on_gt_absent": 0
+    },
+    {
+      "gt_lane_pixels": "1000-2999",
+      "images": 502,
+      "gt_pixels": 979734,
+      "pred_pixels": 1741732,
+      "pixel_iou": 0.33348130922404284,
+      "pixel_recall": 0.6946712066744647,
+      "pixel_precision": 0.39075644243775737,
+      "mean_nonempty_image_iou": 0.33958470895097337,
+      "zero_intersection_gt_positive": 0,
+      "pred_on_gt_absent": 0
+    },
+    {
+      "gt_lane_pixels": "3000+",
+      "images": 234,
+      "gt_pixels": 912468,
+      "pred_pixels": 1503019,
+      "pixel_iou": 0.37862315014944914,
+      "pixel_recall": 0.7270238517953507,
+      "pixel_precision": 0.4413690046499745,
+      "mean_nonempty_image_iou": 0.3870744469415722,
+      "zero_intersection_gt_positive": 0,
+      "pred_on_gt_absent": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "provenance_entries": 901,
+  "unique_files": 872,
+  "unique_bytes": 374438337,
+  "status_counts": {
+    "PASS": 901
+  },
+  "phase10_rows": 416,
+  "phase10_snapshot_rows": 32,
+  "scope": "Current hashes compared against archived provenance, not new accuracy certification; duplicated references not independent files. Sources outside these selected manifests are not exhaustively rehashed."
+}

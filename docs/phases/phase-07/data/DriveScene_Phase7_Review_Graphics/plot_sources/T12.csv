@@ -1,0 +1,6 @@
+Metric,Threshold,Actual,Result
+Motion ADE,≤ 1.547793,1.548777,FAIL
+Motion FDE,≤ 2.707297,2.710761,FAIL
+Absolute ADE,≤ 5.801037,5.656683,PASS
+Absolute FDE,≤ 6.664220,6.473036,PASS
+Moving FDE,≤ 10.995380,9.745528,PASS

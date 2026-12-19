@@ -1,0 +1,26 @@
+{
+  "status": "FROZEN",
+  "source_sha": "006760b331c8bea0981a77f60df3a908885c081330f2b954737a150b33cb1f07",
+  "manifest_sha": "5dc58cdf88915755edc1d3c73f0253176c0dba85eacb10d98dc590898f74c8eb",
+  "episode_receipt_sha": "8aac648bd44f0772e8d7f76134a0aeaa7a2b22be89508034d72d7af18e7e0668",
+  "methods": [
+    "LK",
+    "ORB"
+  ],
+  "thresholds_halfres_px": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "gaps_at_8hz": [
+    1,
+    2,
+    4
+  ],
+  "anchors": "8 equally spaced rounded 2Hz endpoint positions per clip, excluding first 4 samples; fixed prior to motion results",
+  "annotations": "5 evenly stratified cached raw frames per clip (10/30/50/70/90% of sampled index span), pixel SHA verified, blank annotation files only",
+  "spatial_fit": "source 80px checkerboard fit cells, actor-box exclusion with frozen 5px half-res padding; ORB 1000 features reciprocal ratio .75; LK GFTT and forward/back 1.5px",
+  "evaluation": "disjoint checkerboard source cells; held-out bidirectional LK correspondences common across methods; same masks and endpoint; biased image-correspondence proxy, not calibrated pose or ground truth",
+  "gate": "same scale rotation min15 inliers and >=.5 inlier ratio; compare RANSAC thresholds 1/2/4 half-res px; no-warp proxy baseline",
+  "limits": "development clips, correlated provisional chronology groups; no model promotion, metric pose, true motion or supervised accuracy claim. Local private raw images only."
+}

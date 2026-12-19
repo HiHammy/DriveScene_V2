@@ -1,0 +1,7 @@
+review_id,scene,frame,actor_id,reference_id,age_s,metric_age_s,gate_score,last_observed_frame,last_observed_reference_id,same_reference_as_last_observation,variant_emissions
+R019_P5_scene-0191,scene-0191,20,6,7b10a88df6ab4a41a9e8d9b241a645c7,0.5,0.5,0.9970529079437256,19,7b10a88df6ab4a41a9e8d9b241a645c7,True,observed_only:0;ttl_10:1;ttl_20:1;learned_selected:1
+R019_P5_scene-0191,scene-0191,21,6,7b10a88df6ab4a41a9e8d9b241a645c7,1.0,1.0,0.9960705041885376,19,7b10a88df6ab4a41a9e8d9b241a645c7,True,observed_only:0;ttl_10:1;ttl_20:1;learned_selected:1
+R019_P5_scene-0191,scene-0191,29,11,7b10a88df6ab4a41a9e8d9b241a645c7,1.5,1.5,0.9736685156822205,26,7b10a88df6ab4a41a9e8d9b241a645c7,True,observed_only:0;ttl_10:0;ttl_20:1;learned_selected:1
+R020_P5_scene-1048,scene-1048,8,8,ba4c01a271d24ce996819adb81550af6,1.0,1.0,0.9920732378959656,6,ba4c01a271d24ce996819adb81550af6,True,observed_only:0;ttl_10:1;ttl_20:1;learned_selected:1
+R020_P5_scene-1048,scene-1048,15,13,892f701844a14ce6be88e86ab0c89f24,1.3999999999999995,1.3999999999999995,0.6144008040428162,12,892f701844a14ce6be88e86ab0c89f24,True,observed_only:0;ttl_10:0;ttl_20:1;learned_selected:1
+R020_P5_scene-1048,scene-1048,16,13,892f701844a14ce6be88e86ab0c89f24,1.9000000000000004,1.9000000000000004,0.39458081126213074,12,892f701844a14ce6be88e86ab0c89f24,True,observed_only:0;ttl_10:0;ttl_20:1;learned_selected:1

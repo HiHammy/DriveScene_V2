@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "clips": 73,
+  "pairs": 1752,
+  "variant_rows": 10512,
+  "unlabeled_blind_frames": 365,
+  "hashes": {
+    "protocol.json": "8b97aab096219e7290088f44bacf77d275a483ae2c31bd55531f22b66d46499e",
+    "motion_pair_metrics.csv": "9c66d8e156dfff82de2c1f2524060374e8486bc8c5aa345e91a83d6b7967c821",
+    "correspondences.csv.gz": "bca3857a9245650dd4088f6821a5b9dbe69cb8dd57a847f7b40bcc042c2e2843",
+    "annotation_private_key.csv": "4d488af6ed30f7cdfd802be7c0e849b95df3e37deb08295311cbe75b1fe05572",
+    "annotation_blind/manifest.csv": "c2276eab3d1c41dbf77a7068fbc34fabb8357221811cd83119420c3a80a64a8f",
+    "summary.csv": "c871fbe212aa9e604a69ec95c3ee5f5ab1b6c1e1daf10dc3e6c417a0f7b6f4a1"
+  },
+  "limits": "development clips, correlated provisional chronology groups; no model promotion, metric pose, true motion or supervised accuracy claim. Local private raw images only."
+}

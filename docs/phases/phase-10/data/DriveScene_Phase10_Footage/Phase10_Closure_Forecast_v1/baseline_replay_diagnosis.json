@@ -1,0 +1,11 @@
+{
+  "status": "VERIFIED_ORIGINAL_EXPRESSION",
+  "prior_metric": 7.520802745637091,
+  "recomputed_original": 7.520802745637091,
+  "recomputed_float64": 7.51379503522561,
+  "old_feature_diff_max": 3.011688149978653e-07,
+  "original_replay_metric_diff": 0.0,
+  "predicted_weight_changes": 196,
+  "max_weight_difference": 0.18331877010524153,
+  "note": "Development only. No confirmation read. No fit; only restore old baseline original expression/dtype if verified."
+}

@@ -1,0 +1,4 @@
+{
+  "status": "BLOCKED_REQUIRES_DIAGNOSIS",
+  "error": "TypeError('Object of type int64 is not JSON serializable')"
+}

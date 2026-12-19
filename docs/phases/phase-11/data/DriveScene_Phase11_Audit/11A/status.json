@@ -1,0 +1,8 @@
+{
+  "stage": "11A",
+  "status": "PASS_EXECUTION_REVIEW_PENDING",
+  "contrasts": 45,
+  "failure_records": 3603,
+  "parity_checks": 62,
+  "failed": 0
+}

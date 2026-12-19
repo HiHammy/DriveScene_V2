@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_REFERENCE_PROXY_DIAGNOSTIC_TESLA_TRUTH_BLOCKED",
+  "scenes": 58,
+  "log_groups": 7,
+  "keyframes": 2327,
+  "arms": 4,
+  "annotation_truth_available": false,
+  "frame_rows": 9308,
+  "hashes": {
+    "protocol.json": "ac3145e5f6e7af203d646060ae2b696e780be9b45a6fa5770230ea0404fe76ff",
+    "annotation_readiness_audit.json": "284e33abaa7d8a2e4bab5d0df1a6fa640b5090ca8fef5242701fb5ad839b2de8",
+    "frame_metrics.csv": "bbf01c5a4dd49d8a20b4805ef57d6d333f08cb629cc5f4f31d04b51549c4b452",
+    "track_predictions.csv": "8eba78feba73ff74d34c542b3398d77b295af7395c22ea6f92e0332d61033937",
+    "truth_target_match_ledger.csv": "545f8529ac34b672d2275cd60bbc4ae267f6bfc7824cbf75667b22e5892cfa53",
+    "prediction_match_ledger.csv": "5135264ace0ee7c6154943ac3cd9e18e8f9a10d6077bfc2aa00d228b2f3a26ec",
+    "per_scene_tracking_identity.csv": "efe3a542eec252a41c385cbedee9dfe4119f56053b018b1b3b1735cd4446f353",
+    "all_frame_tracking_identity.csv": "a7355df5fa7b6015457b73008c1e96d30b901dd3162830b833d8dda58ca2a800",
+    "summary.csv": "887abd67d18f4f9ffe1fd62e5040f3347ad78d108d3d182522538c4f01dd03b6",
+    "paired_proxy_truth_diagnostics.json": "908f9b42911280b2fbcd3f3158bfa7fa4af451fa50490f3b9ea43a7de7df3d61",
+    "proxy_vs_reference.png": "2c859b3fc65f4b727896ed70863710dc6388b6e1b1137a7bdd061f837474e4c1"
+  },
+  "limitations": "Historical confirmation not new holdout; projected 3D annotations not manual Tesla/2D labels. No training or new data, no Tesla truth, no deployment, no metric safety claim.",
+  "elapsed_s": 42.4
+}

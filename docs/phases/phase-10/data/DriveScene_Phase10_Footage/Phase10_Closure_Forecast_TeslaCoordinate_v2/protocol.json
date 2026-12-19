@@ -1,0 +1,18 @@
+{
+  "status": "FROZEN",
+  "source_sha": "c82ba76e7c858de1a375a87732987306b9b8beb9eb33d7f8294801d64bd6eb79",
+  "prior_E_receipt_sha": "8aac648bd44f0772e8d7f76134a0aeaa7a2b22be89508034d72d7af18e7e0668",
+  "prior_K_result_sha": "003bfa70e6fb52eb3965c3b1103834f54e219895af3d1b037610b88d4b67e473",
+  "prior_F_result_sha": "d42891886bb31ebe2103f0b3c6a47a687a467ca80118ca42d299d9756ff08ba1",
+  "cohort": "73 original new-development clips; exact two-second common M0/M8 matched anchor keys from prior Kalman replay. Nominal 1s (eight 8Hz steps) fully valid historical affine chain and >=2 observed M8 history centers within that chain; all controls restricted to same anchors. Report exclusions explicitly.",
+  "candidate": "Map past M8 observed centers to anchor image using past affine transforms only; component median pairwise slope with existing noise shrinkage in anchor image frame; restore estimated past camera-induced velocity at anchor point using inverse one-second affine chain and actual PTS. Causal anchored raw-image extrapolation, no future transform. One new candidate, frozen; no tuning.",
+  "controls": [
+    "M0_robust_2s",
+    "M8_robust_2s",
+    "M8_KF",
+    "M8_anchor_restored_KF_1s",
+    "M8_raw_robust_1s"
+  ],
+  "targets": "Same future raw detector overlap chain as archived, confidence >=.4, class-compatible IoU>=.3, actual timestamps. Exact CP and robust replay assertions plus exact KF row cross-match. Detector agreement proxy only, no independent truth, no verified calibration or pose. Cached dense actor masks, no measured compute gain.",
+  "deadline_s": 1800
+}

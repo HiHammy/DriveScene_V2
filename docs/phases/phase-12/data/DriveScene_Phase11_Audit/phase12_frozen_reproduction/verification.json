@@ -1,0 +1,205 @@
+{
+  "status": "PASS_FROZEN_EVALUATOR_REPRODUCTION",
+  "scenes": 58,
+  "predictions": [
+    {
+      "name": "blend",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "cv_hgb",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "cv_kf",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "direct",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "gru",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "hold",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "lstm",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "mlp",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "new_velocity",
+      "shape": [
+        6878,
+        2
+      ],
+      "finite": 13756,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "old_blend",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "old_cv_hgb",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "old_lstm",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "old_velocity",
+      "shape": [
+        6878,
+        2
+      ],
+      "finite": 13756,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    },
+    {
+      "name": "residual",
+      "shape": [
+        5889,
+        6,
+        2
+      ],
+      "finite": 70668,
+      "max_abs_difference": 0.0,
+      "exact": true,
+      "within_tolerance": true
+    }
+  ],
+  "metrics": [
+    {
+      "file": "velocity_metrics.csv",
+      "rows": 16,
+      "numeric_fields_checked": 64,
+      "max_absolute_difference": 0.0,
+      "failures": []
+    },
+    {
+      "file": "trajectory_metrics.csv",
+      "rows": 144,
+      "numeric_fields_checked": 1008,
+      "max_absolute_difference": 0.0,
+      "failures": []
+    },
+    {
+      "file": "paired_log_bootstrap.csv",
+      "rows": 10,
+      "numeric_fields_checked": 50,
+      "max_absolute_difference": 0.0,
+      "failures": []
+    }
+  ],
+  "gate_parity": {
+    "velocity_pass": true,
+    "velocity_gates": true,
+    "trajectory_pass": true,
+    "trajectory_gates": true,
+    "trajectory_candidate": true
+  },
+  "original_archive_unchanged": true,
+  "elapsed_s": 5.458809823991032,
+  "limits": "Original full feature-to-trajectory confirmation was independently replayed on same host and software environment from saved causal features; not clean machine validation, not raw RGB replay, no new model fit."
+}

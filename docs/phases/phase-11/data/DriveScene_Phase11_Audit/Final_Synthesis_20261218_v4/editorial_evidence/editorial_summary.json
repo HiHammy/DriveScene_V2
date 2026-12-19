@@ -1,0 +1,9 @@
+{
+  "selected_ablation_count": 10,
+  "architecture_decisions": 10,
+  "research_gaps": 8,
+  "additional_historical_phase10_contrasts": 330,
+  "historical_summary_files": 6,
+  "individual_figures": 17,
+  "scope": "No new model execution, no PDF. Source-backed retrospective decision register; provisional scientific/editorial review."
+}

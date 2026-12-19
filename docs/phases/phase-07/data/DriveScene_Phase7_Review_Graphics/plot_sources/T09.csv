@@ -1,0 +1,5 @@
+Model,Abs ADE,Abs FDE,Motion ADE,Motion FDE
+cv_hgb,6.966,9.040,3.386,5.991
+lstm,6.798,8.739,3.512,6.143
+lstm_last2_stress,6.867,8.872,3.606,6.306
+blend,6.948,8.995,3.438,6.066

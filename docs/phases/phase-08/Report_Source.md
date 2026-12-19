@@ -5,3 +5,8 @@ The original PDF is the frozen document. These are the retained report builders 
 - [PDF builder: export_phase8_study_guide.py](../../../src/v2/export_phase8_study_guide.py)
 
 - [Original guide-source support files](report_source/).
+
+## Figures and numerical inputs
+
+- [Phase-specific code inventory](Source_Code.md) — figure builders, plotting scripts, QA tools and related algorithm code.
+- [Original numerical evidence and plot inputs](Data_and_Results.md).

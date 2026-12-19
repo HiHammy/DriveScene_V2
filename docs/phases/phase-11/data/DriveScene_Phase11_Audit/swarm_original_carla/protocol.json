@@ -1,0 +1,9 @@
+{
+  "scope": "Fixed original holdout only; 80 episodes, 40 challenge/control pairs. Diagnostic actor-level join using exact simulator frame IDs, reference actor IDs, and tracking identifiers. Detection and tracking associations differ; raw detection match not required for tracking match. Futurity attrition and scenario support explicitly reported. Cluster bootstrap resamples paired scenarios (40), not frames; descriptive, no new test or promotion.",
+  "source_sha256": "27b0325b1fccd1f2b2eb6fa9926ba3a69d38869d03209d7e4ddb22a829e6e489",
+  "planned_contrasts": [
+    "DS-Track-A vs classical_raw IDF1 and MOTA",
+    "CV-KF vs HGB absolute/displacement ADE on identical supported windows",
+    "conditioned ellipse vs fixed circle area, coverage, exact/outer disk and footprint decision tradeoff"
+  ]
+}
