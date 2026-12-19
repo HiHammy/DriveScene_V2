@@ -1,8 +1,8 @@
 # DriveScene V2 — Visual demonstrations
 
-Representative **archived research outputs**, not new experiments or evidence of road readiness. Better and worse cases are retained. Click any phase for individual screenshots and available annotated videos.
+Representative **archived research outputs and verified viewing copies**, not new benchmark experiments or evidence of road readiness. The featured walkthroughs explain how to read individual images; the existing archived collections remain accessible. Phase 1 now includes 15 selectable examples with separately replayed model outputs. Better and worse cases are retained. Click any phase for individual screenshots and available annotated videos.
 
-| Phase | Demonstration | Figures in collections | Gallery |
+| Phase | Demonstration | Archived collection figures | Gallery |
 |---:|---|---:|---|
 | 1 | Semantic perception | 43 | [Open gallery](docs/phases/phase-01/Visuals.md) |
 | 2 | Metric geometry and depth | 61 | [Open gallery](docs/phases/phase-02/Visuals.md) |
@@ -21,11 +21,11 @@ Representative **archived research outputs**, not new experiments or evidence of
 
 ### Phase 1 — Semantic perception
 
-[![Semantic perception](docs/phases/phase-01/visuals/01-higher-performing-measured-segmentation.jpg)](docs/phases/phase-01/Visuals.md)
+[![Semantic perception](docs/phases/phase-01/visuals/selection/case-1-0/04-prediction-overlay.jpg)](docs/phases/phase-01/Visuals.md)
 
 ### Phase 4 — Temporal object tracking
 
-[![Temporal object tracking](docs/phases/phase-04/visuals/01-better-tracking.jpg)](docs/phases/phase-04/Visuals.md)
+[![Temporal object tracking](docs/phases/phase-04/visuals/walkthroughs/timeline/01-frame-6.jpg)](docs/phases/phase-04/Visuals.md)
 
 ### Phase 7 — Future trajectories
 

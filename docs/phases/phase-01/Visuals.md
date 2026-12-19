@@ -2,37 +2,249 @@
 
 [Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
-Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
+**The goal:** from an ordinary camera photo, identify the drivable road region and thin lane markings. The model predicts a class for each pixel.
 
-## How to read this gallery
+**Color key:** green = main drivable area; orange = alternative drivable area; white = lane markings; black = background. In the lane-overlap panel only: yellow = correct lane overlap; red = labeled lane that was missed; cyan = extra predicted lane.
 
-The first task is to turn camera pixels into meaningful road regions and lane markings. Start with the three measured examples to see why recognizing the broad drivable area is not the same as locating thin lane paint. Then compare the quantitative lane metric. These examples are selected, not random.
+## Choose your preferred examples
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+Fifteen numbered candidates are grouped by archived lane-marking IoU (intersection over union, or overlap with the labeled lane pixels; higher is better). Each pair below shows the **original camera frame** and **model overlay** separately. Open the case title for the individually labeled ground-truth mask, predicted mask and lane-overlap diagnostic as well.
 
-## 1. A strong nighttime lane example
+All candidates come from the archived 1,000-frame BDD100K development evaluation of the recovered SegFormer-B2 checkpoint. We loaded that checkpoint and regenerated the 15 predictions; each lane IoU matched its archived score exactly. The original images are shown at their camera resolution, with the 512 × 288 model masks enlarged using nearest-neighbor for display. No retraining or new benchmark was conducted.
 
-Read the five panels left to right: original camera frame, human-annotated ground truth, model prediction, prediction overlay on the frame, and the lane-overlap comparison. In this case, the predicted narrow lane marking follows the labeled boundary closely. Green shows the drivable-region mask; the final panel isolates lane-marking agreement. The useful result is alignment, not simply the amount of green.
+[Candidate scores and source verification](visuals/selection/candidate_manifest.json)
 
-![Higher-performing measured segmentation](visuals/01-higher-performing-measured-segmentation.jpg)
+## 1. Strong nighttime lane examples
 
-## 2. A mixed daytime example
+High lane IoU among eligible nighttime frames; these are strong relative examples, not perfect masks.
 
-The model identifies much of the broad road corridor, but the lane-marking comparison exposes disagreements at individual lines and edges. Compare the annotated and predicted masks before looking at the overlay: a visually plausible green road mask can coexist with inaccurate lane markings.
+### [1.0 — Highway](gallery/case-1-0.md)
 
-![Middle-performing measured segmentation](visuals/02-middle-performing-measured-segmentation.jpg)
+Highway · clear · lane IoU **66.4%**
 
-## 3. A nighttime lane failure
+**Before — original camera frame**
 
-The broad green region still looks plausible, while the thin lane markings in the reference and prediction overlap poorly. The rightmost panel makes the mismatch more apparent than the road overlay. This is why the lane score must be evaluated separately from drivable-area segmentation.
+[![Before — original camera frame](visuals/selection/case-1-0/01-original.jpg)](visuals/selection/case-1-0/01-original.jpg)
 
-![Lower-performing measured segmentation](visuals/03-lower-performing-measured-segmentation.jpg)
+**After — DriveScene prediction overlay**
 
-## 4. How the lane-marking methods compare
+[![After — DriveScene prediction overlay](visuals/selection/case-1-0/04-prediction-overlay.jpg)](visuals/selection/case-1-0/04-prediction-overlay.jpg)
 
-Intersection over Union (IoU) is the shared predicted-and-labeled lane area divided by their union. Higher is better; extra lane pixels and missed lane pixels both reduce it. The bars compare archived classical and learned results. The original evaluations used different subsets, so read them as documented checkpoints rather than a perfectly matched model comparison.
+[Open 1.0: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-1-0.md)
 
-![Lane-marking IoU comparison](visuals/04-lane-marking-iou-comparison.jpg)
+### [1.1 — City street](gallery/case-1-1.md)
+
+City street · clear · lane IoU **62.2%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-1-1/01-original.jpg)](visuals/selection/case-1-1/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-1-1/04-prediction-overlay.jpg)](visuals/selection/case-1-1/04-prediction-overlay.jpg)
+
+[Open 1.1: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-1-1.md)
+
+### [1.2 — City street](gallery/case-1-2.md)
+
+City street · clear · lane IoU **58.7%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-1-2/01-original.jpg)](visuals/selection/case-1-2/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-1-2/04-prediction-overlay.jpg)](visuals/selection/case-1-2/04-prediction-overlay.jpg)
+
+[Open 1.2: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-1-2.md)
+
+### [1.3 — City street](gallery/case-1-3.md)
+
+City street · clear · lane IoU **58.4%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-1-3/01-original.jpg)](visuals/selection/case-1-3/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-1-3/04-prediction-overlay.jpg)](visuals/selection/case-1-3/04-prediction-overlay.jpg)
+
+[Open 1.3: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-1-3.md)
+
+### [1.4 — City street](gallery/case-1-4.md)
+
+City street · clear · lane IoU **58.0%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-1-4/01-original.jpg)](visuals/selection/case-1-4/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-1-4/04-prediction-overlay.jpg)](visuals/selection/case-1-4/04-prediction-overlay.jpg)
+
+[Open 1.4: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-1-4.md)
+
+## 2. Mixed daytime lane examples
+
+Daytime cases close to the median archived score. They help show partial agreement and missed or extra lane pixels.
+
+### [2.0 — City street](gallery/case-2-0.md)
+
+City street · undefined · lane IoU **34.9%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-2-0/01-original.jpg)](visuals/selection/case-2-0/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-2-0/04-prediction-overlay.jpg)](visuals/selection/case-2-0/04-prediction-overlay.jpg)
+
+[Open 2.0: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-2-0.md)
+
+### [2.1 — City street](gallery/case-2-1.md)
+
+City street · snowy · lane IoU **34.9%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-2-1/01-original.jpg)](visuals/selection/case-2-1/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-2-1/04-prediction-overlay.jpg)](visuals/selection/case-2-1/04-prediction-overlay.jpg)
+
+[Open 2.1: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-2-1.md)
+
+### [2.2 — City street](gallery/case-2-2.md)
+
+City street · rainy · lane IoU **35.1%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-2-2/01-original.jpg)](visuals/selection/case-2-2/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-2-2/04-prediction-overlay.jpg)](visuals/selection/case-2-2/04-prediction-overlay.jpg)
+
+[Open 2.2: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-2-2.md)
+
+### [2.3 — City street](gallery/case-2-3.md)
+
+City street · clear · lane IoU **35.2%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-2-3/01-original.jpg)](visuals/selection/case-2-3/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-2-3/04-prediction-overlay.jpg)](visuals/selection/case-2-3/04-prediction-overlay.jpg)
+
+[Open 2.3: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-2-3.md)
+
+### [2.4 — Highway](gallery/case-2-4.md)
+
+Highway · undefined · lane IoU **34.7%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-2-4/01-original.jpg)](visuals/selection/case-2-4/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-2-4/04-prediction-overlay.jpg)](visuals/selection/case-2-4/04-prediction-overlay.jpg)
+
+[Open 2.4: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-2-4.md)
+
+## 3. Weak nighttime lane examples
+
+Low lane IoU despite both labeled lane pixels and nonzero model lane predictions. This group makes failures visible instead of treating an image with no labeled lanes as a failure.
+
+### [3.0 — Highway](gallery/case-3-0.md)
+
+Highway · snowy · lane IoU **0.0%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-3-0/01-original.jpg)](visuals/selection/case-3-0/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-3-0/04-prediction-overlay.jpg)](visuals/selection/case-3-0/04-prediction-overlay.jpg)
+
+[Open 3.0: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-3-0.md)
+
+### [3.1 — Undefined](gallery/case-3-1.md)
+
+Undefined · rainy · lane IoU **1.8%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-3-1/01-original.jpg)](visuals/selection/case-3-1/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-3-1/04-prediction-overlay.jpg)](visuals/selection/case-3-1/04-prediction-overlay.jpg)
+
+[Open 3.1: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-3-1.md)
+
+### [3.2 — City street](gallery/case-3-2.md)
+
+City street · rainy · lane IoU **2.8%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-3-2/01-original.jpg)](visuals/selection/case-3-2/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-3-2/04-prediction-overlay.jpg)](visuals/selection/case-3-2/04-prediction-overlay.jpg)
+
+[Open 3.2: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-3-2.md)
+
+### [3.3 — City street](gallery/case-3-3.md)
+
+City street · clear · lane IoU **4.6%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-3-3/01-original.jpg)](visuals/selection/case-3-3/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-3-3/04-prediction-overlay.jpg)](visuals/selection/case-3-3/04-prediction-overlay.jpg)
+
+[Open 3.3: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-3-3.md)
+
+### [3.4 — Highway](gallery/case-3-4.md)
+
+Highway · clear · lane IoU **4.8%**
+
+**Before — original camera frame**
+
+[![Before — original camera frame](visuals/selection/case-3-4/01-original.jpg)](visuals/selection/case-3-4/01-original.jpg)
+
+**After — DriveScene prediction overlay**
+
+[![After — DriveScene prediction overlay](visuals/selection/case-3-4/04-prediction-overlay.jpg)](visuals/selection/case-3-4/04-prediction-overlay.jpg)
+
+[Open 3.4: labeled ground truth, prediction mask and lane-overlap comparison](gallery/case-3-4.md)
+
+## How lane-marking performance is measured
+
+IoU is the number of lane pixels shared by prediction and annotation divided by the number marked as lane by either. The bar chart compares archived methods; evaluation subsets differ, so it is not a perfectly matched head-to-head.
+
+[![Lane marking IoU comparison](visuals/04-lane-marking-iou-comparison.jpg)](visuals/04-lane-marking-iou-comparison.jpg)
+
+## Original archived figures
+
+The previously featured composite figures are unchanged: [Higher-performing measured segmentation](visuals/01-higher-performing-measured-segmentation.jpg) · [Middle-performing measured segmentation](visuals/02-middle-performing-measured-segmentation.jpg) · [Lower-performing measured segmentation](visuals/03-lower-performing-measured-segmentation.jpg) · [Lane-marking IoU comparison](visuals/04-lane-marking-iou-comparison.jpg).
 
 ## Annotated video
 
@@ -49,4 +261,3 @@ Watch the sequence to inspect how results change across frames. Treat this as a 
 | [Measured segmentation cases](gallery/01-measured-segmentation-cases.md) | 14 |
 | [Quantitative plots](gallery/02-quantitative-plots.md) | 11 |
 | [Concepts and algorithm diagrams](gallery/03-concepts-and-algorithm-diagrams.md) | 18 |
-

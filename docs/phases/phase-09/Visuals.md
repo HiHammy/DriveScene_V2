@@ -8,11 +8,11 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 9 moves the pipeline into CARLA simulation, where reference geometry and motion can be measured directly within the simulator. The examples trace upstream geometry, map classification and downstream forecasting. The purpose is to compare variants and expose failures under controlled scenarios, not claim real-world driving readiness.
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+In the map comparisons, the camera image gives context and the maps compare alternative methods at the **same instant**. The reference proxy is built from simulator evidence and is used to score the candidates; it is not supplied to the original camera-only pipeline. Read the map legend before comparing free and occupied cells.
 
 ## 1. Lead-vehicle braking: inspect the four occupancy maps
 
-CARLA frame 794 compares the original pipeline, adapted geometry, guarded variant and simulator-derived reference. Read the maps in the same top-down coordinate frame, emphasizing occupied evidence and FREE-versus-UNKNOWN mistakes. This is a controlled frame-level comparison, not a claim that the best-looking map always wins.
+The top photo is the simulator camera with detector boxes. Below it are four top-down maps of the same scene: original, adapted, adapted plus frozen shadow guard, and reference proxy. Green = FREE; orange = OCCUPIED; magenta = false FREE on positive actor-surface support. The original map recovers 0/31 supported actor cells; the adapted map recovers 9/31 but marks 17/31 falsely FREE. The guard reduces the latter to 7/31 while keeping 9/31 occupied recovery. This is a selected failure case, not an overall improvement claim.
 
 [Technical report, p. 7](Technical_Report.pdf).
 

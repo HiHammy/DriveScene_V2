@@ -2,45 +2,97 @@
 
 [Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
-Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
+**The goal:** if a tracked car is not observed for a moment, the world model needs a way to remember where it might be without pretending it is still directly measured. Phase 5 keeps current observations separate from time-limited memory hypotheses.
 
-## How to read this gallery
+**Color key:** cyan = currently observed actor box or ground point; magenta = remembered actor point (hypothesis, not current evidence); green = FREE evidence; yellow/amber = OCCUPIED surface evidence; dark gray = UNKNOWN. The top-down map is 80 m forward and 50 m wide. The ego vehicle is at the bottom center. The magenta layer is separate from occupancy and does not turn an area into occupied or free space.
 
-Phase 5 asks what to retain when an actor temporarily disappears. An observed state is supported by current evidence; a retained state is a time-limited historical hypothesis. The central trade-off is recovering temporarily hidden objects without indefinitely preserving stale or unsupported actors.
+## 1. Watch a track disappear and return
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+The following three camera frames and maps are reconstructed from the saved natural-observation run of scene 0132. The white ring on the map identifies **track ID 20**. The camera shows only current detections for that chosen actor, while the map preserves the actual saved actor layers and occupancy evidence. This is a one-measurement gap; the saved data do not establish why the detection was absent.
 
-## 1. A stronger persistent-state example
+### Frame 28 — Observed
 
-Scene 1010: compare current observations with the states that memory carries forward. The point is to retain supported actor history during temporary visibility gaps, not to manufacture a new detection. This selected cohort is better-performing on the archived temporal-state evaluation.
+The camera contains a current box for ID 20. The map shows its cyan observed ground point.
 
-[Technical report, p. 60](Technical_Report.pdf).
+**Camera — current measurement for ID 20**
 
-![Better temporal-state case](visuals/01-better-temporal-state-case.jpg)
+[![Camera — current measurement for ID 20](visuals/walkthroughs/timeline/01-frame-28/camera.jpg)](visuals/walkthroughs/timeline/01-frame-28/camera.jpg)
 
-## 2. A typical memory case
+**Top-down map — white ring identifies ID 20**
 
-Scene 0132 illustrates the regular trade-off between observation and memory. When a state is no longer directly observed, its age and confidence matter; it should remain a hypothesis until supported again. Use the temporal sequence to judge recovery and expiry.
+[![Top-down map — white ring identifies ID 20](visuals/walkthroughs/timeline/01-frame-28/bev.png)](visuals/walkthroughs/timeline/01-frame-28/bev.png)
 
-[Technical report, p. 56](Technical_Report.pdf).
+### Frame 29 — Temporarily remembered
 
-![Typical temporal-state case](visuals/02-typical-temporal-state-case.jpg)
+There is no current observed box for ID 20. Its remembered point remains on the map in magenta, aged 0.5 seconds.
 
-## 3. A weaker memory case
+**Camera — current measurement absent for ID 20**
 
-Scene 0047 is from the poorer temporal-state cohort. Read retained actors in the context of their measurement history and missing support. An initially plausible retained state can become stale; a single still cannot tell whether the actor should have expired.
+[![Camera — current measurement absent for ID 20](visuals/walkthroughs/timeline/02-frame-29/camera.jpg)](visuals/walkthroughs/timeline/02-frame-29/camera.jpg)
 
-[Technical report, p. 52](Technical_Report.pdf).
+**Top-down map — white ring identifies ID 20**
 
-![Poor temporal-state case](visuals/03-poor-temporal-state-case.jpg)
+[![Top-down map — white ring identifies ID 20](visuals/walkthroughs/timeline/02-frame-29/bev.png)](visuals/walkthroughs/timeline/02-frame-29/bev.png)
 
-## 4. Why performance varies by scene
+### Frame 30 — Observed again
 
-The scene-level plot shows that temporal memory does not behave uniformly across sequences. Compare the variation rather than treating a pooled average as a guarantee. Retention of supported states and removal of unsupported states are separate objectives; improvement in one can come at the expense of the other.
+A current detection is linked to ID 20 again. The point becomes cyan and its memory age resets to zero.
 
-[Technical report, p. 80](Technical_Report.pdf).
+**Camera — current measurement for ID 20**
 
-![Scene-to-scene variation](visuals/04-scene-to-scene-variation.jpg)
+[![Camera — current measurement for ID 20](visuals/walkthroughs/timeline/03-frame-30/camera.jpg)](visuals/walkthroughs/timeline/03-frame-30/camera.jpg)
+
+**Top-down map — white ring identifies ID 20**
+
+[![Top-down map — white ring identifies ID 20](visuals/walkthroughs/timeline/03-frame-30/bev.png)](visuals/walkthroughs/timeline/03-frame-30/bev.png)
+
+This is the difference between tracking and memory. Phase 4 links the identity when a measurement exists; Phase 5 allows a separate hypothesis during a gap. A retained hypothesis is not a new measurement or a verified obstacle.
+
+## 2. Compare three retention cohorts
+
+The three scenes were originally selected by how much supported memory the learned policy retained compared with a fixed two-second policy across paired evaluation scenarios. They are not ranked by the attractiveness of a single frame.
+
+### Stronger retention — scene-1010
+
+Retained 15 of 15 supported emissions; no unsupported baseline emissions in this scene (reduction undefined). The displayed natural-observation frame 22 contains 0 current-point cells and 1 remembered-point cells.
+
+**Current camera observations**
+
+[![Current camera observations](visuals/walkthroughs/case-1/camera.jpg)](visuals/walkthroughs/case-1/camera.jpg)
+
+[Open the corresponding saved top-down map and context](gallery/memory-case-1.md)
+
+### Typical retention — scene-0132
+
+Retained 247 of 251 supported emissions (98.4%); unsupported emissions fell from 268 to 174. The displayed natural-observation frame 36 contains 7 current-point cells and 9 remembered-point cells.
+
+**Current camera observations**
+
+[![Current camera observations](visuals/walkthroughs/case-2/camera.jpg)](visuals/walkthroughs/case-2/camera.jpg)
+
+[Open the corresponding saved top-down map and context](gallery/memory-case-2.md)
+
+### Weaker retention — scene-0047
+
+Retained 25 of 36 supported emissions (69.4%); unsupported emissions fell from 9 to 3. The displayed natural-observation frame 15 contains 2 current-point cells and 3 remembered-point cells.
+
+**Current camera observations**
+
+[![Current camera observations](visuals/walkthroughs/case-3/camera.jpg)](visuals/walkthroughs/case-3/camera.jpg)
+
+[Open the corresponding saved top-down map and context](gallery/memory-case-3.md)
+
+## 3. Why there is a trade-off
+
+Each dot in this plot is a held-out scene. Moving right means reducing unsupported hypotheses; moving up means preserving more supported hypotheses. The upper-right region is desirable, but some scenes lose useful memory when the gate becomes more selective. The lines are the research thresholds, not safety thresholds.
+
+[![Scene-level supported retention versus unsupported reduction](visuals/04-scene-to-scene-variation.jpg)](visuals/04-scene-to-scene-variation.jpg)
+
+[Saved-row and grid provenance](visuals/walkthroughs/manifest.json)
+
+## Original archived figures
+
+The previously featured composite figures are unchanged: [Better temporal-state case](visuals/01-better-temporal-state-case.jpg) · [Typical temporal-state case](visuals/02-typical-temporal-state-case.jpg) · [Poor temporal-state case](visuals/03-poor-temporal-state-case.jpg) · [Scene-to-scene variation](visuals/04-scene-to-scene-variation.jpg).
 
 ## Annotated video
 
@@ -59,4 +111,3 @@ Watch the sequence to inspect how results change across frames. Treat this as a 
 | [Review figures — part 1](gallery/03-review-figures-01.md) | 24 |
 | [Review figures — part 2](gallery/03-review-figures-02.md) | 4 |
 | [Additional concepts and diagrams](gallery/04-additional-concepts-and-diagrams.md) | 16 |
-

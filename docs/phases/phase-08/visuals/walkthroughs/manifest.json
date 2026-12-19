@@ -1,0 +1,38 @@
+[
+  {
+    "file": "case-01-region.png",
+    "source": "8H_case_01.png",
+    "source_sha256": "a25f4f9c0741b7aeabc48bd197b1f2414bdf4d6e3772b07a851be3cc49ab80c9",
+    "output_sha256": "14c70022fd6bb3fd0c98572fbb6e67181e9d1eca75fb555f517ad73465f9a4c9",
+    "crop": [
+      900,
+      77,
+      1600,
+      900
+    ]
+  },
+  {
+    "file": "case-02-region.png",
+    "source": "8H_case_02.png",
+    "source_sha256": "c3e794b93f7c6888a661918bb0626c836e1b8e80254e26e1592ced64e95b941b",
+    "output_sha256": "271b5ab4b719bb2904750004027058dc3c7bcfbb13e59c9be6b309fbcf9ac2ce",
+    "crop": [
+      900,
+      77,
+      1600,
+      900
+    ]
+  },
+  {
+    "file": "case-03-region.png",
+    "source": "8H_case_03.png",
+    "source_sha256": "94ae272085276f5fb89751b712297d7fc714b25c63e00c812be7e759ab3eae6d",
+    "output_sha256": "078d2585e3ed048229e0960810d70eb20613c19f7b2f8e8eea9fedfb202d2888",
+    "crop": [
+      900,
+      77,
+      1600,
+      900
+    ]
+  }
+]

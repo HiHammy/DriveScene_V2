@@ -2,37 +2,85 @@
 
 [Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
-Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
+**The goal:** detection tells us where a vehicle is in one camera frame. Tracking assigns an ID and preserves that identity as the vehicle moves across multiple frames. A new ID for the same vehicle is a tracking error, even if its box still looks correct.
 
-## How to read this gallery
+**Color key:** green boxes with ID numbers are the tracker output; muted blue boxes are projected dataset annotation references used for evaluation. The blue reference is not a second tracker. The same numeric ID is meaningful within one tracker and sequence, not across different algorithms.
 
-Phase 4 adds temporal association: the aim is to preserve the same actor identity across observations and camera views. A detection box describes where an actor is now; an ID links it to past observations. The selected cases illustrate association quality, not simply whether boxes look plausible.
+## 1. Follow one car through time
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+At a rainy intersection, the dark SUV is assigned **ID 9** by DS-Track-A. These three successive images come from the same saved sequence (scene 0806). Only the chosen car is highlighted so that the tracking behavior is easy to see. Saved matching records link ID 9 to the same annotated vehicle on all three frames.
 
-## 1. A higher-quality tracking example
+**Frame 6 — track ID 9** — The same car has the same ID; tracker/reference box overlap is 96.3%.
 
-Scene 0806 is selected from the better-performing tracking cohort. Follow actor identifiers and their associated positions; the same identity should persist across observations. The frame is a useful snapshot, but the full sequence and identity metrics establish temporally consistent tracking.
+[![Frame 6 — track ID 9](visuals/walkthroughs/timeline/01-frame-6.jpg)](visuals/walkthroughs/timeline/01-frame-6.jpg)
 
-![Better tracking](visuals/01-better-tracking.jpg)
+**Frame 7 — track ID 9** — The same car has the same ID; tracker/reference box overlap is 89.4%.
 
-## 2. A representative tracking example
+[![Frame 7 — track ID 9](visuals/walkthroughs/timeline/02-frame-7.jpg)](visuals/walkthroughs/timeline/02-frame-7.jpg)
 
-Scene 0008 is a typical case. Notice that actors may be visible in the current frame while the harder problem is linking those observations to existing IDs across time. Compare the associated video and metric collections for missed links, switches and fragmentation.
+**Frame 8 — track ID 9** — The same car has the same ID; tracker/reference box overlap is 87.3%.
 
-![Typical tracking](visuals/02-typical-tracking.jpg)
+[![Frame 8 — track ID 9](visuals/walkthroughs/timeline/03-frame-8.jpg)](visuals/walkthroughs/timeline/03-frame-8.jpg)
 
-## 3. A weaker tracking example
+## What an identity failure looks like
 
-Scene 1054 belongs to the poorer tracking cohort. Look for breaks or inconsistencies in identity continuity, especially around crowded or interrupted observations; do not infer a specific switch just from a single box. The scene selection is based on saved tracking evaluation, not appearance.
+Even in this higher-scoring scene, a different annotated vehicle was assigned IDs **5 → 3 → 1** in frames 9–11. The bounding boxes remain close to the car, but its identity changes. This is exactly why looking at a single detection image cannot tell us whether tracking succeeded.
 
-![Poor tracking](visuals/03-poor-tracking.jpg)
+[See the three full-size frames of the verified identity switch](gallery/identity-switch.md).
 
-## 4. Checking identity across camera views
+## 2. Compare three trackers on the same camera frame
 
-Scene 0021 provides a verified same-identity cross-view example. The goal is to associate projections of the same physical actor rather than creating duplicate tracks from overlapping views. One verified correspondence does not establish complete multi-camera association performance.
+DS-Track-C is the classical DriveScene tracker; BoT-SORT is an existing tracking baseline; DS-Track-A includes an appearance-based association and camera-motion candidate. All three receive the same saved scene observations. The three pictures in each comparison are **different algorithms on one moment**, not successive frames.
 
-![Cross-view identity review](visuals/04-cross-view-identity-review.jpg)
+### Higher-scoring scene — scene 0806
+
+Scene-level HOTA (a combined detection/association score) for DS-Track-C **46.7%**, BoT-SORT **45.0%**, DS-Track-A **52.4%**. These percentages are for the sequence, not the still.
+
+**DS-Track-A — saved candidate result, frame 20**
+
+[![DS-Track-A — saved candidate result, frame 20](visuals/walkthroughs/case-1/ds-track-a.jpg)](visuals/walkthroughs/case-1/ds-track-a.jpg)
+
+[Compare all three algorithms at full size](gallery/tracker-case-1.md)
+
+### Middle-scoring scene — scene 0008
+
+Scene-level HOTA (a combined detection/association score) for DS-Track-C **31.3%**, BoT-SORT **27.2%**, DS-Track-A **34.8%**. These percentages are for the sequence, not the still.
+
+**DS-Track-A — saved candidate result, frame 20**
+
+[![DS-Track-A — saved candidate result, frame 20](visuals/walkthroughs/case-2/ds-track-a.jpg)](visuals/walkthroughs/case-2/ds-track-a.jpg)
+
+[Compare all three algorithms at full size](gallery/tracker-case-2.md)
+
+### Lower-scoring scene — scene 1054
+
+Scene-level HOTA (a combined detection/association score) for DS-Track-C **8.5%**, BoT-SORT **9.9%**, DS-Track-A **10.3%**. These percentages are for the sequence, not the still.
+
+**DS-Track-A — saved candidate result, frame 20**
+
+[![DS-Track-A — saved candidate result, frame 20](visuals/walkthroughs/case-3/ds-track-a.jpg)](visuals/walkthroughs/case-3/ds-track-a.jpg)
+
+[Compare all three algorithms at full size](gallery/tracker-case-3.md)
+
+## 3. One car, two different cameras
+
+In the verified same-actor example (scene 0021, frame 0), the silver car can be seen at the right-hand edge of the front camera and the left-hand side of the front-right camera. The highlighted boxes are accepted as the same physical actor: global ID **G1**, local ID **L1** in both views. Other tracks are gray here because the original renderer is focusing on this pair.
+
+**Front camera — silver car at the right edge**
+
+[![Front camera — silver car at the right edge](visuals/walkthroughs/cross-view/front.jpg)](visuals/walkthroughs/cross-view/front.jpg)
+
+**Front-right camera — same silver car at the left**
+
+[![Front-right camera — same silver car at the left](visuals/walkthroughs/cross-view/front-right.jpg)](visuals/walkthroughs/cross-view/front-right.jpg)
+
+The verified pair demonstrates an overlap association, not a claim that every multi-camera handoff succeeds. The selected numerical results and full benchmark remain in the report.
+
+[Rendering and saved-row provenance](visuals/walkthroughs/manifest.json)
+
+## Original archived figures
+
+The previously featured composite figures are unchanged: [Better tracking](visuals/01-better-tracking.jpg) · [Typical tracking](visuals/02-typical-tracking.jpg) · [Poor tracking](visuals/03-poor-tracking.jpg) · [Cross-view identity review](visuals/04-cross-view-identity-review.jpg).
 
 ## Annotated video
 
@@ -52,4 +100,3 @@ Watch the sequence to inspect how results change across frames. Treat this as a 
 | [Tracking metrics and ablations — part 2](gallery/02-tracking-metrics-and-ablations-02.md) | 2 |
 | [Tracking and association concepts](gallery/03-tracking-and-association-concepts.md) | 18 |
 | [Dataset scale-up results](gallery/04-dataset-scale-up-results.md) | 20 |
-

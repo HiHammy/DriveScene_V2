@@ -12,7 +12,7 @@ The featured examples below are the recommended starting point. The expanded col
 
 ## 1. Lane perception on real Tesla camera footage
 
-Clip P10-006 shows DriveScene's lane/road segmentation output on recorded footage. Compare the predicted road and lane regions with the original view for obvious visual disagreement. This is not a labeled Tesla segmentation benchmark; visual alignment does not establish a measured IoU.
+Clip P10-006, frame 1059: left is the original Tesla camera view; right is the frozen DriveScene prediction. Green = main drivable area, orange = alternate area, white = lane marking and yellow = tracked actor. Compare where the green mask begins and ends against the visible road; this is not a labeled segmentation benchmark.
 
 [Technical report, p. 15](Technical_Report.pdf).
 
@@ -36,7 +36,7 @@ The deterministic middle review frame of P10-007 shows detection and track overl
 
 ## 4. An image-space forecast rather than a metric trajectory
 
-Clip P10-014 shows a future path estimate expressed in the image coordinate system. Follow its relation to the current detected actor and the later image evidence. Camera motion and projection affect apparent displacement; do not interpret this as verified real-world motion in meters.
+Clip P10-014, frame 1438: the left image shows the highway and the selected car (white anchor box). The right is a zoom of that same car. Orange dots are predicted image-space centers at 0.5, 1.0, 1.5 and 2.0 s; cyan dots are centers supplied by the later detector as a proxy reference. The recorded 2 s constant-velocity residual is 27.8 pixels, not meters or a verified lane-change forecast.
 
 [Technical report, p. 110](Technical_Report.pdf).
 

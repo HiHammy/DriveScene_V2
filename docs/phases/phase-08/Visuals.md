@@ -8,7 +8,7 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 8 adds uncertainty to future motion. A prediction region indicates candidate future positions; coverage measures how often the reference falls within that region, while region size measures specificity. The collision-related flags in these examples are offline region/label comparisons, not calibrated crash probabilities or safety guarantees.
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+**How to read each pair:** the cyan outline selects the current actor in the camera view; other detections are gray. The corresponding top-down graph shows its predicted path (dark blue), the reference path used only for evaluation (orange), projected ego positions with a 2 m disk (black), and 90% joint uncertainty ellipses at selected future steps (light blue). Overlap indicates geometric ambiguity, not collision probability.
 
 ## 1. Nominal region correctly flags a positive case
 
@@ -16,7 +16,13 @@ Scene 0221, frame 23, actor 3, is the archived nominal true-positive case. The c
 
 [Technical report, p. 57](Technical_Report.pdf).
 
-![Camera uncertainty case 1](visuals/01-camera-uncertainty-case-1.jpg)
+**Camera — selected actor**
+
+[![Camera — selected actor](visuals/01-camera-uncertainty-case-1.jpg)](visuals/01-camera-uncertainty-case-1.jpg)
+
+**Matching uncertainty region** — **Region result:** nominal path flagged the reference-positive event; minimum nominal separation 0.86 m.
+
+[![Matching uncertainty region](visuals/walkthroughs/case-01-region.png)](visuals/walkthroughs/case-01-region.png)
 
 ## 2. Nominal region misses a positive case
 
@@ -24,7 +30,13 @@ Scene 0928, frame 28, actor 33 is the archived nominal-miss, region-positive cas
 
 [Technical report, p. 59](Technical_Report.pdf).
 
-![Camera uncertainty case 2](visuals/02-camera-uncertainty-case-2.jpg)
+**Camera — selected actor**
+
+[![Camera — selected actor](visuals/02-camera-uncertainty-case-2.jpg)](visuals/02-camera-uncertainty-case-2.jpg)
+
+**Matching uncertainty region** — **Region result:** nominal path did not flag the reference-positive event (4.11 m minimum separation), but the joint region intersects the ego disk and produces a potential flag.
+
+[![Matching uncertainty region](visuals/walkthroughs/case-02-region.png)](visuals/walkthroughs/case-02-region.png)
 
 ## 3. A potential-only false flag
 
@@ -32,7 +44,13 @@ Scene 1073, frame 17, actor 1 is the archived potential-only false-flag case. A 
 
 [Technical report, p. 61](Technical_Report.pdf).
 
-![Camera uncertainty case 3](visuals/03-camera-uncertainty-case-3.jpg)
+**Camera — selected actor**
+
+[![Camera — selected actor](visuals/03-camera-uncertainty-case-3.jpg)](visuals/03-camera-uncertainty-case-3.jpg)
+
+**Matching uncertainty region** — **Region result:** nominal path was 9.53 m away at its closest point, yet the region intersects and produces a potential flag while the reference proxy is negative.
+
+[![Matching uncertainty region](visuals/walkthroughs/case-03-region.png)](visuals/walkthroughs/case-03-region.png)
 
 ## 4. Coverage versus region size
 

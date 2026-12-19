@@ -1,0 +1,386 @@
+{
+  "phase4_timeline": {
+    "scene": "scene-0806",
+    "frames": [
+      6,
+      7,
+      8
+    ],
+    "track_id": "9",
+    "reference_id": "c1f68fc715bc469f82003b1a5b8bab33",
+    "match_ious": [
+      0.9626985807995356,
+      0.8938060464931078,
+      0.8728414056798534
+    ]
+  },
+  "phase4_crossview_link": {
+    "scene": "scene-0021",
+    "frame": "0",
+    "variant": "learned_070",
+    "front_local_id": "1",
+    "right_local_id": "1",
+    "confirmed": "1",
+    "accepted": "1",
+    "label": "1",
+    "score": "0.9925446899398631"
+  },
+  "derived_assets": [
+    {
+      "file": "phase-04/case-1/ds-track-c.jpg",
+      "description": "scene-0806 frame 20; ds-track-c; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "9a6c8e237468457c31f209c9e0f84f1ae187548a941e9d2bcfba74b94ef10041",
+      "source": [
+        {
+          "file": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298911412404.jpg",
+          "sha256": "251c0ad5965a3afc3efa8fd1acf4e1dbe901b277e1be85e4796ffa4aca9d05c0"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "classical_filtered_tracks.csv",
+          "sha256": "2d2d7b256aaac0218c5605bee9bb28a82ff0827bdb8624b07f39024846fcfb3a"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-1/bot-sort.jpg",
+      "description": "scene-0806 frame 20; bot-sort; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "50517ba793c366d2c03a714f588bca6b40ed23e0d20a0f8e759f425e842f5ef9",
+      "source": [
+        {
+          "file": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298911412404.jpg",
+          "sha256": "251c0ad5965a3afc3efa8fd1acf4e1dbe901b277e1be85e4796ffa4aca9d05c0"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "botsort_resnet_gmc_tracks.csv",
+          "sha256": "ad32dd73f60512c98c764ac74f978cd6eb5d71ea15ccd68ef96738afa24fe721"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-1/ds-track-a.jpg",
+      "description": "scene-0806 frame 20; ds-track-a; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "a96e2de8b431e5738fe89755796d6e9ccc4f8dadf7ce5021fa5576986180bf34",
+      "source": [
+        {
+          "file": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298911412404.jpg",
+          "sha256": "251c0ad5965a3afc3efa8fd1acf4e1dbe901b277e1be85e4796ffa4aca9d05c0"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "gmc_appearance_raw_tracks.csv",
+          "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-2/ds-track-c.jpg",
+      "description": "scene-0008 frame 20; ds-track-c; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "2627c6df5121d4c31ed94fed34ecbda2497ac355285f91a4bb2c4f6f75afe707",
+      "source": [
+        {
+          "file": "n015-2018-07-18-11-18-34+0800__CAM_FRONT__1531884287762460.jpg",
+          "sha256": "432bcd3ca87c57190d1776fbe31a1924421f341cc8abbdab3572b472fcd4356f"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "classical_filtered_tracks.csv",
+          "sha256": "2d2d7b256aaac0218c5605bee9bb28a82ff0827bdb8624b07f39024846fcfb3a"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-2/bot-sort.jpg",
+      "description": "scene-0008 frame 20; bot-sort; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "6a563d4a67945895ad75aebbf2f434dc2452be1cb56032f6149d314fd268b33d",
+      "source": [
+        {
+          "file": "n015-2018-07-18-11-18-34+0800__CAM_FRONT__1531884287762460.jpg",
+          "sha256": "432bcd3ca87c57190d1776fbe31a1924421f341cc8abbdab3572b472fcd4356f"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "botsort_resnet_gmc_tracks.csv",
+          "sha256": "ad32dd73f60512c98c764ac74f978cd6eb5d71ea15ccd68ef96738afa24fe721"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-2/ds-track-a.jpg",
+      "description": "scene-0008 frame 20; ds-track-a; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "424c11a5f3af20769e9072a38fbc0fee492709500b759533269dd7df5312a1c0",
+      "source": [
+        {
+          "file": "n015-2018-07-18-11-18-34+0800__CAM_FRONT__1531884287762460.jpg",
+          "sha256": "432bcd3ca87c57190d1776fbe31a1924421f341cc8abbdab3572b472fcd4356f"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "gmc_appearance_raw_tracks.csv",
+          "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-3/ds-track-c.jpg",
+      "description": "scene-1054 frame 20; ds-track-c; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "c38294fbcaf629cfd9a9ccd75d040b44dd0e764225d14a593be04cdfb2073df7",
+      "source": [
+        {
+          "file": "n015-2018-11-21-19-11-29+0800__CAM_FRONT__1542799001612460.jpg",
+          "sha256": "e863acbd6355df94da8af905fce4a8fb9afcfb706a719def71eb1bc5526321bb"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "classical_filtered_tracks.csv",
+          "sha256": "2d2d7b256aaac0218c5605bee9bb28a82ff0827bdb8624b07f39024846fcfb3a"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-3/bot-sort.jpg",
+      "description": "scene-1054 frame 20; bot-sort; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "c38294fbcaf629cfd9a9ccd75d040b44dd0e764225d14a593be04cdfb2073df7",
+      "source": [
+        {
+          "file": "n015-2018-11-21-19-11-29+0800__CAM_FRONT__1542799001612460.jpg",
+          "sha256": "e863acbd6355df94da8af905fce4a8fb9afcfb706a719def71eb1bc5526321bb"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "botsort_resnet_gmc_tracks.csv",
+          "sha256": "ad32dd73f60512c98c764ac74f978cd6eb5d71ea15ccd68ef96738afa24fe721"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/case-3/ds-track-a.jpg",
+      "description": "scene-1054 frame 20; ds-track-a; dataset reference blue, tracker green; focus=None",
+      "output_sha256": "c38294fbcaf629cfd9a9ccd75d040b44dd0e764225d14a593be04cdfb2073df7",
+      "source": [
+        {
+          "file": "n015-2018-11-21-19-11-29+0800__CAM_FRONT__1542799001612460.jpg",
+          "sha256": "e863acbd6355df94da8af905fce4a8fb9afcfb706a719def71eb1bc5526321bb"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "gmc_appearance_raw_tracks.csv",
+          "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/timeline/01-frame-6.jpg",
+      "description": "scene-0806 frame 6; ds-track-a; dataset reference blue, tracker green; focus=('9', 'c1f68fc715bc469f82003b1a5b8bab33')",
+      "output_sha256": "da2c44218241953106bac09714bfddf6d393ddb3fb972383f826547032a53c4d",
+      "source": [
+        {
+          "file": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298904362404.jpg",
+          "sha256": "e44de020dc475ef103c6cc57a232725d8d84e45d6a03d743d9a9c2eb1e6cd09d"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "gmc_appearance_raw_tracks.csv",
+          "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/timeline/02-frame-7.jpg",
+      "description": "scene-0806 frame 7; ds-track-a; dataset reference blue, tracker green; focus=('9', 'c1f68fc715bc469f82003b1a5b8bab33')",
+      "output_sha256": "d502ffaf8a4a381a8a6a1070227293766f1a254ead46195092be24c37245c10d",
+      "source": [
+        {
+          "file": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298904862404.jpg",
+          "sha256": "584b035426d28b0193ece9d7081e90dd5ee0efe8a15a2a44f00977141ff57cbd"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "gmc_appearance_raw_tracks.csv",
+          "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/timeline/03-frame-8.jpg",
+      "description": "scene-0806 frame 8; ds-track-a; dataset reference blue, tracker green; focus=('9', 'c1f68fc715bc469f82003b1a5b8bab33')",
+      "output_sha256": "5cf4418a22ce33cbb2e1f7736cfd433703e3aea3c22645d098ab220685f84ad4",
+      "source": [
+        {
+          "file": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298905362404.jpg",
+          "sha256": "0bb059ea30bdf67e370d7e35761b0b2d409a3a3c54283ada733125ca5cf1493c"
+        },
+        {
+          "file": "references.csv",
+          "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+        },
+        {
+          "file": "gmc_appearance_raw_tracks.csv",
+          "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+        }
+      ]
+    },
+    {
+      "file": "phase-04/cross-view/front.jpg",
+      "description": "Verified same-actor pair, original global/local ID labels",
+      "output_sha256": "d813bee58875dc388018771a9c8414289efee502682f527808aae5f435f72f47",
+      "source": [
+        {
+          "file": "verified_same_scene-0021_0.jpg",
+          "sha256": "bee695188b83826d5cf4e0b2d154b5d3198eb07cfdf58033ea96c1807107039f"
+        }
+      ],
+      "crop": [
+        0,
+        40,
+        800,
+        490
+      ]
+    },
+    {
+      "file": "phase-04/cross-view/front-right.jpg",
+      "description": "Verified same-actor pair, original global/local ID labels",
+      "output_sha256": "6b3344e97a10ab091d1f9234e3a87cd851e780c3dcc4117aa298893e0bfbb3c2",
+      "source": [
+        {
+          "file": "verified_same_scene-0021_0.jpg",
+          "sha256": "bee695188b83826d5cf4e0b2d154b5d3198eb07cfdf58033ea96c1807107039f"
+        }
+      ],
+      "crop": [
+        800,
+        40,
+        1600,
+        490
+      ]
+    }
+  ],
+  "identity_switch": {
+    "scene": "scene-0806",
+    "events": [
+      {
+        "frame": 9,
+        "track_id": "5",
+        "iou": 0.8290187323336857,
+        "id_switch": 1,
+        "reference_id": "6ffa8851de09401f97a475f9d687ec36"
+      },
+      {
+        "frame": 10,
+        "track_id": "3",
+        "iou": 0.8480570890907736,
+        "id_switch": 1,
+        "reference_id": "6ffa8851de09401f97a475f9d687ec36"
+      },
+      {
+        "frame": 11,
+        "track_id": "1",
+        "iou": 0.8511377103116515,
+        "id_switch": 1,
+        "reference_id": "6ffa8851de09401f97a475f9d687ec36"
+      }
+    ],
+    "assets": [
+      {
+        "file": "identity-switch/01-frame-9.jpg",
+        "output_sha256": "3d3bedde21f9302a4aab53cc806c43d8ec32b8d1e2a49718e4ac68bd25c366aa",
+        "sources": [
+          {
+            "filename": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298905862404.jpg",
+            "sha256": "baae5847b2bf8205be08ed96e43737b5ff88c6e960ed27365b0291247a0ec754"
+          },
+          {
+            "filename": "references.csv",
+            "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+          },
+          {
+            "filename": "gmc_appearance_raw_tracks.csv",
+            "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+          },
+          {
+            "filename": "gmc_appearance_raw_events.csv",
+            "sha256": "a2b91476d8d57e4069576c66ea1edda370ac4c413ed67529e751311f42e02dc1"
+          }
+        ]
+      },
+      {
+        "file": "identity-switch/02-frame-10.jpg",
+        "output_sha256": "2734f102134d672c6cb5c67516c3eded1cc4a3c1ec849b2c2818dd08443ab942",
+        "sources": [
+          {
+            "filename": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298906412404.jpg",
+            "sha256": "bb240a1db28962384e7be094c99ba3e110561a794c58eca096dbd9e8db989910"
+          },
+          {
+            "filename": "references.csv",
+            "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+          },
+          {
+            "filename": "gmc_appearance_raw_tracks.csv",
+            "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+          },
+          {
+            "filename": "gmc_appearance_raw_events.csv",
+            "sha256": "a2b91476d8d57e4069576c66ea1edda370ac4c413ed67529e751311f42e02dc1"
+          }
+        ]
+      },
+      {
+        "file": "identity-switch/03-frame-11.jpg",
+        "output_sha256": "18bae27226337895ab946ed6f094a743516f4821b5891f609b85d818de6d7e48",
+        "sources": [
+          {
+            "filename": "n008-2018-09-18-15-26-58-0400__CAM_FRONT__1537298906912404.jpg",
+            "sha256": "d82512ef22e9600098210f4564a8eda2f94607598da3a37e1e71232d927b2809"
+          },
+          {
+            "filename": "references.csv",
+            "sha256": "e68ecd5a7eaafb02750f94ba741f0d6509cc138777f7c3bd84b4798b6a633f94"
+          },
+          {
+            "filename": "gmc_appearance_raw_tracks.csv",
+            "sha256": "e2916f18dfc2ef5c297738b0570c60499cc14fad8f9e2b4e83ad47d8d484a2f1"
+          },
+          {
+            "filename": "gmc_appearance_raw_events.csv",
+            "sha256": "a2b91476d8d57e4069576c66ea1edda370ac4c413ed67529e751311f42e02dc1"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -8,11 +8,11 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 7 extends current motion into future positions, comparing simple baselines with learned corrections. Read the trajectories at the same prediction horizon and distinguish absolute position error from displacement error: a bad starting position can make otherwise accurate motion look wrong. Improved examples are not evidence for promoting a model across all scenes.
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+**Single-actor examples:** the teal box on the left identifies the selected car; gray boxes are other currently observed tracks. The graph on the right starts at the selected actor’s current location (0, 0), not at the ego vehicle. Up is forward displacement, left is lateral displacement. Amber = offline reference future, gray = original CV-HGB, teal = expanded CV-HGB, blue = LSTM. Motion ADE is the average distance between predicted and reference future positions over the supported horizon; smaller is better.
 
 ## 1. A case where the learned correction helps
 
-Scene 1108 illustrates an improved forecast under the archived comparison. Compare future paths with the reference at corresponding times and ask whether the correction reduces error relative to the baseline. The cohort label describes a selected result, not overall superiority.
+Scene 1108, target #22: the teal box identifies the white van. In the right-hand plot the blue LSTM trajectory lies closer to the amber reference than the CV-HGB paths for this selected frame. The displayed motion ADE is 24.71 m (original CV-HGB), 18.22 m (expanded), and 3.64 m (LSTM). This is one favorable example, not the aggregate model decision.
 
 [Technical report, p. 72](Technical_Report.pdf).
 
@@ -36,7 +36,7 @@ Scene 0371 is a regression case: compare the corrected path and baseline against
 
 ## 4. Forecasting several actors at once
 
-Scene 1108 shows multiple CV and HGB actor paths (constant velocity and histogram gradient boosting). Read each actor's own history and future path separately; these overlays illustrate simultaneous predictions, not joint interaction modeling or a validated driving decision.
+Scene 1108, frame 30: the camera boxes and plotted paths use matching colors and IDs. Follow the orange #22 car from its box to its orange ground-plane path. Circles mark current surface anchors and smaller points mark future query times. Unlike the single-actor comparison, this plot is ego-centered, and all seven paths use the expanded CV-HGB baseline—not a joint interaction model or driving decision.
 
 [Technical report, p. 78](Technical_Report.pdf).
 

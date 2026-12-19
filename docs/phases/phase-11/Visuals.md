@@ -12,7 +12,7 @@ The featured examples below are the recommended starting point. The expanded col
 
 ## 1. A recovered Phase 3 false-free case
 
-In saved case R001 / scene 0630, 20 reference-supported occupied cells were classified FREE with no occupied-surface evidence. The repeated-FREE intervention left zero such cells, but supported-free true positives also fell from 94 to zero. It trades free-space coverage for conservatism; it does not diagnose why upstream surface evidence was missing.
+Left = saved predicted occupancy grid; middle = sparse reference grid. Gray means unknown, green free, red occupied, and purple cells in the predicted map are false FREE. In R001, all 20 supported occupied reference cells were called FREE. A numerical repeated-FREE intervention removed those 20 false-free cells, but also reduced supported-free true positives from 94 to zero. It illustrates the cost of a conservative fix, not a proven upstream cause.
 
 ![Historical Phase 3 exact-case failure audit](visuals/01-historical-phase-3-exact-case-failure-audit.jpg)
 

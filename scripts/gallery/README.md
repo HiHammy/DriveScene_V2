@@ -1,0 +1,3 @@
+# Gallery reconstruction tools
+
+These scripts produced the December 19 gallery review copies using the saved research workstation checkpoint, benchmark rows, images and grids. They use workstation-specific WSL and Windows archive paths and write separate review outputs; they do not retrain or overwrite research results. Phase 1 strictly loads the recovered checkpoint and replays 15 selected development examples. Phase 3 separates the archived panels; Phase 4 and 5 reconstruct images from saved measurements and annotations. The gallery manifests identify inputs and hashes. They are documentation utilities, not a rerun of the original full experiments.

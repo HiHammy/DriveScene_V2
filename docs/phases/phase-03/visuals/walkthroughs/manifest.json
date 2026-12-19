@@ -1,0 +1,343 @@
+{
+  "derived_assets": [
+    {
+      "file": "phase-03/case-1/01-camera-yolo.jpg",
+      "description": "Camera and YOLO detections",
+      "output_sha256": "cc033198c649a82befdfed0fa03b429fc6f120c5365bcf983f782bf875521b20",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ],
+      "crop": [
+        12,
+        130,
+        652,
+        350
+      ]
+    },
+    {
+      "file": "phase-03/case-1/02-segformer.jpg",
+      "description": "Road and lane segmentation",
+      "output_sha256": "73734f855e8c319686f3da8a64450dfbe9ec9e7c2c1b43cb43c411abf1c2eea6",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ],
+      "crop": [
+        12,
+        382,
+        652,
+        602
+      ]
+    },
+    {
+      "file": "phase-03/case-1/03-depth.jpg",
+      "description": "Metric depth, fixed 0-80m color scale",
+      "output_sha256": "7cf06b71c9f6c672ce395c8ac11412bd1f8ac67659b96f163ade86a77d098ded",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ],
+      "crop": [
+        12,
+        634,
+        652,
+        854
+      ]
+    },
+    {
+      "file": "phase-03/case-1/04-candidate.png",
+      "description": "Candidate map",
+      "output_sha256": "81e2a24d7e850365f2345b970690d01c4256c276d1180a82d343971c59ad1ec0",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ],
+      "crop": [
+        675,
+        100,
+        973,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-1/05-reference.png",
+      "description": "Sparse reference",
+      "output_sha256": "778c797768c6f1a6b149e2b810d18193829264e7cc22f0097a6c5fa7ece8144b",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ],
+      "crop": [
+        980,
+        100,
+        1278,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-1/06-misses.png",
+      "description": "Occupied-reference misses",
+      "output_sha256": "100a9c03ef28703e4b67d250e417af400c9305b02d62fa3d17ae45330fa19cb7",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ],
+      "crop": [
+        1285,
+        100,
+        1583,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-1/07-map-comparison.png",
+      "description": "Three map crops grouped side by side, original data unchanged",
+      "output_sha256": "5f14b83056233603b4885b4e08656fe55fd961e0cab0571648702eff406b0867",
+      "source": [
+        {
+          "file": "scene-1073_020_typical_occupied_recall.jpg",
+          "sha256": "1018ed1f479a164722c8bf7e62d0ca29b5dff7d36055f57126cefe50c7d12da1"
+        }
+      ]
+    },
+    {
+      "file": "phase-03/case-2/01-camera-yolo.jpg",
+      "description": "Camera and YOLO detections",
+      "output_sha256": "30c02c9cacae23f6077db378786605c750e98e43595ddd584cb86c7e04390c11",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ],
+      "crop": [
+        12,
+        130,
+        652,
+        350
+      ]
+    },
+    {
+      "file": "phase-03/case-2/02-segformer.jpg",
+      "description": "Road and lane segmentation",
+      "output_sha256": "831f42fbf8a1bfd70995b6aec80f75d28bbe37839c963ae432706775c7327309",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ],
+      "crop": [
+        12,
+        382,
+        652,
+        602
+      ]
+    },
+    {
+      "file": "phase-03/case-2/03-depth.jpg",
+      "description": "Metric depth, fixed 0-80m color scale",
+      "output_sha256": "9a9b8c38a14c7a50694981b1f47fead3bc89d6c1fc9e186c290f6a85f9a1f571",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ],
+      "crop": [
+        12,
+        634,
+        652,
+        854
+      ]
+    },
+    {
+      "file": "phase-03/case-2/04-candidate.png",
+      "description": "Candidate map",
+      "output_sha256": "ef23588305544fbf627c1d2d8f6720a67542c447333eb635690c8af3bd6f7663",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ],
+      "crop": [
+        675,
+        100,
+        973,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-2/05-reference.png",
+      "description": "Sparse reference",
+      "output_sha256": "c6e2888151a771501286e3e580c1ca08c8750753667ddefeb9d7575a148326ee",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ],
+      "crop": [
+        980,
+        100,
+        1278,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-2/06-misses.png",
+      "description": "Occupied-reference misses",
+      "output_sha256": "35aeb89889da48439ec50910d34cc176fc328198fc33ef3e18054891aea320c7",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ],
+      "crop": [
+        1285,
+        100,
+        1583,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-2/07-map-comparison.png",
+      "description": "Three map crops grouped side by side, original data unchanged",
+      "output_sha256": "fb0a083211eda93181e5d91860f9c1dfdcbff28aae1f2c9c45e0eedc212d35cc",
+      "source": [
+        {
+          "file": "scene-0274_020_near_false_free.jpg",
+          "sha256": "144be2c4e3237f8d325ec4f9da0bb52da6d0551c9e373de5b67d89271721ebb5"
+        }
+      ]
+    },
+    {
+      "file": "phase-03/case-3/01-camera-yolo.jpg",
+      "description": "Camera and YOLO detections",
+      "output_sha256": "3b8c8ac0349fbfd1ca4f1552ca003fcd1a63290f41ec8ad94341d9199a33c15f",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ],
+      "crop": [
+        12,
+        130,
+        652,
+        350
+      ]
+    },
+    {
+      "file": "phase-03/case-3/02-segformer.jpg",
+      "description": "Road and lane segmentation",
+      "output_sha256": "cba1d657ad813f5e0baea5fdd7b2f080519104eae457558ebb45fff331ef77a3",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ],
+      "crop": [
+        12,
+        382,
+        652,
+        602
+      ]
+    },
+    {
+      "file": "phase-03/case-3/03-depth.jpg",
+      "description": "Metric depth, fixed 0-80m color scale",
+      "output_sha256": "b77b1e4ad774ada8e7c0461c21622763bc7ccc8c739e2cd409bcdce1e215078f",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ],
+      "crop": [
+        12,
+        634,
+        652,
+        854
+      ]
+    },
+    {
+      "file": "phase-03/case-3/04-candidate.png",
+      "description": "Candidate map",
+      "output_sha256": "744b5eb80c33b872acbb551b55d62670af9cd0256d8ccdef2bfd297651e176f2",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ],
+      "crop": [
+        675,
+        100,
+        973,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-3/05-reference.png",
+      "description": "Sparse reference",
+      "output_sha256": "65cfc1e828c558007a4fe631f59cb588b2d1057be77f226ca82a0a8a4a494724",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ],
+      "crop": [
+        980,
+        100,
+        1278,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-3/06-misses.png",
+      "description": "Occupied-reference misses",
+      "output_sha256": "278b8820e13c6379cedfef2c0f0bfb37d18c2bf7ac2eeea6598fee32c0dc9aa8",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ],
+      "crop": [
+        1285,
+        100,
+        1583,
+        780
+      ]
+    },
+    {
+      "file": "phase-03/case-3/07-map-comparison.png",
+      "description": "Three map crops grouped side by side, original data unchanged",
+      "output_sha256": "6c06af8b09775c3e7a5cd71603938c06b34afc970aef34f5d6beac9956d8b0da",
+      "source": [
+        {
+          "file": "scene-0927_020_low_occupied_recall.jpg",
+          "sha256": "4fbd2be4482fc228bfbca13518fa08a1515f7ddfd674f876e4bbcccc2c777c7c"
+        }
+      ]
+    }
+  ]
+}

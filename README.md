@@ -46,7 +46,7 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 
 Use the phase table above for individual research reports and explanations. The links below bring together supporting materials across all phases.
 
-| What you are looking for | Where to find it |
+| Research material | Location and purpose |
 |---|---|
 | Algorithm implementations, scripts and experiment settings | [Source code by phase](SOURCE_CODE.md) — explains what each file does and where its configuration lives. |
 | Experimental measurements, chart inputs and result tables | [Raw data (numerical data, plot inputs and results)](DATA_AND_RESULTS.md) — the numerical files behind the reports, not the original camera recordings or full datasets. |

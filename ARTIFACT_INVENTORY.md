@@ -51,3 +51,7 @@ All 11 original phase reports were opened and SHA-256 matched against the local 
 - **1,015 separately indexed gallery images** and nine annotated videos; complete Phase 10 and 11 atlas coverage by source entry. Gallery JPEG viewing copies are not byte-identical originals.
 - **785** numeric source records, **705** distinct repository data paths, **509** newly staged files (268.78 MB stored). Includes plot tables and row-level derived experimental evidence. [Data navigation](DATA_AND_RESULTS.md) and [provenance ledger](docs/DATA_MANIFEST.csv).
 - Windows inventory totals remain gross logical bytes and include copied/repeated files. Source recordings, raw corpus and full caches are not backed up by Git.
+
+## Gallery readability update
+
+The original archived image collection counts above are unchanged. Additional display copies include 15 Phase 1 candidates (75 individual panels) regenerated from the recovered frozen checkpoint, 50 Phase 3–5 walkthrough assets separated or reconstructed from saved image/measurement evidence, and three Phase 8 region graph crops. All 15 archived lane IoUs were reproduced exactly; these are viewing copies and selected numerical replays, not a new benchmark. See the phase galleries for per-source manifests. No raw datasets, model checkpoints or full local archives were added.

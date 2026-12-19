@@ -1,0 +1,239 @@
+{
+  "phase5_timeline": [
+    {
+      "frame": 28,
+      "observed_cells": 7,
+      "hypothesis_cells": 0,
+      "focus_status": "observed",
+      "focus_age": "0.0",
+      "reference_status": "projected_eligible"
+    },
+    {
+      "frame": 29,
+      "observed_cells": 2,
+      "hypothesis_cells": 3,
+      "focus_status": "hypothesis",
+      "focus_age": "0.5",
+      "reference_status": "projected_eligible"
+    },
+    {
+      "frame": 30,
+      "observed_cells": 3,
+      "hypothesis_cells": 1,
+      "focus_status": "observed",
+      "focus_age": "0.0",
+      "reference_status": "projected_eligible"
+    }
+  ],
+  "phase5_cases": [
+    {
+      "scene": "scene-1010",
+      "frame": 22,
+      "observed_cells": 0,
+      "hypothesis_cells": 1,
+      "focus_status": null,
+      "focus_age": null,
+      "reference_status": null
+    },
+    {
+      "scene": "scene-0132",
+      "frame": 36,
+      "observed_cells": 7,
+      "hypothesis_cells": 9,
+      "focus_status": null,
+      "focus_age": null,
+      "reference_status": null
+    },
+    {
+      "scene": "scene-0047",
+      "frame": 15,
+      "observed_cells": 2,
+      "hypothesis_cells": 3,
+      "focus_status": null,
+      "focus_age": null,
+      "reference_status": null
+    }
+  ],
+  "derived_assets": [
+    {
+      "file": "phase-05/timeline/01-frame-28/camera.jpg",
+      "description": "Camera with current observed boxes only; focus ID 20",
+      "output_sha256": "5d7e01280d36732661e58a571adff497d20fe596e7374d576c848671f8f1f66c",
+      "source": [
+        {
+          "file": "n015-2018-08-01-16-41-59+0800__CAM_FRONT__1533112981412460.jpg",
+          "sha256": "9fa37ebf8714874817e3b214cecc6c1dfd88f07d93240ebdacfeee998f37a30e"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/timeline/01-frame-28/bev.png",
+      "description": "Saved map with original layer colors, distance labels and optional focused ID",
+      "output_sha256": "10e2124122df970ffc0a93e595a46c113a729e71d6ea20eab466da821c8f8e7f",
+      "source": [
+        {
+          "file": "028.npz",
+          "sha256": "b6f56b560ebdcb2b3c863c3bb382662aa1a968e3ecb4298f2e3dd679239c3158"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/timeline/02-frame-29/camera.jpg",
+      "description": "Camera with current observed boxes only; focus ID 20",
+      "output_sha256": "e1f2e4eb4348f279caf77cec825be332fa5d40f16365458ab8842d8835ed419f",
+      "source": [
+        {
+          "file": "n015-2018-08-01-16-41-59+0800__CAM_FRONT__1533112981912460.jpg",
+          "sha256": "0012260434ebd0a1e6db81788d9752856c6cbdaddccb02e2c9f0ed06f0b1e5e6"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/timeline/02-frame-29/bev.png",
+      "description": "Saved map with original layer colors, distance labels and optional focused ID",
+      "output_sha256": "34b0c1ca56240656aed6029dfeac226ae5163d3981276e418fa6ce69b1d99456",
+      "source": [
+        {
+          "file": "029.npz",
+          "sha256": "90c17cd3c36c6d140443ef9c45751daa85b5d566e7b971fd106990bfc824da61"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/timeline/03-frame-30/camera.jpg",
+      "description": "Camera with current observed boxes only; focus ID 20",
+      "output_sha256": "d7ca4422cb23feac4bf3f2e4b1caf8864ee6fdaf02a451a57de23fc89d2f0614",
+      "source": [
+        {
+          "file": "n015-2018-08-01-16-41-59+0800__CAM_FRONT__1533112982412460.jpg",
+          "sha256": "179505103feae8d8f794b658320a4f2dedf13705e85ca1e83a9d19947b4f9edb"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/timeline/03-frame-30/bev.png",
+      "description": "Saved map with original layer colors, distance labels and optional focused ID",
+      "output_sha256": "93aeb758324c7d3aa980b9e8707c3ad8434dc6755e6dcc41085965ff19232714",
+      "source": [
+        {
+          "file": "030.npz",
+          "sha256": "566f72e8c6b47e6ca1ab1659d4b36c09639d54d6d4dc3a70a4b358477e131279"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/case-1/camera.jpg",
+      "description": "Camera with current observed boxes only",
+      "output_sha256": "f595fbdd3032218f47713f65e89a5c52a7df2d974273eda5d25b05a8dfeb6f91",
+      "source": [
+        {
+          "file": "n015-2018-11-14-18-57-54+0800__CAM_FRONT__1542193612662460.jpg",
+          "sha256": "8dbcc41eec6642a329810e173f2ccaed518a09ea510ad26af30b00e0b57f0920"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "712345755d90751f36d1f0e449cf7fbb3d47cce116ca7706b22b9dd696943d31"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/case-1/bev.png",
+      "description": "Saved map with original layer colors, distance labels and optional focused ID",
+      "output_sha256": "c05a6692bc2f37f51ea3bfb9687ee69d9a91a82324de6130966214a60ce272a6",
+      "source": [
+        {
+          "file": "022.npz",
+          "sha256": "b812ce97fafe473f012c943daa8508d09e4f3cc926f584041f030b3787844dd7"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "712345755d90751f36d1f0e449cf7fbb3d47cce116ca7706b22b9dd696943d31"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/case-2/camera.jpg",
+      "description": "Camera with current observed boxes only",
+      "output_sha256": "eafd819a9c056011949b1ab8dce90649abc6379b51888acf5d0d1de2ce47a4f3",
+      "source": [
+        {
+          "file": "n015-2018-08-01-16-41-59+0800__CAM_FRONT__1533112985412460.jpg",
+          "sha256": "e647f252a1e3a8c444bfed992be1775b611fd37d8085cf6597de39436fa91e6b"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/case-2/bev.png",
+      "description": "Saved map with original layer colors, distance labels and optional focused ID",
+      "output_sha256": "9623bc1db778e04b43dfd098325cabf059f77c2d1477e1dd5a383f427be9015b",
+      "source": [
+        {
+          "file": "036.npz",
+          "sha256": "1ecac00b6202c9e8290a48549d7d385127ceb5078c9f22009aded6e90bf7ca07"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "c454d8aa370011677ea71f67c8189aaeb119bdf1e6e7eb852a2083e226a7c545"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/case-3/camera.jpg",
+      "description": "Camera with current observed boxes only",
+      "output_sha256": "079373e4ec3ed042de2c1a6a6a9c18617320ec5a8742bbbbd72831314d7810e2",
+      "source": [
+        {
+          "file": "n015-2018-07-24-11-13-19+0800__CAM_FRONT__1532402140512460.jpg",
+          "sha256": "32988c53628bb8ff2f81c55dd502504b1bd72457a5801be31b2a065a4677197a"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "0119075eb688fdb7c103c60bc158e7b2ef854a6dc3ff5cb7cd6c3541e2838a05"
+        }
+      ]
+    },
+    {
+      "file": "phase-05/case-3/bev.png",
+      "description": "Saved map with original layer colors, distance labels and optional focused ID",
+      "output_sha256": "86fc8afd29e53f60ffb70d93499a024c218fb981fe6855365e72a8b416395d09",
+      "source": [
+        {
+          "file": "015.npz",
+          "sha256": "2f3ad574d59a0b53995f8e506722554e57b61eca5615c64088f402188d5ee50e"
+        },
+        {
+          "file": "actors_gap0.csv",
+          "sha256": "0119075eb688fdb7c103c60bc158e7b2ef854a6dc3ff5cb7cd6c3541e2838a05"
+        }
+      ]
+    }
+  ]
+}

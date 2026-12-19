@@ -8,11 +8,11 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 6 estimates motion in metric coordinates using only information available up to the evaluation time. Velocity is a vector (direction and speed), not a multi-second forecast. The three overlays contrast error-ranked scene selections against annotation-derived motion; an annotation finite difference is a reference estimate, not a direct instantaneous speed measurement.
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+**How the pictures connect:** left = original camera view with cyan actor-ID boxes; right = the same actors’ locations and current velocity vectors in a top-down coordinate frame. Cyan arrows are the HGB velocity estimate; amber arrows are the annotation-derived reference. The arrow length shows one second of motion at the estimated velocity, not a predicted future trajectory. The car marked EGO is the camera vehicle. The error text beneath the picture compares velocity components in m/s.
 
 ## 1. A lower-error motion estimate
 
-Scene 0376, frame 21. The arrows represent current estimated velocity, not the predicted future path. Read magnitude and direction against the annotation-derived reference; this is a selected lower-error case rather than a claim of precise sensor-level speed.
+Scene 0376, frame 21. Track #19 in the left-camera view corresponds to a point and velocity estimate in the right-hand plot. The saved error table gives a 0.33 m/s vector error for ID 19 and 0.25 m/s for ID 7 in this frame. The lower-error scene average was 0.52 m/s over 60 labeled comparisons.
 
 [Technical report, p. 63](Technical_Report.pdf).
 

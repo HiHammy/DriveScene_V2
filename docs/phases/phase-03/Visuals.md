@@ -2,37 +2,81 @@
 
 [Phase guide](README.md) · [All visual galleries](../../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
-Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
+**The goal:** build a map of what the car sees from above. Camera detections, road/lane segmentation and metric depth are three inputs to **one predicted occupancy map**. A sparse reference map is a separate evaluation source, not a fourth model input.
 
-## How to read this gallery
+**Map colors:** green = FREE evidence; amber = OCCUPIED surface; dark gray = UNKNOWN; magenta = conflict/abstain. The error map uses a different key: green = supported occupied cell not marked occupied, where the model abstained; amber = supported occupied cell wrongly called FREE. The vehicle is at the bottom; distance increases upward to 80 m.
 
-Phase 3 builds a top-down occupancy grid from camera geometry. A cell can be supported as occupied, supported as free, or unknown; unknown must not be confused with safe free space. Compare the predicted map with the available sparse reference. The most important failure here is labeling an occupied reference cell FREE.
+## 1. Typical nighttime traffic
 
-The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+scene-1073 · image frame index 20 (displayed as frame 21 of 40). **Scene result:** 23.1% occupied-cell recall across the scene; 221 of 2,004 near occupied-reference cells were called FREE.
 
-## 1. A typical occupied-cell recall case
+### Set A — three camera-derived inputs (same frame)
 
-Scene 1073, frame 20, is selected near the typical occupied-reference recall result. Compare occupied cells in the reference with the prediction; recall is the fraction of supported reference occupied cells detected. Missing occupied evidence does not automatically mean the model declared the space free.
+**A1. Object detector (YOLO)** — Amber boxes indicate detected actors. These provide candidate object locations; boxes are not a top-down occupancy map.
 
-![Typical occupied-cell recall](visuals/01-typical-occupied-cell-recall.jpg)
+[![A1. Object detector (YOLO)](visuals/walkthroughs/case-1/01-camera-yolo.jpg)](visuals/walkthroughs/case-1/01-camera-yolo.jpg)
 
-## 2. When an occupied cell is called free
+**A2. Road and lane segmentation** — Green road regions and lane markings provide semantic evidence used in the free-space calculation.
 
-Scene 0274, frame 20, is a near false-free example. Inspect locations with positive occupied reference support that the model marks FREE. This is a more concerning classification error than leaving those cells UNKNOWN, but the sparse reference cannot establish dense physical occupancy or safety.
+[![A2. Road and lane segmentation](visuals/walkthroughs/case-1/02-segformer.jpg)](visuals/walkthroughs/case-1/02-segformer.jpg)
 
-![False-free challenge](visuals/02-false-free-challenge.jpg)
+**A3. Metric depth estimate** — Blue is nearer and red farther on the fixed 0–80 m scale. Depth plus camera calibration projects image evidence into ground coordinates.
 
-## 3. When occupied-cell recall is low
+[![A3. Metric depth estimate](visuals/walkthroughs/case-1/03-depth.jpg)](visuals/walkthroughs/case-1/03-depth.jpg)
 
-Scene 0927, frame 20, illustrates a lower-recall outcome. Locate reference occupied areas without corresponding predicted occupancy and distinguish unknown from false-free classifications. A low-recall case shows a specific weakness that aggregate scores may obscure.
+### Set B — prediction, reference, and errors (same frame)
 
-![Lower occupied-cell recall](visuals/03-lower-occupied-cell-recall.jpg)
+[![Three corresponding top-down maps](visuals/walkthroughs/case-1/07-map-comparison.png)](visuals/walkthroughs/case-1/07-map-comparison.png)
 
-## 4. The camera-to-ground geometry before occupancy classification
+**1. Predicted map:** the combined output of A1, A2 and A3. **2. Sparse reference:** independent supported free/occupied cells used only for evaluation. **3. Missed occupied cells:** the comparison of map 1 against map 2; green means abstained, amber means false FREE.
 
-This bird's-eye view illustrates the exact-geometry projection used for a saved frame. A calibrated projection maps image evidence into the ground coordinate frame, where the grid can be populated. Accurate geometry is not itself proof that every cell in the grid is occupied or free.
+Compare the orange surfaces in the predicted map with the orange patches at about 30 m in the reference. The green patches in the error map show occupancy the model did not recover; the amber near-field errors indicate it called occupied support FREE.
 
-![Exact geometry bird's-eye view](visuals/04-exact-geometry-bird-s-eye-view.jpg)
+[Open only predicted map](visuals/walkthroughs/case-1/04-candidate.png) · [Open only reference](visuals/walkthroughs/case-1/05-reference.png) · [Open only misses](visuals/walkthroughs/case-1/06-misses.png)
+
+## 2. Construction-zone false-free failure
+
+scene-0274 · image frame index 20 (displayed as frame 21 of 40). **Scene result:** 99 of 183 near occupied-reference cells were called FREE across this scene (54.1%).
+
+[Open all six enlarged, individually explained panels](gallery/occupancy-case-2.md)
+
+### Set B — prediction, reference, and errors (same frame)
+
+[![Three corresponding top-down maps](visuals/walkthroughs/case-2/07-map-comparison.png)](visuals/walkthroughs/case-2/07-map-comparison.png)
+
+**1. Predicted map:** the combined output of A1, A2 and A3. **2. Sparse reference:** independent supported free/occupied cells used only for evaluation. **3. Missed occupied cells:** the comparison of map 1 against map 2; green means abstained, amber means false FREE.
+
+The important region is the amber error-map cells: they indicate positive occupied reference support that the candidate marked FREE. Other missing cells may only be UNKNOWN.
+
+[Open only predicted map](visuals/walkthroughs/case-2/04-candidate.png) · [Open only reference](visuals/walkthroughs/case-2/05-reference.png) · [Open only misses](visuals/walkthroughs/case-2/06-misses.png)
+
+## 3. Low occupied-cell recall
+
+scene-0927 · image frame index 20 (displayed as frame 21 of 40). **Scene result:** 1.32% occupied-cell recall across the scene (5,749 occupied reference cells). No near occupied-reference cells were eligible, so a near false-free rate is undefined.
+
+[Open all six enlarged, individually explained panels](gallery/occupancy-case-3.md)
+
+### Set B — prediction, reference, and errors (same frame)
+
+[![Three corresponding top-down maps](visuals/walkthroughs/case-3/07-map-comparison.png)](visuals/walkthroughs/case-3/07-map-comparison.png)
+
+**1. Predicted map:** the combined output of A1, A2 and A3. **2. Sparse reference:** independent supported free/occupied cells used only for evaluation. **3. Missed occupied cells:** the comparison of map 1 against map 2; green means abstained, amber means false FREE.
+
+The sparse reference contains occupied surfaces that the candidate rarely recovers; do not confuse UNKNOWN with free space or physical absence.
+
+[Open only predicted map](visuals/walkthroughs/case-3/04-candidate.png) · [Open only reference](visuals/walkthroughs/case-3/05-reference.png) · [Open only misses](visuals/walkthroughs/case-3/06-misses.png)
+
+## 4. How the camera coordinates become a top-down map
+
+This smaller diagram shows the geometry projection before occupancy classification. A calibrated coordinate transform places camera-derived evidence on the ground map; it does not establish that every mapped cell was observed.
+
+[![Exact geometry bird’s-eye view](visuals/04-exact-geometry-bird-s-eye-view.jpg)](visuals/04-exact-geometry-bird-s-eye-view.jpg)
+
+[Crop and source manifest](visuals/walkthroughs/manifest.json)
+
+## Original archived figures
+
+The previously featured composite figures are unchanged: [Typical occupied-cell recall](visuals/01-typical-occupied-cell-recall.jpg) · [False-free challenge](visuals/02-false-free-challenge.jpg) · [Lower occupied-cell recall](visuals/03-lower-occupied-cell-recall.jpg) · [Exact geometry bird's-eye view](visuals/04-exact-geometry-bird-s-eye-view.jpg).
 
 ## Annotated video
 
@@ -51,4 +95,3 @@ Watch the sequence to inspect how results change across frames. Treat this as a 
 | [Occupancy geometry concepts](gallery/03-occupancy-geometry-concepts.md) | 15 |
 | [Independent validation cases](gallery/04-independent-validation-cases.md) | 18 |
 | [Expanded diagnostic cases](gallery/05-expanded-diagnostic-cases.md) | 12 |
-
