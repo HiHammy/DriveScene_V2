@@ -1,0 +1,131 @@
+note: Running TeX ...
+note: downloading SHA256SUM
+note: downloading color.sty
+note: downloading lmroman17-regular.otf
+note: downloading lmmono10-regular.otf
+note: downloading msam5.tfm
+note: downloading msbm5.tfm
+note: downloading cmbx7.tfm
+note: downloading cmbx5.tfm
+note: downloading cmmib7.tfm
+note: downloading cmmib5.tfm
+note: downloading cmbsy7.tfm
+note: downloading cmbsy5.tfm
+note: downloading lmroman10-bold.otf
+note: downloading lmroman9-regular.otf
+warning: sections/02_roadmap.tex:1: Underfull \hbox (badness 2564) in paragraph at lines 12--1
+warning: sections/04_method.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 30--1
+warning: sections/05_integrity.tex:1: Overfull \hbox (93.55757pt too wide) in paragraph at lines 34--1
+warning: sections/05_integrity.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 34--1
+warning: sections/06_matrix.tex:1: Underfull \hbox (badness 5578) in paragraph at lines 26--1
+warning: sections/07_p1.tex:1: Overfull \hbox (176.42255pt too wide) in paragraph at lines 47--1
+warning: sections/07_p1.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 47--1
+warning: sections/09_p3.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 53--1
+note: downloading lmroman7-regular.otf
+warning: sections/16_p9guard.tex:1: Overfull \hbox (135.43652pt too wide) in paragraph at lines 48--1
+warning: sections/16_p9guard.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 48--1
+warning: sections/17_p9correction.tex:1: Overfull \hbox (56.74054pt too wide) in paragraph at lines 45--1
+warning: sections/17_p9correction.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 45--1
+note: downloading lmroman8-regular.otf
+note: downloading lmroman6-regular.otf
+warning: sections/18_p10truth.tex:1: Overfull \hbox (102.80453pt too wide) in paragraph at lines 51--1
+warning: sections/19_p10metric.tex:1: Overfull \hbox (7.26357pt too wide) in paragraph at lines 59--1
+warning: sections/20_p10coordinate.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 48--1
+warning: sections/21_p10cadence.tex:1: Overfull \hbox (0.47716pt too wide) in paragraph at lines 63--1
+warning: sections/22_history.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 63--1
+warning: sections/24_propagation.tex:1: Overfull \hbox (36.83255pt too wide) in paragraph at lines 42--1
+note: downloading lmroman7-bold.otf
+warning: sections/25_p9cancel.tex:1: Overfull \hbox (42.12456pt too wide) in paragraph at lines 51--1
+warning: sections/25_p9cancel.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 51--1
+warning: sections/29_reproduce.tex:1: Overfull \hbox (54.21153pt too wide) in paragraph at lines 28--1
+warning: sections/29_reproduce.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 28--1
+warning: sections/29_reproduce.tex:4: Overfull \hbox (96.62253pt too wide) in paragraph at lines 3--4
+warning: sections/29_reproduce.tex:19: Overfull \hbox (38.41272pt too wide) in paragraph at lines 19--19
+warning: sections/29_reproduce.tex:20: Overfull \hbox (46.32272pt too wide) in paragraph at lines 20--20
+warning: sections/29_reproduce.tex:21: Overfull \hbox (11.46272pt too wide) in paragraph at lines 21--21
+warning: sections/29_reproduce.tex:22: Overfull \hbox (36.37273pt too wide) in paragraph at lines 22--22
+warning: sections/29_reproduce.tex:22: Overfull \hbox (19.01273pt too wide) in paragraph at lines 22--22
+warning: sections/29_reproduce.tex:23: Overfull \hbox (32.22272pt too wide) in paragraph at lines 23--23
+warning: sections/29_reproduce.tex:23: Overfull \hbox (21.90273pt too wide) in paragraph at lines 23--23
+warning: sections/29_reproduce.tex:24: Overfull \hbox (7.60272pt too wide) in paragraph at lines 24--24
+warning: sections/29_reproduce.tex:25: Overfull \hbox (3.03271pt too wide) in paragraph at lines 25--25
+note: Rerunning TeX because "main.aux" changed ...
+warning: sections/02_roadmap.tex:1: Underfull \hbox (badness 2564) in paragraph at lines 12--1
+warning: sections/04_method.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 30--1
+warning: sections/05_integrity.tex:1: Overfull \hbox (93.55757pt too wide) in paragraph at lines 34--1
+warning: sections/05_integrity.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 34--1
+warning: sections/06_matrix.tex:1: Underfull \hbox (badness 5578) in paragraph at lines 26--1
+warning: sections/07_p1.tex:1: Overfull \hbox (176.42255pt too wide) in paragraph at lines 47--1
+warning: sections/07_p1.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 47--1
+warning: sections/09_p3.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 53--1
+warning: sections/16_p9guard.tex:1: Overfull \hbox (135.43652pt too wide) in paragraph at lines 48--1
+warning: sections/16_p9guard.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 48--1
+warning: sections/17_p9correction.tex:1: Overfull \hbox (56.74054pt too wide) in paragraph at lines 45--1
+warning: sections/17_p9correction.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 45--1
+warning: sections/18_p10truth.tex:1: Overfull \hbox (102.80453pt too wide) in paragraph at lines 51--1
+warning: sections/19_p10metric.tex:1: Overfull \hbox (7.26357pt too wide) in paragraph at lines 59--1
+warning: sections/20_p10coordinate.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 48--1
+warning: sections/21_p10cadence.tex:1: Overfull \hbox (0.47716pt too wide) in paragraph at lines 63--1
+warning: sections/22_history.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 63--1
+warning: sections/24_propagation.tex:1: Overfull \hbox (36.83255pt too wide) in paragraph at lines 42--1
+warning: sections/25_p9cancel.tex:1: Overfull \hbox (42.12456pt too wide) in paragraph at lines 51--1
+warning: sections/25_p9cancel.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 51--1
+warning: sections/29_reproduce.tex:1: Overfull \hbox (54.21153pt too wide) in paragraph at lines 28--1
+warning: sections/29_reproduce.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 28--1
+warning: sections/29_reproduce.tex:4: Overfull \hbox (96.62253pt too wide) in paragraph at lines 3--4
+warning: sections/29_reproduce.tex:19: Overfull \hbox (38.41272pt too wide) in paragraph at lines 19--19
+warning: sections/29_reproduce.tex:20: Overfull \hbox (46.32272pt too wide) in paragraph at lines 20--20
+warning: sections/29_reproduce.tex:21: Overfull \hbox (11.46272pt too wide) in paragraph at lines 21--21
+warning: sections/29_reproduce.tex:22: Overfull \hbox (36.37273pt too wide) in paragraph at lines 22--22
+warning: sections/29_reproduce.tex:22: Overfull \hbox (19.01273pt too wide) in paragraph at lines 22--22
+warning: sections/29_reproduce.tex:23: Overfull \hbox (32.22272pt too wide) in paragraph at lines 23--23
+warning: sections/29_reproduce.tex:23: Overfull \hbox (21.90273pt too wide) in paragraph at lines 23--23
+warning: sections/29_reproduce.tex:24: Overfull \hbox (7.60272pt too wide) in paragraph at lines 24--24
+warning: sections/29_reproduce.tex:25: Overfull \hbox (3.03271pt too wide) in paragraph at lines 25--25
+note: Rerunning TeX because "main.aux" changed ...
+warning: sections/02_roadmap.tex:1: Underfull \hbox (badness 2564) in paragraph at lines 12--1
+warning: sections/04_method.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 30--1
+warning: sections/05_integrity.tex:1: Overfull \hbox (93.55757pt too wide) in paragraph at lines 34--1
+warning: sections/05_integrity.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 34--1
+warning: sections/06_matrix.tex:1: Underfull \hbox (badness 5578) in paragraph at lines 26--1
+warning: sections/07_p1.tex:1: Overfull \hbox (176.42255pt too wide) in paragraph at lines 47--1
+warning: sections/07_p1.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 47--1
+warning: sections/09_p3.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 53--1
+warning: sections/16_p9guard.tex:1: Overfull \hbox (135.43652pt too wide) in paragraph at lines 48--1
+warning: sections/16_p9guard.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 48--1
+warning: sections/17_p9correction.tex:1: Overfull \hbox (56.74054pt too wide) in paragraph at lines 45--1
+warning: sections/17_p9correction.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 45--1
+warning: sections/18_p10truth.tex:1: Overfull \hbox (102.80453pt too wide) in paragraph at lines 51--1
+warning: sections/19_p10metric.tex:1: Overfull \hbox (7.26357pt too wide) in paragraph at lines 59--1
+warning: sections/20_p10coordinate.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 48--1
+warning: sections/21_p10cadence.tex:1: Overfull \hbox (0.47716pt too wide) in paragraph at lines 63--1
+warning: sections/22_history.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 63--1
+warning: sections/24_propagation.tex:1: Overfull \hbox (36.83255pt too wide) in paragraph at lines 42--1
+warning: sections/25_p9cancel.tex:1: Overfull \hbox (42.12456pt too wide) in paragraph at lines 51--1
+warning: sections/25_p9cancel.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 51--1
+warning: sections/29_reproduce.tex:1: Overfull \hbox (54.21153pt too wide) in paragraph at lines 28--1
+warning: sections/29_reproduce.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 28--1
+warning: sections/29_reproduce.tex:4: Overfull \hbox (96.62253pt too wide) in paragraph at lines 3--4
+warning: sections/29_reproduce.tex:19: Overfull \hbox (38.41272pt too wide) in paragraph at lines 19--19
+warning: sections/29_reproduce.tex:20: Overfull \hbox (46.32272pt too wide) in paragraph at lines 20--20
+warning: sections/29_reproduce.tex:21: Overfull \hbox (11.46272pt too wide) in paragraph at lines 21--21
+warning: sections/29_reproduce.tex:22: Overfull \hbox (36.37273pt too wide) in paragraph at lines 22--22
+warning: sections/29_reproduce.tex:22: Overfull \hbox (19.01273pt too wide) in paragraph at lines 22--22
+warning: sections/29_reproduce.tex:23: Overfull \hbox (32.22272pt too wide) in paragraph at lines 23--23
+warning: sections/29_reproduce.tex:23: Overfull \hbox (21.90273pt too wide) in paragraph at lines 23--23
+warning: sections/29_reproduce.tex:24: Overfull \hbox (7.60272pt too wide) in paragraph at lines 24--24
+warning: sections/29_reproduce.tex:25: Overfull \hbox (3.03271pt too wide) in paragraph at lines 25--25
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+warning: Object @page.1 already defined.
+note: downloading cmmi10.pfb
+note: downloading cmex10.pfb
+note: downloading cmmi8.pfb
+note: downloading cmsy8.pfb
+note: downloading msbm10.pfb
+note: downloading cmbx10.pfb
+note: Writing `main.aux` (9.20 KiB)
+note: Writing `main.pdf` (44.16 MiB)
+note: Writing `main.toc` (3.87 KiB)
+note: Writing `main.out` (9.63 KiB)
+note: Writing `main.log` (57.46 KiB)

@@ -1,0 +1,112 @@
+9C evaluation fresh_lead_braking_00_challenge 40
+9C evaluation fresh_lead_braking_00_control 80
+9C evaluation fresh_lead_braking_01_challenge 120
+9C evaluation fresh_lead_braking_01_control 160
+9C evaluation fresh_lead_braking_02_challenge 200
+9C evaluation fresh_lead_braking_02_control 240
+9C evaluation fresh_lead_braking_03_challenge 280
+9C evaluation fresh_lead_braking_03_control 320
+9C evaluation fresh_lead_braking_04_challenge 360
+9C evaluation fresh_lead_braking_04_control 400
+9C evaluation fresh_lead_braking_05_challenge 440
+9C evaluation fresh_lead_braking_05_control 480
+9C evaluation fresh_lead_braking_06_challenge 520
+9C evaluation fresh_lead_braking_06_control 560
+9C evaluation fresh_lead_braking_07_challenge 600
+9C evaluation fresh_lead_braking_07_control 640
+9C evaluation fresh_merge_cut_in_00_challenge 680
+9C evaluation fresh_merge_cut_in_00_control 720
+9C evaluation fresh_merge_cut_in_01_challenge 760
+9C evaluation fresh_merge_cut_in_01_control 800
+9C evaluation fresh_merge_cut_in_02_challenge 840
+9C evaluation fresh_merge_cut_in_02_control 880
+9C evaluation fresh_merge_cut_in_03_challenge 920
+9C evaluation fresh_merge_cut_in_03_control 960
+9C evaluation fresh_merge_cut_in_04_challenge 1000
+9C evaluation fresh_merge_cut_in_04_control 1040
+9C evaluation fresh_merge_cut_in_05_challenge 1080
+9C evaluation fresh_merge_cut_in_05_control 1120
+9C evaluation fresh_merge_cut_in_06_challenge 1160
+9C evaluation fresh_merge_cut_in_06_control 1200
+9C evaluation fresh_merge_cut_in_07_challenge 1240
+9C evaluation fresh_merge_cut_in_07_control 1280
+9C evaluation fresh_occlusion_reappearance_00_challenge 1320
+9C evaluation fresh_occlusion_reappearance_00_control 1360
+9C evaluation fresh_occlusion_reappearance_01_challenge 1400
+9C evaluation fresh_occlusion_reappearance_01_control 1440
+9C evaluation fresh_occlusion_reappearance_02_challenge 1480
+9C evaluation fresh_occlusion_reappearance_02_control 1520
+9C evaluation fresh_occlusion_reappearance_03_challenge 1560
+9C evaluation fresh_occlusion_reappearance_03_control 1600
+9C evaluation fresh_occlusion_reappearance_04_challenge 1640
+9C evaluation fresh_occlusion_reappearance_04_control 1680
+9C evaluation fresh_occlusion_reappearance_05_challenge 1720
+9C evaluation fresh_occlusion_reappearance_05_control 1760
+9C evaluation fresh_occlusion_reappearance_06_challenge 1800
+9C evaluation fresh_occlusion_reappearance_06_control 1840
+9C evaluation fresh_occlusion_reappearance_07_challenge 1880
+9C evaluation fresh_occlusion_reappearance_07_control 1920
+9C evaluation fresh_pedestrian_crossing_00_challenge 1960
+9C evaluation fresh_pedestrian_crossing_00_control 2000
+9C evaluation fresh_pedestrian_crossing_01_challenge 2040
+9C evaluation fresh_pedestrian_crossing_01_control 2080
+9C evaluation fresh_pedestrian_crossing_02_challenge 2120
+9C evaluation fresh_pedestrian_crossing_02_control 2160
+9C evaluation fresh_pedestrian_crossing_03_challenge 2200
+9C evaluation fresh_pedestrian_crossing_03_control 2240
+9C evaluation fresh_pedestrian_crossing_04_challenge 2280
+9C evaluation fresh_pedestrian_crossing_04_control 2320
+9C evaluation fresh_pedestrian_crossing_05_challenge 2360
+9C evaluation fresh_pedestrian_crossing_05_control 2400
+9C evaluation fresh_pedestrian_crossing_06_challenge 2440
+9C evaluation fresh_pedestrian_crossing_06_control 2480
+9C evaluation fresh_pedestrian_crossing_07_challenge 2520
+9C evaluation fresh_pedestrian_crossing_07_control 2560
+9C evaluation fresh_weather_00_challenge 2600
+9C evaluation fresh_weather_00_control 2640
+9C evaluation fresh_weather_01_challenge 2680
+9C evaluation fresh_weather_01_control 2720
+9C evaluation fresh_weather_02_challenge 2760
+9C evaluation fresh_weather_02_control 2800
+9C evaluation fresh_weather_03_challenge 2840
+9C evaluation fresh_weather_03_control 2880
+9C evaluation fresh_weather_04_challenge 2920
+9C evaluation fresh_weather_04_control 2960
+9C evaluation fresh_weather_05_challenge 3000
+9C evaluation fresh_weather_05_control 3040
+9C evaluation fresh_weather_06_challenge 3080
+9C evaluation fresh_weather_06_control 3120
+9C evaluation fresh_weather_07_challenge 3160
+9C evaluation fresh_weather_07_control 3200
+{
+  "depth_n": 196780205,
+  "abs_sum": 1370240640.4569776,
+  "sq_sum": 20411674504.699337,
+  "absrel_sum": 116438879.02839918,
+  "ground_ref": 3063953,
+  "surface_ref": 54896,
+  "free_tp": 518,
+  "false_free_surface": 3552,
+  "occ_tp": 295,
+  "false_occ_ground": 507,
+  "pred_free": 274654,
+  "pred_occ": 1048908,
+  "pred_free_unknown": 270584,
+  "pred_occ_unknown": 1048106,
+  "visible_actors": 2789,
+  "matched_actors": 2497,
+  "detections": 6618,
+  "semantic_ground_hits": 59465478,
+  "semantic_ground_n": 99525979,
+  "frames": 3200,
+  "depth_mae_m": 6.963305279903421,
+  "depth_rmse_m": 10.184708719366547,
+  "depth_absrel": 0.5917204884932363,
+  "free_recall": 0.00016906264554319208,
+  "false_free_visible_surface": 0.06470416788108423,
+  "occupied_surface_recall": 0.0053737977266103175,
+  "occupied_known_precision": 0.36783042394014964,
+  "free_known_precision": 0.12727272727272726,
+  "visible_actor_detection_recall": 0.8953029759770527,
+  "ground_semantic_support": 0.5974869938229896
+}

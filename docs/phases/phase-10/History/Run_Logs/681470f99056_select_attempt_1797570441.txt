@@ -1,0 +1,8 @@
+10B raw-only candidate scan 15 105
+10B raw-only candidate scan 30 105
+10B raw-only candidate scan 45 105
+10B raw-only candidate scan 60 105
+10B raw-only candidate scan 75 105
+10B raw-only candidate scan 90 105
+10B raw-only candidate scan 105 105
+10B FROZEN 6 30 300 {'candidate_drive_01': 3, 'candidate_drive_02': 2, 'candidate_drive_03': 1}

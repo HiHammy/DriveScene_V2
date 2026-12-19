@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard_json_recovery.py", line 13, in <module>
+    import phase9_X_visibility_guard as guard
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 12, in <module>
+    import numpy as np,cv2,torch
+ModuleNotFoundError: No module named 'numpy'

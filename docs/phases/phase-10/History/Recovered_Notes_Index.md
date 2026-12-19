@@ -1,0 +1,15 @@
+# Recovered historical notes
+
+These records were found in workstation evidence. Originals remain in place; repository copies normalize local roots and known encoding issues. Dates are those written in the record, not inferred from modification time.
+
+| Note | Source | Original decoded-text SHA-256 |
+|---|---|---|
+| [Phase10_Closure_ReferenceValidation_v1__human_reference_completion_protocol.md](Recovered_Notes/Phase10_Closure_ReferenceValidation_v1__human_reference_completion_protocol.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Closure_ReferenceValidation_v1/human_reference_completion_protocol.md | f139a9b63a1c69bbee98c5883c4b266406f134a650faefcec784582791e67a90 |
+| [Phase10_FinalClosure_20261218__log_entry.md](Recovered_Notes/Phase10_FinalClosure_20261218__log_entry.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_FinalClosure_20261218/log_entry.md | 21fa82b6c8f51ffbf672744730e597adaf4d62f28e89ded3936c9a2769e277b2 |
+| [Phase10_FinalClosure_20261218__log_progress_AB.md](Recovered_Notes/Phase10_FinalClosure_20261218__log_progress_AB.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_FinalClosure_20261218/log_progress_AB.md | b20a27955ed9d64b8426e84931620c6a1900fb8b920f4794ed3fdd50a659ae02 |
+| [Phase10_Research_Forecast_v1__research_log_entry.md](Recovered_Notes/Phase10_Research_Forecast_v1__research_log_entry.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_Forecast_v1/research_log_entry.md | 6ab91cdfd4628fa4aa6d8522eddb830415fecbb6e94e0f41e84ede8dd36e5292 |
+| [Phase10_Research_FullCoverage_v1__research_log_entry.md](Recovered_Notes/Phase10_Research_FullCoverage_v1__research_log_entry.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_FullCoverage_v1/research_log_entry.md | aee4187afc4d19009c5f62b0e00f8233beb5632a74b7044b1dc7656b9c9319c6 |
+| [Phase10_Research_Kalman_v1__research_completion_log.md](Recovered_Notes/Phase10_Research_Kalman_v1__research_completion_log.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_Kalman_v1/research_completion_log.md | 2ead2fd9304f5bef60764a9da6d3e8a288095c31bf59d2d2ba75328b8dd1c408 |
+| [Phase10_Research_Kalman_v1__research_log_entry.md](Recovered_Notes/Phase10_Research_Kalman_v1__research_log_entry.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_Kalman_v1/research_log_entry.md | ed0ac137d17f5aed9a220b02e1251e1fbdc45ddd92e85da69a059f4931e92072 |
+| [Phase10_Research_Motion_v1__annotation_review_protocol.md](Recovered_Notes/Phase10_Research_Motion_v1__annotation_review_protocol.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_Motion_v1/annotation_review_protocol.md | 290cfe3ffa1c48f89109583618481b97577e3127a5095057272cb4946ac54a97 |
+| [Phase10_Research_Motion_v1__research_log_completion.md](Recovered_Notes/Phase10_Research_Motion_v1__research_log_completion.md) | [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_Motion_v1/research_log_completion.md | 42d55b0e3ab5e1350c6c6d85aeeb87a9d9422cae25bd3f40468c44842434dc93 |

@@ -1,0 +1,11 @@
+10A-F snapshot {'EXACT': 1003}
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_N_synthesis.py", line 212, in <module>
+    else:main()
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_N_synthesis.py", line 202, in main
+    cid=c['clip_id'];assert set(route[cid])==set('HIJKL');a,b,g,h,j,k=clip(c,co,d/cid,E,route[cid]);t+=a;f+=b;dep+=g;motion+=h;par+=j;audit+=k
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_N_synthesis.py", line 97, in clip
+    assert_sha(E/'10L_decoder_alignment_v1'/cid/'alignment.csv',r['decoder_audit_sha256'])
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_N_synthesis.py", line 17, in assert_sha
+    def assert_sha(p,h):assert p.is_file() and sha(p)==h,('hash mismatch',str(p))
+AssertionError: ('hash mismatch', '[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Expanded_Evidence/10L_decoder_alignment_v1/P10_001/alignment.csv')

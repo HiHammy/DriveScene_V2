@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode holdout_lead_braking_01_challenge tick 100 camera pairs 48
+  episode holdout_lead_braking_01_challenge tick 200 camera pairs 99
+  episode holdout_lead_braking_01_challenge tick 300 camera pairs 148
+  episode holdout_lead_braking_01_challenge tick 400 camera pairs 198
+EPISODE PASS holdout_lead_braking_01_challenge lead_braking 200 RGB 40 keyframes 47 overlap ticks 0 occlusion proxy frames 127.98 MB

@@ -1,0 +1,27 @@
+note: Running TeX ...
+warning: sections/04_method.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 30--1
+warning: sections/05_integrity.tex:1: Underfull \hbox (badness 6708) in paragraph at lines 34--1
+warning: sections/06_matrix.tex:1: Underfull \hbox (badness 1478) in paragraph at lines 26--1
+warning: sections/07_p1.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 47--1
+warning: sections/16_p9guard.tex:1: Underfull \hbox (badness 1960) in paragraph at lines 48--1
+warning: sections/19_p10metric.tex:1: Underfull \hbox (badness 1132) in paragraph at lines 59--1
+warning: sections/20_p10coordinate.tex:1: Underfull \hbox (badness 6348) in paragraph at lines 48--1
+warning: sections/21_p10cadence.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 63--1
+warning: sections/29_reproduce.tex:1: Underfull \hbox (badness 2409) in paragraph at lines 28--1
+note: Rerunning TeX because "main.aux" changed ...
+warning: sections/04_method.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 30--1
+warning: sections/05_integrity.tex:1: Underfull \hbox (badness 6708) in paragraph at lines 34--1
+warning: sections/06_matrix.tex:1: Underfull \hbox (badness 1478) in paragraph at lines 26--1
+warning: sections/07_p1.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 47--1
+warning: sections/16_p9guard.tex:1: Underfull \hbox (badness 1960) in paragraph at lines 48--1
+warning: sections/19_p10metric.tex:1: Underfull \hbox (badness 1132) in paragraph at lines 59--1
+warning: sections/20_p10coordinate.tex:1: Underfull \hbox (badness 6348) in paragraph at lines 48--1
+warning: sections/21_p10cadence.tex:1: Underfull \hbox (badness 10000) in paragraph at lines 63--1
+warning: sections/29_reproduce.tex:1: Underfull \hbox (badness 2409) in paragraph at lines 28--1
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `main.out` (9.63 KiB)
+note: Writing `main.toc` (3.87 KiB)
+note: Writing `main.log` (54.23 KiB)
+note: Writing `main.pdf` (44.16 MiB)
+note: Writing `main.aux` (9.18 KiB)

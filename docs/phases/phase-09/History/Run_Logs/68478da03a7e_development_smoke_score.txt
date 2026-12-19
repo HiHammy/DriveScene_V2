@@ -1,0 +1,37 @@
+9C evaluation development_lead_braking_00_challenge 4
+9C evaluation development_merge_cut_in_00_challenge 8
+9C evaluation development_occlusion_reappearance_00_challenge 12
+9C evaluation development_pedestrian_crossing_00_challenge 16
+9C evaluation development_weather_00_challenge 20
+{
+  "depth_n": 1112041,
+  "abs_sum": 9190513.70146771,
+  "sq_sum": 186737090.25261763,
+  "absrel_sum": 607388.4928150972,
+  "ground_ref": 20065,
+  "surface_ref": 390,
+  "free_tp": 0,
+  "false_free_surface": 0,
+  "occ_tp": 10,
+  "false_occ_ground": 41,
+  "pred_free": 147,
+  "pred_occ": 833,
+  "pred_free_unknown": 147,
+  "pred_occ_unknown": 782,
+  "visible_actors": 18,
+  "matched_actors": 15,
+  "detections": 36,
+  "semantic_ground_hits": 219504,
+  "semantic_ground_n": 500796,
+  "frames": 20,
+  "depth_mae_m": 8.264545732996993,
+  "depth_rmse_m": 12.958504797893884,
+  "depth_absrel": 0.5461925350010451,
+  "free_recall": 0.0,
+  "false_free_visible_surface": 0.0,
+  "occupied_surface_recall": 0.02564102564102564,
+  "occupied_known_precision": 0.19607843137254902,
+  "free_known_precision": null,
+  "visible_actor_detection_recall": 0.8333333333333334,
+  "ground_semantic_support": 0.43831021014544846
+}

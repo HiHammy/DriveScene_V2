@@ -1,0 +1,13 @@
+{"status": "INVENTORY_COMPLETE", "archives": 15, "camera_files": 420, "camera_counts": {"front": 105, "back": 105, "left_repeater": 105, "right_repeater": 105}, "timestamp_groups": 105, "front_candidates": 105, "front_bytes": 3922196885, "provisional_drive_groups": 3, "drive_group_note": "Provisional chronology groups split at gaps over 5 minutes; never treated as verified independent drives/events.", "privacy": "Archive/member names are private. Only anonymous candidate IDs are used for review. No GPS metadata read.", "scope": "No model inference, no events selected, original archives unchanged."}
+Private front intake: 1 / 105
+Private front intake: 10 / 105
+Private front intake: 20 / 105
+Private front intake: 30 / 105
+Private front intake: 40 / 105
+Private front intake: 50 / 105
+Private front intake: 60 / 105
+Private front intake: 70 / 105
+Private front intake: 80 / 105
+Private front intake: 90 / 105
+Private front intake: 100 / 105
+Private front intake: 105 / 105

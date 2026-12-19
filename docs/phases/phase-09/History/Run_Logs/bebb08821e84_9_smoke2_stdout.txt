@@ -1,0 +1,86 @@
+9D SCORE development 1 / 1
+{
+  "classical_raw": {
+    "gt": 16,
+    "pred": 15,
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "ignored_predictions": 0,
+    "id_switches": 0,
+    "fragments": 0,
+    "idtp": 15,
+    "idfp": 0,
+    "idfn": 1,
+    "idf1": 0.967741935483871,
+    "mota": 0.9375,
+    "persistence": {
+      "eligible_miss": 1,
+      "projected_noneligible": 1,
+      "unsupported": 2
+    }
+  },
+  "ds_track_a": {
+    "gt": 16,
+    "pred": 15,
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "ignored_predictions": 0,
+    "id_switches": 0,
+    "fragments": 0,
+    "idtp": 15,
+    "idfp": 0,
+    "idfn": 1,
+    "idf1": 0.967741935483871,
+    "mota": 0.9375,
+    "persistence": {
+      "eligible_miss": 1,
+      "projected_noneligible": 1,
+      "unsupported": 2
+    }
+  },
+  "appearance_no_gmc": {
+    "gt": 16,
+    "pred": 15,
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "ignored_predictions": 0,
+    "id_switches": 0,
+    "fragments": 0,
+    "idtp": 15,
+    "idfp": 0,
+    "idfn": 1,
+    "idf1": 0.967741935483871,
+    "mota": 0.9375,
+    "persistence": {
+      "eligible_miss": 1,
+      "projected_noneligible": 1,
+      "unsupported": 2
+    }
+  },
+  "hybrid_raw": {
+    "gt": 16,
+    "pred": 15,
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "ignored_predictions": 0,
+    "id_switches": 0,
+    "fragments": 0,
+    "idtp": 15,
+    "idfp": 0,
+    "idfn": 1,
+    "idf1": 0.967741935483871,
+    "mota": 0.9375,
+    "persistence": {
+      "eligible_miss": 1,
+      "projected_noneligible": 1,
+      "unsupported": 2
+    }
+  }
+}
+9E PRED development development_lead_braking_00_challenge 84
+9E/F SCORE development development_lead_braking_00_challenge 84 42
+DEV SMOKE PASS development_lead_braking_00_challenge

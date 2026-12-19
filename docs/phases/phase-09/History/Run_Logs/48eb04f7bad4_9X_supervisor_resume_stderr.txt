@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_supervisor.py", line 86, in main
+    run('capture','',[],'collection/summary.json',capture=True)
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_supervisor.py", line 43, in run
+    if capture or a==2:raise RuntimeError('stage failed: '+stage)
+RuntimeError: stage failed: capture
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_supervisor.py", line 101, in <module>
+    if __name__=='__main__':main()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_supervisor.py", line 86, in main
+    run('capture','',[],'collection/summary.json',capture=True)
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_supervisor.py", line 43, in run
+    if capture or a==2:raise RuntimeError('stage failed: '+stage)
+RuntimeError: stage failed: capture

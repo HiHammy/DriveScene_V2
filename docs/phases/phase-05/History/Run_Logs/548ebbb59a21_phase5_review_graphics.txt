@@ -1,0 +1,8 @@
+REVIEW COMPLETE {
+  "plots": 11,
+  "measured_stills": 9,
+  "videos": 3,
+  "original_test_stills": 75,
+  "scope": "Saved raw source tables for every graph; actual image+BEV overlays, source hashes; 2 FPS playback only. Reviewed examples selected by support retention, not absolute quality. No new model tuning."
+}
+

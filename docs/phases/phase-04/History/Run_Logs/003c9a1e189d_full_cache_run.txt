@@ -1,0 +1,1535 @@
+Loading frozen models and nuScenes metadata
+xFormers not available
+xFormers not available
+Verified existing shard scene-0430
+Verified existing shard scene-0405
+Cache scene-0438 10 / 41 keyframes
+Cache scene-0438 20 / 41 keyframes
+Cache scene-0438 30 / 41 keyframes
+Cache scene-0438 40 / 41 keyframes
+SHARD VERIFIED 3 / 257 {"scene": "scene-0438", "keyframes": 41, "camera_frames": 82, "detections": 301, "reference_rows": 117, "valid_metric": 300, "bytes": 824522, "elapsed_s": 10.7582884059957, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0476 10 / 41 keyframes
+Cache scene-0476 20 / 41 keyframes
+Cache scene-0476 30 / 41 keyframes
+Cache scene-0476 40 / 41 keyframes
+SHARD VERIFIED 4 / 257 {"scene": "scene-0476", "keyframes": 41, "camera_frames": 82, "detections": 410, "reference_rows": 345, "valid_metric": 410, "bytes": 1118347, "elapsed_s": 10.070280015992466, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0679 10 / 41 keyframes
+Cache scene-0679 20 / 41 keyframes
+Cache scene-0679 30 / 41 keyframes
+Cache scene-0679 40 / 41 keyframes
+SHARD VERIFIED 5 / 257 {"scene": "scene-0679", "keyframes": 41, "camera_frames": 82, "detections": 535, "reference_rows": 296, "valid_metric": 535, "bytes": 1393657, "elapsed_s": 10.697373225004412, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0024 10 / 40 keyframes
+Cache scene-0024 20 / 40 keyframes
+Cache scene-0024 30 / 40 keyframes
+Cache scene-0024 40 / 40 keyframes
+SHARD VERIFIED 6 / 257 {"scene": "scene-0024", "keyframes": 40, "camera_frames": 80, "detections": 500, "reference_rows": 451, "valid_metric": 500, "bytes": 1342396, "elapsed_s": 10.086246399994707, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0435 10 / 40 keyframes
+Cache scene-0435 20 / 40 keyframes
+Cache scene-0435 30 / 40 keyframes
+Cache scene-0435 40 / 40 keyframes
+SHARD VERIFIED 7 / 257 {"scene": "scene-0435", "keyframes": 40, "camera_frames": 80, "detections": 377, "reference_rows": 179, "valid_metric": 377, "bytes": 1007301, "elapsed_s": 9.495748153000022, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0150 10 / 39 keyframes
+Cache scene-0150 20 / 39 keyframes
+Cache scene-0150 30 / 39 keyframes
+SHARD VERIFIED 8 / 257 {"scene": "scene-0150", "keyframes": 39, "camera_frames": 78, "detections": 706, "reference_rows": 518, "valid_metric": 705, "bytes": 1821873, "elapsed_s": 9.984142223998788, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0459 10 / 41 keyframes
+Cache scene-0459 20 / 41 keyframes
+Cache scene-0459 30 / 41 keyframes
+Cache scene-0459 40 / 41 keyframes
+SHARD VERIFIED 9 / 257 {"scene": "scene-0459", "keyframes": 41, "camera_frames": 82, "detections": 446, "reference_rows": 299, "valid_metric": 444, "bytes": 1191004, "elapsed_s": 10.39902887000062, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0416 10 / 41 keyframes
+Cache scene-0416 20 / 41 keyframes
+Cache scene-0416 30 / 41 keyframes
+Cache scene-0416 40 / 41 keyframes
+SHARD VERIFIED 10 / 257 {"scene": "scene-0416", "keyframes": 41, "camera_frames": 82, "detections": 68, "reference_rows": 53, "valid_metric": 68, "bytes": 279149, "elapsed_s": 9.538436603004811, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0029 10 / 40 keyframes
+Cache scene-0029 20 / 40 keyframes
+Cache scene-0029 30 / 40 keyframes
+Cache scene-0029 40 / 40 keyframes
+SHARD VERIFIED 11 / 257 {"scene": "scene-0029", "keyframes": 40, "camera_frames": 80, "detections": 532, "reference_rows": 738, "valid_metric": 530, "bytes": 1473169, "elapsed_s": 10.469976320004207, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0877 10 / 39 keyframes
+Cache scene-0877 20 / 39 keyframes
+Cache scene-0877 30 / 39 keyframes
+SHARD VERIFIED 12 / 257 {"scene": "scene-0877", "keyframes": 39, "camera_frames": 78, "detections": 411, "reference_rows": 296, "valid_metric": 410, "bytes": 1104823, "elapsed_s": 9.601351191013237, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0285 10 / 40 keyframes
+Cache scene-0285 20 / 40 keyframes
+Cache scene-0285 30 / 40 keyframes
+Cache scene-0285 40 / 40 keyframes
+SHARD VERIFIED 13 / 257 {"scene": "scene-0285", "keyframes": 40, "camera_frames": 80, "detections": 468, "reference_rows": 222, "valid_metric": 464, "bytes": 1223108, "elapsed_s": 9.871590016002301, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0208 10 / 40 keyframes
+Cache scene-0208 20 / 40 keyframes
+Cache scene-0208 30 / 40 keyframes
+Cache scene-0208 40 / 40 keyframes
+SHARD VERIFIED 14 / 257 {"scene": "scene-0208", "keyframes": 40, "camera_frames": 80, "detections": 584, "reference_rows": 389, "valid_metric": 584, "bytes": 1522356, "elapsed_s": 10.18694910100021, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0853 10 / 41 keyframes
+Cache scene-0853 20 / 41 keyframes
+Cache scene-0853 30 / 41 keyframes
+Cache scene-0853 40 / 41 keyframes
+SHARD VERIFIED 15 / 257 {"scene": "scene-0853", "keyframes": 41, "camera_frames": 82, "detections": 363, "reference_rows": 369, "valid_metric": 363, "bytes": 1015275, "elapsed_s": 10.154604174007545, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0873 10 / 40 keyframes
+Cache scene-0873 20 / 40 keyframes
+Cache scene-0873 30 / 40 keyframes
+Cache scene-0873 40 / 40 keyframes
+SHARD VERIFIED 16 / 257 {"scene": "scene-0873", "keyframes": 40, "camera_frames": 80, "detections": 1727, "reference_rows": 820, "valid_metric": 1727, "bytes": 4217778, "elapsed_s": 10.878869977008435, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0501 10 / 39 keyframes
+Cache scene-0501 20 / 39 keyframes
+Cache scene-0501 30 / 39 keyframes
+SHARD VERIFIED 17 / 257 {"scene": "scene-0501", "keyframes": 39, "camera_frames": 78, "detections": 584, "reference_rows": 406, "valid_metric": 584, "bytes": 1524721, "elapsed_s": 9.669967096997425, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0898 10 / 40 keyframes
+Cache scene-0898 20 / 40 keyframes
+Cache scene-0898 30 / 40 keyframes
+Cache scene-0898 40 / 40 keyframes
+SHARD VERIFIED 18 / 257 {"scene": "scene-0898", "keyframes": 40, "camera_frames": 80, "detections": 623, "reference_rows": 377, "valid_metric": 623, "bytes": 1606364, "elapsed_s": 10.198886571000912, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0390 10 / 40 keyframes
+Cache scene-0390 20 / 40 keyframes
+Cache scene-0390 30 / 40 keyframes
+Cache scene-0390 40 / 40 keyframes
+SHARD VERIFIED 19 / 257 {"scene": "scene-0390", "keyframes": 40, "camera_frames": 80, "detections": 873, "reference_rows": 548, "valid_metric": 868, "bytes": 2210072, "elapsed_s": 10.37773154200113, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0688 10 / 41 keyframes
+Cache scene-0688 20 / 41 keyframes
+Cache scene-0688 30 / 41 keyframes
+Cache scene-0688 40 / 41 keyframes
+SHARD VERIFIED 20 / 257 {"scene": "scene-0688", "keyframes": 41, "camera_frames": 82, "detections": 727, "reference_rows": 745, "valid_metric": 722, "bytes": 1917488, "elapsed_s": 10.718592607008759, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0865 10 / 41 keyframes
+Cache scene-0865 20 / 41 keyframes
+Cache scene-0865 30 / 41 keyframes
+Cache scene-0865 40 / 41 keyframes
+SHARD VERIFIED 21 / 257 {"scene": "scene-0865", "keyframes": 41, "camera_frames": 82, "detections": 276, "reference_rows": 184, "valid_metric": 276, "bytes": 780021, "elapsed_s": 10.15632957399066, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0477 10 / 41 keyframes
+Cache scene-0477 20 / 41 keyframes
+Cache scene-0477 30 / 41 keyframes
+Cache scene-0477 40 / 41 keyframes
+SHARD VERIFIED 22 / 257 {"scene": "scene-0477", "keyframes": 41, "camera_frames": 82, "detections": 523, "reference_rows": 591, "valid_metric": 522, "bytes": 1425622, "elapsed_s": 10.21995881399198, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0152 10 / 39 keyframes
+Cache scene-0152 20 / 39 keyframes
+Cache scene-0152 30 / 39 keyframes
+SHARD VERIFIED 23 / 257 {"scene": "scene-0152", "keyframes": 39, "camera_frames": 78, "detections": 323, "reference_rows": 196, "valid_metric": 322, "bytes": 883747, "elapsed_s": 9.41146329100593, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0900 10 / 40 keyframes
+Cache scene-0900 20 / 40 keyframes
+Cache scene-0900 30 / 40 keyframes
+Cache scene-0900 40 / 40 keyframes
+SHARD VERIFIED 24 / 257 {"scene": "scene-0900", "keyframes": 40, "camera_frames": 80, "detections": 1906, "reference_rows": 1190, "valid_metric": 1906, "bytes": 4704425, "elapsed_s": 11.33111844099767, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0504 10 / 39 keyframes
+Cache scene-0504 20 / 39 keyframes
+Cache scene-0504 30 / 39 keyframes
+SHARD VERIFIED 25 / 257 {"scene": "scene-0504", "keyframes": 39, "camera_frames": 78, "detections": 893, "reference_rows": 808, "valid_metric": 892, "bytes": 2309685, "elapsed_s": 10.355924714007415, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0402 10 / 40 keyframes
+Cache scene-0402 20 / 40 keyframes
+Cache scene-0402 30 / 40 keyframes
+Cache scene-0402 40 / 40 keyframes
+SHARD VERIFIED 26 / 257 {"scene": "scene-0402", "keyframes": 40, "camera_frames": 80, "detections": 220, "reference_rows": 93, "valid_metric": 220, "bytes": 630619, "elapsed_s": 9.500749283004552, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0502 10 / 41 keyframes
+Cache scene-0502 20 / 41 keyframes
+Cache scene-0502 30 / 41 keyframes
+Cache scene-0502 40 / 41 keyframes
+SHARD VERIFIED 27 / 257 {"scene": "scene-0502", "keyframes": 41, "camera_frames": 82, "detections": 1027, "reference_rows": 336, "valid_metric": 1026, "bytes": 2527307, "elapsed_s": 10.299087573992438, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0645 10 / 41 keyframes
+Cache scene-0645 20 / 41 keyframes
+Cache scene-0645 30 / 41 keyframes
+Cache scene-0645 40 / 41 keyframes
+SHARD VERIFIED 28 / 257 {"scene": "scene-0645", "keyframes": 41, "camera_frames": 82, "detections": 636, "reference_rows": 446, "valid_metric": 630, "bytes": 1652881, "elapsed_s": 10.291725232993485, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0434 10 / 41 keyframes
+Cache scene-0434 20 / 41 keyframes
+Cache scene-0434 30 / 41 keyframes
+Cache scene-0434 40 / 41 keyframes
+SHARD VERIFIED 29 / 257 {"scene": "scene-0434", "keyframes": 41, "camera_frames": 82, "detections": 32, "reference_rows": 0, "valid_metric": 28, "bytes": 186035, "elapsed_s": 9.252817382002831, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0882 10 / 40 keyframes
+Cache scene-0882 20 / 40 keyframes
+Cache scene-0882 30 / 40 keyframes
+Cache scene-0882 40 / 40 keyframes
+SHARD VERIFIED 30 / 257 {"scene": "scene-0882", "keyframes": 40, "camera_frames": 80, "detections": 279, "reference_rows": 361, "valid_metric": 278, "bytes": 818650, "elapsed_s": 9.925229363012477, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0294 10 / 39 keyframes
+Cache scene-0294 20 / 39 keyframes
+Cache scene-0294 30 / 39 keyframes
+SHARD VERIFIED 31 / 257 {"scene": "scene-0294", "keyframes": 39, "camera_frames": 78, "detections": 946, "reference_rows": 346, "valid_metric": 946, "bytes": 2338706, "elapsed_s": 9.886014549003448, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0204 10 / 39 keyframes
+Cache scene-0204 20 / 39 keyframes
+Cache scene-0204 30 / 39 keyframes
+SHARD VERIFIED 32 / 257 {"scene": "scene-0204", "keyframes": 39, "camera_frames": 78, "detections": 1439, "reference_rows": 1009, "valid_metric": 1435, "bytes": 3598569, "elapsed_s": 10.713143128989032, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0206 10 / 39 keyframes
+Cache scene-0206 20 / 39 keyframes
+Cache scene-0206 30 / 39 keyframes
+SHARD VERIFIED 33 / 257 {"scene": "scene-0206", "keyframes": 39, "camera_frames": 78, "detections": 1225, "reference_rows": 820, "valid_metric": 1210, "bytes": 3069999, "elapsed_s": 10.339383620012086, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0033 10 / 40 keyframes
+Cache scene-0033 20 / 40 keyframes
+Cache scene-0033 30 / 40 keyframes
+Cache scene-0033 40 / 40 keyframes
+SHARD VERIFIED 34 / 257 {"scene": "scene-0033", "keyframes": 40, "camera_frames": 80, "detections": 103, "reference_rows": 57, "valid_metric": 102, "bytes": 356896, "elapsed_s": 9.509062871002243, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0511 10 / 41 keyframes
+Cache scene-0511 20 / 41 keyframes
+Cache scene-0511 30 / 41 keyframes
+Cache scene-0511 40 / 41 keyframes
+SHARD VERIFIED 35 / 257 {"scene": "scene-0511", "keyframes": 41, "camera_frames": 82, "detections": 1135, "reference_rows": 1075, "valid_metric": 1135, "bytes": 2920261, "elapsed_s": 11.208393774999422, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0414 10 / 41 keyframes
+Cache scene-0414 20 / 41 keyframes
+Cache scene-0414 30 / 41 keyframes
+Cache scene-0414 40 / 41 keyframes
+SHARD VERIFIED 36 / 257 {"scene": "scene-0414", "keyframes": 41, "camera_frames": 82, "detections": 97, "reference_rows": 69, "valid_metric": 97, "bytes": 348630, "elapsed_s": 9.610030625000945, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1021 10 / 40 keyframes
+Cache scene-1021 20 / 40 keyframes
+Cache scene-1021 30 / 40 keyframes
+Cache scene-1021 40 / 40 keyframes
+SHARD VERIFIED 37 / 257 {"scene": "scene-1021", "keyframes": 40, "camera_frames": 80, "detections": 112, "reference_rows": 197, "valid_metric": 112, "bytes": 405151, "elapsed_s": 9.503724094000063, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0395 10 / 40 keyframes
+Cache scene-0395 20 / 40 keyframes
+Cache scene-0395 30 / 40 keyframes
+Cache scene-0395 40 / 40 keyframes
+SHARD VERIFIED 38 / 257 {"scene": "scene-0395", "keyframes": 40, "camera_frames": 80, "detections": 1129, "reference_rows": 584, "valid_metric": 1129, "bytes": 2803798, "elapsed_s": 10.678430896994541, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1016 10 / 40 keyframes
+Cache scene-1016 20 / 40 keyframes
+Cache scene-1016 30 / 40 keyframes
+Cache scene-1016 40 / 40 keyframes
+SHARD VERIFIED 39 / 257 {"scene": "scene-1016", "keyframes": 40, "camera_frames": 80, "detections": 359, "reference_rows": 768, "valid_metric": 359, "bytes": 1082359, "elapsed_s": 10.099289154997678, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0896 10 / 40 keyframes
+Cache scene-0896 20 / 40 keyframes
+Cache scene-0896 30 / 40 keyframes
+Cache scene-0896 40 / 40 keyframes
+SHARD VERIFIED 40 / 257 {"scene": "scene-0896", "keyframes": 40, "camera_frames": 80, "detections": 700, "reference_rows": 466, "valid_metric": 700, "bytes": 1799112, "elapsed_s": 10.034350604997599, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0021 10 / 40 keyframes
+Cache scene-0021 20 / 40 keyframes
+Cache scene-0021 30 / 40 keyframes
+Cache scene-0021 40 / 40 keyframes
+SHARD VERIFIED 41 / 257 {"scene": "scene-0021", "keyframes": 40, "camera_frames": 80, "detections": 425, "reference_rows": 413, "valid_metric": 425, "bytes": 1164735, "elapsed_s": 10.132637336006155, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0431 10 / 41 keyframes
+Cache scene-0431 20 / 41 keyframes
+Cache scene-0431 30 / 41 keyframes
+Cache scene-0431 40 / 41 keyframes
+SHARD VERIFIED 42 / 257 {"scene": "scene-0431", "keyframes": 41, "camera_frames": 82, "detections": 138, "reference_rows": 200, "valid_metric": 137, "bytes": 468576, "elapsed_s": 9.632149665005272, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0432 10 / 40 keyframes
+Cache scene-0432 20 / 40 keyframes
+Cache scene-0432 30 / 40 keyframes
+Cache scene-0432 40 / 40 keyframes
+SHARD VERIFIED 43 / 257 {"scene": "scene-0432", "keyframes": 40, "camera_frames": 80, "detections": 214, "reference_rows": 232, "valid_metric": 213, "bytes": 644997, "elapsed_s": 9.591334173004725, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0415 10 / 40 keyframes
+Cache scene-0415 20 / 40 keyframes
+Cache scene-0415 30 / 40 keyframes
+Cache scene-0415 40 / 40 keyframes
+SHARD VERIFIED 44 / 257 {"scene": "scene-0415", "keyframes": 40, "camera_frames": 80, "detections": 29, "reference_rows": 21, "valid_metric": 29, "bytes": 181015, "elapsed_s": 9.31017349899048, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0676 10 / 40 keyframes
+Cache scene-0676 20 / 40 keyframes
+Cache scene-0676 30 / 40 keyframes
+Cache scene-0676 40 / 40 keyframes
+SHARD VERIFIED 45 / 257 {"scene": "scene-0676", "keyframes": 40, "camera_frames": 80, "detections": 867, "reference_rows": 510, "valid_metric": 867, "bytes": 2189609, "elapsed_s": 10.09085580300598, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0855 10 / 41 keyframes
+Cache scene-0855 20 / 41 keyframes
+Cache scene-0855 30 / 41 keyframes
+Cache scene-0855 40 / 41 keyframes
+SHARD VERIFIED 46 / 257 {"scene": "scene-0855", "keyframes": 41, "camera_frames": 82, "detections": 595, "reference_rows": 493, "valid_metric": 595, "bytes": 1571040, "elapsed_s": 10.156506188010098, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0399 10 / 41 keyframes
+Cache scene-0399 20 / 41 keyframes
+Cache scene-0399 30 / 41 keyframes
+Cache scene-0399 40 / 41 keyframes
+SHARD VERIFIED 47 / 257 {"scene": "scene-0399", "keyframes": 41, "camera_frames": 82, "detections": 1015, "reference_rows": 799, "valid_metric": 1014, "bytes": 2588914, "elapsed_s": 10.710365681996336, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0893 10 / 40 keyframes
+Cache scene-0893 20 / 40 keyframes
+Cache scene-0893 30 / 40 keyframes
+Cache scene-0893 40 / 40 keyframes
+SHARD VERIFIED 48 / 257 {"scene": "scene-0893", "keyframes": 40, "camera_frames": 80, "detections": 1106, "reference_rows": 893, "valid_metric": 1106, "bytes": 2812441, "elapsed_s": 10.63340356599656, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1023 10 / 40 keyframes
+Cache scene-1023 20 / 40 keyframes
+Cache scene-1023 30 / 40 keyframes
+Cache scene-1023 40 / 40 keyframes
+SHARD VERIFIED 49 / 257 {"scene": "scene-1023", "keyframes": 40, "camera_frames": 80, "detections": 264, "reference_rows": 344, "valid_metric": 264, "bytes": 781916, "elapsed_s": 9.7395483529981, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0214 10 / 39 keyframes
+Cache scene-0214 20 / 39 keyframes
+Cache scene-0214 30 / 39 keyframes
+SHARD VERIFIED 50 / 257 {"scene": "scene-0214", "keyframes": 39, "camera_frames": 78, "detections": 1591, "reference_rows": 725, "valid_metric": 1581, "bytes": 3886135, "elapsed_s": 10.588463258987758, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0396 10 / 40 keyframes
+Cache scene-0396 20 / 40 keyframes
+Cache scene-0396 30 / 40 keyframes
+Cache scene-0396 40 / 40 keyframes
+SHARD VERIFIED 51 / 257 {"scene": "scene-0396", "keyframes": 40, "camera_frames": 80, "detections": 1231, "reference_rows": 811, "valid_metric": 1228, "bytes": 3085156, "elapsed_s": 10.887149520989624, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0665 10 / 41 keyframes
+Cache scene-0665 20 / 41 keyframes
+Cache scene-0665 30 / 41 keyframes
+Cache scene-0665 40 / 41 keyframes
+SHARD VERIFIED 52 / 257 {"scene": "scene-0665", "keyframes": 41, "camera_frames": 82, "detections": 1024, "reference_rows": 607, "valid_metric": 1024, "bytes": 2576466, "elapsed_s": 10.785839019008563, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0852 10 / 41 keyframes
+Cache scene-0852 20 / 41 keyframes
+Cache scene-0852 30 / 41 keyframes
+Cache scene-0852 40 / 41 keyframes
+SHARD VERIFIED 53 / 257 {"scene": "scene-0852", "keyframes": 41, "camera_frames": 82, "detections": 582, "reference_rows": 421, "valid_metric": 576, "bytes": 1525570, "elapsed_s": 10.323480420993292, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0300 10 / 40 keyframes
+Cache scene-0300 20 / 40 keyframes
+Cache scene-0300 30 / 40 keyframes
+Cache scene-0300 40 / 40 keyframes
+SHARD VERIFIED 54 / 257 {"scene": "scene-0300", "keyframes": 40, "camera_frames": 80, "detections": 1444, "reference_rows": 877, "valid_metric": 1441, "bytes": 3581327, "elapsed_s": 10.869244736008113, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0650 10 / 40 keyframes
+Cache scene-0650 20 / 40 keyframes
+Cache scene-0650 30 / 40 keyframes
+Cache scene-0650 40 / 40 keyframes
+SHARD VERIFIED 55 / 257 {"scene": "scene-0650", "keyframes": 40, "camera_frames": 80, "detections": 855, "reference_rows": 571, "valid_metric": 855, "bytes": 2178247, "elapsed_s": 10.363865036008065, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0284 10 / 39 keyframes
+Cache scene-0284 20 / 39 keyframes
+Cache scene-0284 30 / 39 keyframes
+SHARD VERIFIED 56 / 257 {"scene": "scene-0284", "keyframes": 39, "camera_frames": 78, "detections": 838, "reference_rows": 401, "valid_metric": 838, "bytes": 2100171, "elapsed_s": 10.084232598004746, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0199 10 / 40 keyframes
+Cache scene-0199 20 / 40 keyframes
+Cache scene-0199 30 / 40 keyframes
+Cache scene-0199 40 / 40 keyframes
+SHARD VERIFIED 57 / 257 {"scene": "scene-0199", "keyframes": 40, "camera_frames": 80, "detections": 459, "reference_rows": 183, "valid_metric": 458, "bytes": 1193987, "elapsed_s": 9.717112837010063, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0463 10 / 40 keyframes
+Cache scene-0463 20 / 40 keyframes
+Cache scene-0463 30 / 40 keyframes
+Cache scene-0463 40 / 40 keyframes
+SHARD VERIFIED 58 / 257 {"scene": "scene-0463", "keyframes": 40, "camera_frames": 80, "detections": 574, "reference_rows": 297, "valid_metric": 572, "bytes": 1480957, "elapsed_s": 9.745493169990368, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1012 10 / 40 keyframes
+Cache scene-1012 20 / 40 keyframes
+Cache scene-1012 30 / 40 keyframes
+Cache scene-1012 40 / 40 keyframes
+SHARD VERIFIED 59 / 257 {"scene": "scene-1012", "keyframes": 40, "camera_frames": 80, "detections": 110, "reference_rows": 96, "valid_metric": 110, "bytes": 380196, "elapsed_s": 9.391754758995376, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0646 10 / 40 keyframes
+Cache scene-0646 20 / 40 keyframes
+Cache scene-0646 30 / 40 keyframes
+Cache scene-0646 40 / 40 keyframes
+SHARD VERIFIED 60 / 257 {"scene": "scene-0646", "keyframes": 40, "camera_frames": 80, "detections": 211, "reference_rows": 149, "valid_metric": 209, "bytes": 620946, "elapsed_s": 9.77021538799454, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0289 10 / 40 keyframes
+Cache scene-0289 20 / 40 keyframes
+Cache scene-0289 30 / 40 keyframes
+Cache scene-0289 40 / 40 keyframes
+SHARD VERIFIED 61 / 257 {"scene": "scene-0289", "keyframes": 40, "camera_frames": 80, "detections": 635, "reference_rows": 334, "valid_metric": 633, "bytes": 1625712, "elapsed_s": 9.807394203002332, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1014 10 / 41 keyframes
+Cache scene-1014 20 / 41 keyframes
+Cache scene-1014 30 / 41 keyframes
+Cache scene-1014 40 / 41 keyframes
+SHARD VERIFIED 62 / 257 {"scene": "scene-1014", "keyframes": 41, "camera_frames": 82, "detections": 116, "reference_rows": 219, "valid_metric": 116, "bytes": 422123, "elapsed_s": 9.847235864988761, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0848 10 / 41 keyframes
+Cache scene-0848 20 / 41 keyframes
+Cache scene-0848 30 / 41 keyframes
+Cache scene-0848 40 / 41 keyframes
+SHARD VERIFIED 63 / 257 {"scene": "scene-0848", "keyframes": 41, "camera_frames": 82, "detections": 378, "reference_rows": 334, "valid_metric": 376, "bytes": 1044557, "elapsed_s": 10.103856927991728, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0290 10 / 40 keyframes
+Cache scene-0290 20 / 40 keyframes
+Cache scene-0290 30 / 40 keyframes
+Cache scene-0290 40 / 40 keyframes
+SHARD VERIFIED 64 / 257 {"scene": "scene-0290", "keyframes": 40, "camera_frames": 80, "detections": 929, "reference_rows": 508, "valid_metric": 928, "bytes": 2330680, "elapsed_s": 10.084010872000363, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0030 10 / 40 keyframes
+Cache scene-0030 20 / 40 keyframes
+Cache scene-0030 30 / 40 keyframes
+Cache scene-0030 40 / 40 keyframes
+SHARD VERIFIED 65 / 257 {"scene": "scene-0030", "keyframes": 40, "camera_frames": 80, "detections": 113, "reference_rows": 149, "valid_metric": 113, "bytes": 398507, "elapsed_s": 9.51784729398787, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0419 10 / 41 keyframes
+Cache scene-0419 20 / 41 keyframes
+Cache scene-0419 30 / 41 keyframes
+Cache scene-0419 40 / 41 keyframes
+SHARD VERIFIED 66 / 257 {"scene": "scene-0419", "keyframes": 41, "camera_frames": 82, "detections": 109, "reference_rows": 102, "valid_metric": 109, "bytes": 382973, "elapsed_s": 9.660198372002924, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0670 10 / 41 keyframes
+Cache scene-0670 20 / 41 keyframes
+Cache scene-0670 30 / 41 keyframes
+Cache scene-0670 40 / 41 keyframes
+SHARD VERIFIED 67 / 257 {"scene": "scene-0670", "keyframes": 41, "camera_frames": 82, "detections": 605, "reference_rows": 452, "valid_metric": 605, "bytes": 1583136, "elapsed_s": 10.205176483999821, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0421 10 / 41 keyframes
+Cache scene-0421 20 / 41 keyframes
+Cache scene-0421 30 / 41 keyframes
+Cache scene-0421 40 / 41 keyframes
+SHARD VERIFIED 68 / 257 {"scene": "scene-0421", "keyframes": 41, "camera_frames": 82, "detections": 189, "reference_rows": 117, "valid_metric": 189, "bytes": 568185, "elapsed_s": 9.751316515990766, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0019 10 / 40 keyframes
+Cache scene-0019 20 / 40 keyframes
+Cache scene-0019 30 / 40 keyframes
+Cache scene-0019 40 / 40 keyframes
+SHARD VERIFIED 69 / 257 {"scene": "scene-0019", "keyframes": 40, "camera_frames": 80, "detections": 486, "reference_rows": 606, "valid_metric": 482, "bytes": 1340892, "elapsed_s": 10.125925729997107, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0465 10 / 41 keyframes
+Cache scene-0465 20 / 41 keyframes
+Cache scene-0465 30 / 41 keyframes
+Cache scene-0465 40 / 41 keyframes
+SHARD VERIFIED 70 / 257 {"scene": "scene-0465", "keyframes": 41, "camera_frames": 82, "detections": 359, "reference_rows": 179, "valid_metric": 351, "bytes": 968269, "elapsed_s": 9.832735044998117, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0209 10 / 39 keyframes
+Cache scene-0209 20 / 39 keyframes
+Cache scene-0209 30 / 39 keyframes
+SHARD VERIFIED 71 / 257 {"scene": "scene-0209", "keyframes": 39, "camera_frames": 78, "detections": 398, "reference_rows": 128, "valid_metric": 398, "bytes": 1042686, "elapsed_s": 9.371245891990839, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0876 10 / 40 keyframes
+Cache scene-0876 20 / 40 keyframes
+Cache scene-0876 30 / 40 keyframes
+Cache scene-0876 40 / 40 keyframes
+SHARD VERIFIED 72 / 257 {"scene": "scene-0876", "keyframes": 40, "camera_frames": 80, "detections": 792, "reference_rows": 574, "valid_metric": 791, "bytes": 2036137, "elapsed_s": 10.099091486990801, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0295 10 / 40 keyframes
+Cache scene-0295 20 / 40 keyframes
+Cache scene-0295 30 / 40 keyframes
+Cache scene-0295 40 / 40 keyframes
+SHARD VERIFIED 73 / 257 {"scene": "scene-0295", "keyframes": 40, "camera_frames": 80, "detections": 1192, "reference_rows": 562, "valid_metric": 1191, "bytes": 2945644, "elapsed_s": 10.548599939997075, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0878 10 / 40 keyframes
+Cache scene-0878 20 / 40 keyframes
+Cache scene-0878 30 / 40 keyframes
+Cache scene-0878 40 / 40 keyframes
+SHARD VERIFIED 74 / 257 {"scene": "scene-0878", "keyframes": 40, "camera_frames": 80, "detections": 433, "reference_rows": 311, "valid_metric": 433, "bytes": 1160488, "elapsed_s": 9.88502261400572, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0647 10 / 41 keyframes
+Cache scene-0647 20 / 41 keyframes
+Cache scene-0647 30 / 41 keyframes
+Cache scene-0647 40 / 41 keyframes
+SHARD VERIFIED 75 / 257 {"scene": "scene-0647", "keyframes": 41, "camera_frames": 82, "detections": 396, "reference_rows": 309, "valid_metric": 396, "bytes": 1078292, "elapsed_s": 10.203177201998187, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0897 10 / 40 keyframes
+Cache scene-0897 20 / 40 keyframes
+Cache scene-0897 30 / 40 keyframes
+Cache scene-0897 40 / 40 keyframes
+SHARD VERIFIED 76 / 257 {"scene": "scene-0897", "keyframes": 40, "camera_frames": 80, "detections": 697, "reference_rows": 489, "valid_metric": 697, "bytes": 1798165, "elapsed_s": 10.080990684989956, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0514 10 / 40 keyframes
+Cache scene-0514 20 / 40 keyframes
+Cache scene-0514 30 / 40 keyframes
+Cache scene-0514 40 / 40 keyframes
+SHARD VERIFIED 77 / 257 {"scene": "scene-0514", "keyframes": 40, "camera_frames": 80, "detections": 420, "reference_rows": 155, "valid_metric": 420, "bytes": 1100075, "elapsed_s": 10.004590409997036, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0321 10 / 40 keyframes
+Cache scene-0321 20 / 40 keyframes
+Cache scene-0321 30 / 40 keyframes
+Cache scene-0321 40 / 40 keyframes
+SHARD VERIFIED 78 / 257 {"scene": "scene-0321", "keyframes": 40, "camera_frames": 80, "detections": 620, "reference_rows": 298, "valid_metric": 614, "bytes": 1583476, "elapsed_s": 9.96200923800643, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1013 10 / 40 keyframes
+Cache scene-1013 20 / 40 keyframes
+Cache scene-1013 30 / 40 keyframes
+Cache scene-1013 40 / 40 keyframes
+SHARD VERIFIED 79 / 257 {"scene": "scene-1013", "keyframes": 40, "camera_frames": 80, "detections": 65, "reference_rows": 68, "valid_metric": 65, "bytes": 272358, "elapsed_s": 9.47182802100724, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0044 10 / 40 keyframes
+Cache scene-0044 20 / 40 keyframes
+Cache scene-0044 30 / 40 keyframes
+Cache scene-0044 40 / 40 keyframes
+SHARD VERIFIED 80 / 257 {"scene": "scene-0044", "keyframes": 40, "camera_frames": 80, "detections": 159, "reference_rows": 125, "valid_metric": 159, "bytes": 498358, "elapsed_s": 9.501813145005144, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0154 10 / 39 keyframes
+Cache scene-0154 20 / 39 keyframes
+Cache scene-0154 30 / 39 keyframes
+SHARD VERIFIED 81 / 257 {"scene": "scene-0154", "keyframes": 39, "camera_frames": 78, "detections": 312, "reference_rows": 252, "valid_metric": 312, "bytes": 869298, "elapsed_s": 9.590346518991282, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0436 10 / 40 keyframes
+Cache scene-0436 20 / 40 keyframes
+Cache scene-0436 30 / 40 keyframes
+Cache scene-0436 40 / 40 keyframes
+SHARD VERIFIED 82 / 257 {"scene": "scene-0436", "keyframes": 40, "camera_frames": 80, "detections": 587, "reference_rows": 374, "valid_metric": 586, "bytes": 1525601, "elapsed_s": 10.082615325009101, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0408 10 / 41 keyframes
+Cache scene-0408 20 / 41 keyframes
+Cache scene-0408 30 / 41 keyframes
+Cache scene-0408 40 / 41 keyframes
+SHARD VERIFIED 83 / 257 {"scene": "scene-0408", "keyframes": 41, "camera_frames": 82, "detections": 273, "reference_rows": 232, "valid_metric": 273, "bytes": 782222, "elapsed_s": 9.987055577003048, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0211 10 / 39 keyframes
+Cache scene-0211 20 / 39 keyframes
+Cache scene-0211 30 / 39 keyframes
+SHARD VERIFIED 84 / 257 {"scene": "scene-0211", "keyframes": 39, "camera_frames": 78, "detections": 393, "reference_rows": 293, "valid_metric": 393, "bytes": 1063843, "elapsed_s": 9.553222918999381, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0892 10 / 40 keyframes
+Cache scene-0892 20 / 40 keyframes
+Cache scene-0892 30 / 40 keyframes
+Cache scene-0892 40 / 40 keyframes
+SHARD VERIFIED 85 / 257 {"scene": "scene-0892", "keyframes": 40, "camera_frames": 80, "detections": 1200, "reference_rows": 865, "valid_metric": 1200, "bytes": 3022546, "elapsed_s": 10.766507969994564, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0151 10 / 40 keyframes
+Cache scene-0151 20 / 40 keyframes
+Cache scene-0151 30 / 40 keyframes
+Cache scene-0151 40 / 40 keyframes
+SHARD VERIFIED 86 / 257 {"scene": "scene-0151", "keyframes": 40, "camera_frames": 80, "detections": 796, "reference_rows": 433, "valid_metric": 796, "bytes": 2015248, "elapsed_s": 10.238705366995418, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0462 10 / 41 keyframes
+Cache scene-0462 20 / 41 keyframes
+Cache scene-0462 30 / 41 keyframes
+Cache scene-0462 40 / 41 keyframes
+SHARD VERIFIED 87 / 257 {"scene": "scene-0462", "keyframes": 41, "camera_frames": 82, "detections": 716, "reference_rows": 451, "valid_metric": 716, "bytes": 1839251, "elapsed_s": 10.270086666001589, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0903 10 / 40 keyframes
+Cache scene-0903 20 / 40 keyframes
+Cache scene-0903 30 / 40 keyframes
+Cache scene-0903 40 / 40 keyframes
+SHARD VERIFIED 88 / 257 {"scene": "scene-0903", "keyframes": 40, "camera_frames": 80, "detections": 251, "reference_rows": 490, "valid_metric": 250, "bytes": 779499, "elapsed_s": 10.009779091007658, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0689 10 / 40 keyframes
+Cache scene-0689 20 / 40 keyframes
+Cache scene-0689 30 / 40 keyframes
+Cache scene-0689 40 / 40 keyframes
+SHARD VERIFIED 89 / 257 {"scene": "scene-0689", "keyframes": 40, "camera_frames": 80, "detections": 658, "reference_rows": 743, "valid_metric": 653, "bytes": 1758034, "elapsed_s": 10.4597509180021, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0505 10 / 40 keyframes
+Cache scene-0505 20 / 40 keyframes
+Cache scene-0505 30 / 40 keyframes
+Cache scene-0505 40 / 40 keyframes
+SHARD VERIFIED 90 / 257 {"scene": "scene-0505", "keyframes": 40, "camera_frames": 80, "detections": 886, "reference_rows": 586, "valid_metric": 886, "bytes": 2251198, "elapsed_s": 10.21486541700142, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0043 10 / 39 keyframes
+Cache scene-0043 20 / 39 keyframes
+Cache scene-0043 30 / 39 keyframes
+SHARD VERIFIED 91 / 257 {"scene": "scene-0043", "keyframes": 39, "camera_frames": 78, "detections": 811, "reference_rows": 713, "valid_metric": 811, "bytes": 2101735, "elapsed_s": 9.947563266003272, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0515 10 / 41 keyframes
+Cache scene-0515 20 / 41 keyframes
+Cache scene-0515 30 / 41 keyframes
+Cache scene-0515 40 / 41 keyframes
+SHARD VERIFIED 92 / 257 {"scene": "scene-0515", "keyframes": 41, "camera_frames": 82, "detections": 336, "reference_rows": 151, "valid_metric": 336, "bytes": 910501, "elapsed_s": 10.198599433992058, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0675 10 / 40 keyframes
+Cache scene-0675 20 / 40 keyframes
+Cache scene-0675 30 / 40 keyframes
+Cache scene-0675 40 / 40 keyframes
+SHARD VERIFIED 93 / 257 {"scene": "scene-0675", "keyframes": 40, "camera_frames": 80, "detections": 756, "reference_rows": 399, "valid_metric": 755, "bytes": 1914079, "elapsed_s": 10.179190152994124, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1024 10 / 40 keyframes
+Cache scene-1024 20 / 40 keyframes
+Cache scene-1024 30 / 40 keyframes
+Cache scene-1024 40 / 40 keyframes
+SHARD VERIFIED 94 / 257 {"scene": "scene-1024", "keyframes": 40, "camera_frames": 80, "detections": 223, "reference_rows": 254, "valid_metric": 223, "bytes": 669705, "elapsed_s": 9.713323602001765, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0296 10 / 40 keyframes
+Cache scene-0296 20 / 40 keyframes
+Cache scene-0296 30 / 40 keyframes
+Cache scene-0296 40 / 40 keyframes
+SHARD VERIFIED 95 / 257 {"scene": "scene-0296", "keyframes": 40, "camera_frames": 80, "detections": 1264, "reference_rows": 637, "valid_metric": 1264, "bytes": 3127187, "elapsed_s": 10.679650853009662, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0411 10 / 41 keyframes
+Cache scene-0411 20 / 41 keyframes
+Cache scene-0411 30 / 41 keyframes
+Cache scene-0411 40 / 41 keyframes
+SHARD VERIFIED 96 / 257 {"scene": "scene-0411", "keyframes": 41, "camera_frames": 82, "detections": 75, "reference_rows": 62, "valid_metric": 75, "bytes": 297001, "elapsed_s": 9.706134489999386, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0025 10 / 40 keyframes
+Cache scene-0025 20 / 40 keyframes
+Cache scene-0025 30 / 40 keyframes
+Cache scene-0025 40 / 40 keyframes
+SHARD VERIFIED 97 / 257 {"scene": "scene-0025", "keyframes": 40, "camera_frames": 80, "detections": 385, "reference_rows": 389, "valid_metric": 385, "bytes": 1068624, "elapsed_s": 9.921661724001751, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0293 10 / 40 keyframes
+Cache scene-0293 20 / 40 keyframes
+Cache scene-0293 30 / 40 keyframes
+Cache scene-0293 40 / 40 keyframes
+SHARD VERIFIED 98 / 257 {"scene": "scene-0293", "keyframes": 40, "camera_frames": 80, "detections": 484, "reference_rows": 303, "valid_metric": 483, "bytes": 1275075, "elapsed_s": 10.070333492010832, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0022 10 / 40 keyframes
+Cache scene-0022 20 / 40 keyframes
+Cache scene-0022 30 / 40 keyframes
+Cache scene-0022 40 / 40 keyframes
+SHARD VERIFIED 99 / 257 {"scene": "scene-0022", "keyframes": 40, "camera_frames": 80, "detections": 183, "reference_rows": 149, "valid_metric": 183, "bytes": 558483, "elapsed_s": 9.964091782007017, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0858 10 / 40 keyframes
+Cache scene-0858 20 / 40 keyframes
+Cache scene-0858 30 / 40 keyframes
+Cache scene-0858 40 / 40 keyframes
+SHARD VERIFIED 100 / 257 {"scene": "scene-0858", "keyframes": 40, "camera_frames": 80, "detections": 577, "reference_rows": 504, "valid_metric": 577, "bytes": 1531075, "elapsed_s": 10.61626960799913, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0885 10 / 40 keyframes
+Cache scene-0885 20 / 40 keyframes
+Cache scene-0885 30 / 40 keyframes
+Cache scene-0885 40 / 40 keyframes
+SHARD VERIFIED 101 / 257 {"scene": "scene-0885", "keyframes": 40, "camera_frames": 80, "detections": 506, "reference_rows": 300, "valid_metric": 506, "bytes": 1325366, "elapsed_s": 11.047365670994623, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0042 10 / 41 keyframes
+Cache scene-0042 20 / 41 keyframes
+Cache scene-0042 30 / 41 keyframes
+Cache scene-0042 40 / 41 keyframes
+SHARD VERIFIED 102 / 257 {"scene": "scene-0042", "keyframes": 41, "camera_frames": 82, "detections": 391, "reference_rows": 417, "valid_metric": 391, "bytes": 1089989, "elapsed_s": 10.579111059996649, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0299 10 / 40 keyframes
+Cache scene-0299 20 / 40 keyframes
+Cache scene-0299 30 / 40 keyframes
+Cache scene-0299 40 / 40 keyframes
+SHARD VERIFIED 103 / 257 {"scene": "scene-0299", "keyframes": 40, "camera_frames": 80, "detections": 832, "reference_rows": 521, "valid_metric": 831, "bytes": 2113010, "elapsed_s": 10.259114735992625, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1018 10 / 41 keyframes
+Cache scene-1018 20 / 41 keyframes
+Cache scene-1018 30 / 41 keyframes
+Cache scene-1018 40 / 41 keyframes
+SHARD VERIFIED 104 / 257 {"scene": "scene-1018", "keyframes": 41, "camera_frames": 82, "detections": 356, "reference_rows": 289, "valid_metric": 356, "bytes": 983631, "elapsed_s": 10.108220433990937, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0401 10 / 40 keyframes
+Cache scene-0401 20 / 40 keyframes
+Cache scene-0401 30 / 40 keyframes
+Cache scene-0401 40 / 40 keyframes
+SHARD VERIFIED 105 / 257 {"scene": "scene-0401", "keyframes": 40, "camera_frames": 80, "detections": 425, "reference_rows": 333, "valid_metric": 425, "bytes": 1146475, "elapsed_s": 9.969563159000245, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0891 10 / 40 keyframes
+Cache scene-0891 20 / 40 keyframes
+Cache scene-0891 30 / 40 keyframes
+Cache scene-0891 40 / 40 keyframes
+SHARD VERIFIED 106 / 257 {"scene": "scene-0891", "keyframes": 40, "camera_frames": 80, "detections": 1057, "reference_rows": 844, "valid_metric": 1056, "bytes": 2693771, "elapsed_s": 10.912412429999677, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0868 10 / 41 keyframes
+Cache scene-0868 20 / 41 keyframes
+Cache scene-0868 30 / 41 keyframes
+Cache scene-0868 40 / 41 keyframes
+SHARD VERIFIED 107 / 257 {"scene": "scene-0868", "keyframes": 41, "camera_frames": 82, "detections": 349, "reference_rows": 220, "valid_metric": 344, "bytes": 953368, "elapsed_s": 9.86605140499887, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0684 10 / 41 keyframes
+Cache scene-0684 20 / 41 keyframes
+Cache scene-0684 30 / 41 keyframes
+Cache scene-0684 40 / 41 keyframes
+SHARD VERIFIED 108 / 257 {"scene": "scene-0684", "keyframes": 41, "camera_frames": 82, "detections": 946, "reference_rows": 792, "valid_metric": 945, "bytes": 2430205, "elapsed_s": 10.992687448000652, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0023 10 / 40 keyframes
+Cache scene-0023 20 / 40 keyframes
+Cache scene-0023 30 / 40 keyframes
+Cache scene-0023 40 / 40 keyframes
+SHARD VERIFIED 109 / 257 {"scene": "scene-0023", "keyframes": 40, "camera_frames": 80, "detections": 175, "reference_rows": 270, "valid_metric": 175, "bytes": 564479, "elapsed_s": 9.550201677993755, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0875 10 / 40 keyframes
+Cache scene-0875 20 / 40 keyframes
+Cache scene-0875 30 / 40 keyframes
+Cache scene-0875 40 / 40 keyframes
+SHARD VERIFIED 110 / 257 {"scene": "scene-0875", "keyframes": 40, "camera_frames": 80, "detections": 672, "reference_rows": 517, "valid_metric": 672, "bytes": 1748876, "elapsed_s": 9.933036582995555, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0685 10 / 41 keyframes
+Cache scene-0685 20 / 41 keyframes
+Cache scene-0685 30 / 41 keyframes
+Cache scene-0685 40 / 41 keyframes
+SHARD VERIFIED 111 / 257 {"scene": "scene-0685", "keyframes": 41, "camera_frames": 82, "detections": 1162, "reference_rows": 1300, "valid_metric": 1162, "bytes": 3028882, "elapsed_s": 11.567416253994452, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0420 10 / 41 keyframes
+Cache scene-0420 20 / 41 keyframes
+Cache scene-0420 30 / 41 keyframes
+Cache scene-0420 40 / 41 keyframes
+SHARD VERIFIED 112 / 257 {"scene": "scene-0420", "keyframes": 41, "camera_frames": 82, "detections": 692, "reference_rows": 649, "valid_metric": 692, "bytes": 1823096, "elapsed_s": 10.576112065013149, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1015 10 / 40 keyframes
+Cache scene-1015 20 / 40 keyframes
+Cache scene-1015 30 / 40 keyframes
+Cache scene-1015 40 / 40 keyframes
+SHARD VERIFIED 113 / 257 {"scene": "scene-1015", "keyframes": 40, "camera_frames": 80, "detections": 28, "reference_rows": 57, "valid_metric": 28, "bytes": 185891, "elapsed_s": 9.381995802003075, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0643 10 / 41 keyframes
+Cache scene-0643 20 / 41 keyframes
+Cache scene-0643 30 / 41 keyframes
+Cache scene-0643 40 / 41 keyframes
+SHARD VERIFIED 114 / 257 {"scene": "scene-0643", "keyframes": 41, "camera_frames": 82, "detections": 911, "reference_rows": 485, "valid_metric": 910, "bytes": 2287672, "elapsed_s": 10.74701475900656, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0518 10 / 41 keyframes
+Cache scene-0518 20 / 41 keyframes
+Cache scene-0518 30 / 41 keyframes
+Cache scene-0518 40 / 41 keyframes
+SHARD VERIFIED 115 / 257 {"scene": "scene-0518", "keyframes": 41, "camera_frames": 82, "detections": 1270, "reference_rows": 889, "valid_metric": 1269, "bytes": 3192334, "elapsed_s": 11.228430311006377, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0287 10 / 40 keyframes
+Cache scene-0287 20 / 40 keyframes
+Cache scene-0287 30 / 40 keyframes
+Cache scene-0287 40 / 40 keyframes
+SHARD VERIFIED 116 / 257 {"scene": "scene-0287", "keyframes": 40, "camera_frames": 80, "detections": 733, "reference_rows": 495, "valid_metric": 733, "bytes": 1883787, "elapsed_s": 10.102435436012456, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0861 10 / 41 keyframes
+Cache scene-0861 20 / 41 keyframes
+Cache scene-0861 30 / 41 keyframes
+Cache scene-0861 40 / 41 keyframes
+SHARD VERIFIED 117 / 257 {"scene": "scene-0861", "keyframes": 41, "camera_frames": 82, "detections": 378, "reference_rows": 448, "valid_metric": 378, "bytes": 1068249, "elapsed_s": 10.264286506993813, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0475 10 / 41 keyframes
+Cache scene-0475 20 / 41 keyframes
+Cache scene-0475 30 / 41 keyframes
+Cache scene-0475 40 / 41 keyframes
+SHARD VERIFIED 118 / 257 {"scene": "scene-0475", "keyframes": 41, "camera_frames": 82, "detections": 865, "reference_rows": 582, "valid_metric": 863, "bytes": 2204943, "elapsed_s": 10.481757996007218, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0508 10 / 41 keyframes
+Cache scene-0508 20 / 41 keyframes
+Cache scene-0508 30 / 41 keyframes
+Cache scene-0508 40 / 41 keyframes
+SHARD VERIFIED 119 / 257 {"scene": "scene-0508", "keyframes": 41, "camera_frames": 82, "detections": 253, "reference_rows": 268, "valid_metric": 252, "bytes": 744051, "elapsed_s": 9.963141461004852, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0428 10 / 41 keyframes
+Cache scene-0428 20 / 41 keyframes
+Cache scene-0428 30 / 41 keyframes
+Cache scene-0428 40 / 41 keyframes
+SHARD VERIFIED 120 / 257 {"scene": "scene-0428", "keyframes": 41, "camera_frames": 82, "detections": 333, "reference_rows": 257, "valid_metric": 333, "bytes": 924014, "elapsed_s": 10.00611016000039, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0889 10 / 40 keyframes
+Cache scene-0889 20 / 40 keyframes
+Cache scene-0889 30 / 40 keyframes
+Cache scene-0889 40 / 40 keyframes
+SHARD VERIFIED 121 / 257 {"scene": "scene-0889", "keyframes": 40, "camera_frames": 80, "detections": 459, "reference_rows": 386, "valid_metric": 457, "bytes": 1234086, "elapsed_s": 10.949154747999273, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0437 10 / 40 keyframes
+Cache scene-0437 20 / 40 keyframes
+Cache scene-0437 30 / 40 keyframes
+Cache scene-0437 40 / 40 keyframes
+SHARD VERIFIED 122 / 257 {"scene": "scene-0437", "keyframes": 40, "camera_frames": 80, "detections": 136, "reference_rows": 43, "valid_metric": 132, "bytes": 429434, "elapsed_s": 9.257570339002996, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0677 10 / 41 keyframes
+Cache scene-0677 20 / 41 keyframes
+Cache scene-0677 30 / 41 keyframes
+Cache scene-0677 40 / 41 keyframes
+SHARD VERIFIED 123 / 257 {"scene": "scene-0677", "keyframes": 41, "camera_frames": 82, "detections": 998, "reference_rows": 549, "valid_metric": 998, "bytes": 2499407, "elapsed_s": 10.669403819003492, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0902 10 / 40 keyframes
+Cache scene-0902 20 / 40 keyframes
+Cache scene-0902 30 / 40 keyframes
+Cache scene-0902 40 / 40 keyframes
+SHARD VERIFIED 124 / 257 {"scene": "scene-0902", "keyframes": 40, "camera_frames": 80, "detections": 803, "reference_rows": 659, "valid_metric": 803, "bytes": 2072932, "elapsed_s": 10.33888682599354, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0412 10 / 41 keyframes
+Cache scene-0412 20 / 41 keyframes
+Cache scene-0412 30 / 41 keyframes
+Cache scene-0412 40 / 41 keyframes
+SHARD VERIFIED 125 / 257 {"scene": "scene-0412", "keyframes": 41, "camera_frames": 82, "detections": 119, "reference_rows": 91, "valid_metric": 119, "bytes": 403143, "elapsed_s": 9.579453183003352, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0210 10 / 40 keyframes
+Cache scene-0210 20 / 40 keyframes
+Cache scene-0210 30 / 40 keyframes
+Cache scene-0210 40 / 40 keyframes
+SHARD VERIFIED 126 / 257 {"scene": "scene-0210", "keyframes": 40, "camera_frames": 80, "detections": 389, "reference_rows": 220, "valid_metric": 389, "bytes": 1041546, "elapsed_s": 9.8475312669907, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0668 10 / 41 keyframes
+Cache scene-0668 20 / 41 keyframes
+Cache scene-0668 30 / 41 keyframes
+Cache scene-0668 40 / 41 keyframes
+SHARD VERIFIED 127 / 257 {"scene": "scene-0668", "keyframes": 41, "camera_frames": 82, "detections": 539, "reference_rows": 365, "valid_metric": 539, "bytes": 1416281, "elapsed_s": 10.52743180799007, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0391 10 / 40 keyframes
+Cache scene-0391 20 / 40 keyframes
+Cache scene-0391 30 / 40 keyframes
+Cache scene-0391 40 / 40 keyframes
+SHARD VERIFIED 128 / 257 {"scene": "scene-0391", "keyframes": 40, "camera_frames": 80, "detections": 511, "reference_rows": 448, "valid_metric": 506, "bytes": 1363676, "elapsed_s": 10.211139858001843, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0397 10 / 40 keyframes
+Cache scene-0397 20 / 40 keyframes
+Cache scene-0397 30 / 40 keyframes
+Cache scene-0397 40 / 40 keyframes
+SHARD VERIFIED 129 / 257 {"scene": "scene-0397", "keyframes": 40, "camera_frames": 80, "detections": 772, "reference_rows": 729, "valid_metric": 771, "bytes": 2017198, "elapsed_s": 10.4948519890022, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0393 10 / 40 keyframes
+Cache scene-0393 20 / 40 keyframes
+Cache scene-0393 30 / 40 keyframes
+Cache scene-0393 40 / 40 keyframes
+SHARD VERIFIED 130 / 257 {"scene": "scene-0393", "keyframes": 40, "camera_frames": 80, "detections": 779, "reference_rows": 249, "valid_metric": 779, "bytes": 1937851, "elapsed_s": 9.97738782200031, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0305 10 / 40 keyframes
+Cache scene-0305 20 / 40 keyframes
+Cache scene-0305 30 / 40 keyframes
+Cache scene-0305 40 / 40 keyframes
+SHARD VERIFIED 131 / 257 {"scene": "scene-0305", "keyframes": 40, "camera_frames": 80, "detections": 670, "reference_rows": 253, "valid_metric": 670, "bytes": 1690517, "elapsed_s": 9.748417748996872, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0429 10 / 40 keyframes
+Cache scene-0429 20 / 40 keyframes
+Cache scene-0429 30 / 40 keyframes
+Cache scene-0429 40 / 40 keyframes
+SHARD VERIFIED 132 / 257 {"scene": "scene-0429", "keyframes": 40, "camera_frames": 80, "detections": 374, "reference_rows": 276, "valid_metric": 374, "bytes": 1019657, "elapsed_s": 9.810795419005444, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0678 10 / 41 keyframes
+Cache scene-0678 20 / 41 keyframes
+Cache scene-0678 30 / 41 keyframes
+Cache scene-0678 40 / 41 keyframes
+SHARD VERIFIED 133 / 257 {"scene": "scene-0678", "keyframes": 41, "camera_frames": 82, "detections": 887, "reference_rows": 348, "valid_metric": 887, "bytes": 2206704, "elapsed_s": 10.553686494997237, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0886 10 / 41 keyframes
+Cache scene-0886 20 / 41 keyframes
+Cache scene-0886 30 / 41 keyframes
+Cache scene-0886 40 / 41 keyframes
+SHARD VERIFIED 134 / 257 {"scene": "scene-0886", "keyframes": 41, "camera_frames": 82, "detections": 1423, "reference_rows": 558, "valid_metric": 1423, "bytes": 3478643, "elapsed_s": 10.557634475000668, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0301 10 / 40 keyframes
+Cache scene-0301 20 / 40 keyframes
+Cache scene-0301 30 / 40 keyframes
+Cache scene-0301 40 / 40 keyframes
+SHARD VERIFIED 135 / 257 {"scene": "scene-0301", "keyframes": 40, "camera_frames": 80, "detections": 870, "reference_rows": 306, "valid_metric": 866, "bytes": 2156755, "elapsed_s": 10.016568484003074, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0890 10 / 40 keyframes
+Cache scene-0890 20 / 40 keyframes
+Cache scene-0890 30 / 40 keyframes
+Cache scene-0890 40 / 40 keyframes
+SHARD VERIFIED 136 / 257 {"scene": "scene-0890", "keyframes": 40, "camera_frames": 80, "detections": 524, "reference_rows": 293, "valid_metric": 522, "bytes": 1365388, "elapsed_s": 10.212378345997422, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0403 10 / 41 keyframes
+Cache scene-0403 20 / 41 keyframes
+Cache scene-0403 30 / 41 keyframes
+Cache scene-0403 40 / 41 keyframes
+SHARD VERIFIED 137 / 257 {"scene": "scene-0403", "keyframes": 41, "camera_frames": 82, "detections": 217, "reference_rows": 149, "valid_metric": 217, "bytes": 637916, "elapsed_s": 9.697236254010932, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0034 10 / 39 keyframes
+Cache scene-0034 20 / 39 keyframes
+Cache scene-0034 30 / 39 keyframes
+SHARD VERIFIED 138 / 257 {"scene": "scene-0034", "keyframes": 39, "camera_frames": 78, "detections": 52, "reference_rows": 46, "valid_metric": 52, "bytes": 235416, "elapsed_s": 8.909724067998468, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0457 10 / 41 keyframes
+Cache scene-0457 20 / 41 keyframes
+Cache scene-0457 30 / 41 keyframes
+Cache scene-0457 40 / 41 keyframes
+SHARD VERIFIED 139 / 257 {"scene": "scene-0457", "keyframes": 41, "camera_frames": 82, "detections": 729, "reference_rows": 561, "valid_metric": 728, "bytes": 1891743, "elapsed_s": 11.115891117995488, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0871 10 / 41 keyframes
+Cache scene-0871 20 / 41 keyframes
+Cache scene-0871 30 / 41 keyframes
+Cache scene-0871 40 / 41 keyframes
+SHARD VERIFIED 140 / 257 {"scene": "scene-0871", "keyframes": 41, "camera_frames": 82, "detections": 405, "reference_rows": 410, "valid_metric": 405, "bytes": 1117868, "elapsed_s": 10.249035457003629, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0674 10 / 41 keyframes
+Cache scene-0674 20 / 41 keyframes
+Cache scene-0674 30 / 41 keyframes
+Cache scene-0674 40 / 41 keyframes
+SHARD VERIFIED 141 / 257 {"scene": "scene-0674", "keyframes": 41, "camera_frames": 82, "detections": 1060, "reference_rows": 562, "valid_metric": 1053, "bytes": 2641908, "elapsed_s": 10.586904746000073, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0869 10 / 41 keyframes
+Cache scene-0869 20 / 41 keyframes
+Cache scene-0869 30 / 41 keyframes
+Cache scene-0869 40 / 41 keyframes
+SHARD VERIFIED 142 / 257 {"scene": "scene-0869", "keyframes": 41, "camera_frames": 82, "detections": 1393, "reference_rows": 1350, "valid_metric": 1393, "bytes": 3563646, "elapsed_s": 11.298366969000199, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0413 10 / 41 keyframes
+Cache scene-0413 20 / 41 keyframes
+Cache scene-0413 30 / 41 keyframes
+Cache scene-0413 40 / 41 keyframes
+SHARD VERIFIED 143 / 257 {"scene": "scene-0413", "keyframes": 41, "camera_frames": 82, "detections": 87, "reference_rows": 60, "valid_metric": 87, "bytes": 323923, "elapsed_s": 9.66397787599999, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0461 10 / 41 keyframes
+Cache scene-0461 20 / 41 keyframes
+Cache scene-0461 30 / 41 keyframes
+Cache scene-0461 40 / 41 keyframes
+SHARD VERIFIED 144 / 257 {"scene": "scene-0461", "keyframes": 41, "camera_frames": 82, "detections": 669, "reference_rows": 356, "valid_metric": 665, "bytes": 1711220, "elapsed_s": 10.280603746999986, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0642 10 / 41 keyframes
+Cache scene-0642 20 / 41 keyframes
+Cache scene-0642 30 / 41 keyframes
+Cache scene-0642 40 / 41 keyframes
+SHARD VERIFIED 145 / 257 {"scene": "scene-0642", "keyframes": 41, "camera_frames": 82, "detections": 859, "reference_rows": 527, "valid_metric": 859, "bytes": 2178322, "elapsed_s": 10.505245601001661, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0681 10 / 40 keyframes
+Cache scene-0681 20 / 40 keyframes
+Cache scene-0681 30 / 40 keyframes
+Cache scene-0681 40 / 40 keyframes
+SHARD VERIFIED 146 / 257 {"scene": "scene-0681", "keyframes": 40, "camera_frames": 80, "detections": 319, "reference_rows": 378, "valid_metric": 319, "bytes": 911514, "elapsed_s": 9.711668100004317, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0687 10 / 41 keyframes
+Cache scene-0687 20 / 41 keyframes
+Cache scene-0687 30 / 41 keyframes
+Cache scene-0687 40 / 41 keyframes
+SHARD VERIFIED 147 / 257 {"scene": "scene-0687", "keyframes": 41, "camera_frames": 82, "detections": 498, "reference_rows": 710, "valid_metric": 498, "bytes": 1391537, "elapsed_s": 10.794162619000417, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0883 10 / 41 keyframes
+Cache scene-0883 20 / 41 keyframes
+Cache scene-0883 30 / 41 keyframes
+Cache scene-0883 40 / 41 keyframes
+SHARD VERIFIED 148 / 257 {"scene": "scene-0883", "keyframes": 41, "camera_frames": 82, "detections": 1227, "reference_rows": 1500, "valid_metric": 1224, "bytes": 3221855, "elapsed_s": 11.198005222991924, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0471 10 / 40 keyframes
+Cache scene-0471 20 / 40 keyframes
+Cache scene-0471 30 / 40 keyframes
+Cache scene-0471 40 / 40 keyframes
+SHARD VERIFIED 149 / 257 {"scene": "scene-0471", "keyframes": 40, "camera_frames": 80, "detections": 707, "reference_rows": 226, "valid_metric": 706, "bytes": 1767855, "elapsed_s": 9.95163935799792, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0026 10 / 39 keyframes
+Cache scene-0026 20 / 39 keyframes
+Cache scene-0026 30 / 39 keyframes
+SHARD VERIFIED 150 / 257 {"scene": "scene-0026", "keyframes": 39, "camera_frames": 78, "detections": 296, "reference_rows": 338, "valid_metric": 296, "bytes": 850533, "elapsed_s": 9.539648537000176, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0298 10 / 39 keyframes
+Cache scene-0298 20 / 39 keyframes
+Cache scene-0298 30 / 39 keyframes
+SHARD VERIFIED 151 / 257 {"scene": "scene-0298", "keyframes": 39, "camera_frames": 78, "detections": 436, "reference_rows": 386, "valid_metric": 436, "bytes": 1180889, "elapsed_s": 9.741781542004901, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0394 10 / 40 keyframes
+Cache scene-0394 20 / 40 keyframes
+Cache scene-0394 30 / 40 keyframes
+Cache scene-0394 40 / 40 keyframes
+SHARD VERIFIED 152 / 257 {"scene": "scene-0394", "keyframes": 40, "camera_frames": 80, "detections": 1066, "reference_rows": 608, "valid_metric": 1066, "bytes": 2663501, "elapsed_s": 10.654700054990826, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0212 10 / 40 keyframes
+Cache scene-0212 20 / 40 keyframes
+Cache scene-0212 30 / 40 keyframes
+Cache scene-0212 40 / 40 keyframes
+SHARD VERIFIED 153 / 257 {"scene": "scene-0212", "keyframes": 40, "camera_frames": 80, "detections": 920, "reference_rows": 515, "valid_metric": 919, "bytes": 2314858, "elapsed_s": 10.209548843005905, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0464 10 / 41 keyframes
+Cache scene-0464 20 / 41 keyframes
+Cache scene-0464 30 / 41 keyframes
+Cache scene-0464 40 / 41 keyframes
+SHARD VERIFIED 154 / 257 {"scene": "scene-0464", "keyframes": 41, "camera_frames": 82, "detections": 1030, "reference_rows": 722, "valid_metric": 1019, "bytes": 2609133, "elapsed_s": 10.342645183991408, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0407 10 / 40 keyframes
+Cache scene-0407 20 / 40 keyframes
+Cache scene-0407 30 / 40 keyframes
+Cache scene-0407 40 / 40 keyframes
+SHARD VERIFIED 155 / 257 {"scene": "scene-0407", "keyframes": 40, "camera_frames": 80, "detections": 252, "reference_rows": 190, "valid_metric": 247, "bytes": 723304, "elapsed_s": 9.710616930009564, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0406 10 / 40 keyframes
+Cache scene-0406 20 / 40 keyframes
+Cache scene-0406 30 / 40 keyframes
+Cache scene-0406 40 / 40 keyframes
+SHARD VERIFIED 156 / 257 {"scene": "scene-0406", "keyframes": 40, "camera_frames": 80, "detections": 287, "reference_rows": 122, "valid_metric": 278, "bytes": 788956, "elapsed_s": 9.373319153994089, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0649 10 / 41 keyframes
+Cache scene-0649 20 / 41 keyframes
+Cache scene-0649 30 / 41 keyframes
+Cache scene-0649 40 / 41 keyframes
+SHARD VERIFIED 157 / 257 {"scene": "scene-0649", "keyframes": 41, "camera_frames": 82, "detections": 253, "reference_rows": 35, "valid_metric": 253, "bytes": 698480, "elapsed_s": 9.600234594006906, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1017 10 / 40 keyframes
+Cache scene-1017 20 / 40 keyframes
+Cache scene-1017 30 / 40 keyframes
+Cache scene-1017 40 / 40 keyframes
+SHARD VERIFIED 158 / 257 {"scene": "scene-1017", "keyframes": 40, "camera_frames": 80, "detections": 350, "reference_rows": 391, "valid_metric": 349, "bytes": 986982, "elapsed_s": 10.17527483298909, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0513 10 / 40 keyframes
+Cache scene-0513 20 / 40 keyframes
+Cache scene-0513 30 / 40 keyframes
+Cache scene-0513 40 / 40 keyframes
+SHARD VERIFIED 159 / 257 {"scene": "scene-0513", "keyframes": 40, "camera_frames": 80, "detections": 461, "reference_rows": 221, "valid_metric": 461, "bytes": 1206381, "elapsed_s": 9.780767253992963, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0512 10 / 40 keyframes
+Cache scene-0512 20 / 40 keyframes
+Cache scene-0512 30 / 40 keyframes
+Cache scene-0512 40 / 40 keyframes
+SHARD VERIFIED 160 / 257 {"scene": "scene-0512", "keyframes": 40, "camera_frames": 80, "detections": 787, "reference_rows": 724, "valid_metric": 787, "bytes": 2053455, "elapsed_s": 10.400012188998517, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0899 10 / 40 keyframes
+Cache scene-0899 20 / 40 keyframes
+Cache scene-0899 30 / 40 keyframes
+Cache scene-0899 40 / 40 keyframes
+SHARD VERIFIED 161 / 257 {"scene": "scene-0899", "keyframes": 40, "camera_frames": 80, "detections": 822, "reference_rows": 484, "valid_metric": 822, "bytes": 2082681, "elapsed_s": 10.179775169992354, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0303 10 / 40 keyframes
+Cache scene-0303 20 / 40 keyframes
+Cache scene-0303 30 / 40 keyframes
+Cache scene-0303 40 / 40 keyframes
+SHARD VERIFIED 162 / 257 {"scene": "scene-0303", "keyframes": 40, "camera_frames": 80, "detections": 469, "reference_rows": 239, "valid_metric": 469, "bytes": 1229512, "elapsed_s": 9.646583078007097, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0425 10 / 41 keyframes
+Cache scene-0425 20 / 41 keyframes
+Cache scene-0425 30 / 41 keyframes
+Cache scene-0425 40 / 41 keyframes
+SHARD VERIFIED 163 / 257 {"scene": "scene-0425", "keyframes": 41, "camera_frames": 82, "detections": 185, "reference_rows": 112, "valid_metric": 185, "bytes": 557770, "elapsed_s": 9.81648241399671, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0458 10 / 41 keyframes
+Cache scene-0458 20 / 41 keyframes
+Cache scene-0458 30 / 41 keyframes
+Cache scene-0458 40 / 41 keyframes
+SHARD VERIFIED 164 / 257 {"scene": "scene-0458", "keyframes": 41, "camera_frames": 82, "detections": 886, "reference_rows": 494, "valid_metric": 883, "bytes": 2233527, "elapsed_s": 10.723026363004465, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0200 10 / 39 keyframes
+Cache scene-0200 20 / 39 keyframes
+Cache scene-0200 30 / 39 keyframes
+SHARD VERIFIED 165 / 257 {"scene": "scene-0200", "keyframes": 39, "camera_frames": 78, "detections": 1157, "reference_rows": 1007, "valid_metric": 1155, "bytes": 2949366, "elapsed_s": 10.742834329998004, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0652 10 / 41 keyframes
+Cache scene-0652 20 / 41 keyframes
+Cache scene-0652 30 / 41 keyframes
+Cache scene-0652 40 / 41 keyframes
+SHARD VERIFIED 166 / 257 {"scene": "scene-0652", "keyframes": 41, "camera_frames": 82, "detections": 258, "reference_rows": 244, "valid_metric": 258, "bytes": 749087, "elapsed_s": 10.146700480996515, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0683 10 / 40 keyframes
+Cache scene-0683 20 / 40 keyframes
+Cache scene-0683 30 / 40 keyframes
+Cache scene-0683 40 / 40 keyframes
+SHARD VERIFIED 167 / 257 {"scene": "scene-0683", "keyframes": 40, "camera_frames": 80, "detections": 508, "reference_rows": 371, "valid_metric": 508, "bytes": 1342890, "elapsed_s": 9.879284964001272, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0851 10 / 40 keyframes
+Cache scene-0851 20 / 40 keyframes
+Cache scene-0851 30 / 40 keyframes
+Cache scene-0851 40 / 40 keyframes
+SHARD VERIFIED 168 / 257 {"scene": "scene-0851", "keyframes": 40, "camera_frames": 80, "detections": 567, "reference_rows": 261, "valid_metric": 562, "bytes": 1458496, "elapsed_s": 9.851393705001101, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0203 10 / 40 keyframes
+Cache scene-0203 20 / 40 keyframes
+Cache scene-0203 30 / 40 keyframes
+Cache scene-0203 40 / 40 keyframes
+SHARD VERIFIED 169 / 257 {"scene": "scene-0203", "keyframes": 40, "camera_frames": 80, "detections": 1365, "reference_rows": 1230, "valid_metric": 1363, "bytes": 3474167, "elapsed_s": 10.632748203992378, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0028 10 / 40 keyframes
+Cache scene-0028 20 / 40 keyframes
+Cache scene-0028 30 / 40 keyframes
+Cache scene-0028 40 / 40 keyframes
+SHARD VERIFIED 170 / 257 {"scene": "scene-0028", "keyframes": 40, "camera_frames": 80, "detections": 439, "reference_rows": 436, "valid_metric": 439, "bytes": 1200910, "elapsed_s": 10.050357116997475, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0469 10 / 40 keyframes
+Cache scene-0469 20 / 40 keyframes
+Cache scene-0469 30 / 40 keyframes
+Cache scene-0469 40 / 40 keyframes
+SHARD VERIFIED 171 / 257 {"scene": "scene-0469", "keyframes": 40, "camera_frames": 80, "detections": 663, "reference_rows": 389, "valid_metric": 660, "bytes": 1700333, "elapsed_s": 9.911670540997875, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1025 10 / 40 keyframes
+Cache scene-1025 20 / 40 keyframes
+Cache scene-1025 30 / 40 keyframes
+Cache scene-1025 40 / 40 keyframes
+SHARD VERIFIED 172 / 257 {"scene": "scene-1025", "keyframes": 40, "camera_frames": 80, "detections": 227, "reference_rows": 240, "valid_metric": 227, "bytes": 675892, "elapsed_s": 9.58446706700488, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0856 10 / 41 keyframes
+Cache scene-0856 20 / 41 keyframes
+Cache scene-0856 30 / 41 keyframes
+Cache scene-0856 40 / 41 keyframes
+SHARD VERIFIED 173 / 257 {"scene": "scene-0856", "keyframes": 41, "camera_frames": 82, "detections": 191, "reference_rows": 301, "valid_metric": 191, "bytes": 610806, "elapsed_s": 9.746933577000163, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0032 10 / 40 keyframes
+Cache scene-0032 20 / 40 keyframes
+Cache scene-0032 30 / 40 keyframes
+Cache scene-0032 40 / 40 keyframes
+SHARD VERIFIED 174 / 257 {"scene": "scene-0032", "keyframes": 40, "camera_frames": 80, "detections": 100, "reference_rows": 20, "valid_metric": 98, "bytes": 342647, "elapsed_s": 9.359745348003344, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0291 10 / 39 keyframes
+Cache scene-0291 20 / 39 keyframes
+Cache scene-0291 30 / 39 keyframes
+SHARD VERIFIED 175 / 257 {"scene": "scene-0291", "keyframes": 39, "camera_frames": 78, "detections": 876, "reference_rows": 346, "valid_metric": 875, "bytes": 2174668, "elapsed_s": 9.91618732799543, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0478 10 / 40 keyframes
+Cache scene-0478 20 / 40 keyframes
+Cache scene-0478 30 / 40 keyframes
+Cache scene-0478 40 / 40 keyframes
+SHARD VERIFIED 176 / 257 {"scene": "scene-0478", "keyframes": 40, "camera_frames": 80, "detections": 795, "reference_rows": 702, "valid_metric": 795, "bytes": 2065180, "elapsed_s": 10.183710882003652, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0480 10 / 40 keyframes
+Cache scene-0480 20 / 40 keyframes
+Cache scene-0480 30 / 40 keyframes
+Cache scene-0480 40 / 40 keyframes
+SHARD VERIFIED 177 / 257 {"scene": "scene-0480", "keyframes": 40, "camera_frames": 80, "detections": 1931, "reference_rows": 967, "valid_metric": 1930, "bytes": 4715775, "elapsed_s": 11.195959350006888, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0863 10 / 41 keyframes
+Cache scene-0863 20 / 41 keyframes
+Cache scene-0863 30 / 41 keyframes
+Cache scene-0863 40 / 41 keyframes
+SHARD VERIFIED 178 / 257 {"scene": "scene-0863", "keyframes": 41, "camera_frames": 82, "detections": 194, "reference_rows": 247, "valid_metric": 192, "bytes": 605551, "elapsed_s": 9.844965784999658, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0213 10 / 39 keyframes
+Cache scene-0213 20 / 39 keyframes
+Cache scene-0213 30 / 39 keyframes
+SHARD VERIFIED 179 / 257 {"scene": "scene-0213", "keyframes": 39, "camera_frames": 78, "detections": 563, "reference_rows": 364, "valid_metric": 563, "bytes": 1466146, "elapsed_s": 9.814772011013702, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0292 10 / 40 keyframes
+Cache scene-0292 20 / 40 keyframes
+Cache scene-0292 30 / 40 keyframes
+Cache scene-0292 40 / 40 keyframes
+SHARD VERIFIED 180 / 257 {"scene": "scene-0292", "keyframes": 40, "camera_frames": 80, "detections": 588, "reference_rows": 281, "valid_metric": 586, "bytes": 1507919, "elapsed_s": 10.034498023000197, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0324 10 / 40 keyframes
+Cache scene-0324 20 / 40 keyframes
+Cache scene-0324 30 / 40 keyframes
+Cache scene-0324 40 / 40 keyframes
+SHARD VERIFIED 181 / 257 {"scene": "scene-0324", "keyframes": 40, "camera_frames": 80, "detections": 1532, "reference_rows": 813, "valid_metric": 1532, "bytes": 3771947, "elapsed_s": 11.177355217994773, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0864 10 / 41 keyframes
+Cache scene-0864 20 / 41 keyframes
+Cache scene-0864 30 / 41 keyframes
+Cache scene-0864 40 / 41 keyframes
+SHARD VERIFIED 182 / 257 {"scene": "scene-0864", "keyframes": 41, "camera_frames": 82, "detections": 180, "reference_rows": 243, "valid_metric": 180, "bytes": 572230, "elapsed_s": 9.864472966000903, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0422 10 / 40 keyframes
+Cache scene-0422 20 / 40 keyframes
+Cache scene-0422 30 / 40 keyframes
+Cache scene-0422 40 / 40 keyframes
+SHARD VERIFIED 183 / 257 {"scene": "scene-0422", "keyframes": 40, "camera_frames": 80, "detections": 671, "reference_rows": 444, "valid_metric": 671, "bytes": 1732029, "elapsed_s": 9.898905833004392, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0388 10 / 41 keyframes
+Cache scene-0388 20 / 41 keyframes
+Cache scene-0388 30 / 41 keyframes
+Cache scene-0388 40 / 41 keyframes
+SHARD VERIFIED 184 / 257 {"scene": "scene-0388", "keyframes": 41, "camera_frames": 82, "detections": 340, "reference_rows": 219, "valid_metric": 340, "bytes": 933021, "elapsed_s": 10.035823883998091, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0872 10 / 41 keyframes
+Cache scene-0872 20 / 41 keyframes
+Cache scene-0872 30 / 41 keyframes
+Cache scene-0872 40 / 41 keyframes
+SHARD VERIFIED 185 / 257 {"scene": "scene-0872", "keyframes": 41, "camera_frames": 82, "detections": 609, "reference_rows": 565, "valid_metric": 608, "bytes": 1615152, "elapsed_s": 10.376158708997536, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1011 10 / 40 keyframes
+Cache scene-1011 20 / 40 keyframes
+Cache scene-1011 30 / 40 keyframes
+Cache scene-1011 40 / 40 keyframes
+SHARD VERIFIED 186 / 257 {"scene": "scene-1011", "keyframes": 40, "camera_frames": 80, "detections": 40, "reference_rows": 29, "valid_metric": 40, "bytes": 207721, "elapsed_s": 9.328712782997172, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0306 10 / 40 keyframes
+Cache scene-0306 20 / 40 keyframes
+Cache scene-0306 30 / 40 keyframes
+Cache scene-0306 40 / 40 keyframes
+SHARD VERIFIED 187 / 257 {"scene": "scene-0306", "keyframes": 40, "camera_frames": 80, "detections": 736, "reference_rows": 581, "valid_metric": 734, "bytes": 1907736, "elapsed_s": 10.2830959540006, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0686 10 / 41 keyframes
+Cache scene-0686 20 / 41 keyframes
+Cache scene-0686 30 / 41 keyframes
+Cache scene-0686 40 / 41 keyframes
+SHARD VERIFIED 188 / 257 {"scene": "scene-0686", "keyframes": 41, "camera_frames": 82, "detections": 1186, "reference_rows": 1414, "valid_metric": 1186, "bytes": 3110669, "elapsed_s": 11.050841624004534, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0479 10 / 41 keyframes
+Cache scene-0479 20 / 41 keyframes
+Cache scene-0479 30 / 41 keyframes
+Cache scene-0479 40 / 41 keyframes
+SHARD VERIFIED 189 / 257 {"scene": "scene-0479", "keyframes": 41, "camera_frames": 82, "detections": 1172, "reference_rows": 857, "valid_metric": 1172, "bytes": 2958857, "elapsed_s": 10.955629718009732, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0400 10 / 40 keyframes
+Cache scene-0400 20 / 40 keyframes
+Cache scene-0400 30 / 40 keyframes
+Cache scene-0400 40 / 40 keyframes
+SHARD VERIFIED 190 / 257 {"scene": "scene-0400", "keyframes": 40, "camera_frames": 80, "detections": 722, "reference_rows": 518, "valid_metric": 716, "bytes": 1861567, "elapsed_s": 10.078931461001048, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0666 10 / 41 keyframes
+Cache scene-0666 20 / 41 keyframes
+Cache scene-0666 30 / 41 keyframes
+Cache scene-0666 40 / 41 keyframes
+SHARD VERIFIED 191 / 257 {"scene": "scene-0666", "keyframes": 41, "camera_frames": 82, "detections": 695, "reference_rows": 727, "valid_metric": 691, "bytes": 1845658, "elapsed_s": 10.583731851002085, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0433 10 / 41 keyframes
+Cache scene-0433 20 / 41 keyframes
+Cache scene-0433 30 / 41 keyframes
+Cache scene-0433 40 / 41 keyframes
+SHARD VERIFIED 192 / 257 {"scene": "scene-0433", "keyframes": 41, "camera_frames": 82, "detections": 18, "reference_rows": 23, "valid_metric": 18, "bytes": 159171, "elapsed_s": 9.269731110995053, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0849 10 / 40 keyframes
+Cache scene-0849 20 / 40 keyframes
+Cache scene-0849 30 / 40 keyframes
+Cache scene-0849 40 / 40 keyframes
+SHARD VERIFIED 193 / 257 {"scene": "scene-0849", "keyframes": 40, "camera_frames": 80, "detections": 156, "reference_rows": 139, "valid_metric": 155, "bytes": 494090, "elapsed_s": 9.582196479997947, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0499 10 / 40 keyframes
+Cache scene-0499 20 / 40 keyframes
+Cache scene-0499 30 / 40 keyframes
+Cache scene-0499 40 / 40 keyframes
+SHARD VERIFIED 194 / 257 {"scene": "scene-0499", "keyframes": 40, "camera_frames": 80, "detections": 691, "reference_rows": 368, "valid_metric": 689, "bytes": 1761110, "elapsed_s": 10.218586996998056, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0639 10 / 40 keyframes
+Cache scene-0639 20 / 40 keyframes
+Cache scene-0639 30 / 40 keyframes
+Cache scene-0639 40 / 40 keyframes
+SHARD VERIFIED 195 / 257 {"scene": "scene-0639", "keyframes": 40, "camera_frames": 80, "detections": 222, "reference_rows": 216, "valid_metric": 222, "bytes": 659589, "elapsed_s": 9.68314142699819, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0866 10 / 41 keyframes
+Cache scene-0866 20 / 41 keyframes
+Cache scene-0866 30 / 41 keyframes
+Cache scene-0866 40 / 41 keyframes
+SHARD VERIFIED 196 / 257 {"scene": "scene-0866", "keyframes": 41, "camera_frames": 82, "detections": 624, "reference_rows": 595, "valid_metric": 624, "bytes": 1659290, "elapsed_s": 10.36701729100605, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0884 10 / 40 keyframes
+Cache scene-0884 20 / 40 keyframes
+Cache scene-0884 30 / 40 keyframes
+Cache scene-0884 40 / 40 keyframes
+SHARD VERIFIED 197 / 257 {"scene": "scene-0884", "keyframes": 40, "camera_frames": 80, "detections": 661, "reference_rows": 353, "valid_metric": 661, "bytes": 1690558, "elapsed_s": 9.962678006995702, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0671 10 / 41 keyframes
+Cache scene-0671 20 / 41 keyframes
+Cache scene-0671 30 / 41 keyframes
+Cache scene-0671 40 / 41 keyframes
+SHARD VERIFIED 198 / 257 {"scene": "scene-0671", "keyframes": 41, "camera_frames": 82, "detections": 815, "reference_rows": 573, "valid_metric": 815, "bytes": 2090332, "elapsed_s": 10.172686756995972, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0509 10 / 40 keyframes
+Cache scene-0509 20 / 40 keyframes
+Cache scene-0509 30 / 40 keyframes
+Cache scene-0509 40 / 40 keyframes
+SHARD VERIFIED 199 / 257 {"scene": "scene-0509", "keyframes": 40, "camera_frames": 80, "detections": 527, "reference_rows": 404, "valid_metric": 523, "bytes": 1394445, "elapsed_s": 9.88646818100824, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0398 10 / 41 keyframes
+Cache scene-0398 20 / 41 keyframes
+Cache scene-0398 30 / 41 keyframes
+Cache scene-0398 40 / 41 keyframes
+SHARD VERIFIED 200 / 257 {"scene": "scene-0398", "keyframes": 41, "camera_frames": 82, "detections": 975, "reference_rows": 661, "valid_metric": 975, "bytes": 2466568, "elapsed_s": 10.728318408000632, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0031 10 / 40 keyframes
+Cache scene-0031 20 / 40 keyframes
+Cache scene-0031 30 / 40 keyframes
+Cache scene-0031 40 / 40 keyframes
+SHARD VERIFIED 201 / 257 {"scene": "scene-0031", "keyframes": 40, "camera_frames": 80, "detections": 254, "reference_rows": 135, "valid_metric": 254, "bytes": 716924, "elapsed_s": 9.511363236000761, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0468 10 / 41 keyframes
+Cache scene-0468 20 / 41 keyframes
+Cache scene-0468 30 / 41 keyframes
+Cache scene-0468 40 / 41 keyframes
+SHARD VERIFIED 202 / 257 {"scene": "scene-0468", "keyframes": 41, "camera_frames": 82, "detections": 332, "reference_rows": 105, "valid_metric": 332, "bytes": 891786, "elapsed_s": 9.747899624999263, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0895 10 / 41 keyframes
+Cache scene-0895 20 / 41 keyframes
+Cache scene-0895 30 / 41 keyframes
+Cache scene-0895 40 / 41 keyframes
+SHARD VERIFIED 203 / 257 {"scene": "scene-0895", "keyframes": 41, "camera_frames": 82, "detections": 555, "reference_rows": 346, "valid_metric": 555, "bytes": 1448477, "elapsed_s": 10.310329063999234, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0850 10 / 41 keyframes
+Cache scene-0850 20 / 41 keyframes
+Cache scene-0850 30 / 41 keyframes
+Cache scene-0850 40 / 41 keyframes
+SHARD VERIFIED 204 / 257 {"scene": "scene-0850", "keyframes": 41, "camera_frames": 82, "detections": 294, "reference_rows": 178, "valid_metric": 291, "bytes": 819431, "elapsed_s": 9.702143852991867, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0027 10 / 40 keyframes
+Cache scene-0027 20 / 40 keyframes
+Cache scene-0027 30 / 40 keyframes
+Cache scene-0027 40 / 40 keyframes
+SHARD VERIFIED 205 / 257 {"scene": "scene-0027", "keyframes": 40, "camera_frames": 80, "detections": 298, "reference_rows": 437, "valid_metric": 297, "bytes": 878477, "elapsed_s": 9.543890479995753, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0648 10 / 40 keyframes
+Cache scene-0648 20 / 40 keyframes
+Cache scene-0648 30 / 40 keyframes
+Cache scene-0648 40 / 40 keyframes
+SHARD VERIFIED 206 / 257 {"scene": "scene-0648", "keyframes": 40, "camera_frames": 80, "detections": 654, "reference_rows": 495, "valid_metric": 653, "bytes": 1703425, "elapsed_s": 10.12079298000026, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0439 10 / 41 keyframes
+Cache scene-0439 20 / 41 keyframes
+Cache scene-0439 30 / 41 keyframes
+Cache scene-0439 40 / 41 keyframes
+SHARD VERIFIED 207 / 257 {"scene": "scene-0439", "keyframes": 41, "camera_frames": 82, "detections": 237, "reference_rows": 168, "valid_metric": 237, "bytes": 688087, "elapsed_s": 9.989220565999858, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0644 10 / 40 keyframes
+Cache scene-0644 20 / 40 keyframes
+Cache scene-0644 30 / 40 keyframes
+Cache scene-0644 40 / 40 keyframes
+SHARD VERIFIED 208 / 257 {"scene": "scene-0644", "keyframes": 40, "camera_frames": 80, "detections": 546, "reference_rows": 283, "valid_metric": 542, "bytes": 1411283, "elapsed_s": 9.940366035007173, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0870 10 / 40 keyframes
+Cache scene-0870 20 / 40 keyframes
+Cache scene-0870 30 / 40 keyframes
+Cache scene-0870 40 / 40 keyframes
+SHARD VERIFIED 209 / 257 {"scene": "scene-0870", "keyframes": 40, "camera_frames": 80, "detections": 513, "reference_rows": 572, "valid_metric": 513, "bytes": 1394218, "elapsed_s": 10.284036044002278, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0673 10 / 40 keyframes
+Cache scene-0673 20 / 40 keyframes
+Cache scene-0673 30 / 40 keyframes
+Cache scene-0673 40 / 40 keyframes
+SHARD VERIFIED 210 / 257 {"scene": "scene-0673", "keyframes": 40, "camera_frames": 80, "detections": 374, "reference_rows": 339, "valid_metric": 363, "bytes": 1029633, "elapsed_s": 9.868137534998823, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0392 10 / 40 keyframes
+Cache scene-0392 20 / 40 keyframes
+Cache scene-0392 30 / 40 keyframes
+Cache scene-0392 40 / 40 keyframes
+SHARD VERIFIED 211 / 257 {"scene": "scene-0392", "keyframes": 40, "camera_frames": 80, "detections": 676, "reference_rows": 520, "valid_metric": 676, "bytes": 1757116, "elapsed_s": 10.123407524006325, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0424 10 / 41 keyframes
+Cache scene-0424 20 / 41 keyframes
+Cache scene-0424 30 / 41 keyframes
+Cache scene-0424 40 / 41 keyframes
+SHARD VERIFIED 212 / 257 {"scene": "scene-0424", "keyframes": 41, "camera_frames": 82, "detections": 285, "reference_rows": 221, "valid_metric": 285, "bytes": 807270, "elapsed_s": 10.040570073993877, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0517 10 / 40 keyframes
+Cache scene-0517 20 / 40 keyframes
+Cache scene-0517 30 / 40 keyframes
+Cache scene-0517 40 / 40 keyframes
+SHARD VERIFIED 213 / 257 {"scene": "scene-0517", "keyframes": 40, "camera_frames": 80, "detections": 751, "reference_rows": 357, "valid_metric": 750, "bytes": 1896899, "elapsed_s": 10.077102648996515, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0510 10 / 41 keyframes
+Cache scene-0510 20 / 41 keyframes
+Cache scene-0510 30 / 41 keyframes
+Cache scene-0510 40 / 41 keyframes
+SHARD VERIFIED 214 / 257 {"scene": "scene-0510", "keyframes": 41, "camera_frames": 82, "detections": 1560, "reference_rows": 906, "valid_metric": 1555, "bytes": 3859791, "elapsed_s": 11.077808806992834, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0426 10 / 41 keyframes
+Cache scene-0426 20 / 41 keyframes
+Cache scene-0426 30 / 41 keyframes
+Cache scene-0426 40 / 41 keyframes
+SHARD VERIFIED 215 / 257 {"scene": "scene-0426", "keyframes": 41, "camera_frames": 82, "detections": 256, "reference_rows": 248, "valid_metric": 254, "bytes": 745753, "elapsed_s": 10.133671453004354, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0467 10 / 40 keyframes
+Cache scene-0467 20 / 40 keyframes
+Cache scene-0467 30 / 40 keyframes
+Cache scene-0467 40 / 40 keyframes
+SHARD VERIFIED 216 / 257 {"scene": "scene-0467", "keyframes": 40, "camera_frames": 80, "detections": 292, "reference_rows": 117, "valid_metric": 287, "bytes": 799813, "elapsed_s": 9.607193030009512, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0286 10 / 40 keyframes
+Cache scene-0286 20 / 40 keyframes
+Cache scene-0286 30 / 40 keyframes
+Cache scene-0286 40 / 40 keyframes
+SHARD VERIFIED 217 / 257 {"scene": "scene-0286", "keyframes": 40, "camera_frames": 80, "detections": 971, "reference_rows": 655, "valid_metric": 971, "bytes": 2458931, "elapsed_s": 10.237099480989855, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0417 10 / 40 keyframes
+Cache scene-0417 20 / 40 keyframes
+Cache scene-0417 30 / 40 keyframes
+Cache scene-0417 40 / 40 keyframes
+SHARD VERIFIED 218 / 257 {"scene": "scene-0417", "keyframes": 40, "camera_frames": 80, "detections": 41, "reference_rows": 15, "valid_metric": 41, "bytes": 207033, "elapsed_s": 9.242455853993306, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0640 10 / 40 keyframes
+Cache scene-0640 20 / 40 keyframes
+Cache scene-0640 30 / 40 keyframes
+Cache scene-0640 40 / 40 keyframes
+SHARD VERIFIED 219 / 257 {"scene": "scene-0640", "keyframes": 40, "camera_frames": 80, "detections": 356, "reference_rows": 201, "valid_metric": 355, "bytes": 963803, "elapsed_s": 9.752817308995873, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0880 10 / 41 keyframes
+Cache scene-0880 20 / 41 keyframes
+Cache scene-0880 30 / 41 keyframes
+Cache scene-0880 40 / 41 keyframes
+SHARD VERIFIED 220 / 257 {"scene": "scene-0880", "keyframes": 41, "camera_frames": 82, "detections": 684, "reference_rows": 407, "valid_metric": 684, "bytes": 1757007, "elapsed_s": 10.399009243003093, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0304 10 / 39 keyframes
+Cache scene-0304 20 / 39 keyframes
+Cache scene-0304 30 / 39 keyframes
+SHARD VERIFIED 221 / 257 {"scene": "scene-0304", "keyframes": 39, "camera_frames": 78, "detections": 946, "reference_rows": 449, "valid_metric": 946, "bytes": 2361236, "elapsed_s": 9.829854520008666, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0651 10 / 41 keyframes
+Cache scene-0651 20 / 41 keyframes
+Cache scene-0651 30 / 41 keyframes
+Cache scene-0651 40 / 41 keyframes
+SHARD VERIFIED 222 / 257 {"scene": "scene-0651", "keyframes": 41, "camera_frames": 82, "detections": 601, "reference_rows": 409, "valid_metric": 601, "bytes": 1565868, "elapsed_s": 10.34318089298904, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0474 10 / 40 keyframes
+Cache scene-0474 20 / 40 keyframes
+Cache scene-0474 30 / 40 keyframes
+Cache scene-0474 40 / 40 keyframes
+SHARD VERIFIED 223 / 257 {"scene": "scene-0474", "keyframes": 40, "camera_frames": 80, "detections": 512, "reference_rows": 421, "valid_metric": 512, "bytes": 1363073, "elapsed_s": 10.006344587993226, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0862 10 / 40 keyframes
+Cache scene-0862 20 / 40 keyframes
+Cache scene-0862 30 / 40 keyframes
+Cache scene-0862 40 / 40 keyframes
+SHARD VERIFIED 224 / 257 {"scene": "scene-0862", "keyframes": 40, "camera_frames": 80, "detections": 258, "reference_rows": 304, "valid_metric": 257, "bytes": 760342, "elapsed_s": 9.762351878001937, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0323 10 / 40 keyframes
+Cache scene-0323 20 / 40 keyframes
+Cache scene-0323 30 / 40 keyframes
+Cache scene-0323 40 / 40 keyframes
+SHARD VERIFIED 225 / 257 {"scene": "scene-0323", "keyframes": 40, "camera_frames": 80, "detections": 1179, "reference_rows": 1610, "valid_metric": 1179, "bytes": 3129839, "elapsed_s": 11.12536822000402, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0020 10 / 39 keyframes
+Cache scene-0020 20 / 39 keyframes
+Cache scene-0020 30 / 39 keyframes
+SHARD VERIFIED 226 / 257 {"scene": "scene-0020", "keyframes": 39, "camera_frames": 78, "detections": 199, "reference_rows": 274, "valid_metric": 199, "bytes": 617158, "elapsed_s": 9.564636084003723, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0672 10 / 41 keyframes
+Cache scene-0672 20 / 41 keyframes
+Cache scene-0672 30 / 41 keyframes
+Cache scene-0672 40 / 41 keyframes
+SHARD VERIFIED 227 / 257 {"scene": "scene-0672", "keyframes": 41, "camera_frames": 82, "detections": 497, "reference_rows": 346, "valid_metric": 486, "bytes": 1314775, "elapsed_s": 9.958101588999853, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0669 10 / 41 keyframes
+Cache scene-0669 20 / 41 keyframes
+Cache scene-0669 30 / 41 keyframes
+Cache scene-0669 40 / 41 keyframes
+SHARD VERIFIED 228 / 257 {"scene": "scene-0669", "keyframes": 41, "camera_frames": 82, "detections": 861, "reference_rows": 561, "valid_metric": 859, "bytes": 2191148, "elapsed_s": 10.570801946989377, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1022 10 / 40 keyframes
+Cache scene-1022 20 / 40 keyframes
+Cache scene-1022 30 / 40 keyframes
+Cache scene-1022 40 / 40 keyframes
+SHARD VERIFIED 229 / 257 {"scene": "scene-1022", "keyframes": 40, "camera_frames": 80, "detections": 180, "reference_rows": 209, "valid_metric": 180, "bytes": 563690, "elapsed_s": 9.839977319003083, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0418 10 / 41 keyframes
+Cache scene-0418 20 / 41 keyframes
+Cache scene-0418 30 / 41 keyframes
+Cache scene-0418 40 / 41 keyframes
+SHARD VERIFIED 230 / 257 {"scene": "scene-0418", "keyframes": 41, "camera_frames": 82, "detections": 84, "reference_rows": 97, "valid_metric": 84, "bytes": 324102, "elapsed_s": 9.622414503013715, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0887 10 / 40 keyframes
+Cache scene-0887 20 / 40 keyframes
+Cache scene-0887 30 / 40 keyframes
+Cache scene-0887 40 / 40 keyframes
+SHARD VERIFIED 231 / 257 {"scene": "scene-0887", "keyframes": 40, "camera_frames": 80, "detections": 1922, "reference_rows": 801, "valid_metric": 1922, "bytes": 4665993, "elapsed_s": 10.62712278899562, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0423 10 / 41 keyframes
+Cache scene-0423 20 / 41 keyframes
+Cache scene-0423 30 / 41 keyframes
+Cache scene-0423 40 / 41 keyframes
+SHARD VERIFIED 232 / 257 {"scene": "scene-0423", "keyframes": 41, "camera_frames": 82, "detections": 954, "reference_rows": 815, "valid_metric": 954, "bytes": 2456906, "elapsed_s": 10.85707992198877, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0283 10 / 40 keyframes
+Cache scene-0283 20 / 40 keyframes
+Cache scene-0283 30 / 40 keyframes
+Cache scene-0283 40 / 40 keyframes
+SHARD VERIFIED 233 / 257 {"scene": "scene-0283", "keyframes": 40, "camera_frames": 80, "detections": 1151, "reference_rows": 668, "valid_metric": 1151, "bytes": 2875128, "elapsed_s": 10.836956633997033, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0888 10 / 40 keyframes
+Cache scene-0888 20 / 40 keyframes
+Cache scene-0888 30 / 40 keyframes
+Cache scene-0888 40 / 40 keyframes
+SHARD VERIFIED 234 / 257 {"scene": "scene-0888", "keyframes": 40, "camera_frames": 80, "detections": 1120, "reference_rows": 966, "valid_metric": 1120, "bytes": 2863983, "elapsed_s": 10.51867241000582, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0149 10 / 40 keyframes
+Cache scene-0149 20 / 40 keyframes
+Cache scene-0149 30 / 40 keyframes
+Cache scene-0149 40 / 40 keyframes
+SHARD VERIFIED 235 / 257 {"scene": "scene-0149", "keyframes": 40, "camera_frames": 80, "detections": 829, "reference_rows": 467, "valid_metric": 828, "bytes": 2097895, "elapsed_s": 10.289933535997989, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0506 10 / 40 keyframes
+Cache scene-0506 20 / 40 keyframes
+Cache scene-0506 30 / 40 keyframes
+Cache scene-0506 40 / 40 keyframes
+SHARD VERIFIED 236 / 257 {"scene": "scene-0506", "keyframes": 40, "camera_frames": 80, "detections": 976, "reference_rows": 456, "valid_metric": 974, "bytes": 2429556, "elapsed_s": 10.4088136270002, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0854 10 / 40 keyframes
+Cache scene-0854 20 / 40 keyframes
+Cache scene-0854 30 / 40 keyframes
+Cache scene-0854 40 / 40 keyframes
+SHARD VERIFIED 237 / 257 {"scene": "scene-0854", "keyframes": 40, "camera_frames": 80, "detections": 526, "reference_rows": 487, "valid_metric": 526, "bytes": 1409362, "elapsed_s": 9.81290538799658, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0860 10 / 41 keyframes
+Cache scene-0860 20 / 41 keyframes
+Cache scene-0860 30 / 41 keyframes
+Cache scene-0860 40 / 41 keyframes
+SHARD VERIFIED 238 / 257 {"scene": "scene-0860", "keyframes": 41, "camera_frames": 82, "detections": 285, "reference_rows": 289, "valid_metric": 285, "bytes": 823017, "elapsed_s": 10.1473989639926, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0297 10 / 39 keyframes
+Cache scene-0297 20 / 39 keyframes
+Cache scene-0297 30 / 39 keyframes
+SHARD VERIFIED 239 / 257 {"scene": "scene-0297", "keyframes": 39, "camera_frames": 78, "detections": 683, "reference_rows": 347, "valid_metric": 680, "bytes": 1736576, "elapsed_s": 10.082358395986375, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0894 10 / 40 keyframes
+Cache scene-0894 20 / 40 keyframes
+Cache scene-0894 30 / 40 keyframes
+Cache scene-0894 40 / 40 keyframes
+SHARD VERIFIED 240 / 257 {"scene": "scene-0894", "keyframes": 40, "camera_frames": 80, "detections": 928, "reference_rows": 629, "valid_metric": 928, "bytes": 2353323, "elapsed_s": 10.355442022002535, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1019 10 / 40 keyframes
+Cache scene-1019 20 / 40 keyframes
+Cache scene-1019 30 / 40 keyframes
+Cache scene-1019 40 / 40 keyframes
+SHARD VERIFIED 241 / 257 {"scene": "scene-1019", "keyframes": 40, "camera_frames": 80, "detections": 525, "reference_rows": 847, "valid_metric": 523, "bytes": 1476861, "elapsed_s": 10.688621654000599, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0667 10 / 40 keyframes
+Cache scene-0667 20 / 40 keyframes
+Cache scene-0667 30 / 40 keyframes
+Cache scene-0667 40 / 40 keyframes
+SHARD VERIFIED 242 / 257 {"scene": "scene-0667", "keyframes": 40, "camera_frames": 80, "detections": 928, "reference_rows": 860, "valid_metric": 925, "bytes": 2400456, "elapsed_s": 10.688237349007977, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0288 10 / 40 keyframes
+Cache scene-0288 20 / 40 keyframes
+Cache scene-0288 30 / 40 keyframes
+Cache scene-0288 40 / 40 keyframes
+SHARD VERIFIED 243 / 257 {"scene": "scene-0288", "keyframes": 40, "camera_frames": 80, "detections": 415, "reference_rows": 249, "valid_metric": 415, "bytes": 1108471, "elapsed_s": 9.9389245009952, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0410 10 / 40 keyframes
+Cache scene-0410 20 / 40 keyframes
+Cache scene-0410 30 / 40 keyframes
+Cache scene-0410 40 / 40 keyframes
+SHARD VERIFIED 244 / 257 {"scene": "scene-0410", "keyframes": 40, "camera_frames": 80, "detections": 77, "reference_rows": 52, "valid_metric": 77, "bytes": 296763, "elapsed_s": 9.371796993000316, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0207 10 / 40 keyframes
+Cache scene-0207 20 / 40 keyframes
+Cache scene-0207 30 / 40 keyframes
+Cache scene-0207 40 / 40 keyframes
+SHARD VERIFIED 245 / 257 {"scene": "scene-0207", "keyframes": 40, "camera_frames": 80, "detections": 433, "reference_rows": 250, "valid_metric": 433, "bytes": 1148423, "elapsed_s": 9.873029690003023, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0302 10 / 40 keyframes
+Cache scene-0302 20 / 40 keyframes
+Cache scene-0302 30 / 40 keyframes
+Cache scene-0302 40 / 40 keyframes
+SHARD VERIFIED 246 / 257 {"scene": "scene-0302", "keyframes": 40, "camera_frames": 80, "detections": 1878, "reference_rows": 974, "valid_metric": 1878, "bytes": 4597930, "elapsed_s": 11.424614963994827, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0427 10 / 41 keyframes
+Cache scene-0427 20 / 41 keyframes
+Cache scene-0427 30 / 41 keyframes
+Cache scene-0427 40 / 41 keyframes
+SHARD VERIFIED 247 / 257 {"scene": "scene-0427", "keyframes": 41, "camera_frames": 82, "detections": 875, "reference_rows": 465, "valid_metric": 875, "bytes": 2202666, "elapsed_s": 10.553594312004861, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0500 10 / 40 keyframes
+Cache scene-0500 20 / 40 keyframes
+Cache scene-0500 30 / 40 keyframes
+Cache scene-0500 40 / 40 keyframes
+SHARD VERIFIED 248 / 257 {"scene": "scene-0500", "keyframes": 40, "camera_frames": 80, "detections": 1047, "reference_rows": 682, "valid_metric": 1047, "bytes": 2638584, "elapsed_s": 10.940764642989961, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0389 10 / 40 keyframes
+Cache scene-0389 20 / 40 keyframes
+Cache scene-0389 30 / 40 keyframes
+Cache scene-0389 40 / 40 keyframes
+SHARD VERIFIED 249 / 257 {"scene": "scene-0389", "keyframes": 40, "camera_frames": 80, "detections": 1134, "reference_rows": 557, "valid_metric": 1134, "bytes": 2807928, "elapsed_s": 10.434427715008496, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0472 10 / 40 keyframes
+Cache scene-0472 20 / 40 keyframes
+Cache scene-0472 30 / 40 keyframes
+Cache scene-0472 40 / 40 keyframes
+SHARD VERIFIED 250 / 257 {"scene": "scene-0472", "keyframes": 40, "camera_frames": 80, "detections": 564, "reference_rows": 253, "valid_metric": 564, "bytes": 1447831, "elapsed_s": 9.81555656400451, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0041 10 / 40 keyframes
+Cache scene-0041 20 / 40 keyframes
+Cache scene-0041 30 / 40 keyframes
+Cache scene-0041 40 / 40 keyframes
+SHARD VERIFIED 251 / 257 {"scene": "scene-0041", "keyframes": 40, "camera_frames": 80, "detections": 264, "reference_rows": 154, "valid_metric": 264, "bytes": 743156, "elapsed_s": 9.43622853999841, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0202 10 / 39 keyframes
+Cache scene-0202 20 / 39 keyframes
+Cache scene-0202 30 / 39 keyframes
+SHARD VERIFIED 252 / 257 {"scene": "scene-0202", "keyframes": 39, "camera_frames": 78, "detections": 747, "reference_rows": 307, "valid_metric": 743, "bytes": 1876769, "elapsed_s": 9.872341152993613, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0641 10 / 40 keyframes
+Cache scene-0641 20 / 40 keyframes
+Cache scene-0641 30 / 40 keyframes
+Cache scene-0641 40 / 40 keyframes
+SHARD VERIFIED 253 / 257 {"scene": "scene-0641", "keyframes": 40, "camera_frames": 80, "detections": 840, "reference_rows": 523, "valid_metric": 840, "bytes": 2131946, "elapsed_s": 10.310186176997377, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-1020 10 / 40 keyframes
+Cache scene-1020 20 / 40 keyframes
+Cache scene-1020 30 / 40 keyframes
+Cache scene-1020 40 / 40 keyframes
+SHARD VERIFIED 254 / 257 {"scene": "scene-1020", "keyframes": 40, "camera_frames": 80, "detections": 126, "reference_rows": 52, "valid_metric": 125, "bytes": 407877, "elapsed_s": 9.661741754011018, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0901 10 / 41 keyframes
+Cache scene-0901 20 / 41 keyframes
+Cache scene-0901 30 / 41 keyframes
+Cache scene-0901 40 / 41 keyframes
+SHARD VERIFIED 255 / 257 {"scene": "scene-0901", "keyframes": 41, "camera_frames": 82, "detections": 1493, "reference_rows": 1577, "valid_metric": 1493, "bytes": 3838245, "elapsed_s": 11.657391610991908, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0847 10 / 40 keyframes
+Cache scene-0847 20 / 40 keyframes
+Cache scene-0847 30 / 40 keyframes
+Cache scene-0847 40 / 40 keyframes
+SHARD VERIFIED 256 / 257 {"scene": "scene-0847", "keyframes": 40, "camera_frames": 80, "detections": 85, "reference_rows": 18, "valid_metric": 85, "bytes": 308374, "elapsed_s": 9.230245138009195, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0507 10 / 41 keyframes
+Cache scene-0507 20 / 41 keyframes
+Cache scene-0507 30 / 41 keyframes
+Cache scene-0507 40 / 41 keyframes
+SHARD VERIFIED 257 / 257 {"scene": "scene-0507", "keyframes": 41, "camera_frames": 82, "detections": 703, "reference_rows": 522, "valid_metric": 700, "bytes": 1821765, "elapsed_s": 10.56734161399072, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+CACHE COMPLETE {"keyframes": 10348, "camera_frames": 20696, "detections": 156744, "reference_rows": 111178, "valid_metric": 156440, "bytes": 408667400, "elapsed_s": 2605.6708984069555, "cohort": "train", "scenes": 257, "peak_torch_allocated_bytes": 622692352, "wall_s": 2585.745999573992}
+Loading frozen models and nuScenes metadata
+xFormers not available
+xFormers not available
+Cache scene-0586 10 / 41 keyframes
+Cache scene-0586 20 / 41 keyframes
+Cache scene-0586 30 / 41 keyframes
+Cache scene-0586 40 / 41 keyframes
+SHARD VERIFIED 1 / 55 {"scene": "scene-0586", "keyframes": 41, "camera_frames": 82, "detections": 389, "reference_rows": 343, "valid_metric": 387, "bytes": 1069171, "elapsed_s": 10.608169237995753, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0263 10 / 40 keyframes
+Cache scene-0263 20 / 40 keyframes
+Cache scene-0263 30 / 40 keyframes
+Cache scene-0263 40 / 40 keyframes
+SHARD VERIFIED 2 / 55 {"scene": "scene-0263", "keyframes": 40, "camera_frames": 80, "detections": 580, "reference_rows": 429, "valid_metric": 578, "bytes": 1520564, "elapsed_s": 10.048633183003403, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0789 10 / 40 keyframes
+Cache scene-0789 20 / 40 keyframes
+Cache scene-0789 30 / 40 keyframes
+Cache scene-0789 40 / 40 keyframes
+SHARD VERIFIED 3 / 55 {"scene": "scene-0789", "keyframes": 40, "camera_frames": 80, "detections": 329, "reference_rows": 298, "valid_metric": 321, "bytes": 919679, "elapsed_s": 9.694563076991471, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0262 10 / 40 keyframes
+Cache scene-0262 20 / 40 keyframes
+Cache scene-0262 30 / 40 keyframes
+Cache scene-0262 40 / 40 keyframes
+SHARD VERIFIED 4 / 55 {"scene": "scene-0262", "keyframes": 40, "camera_frames": 80, "detections": 475, "reference_rows": 395, "valid_metric": 475, "bytes": 1274003, "elapsed_s": 9.77662902000884, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0588 10 / 40 keyframes
+Cache scene-0588 20 / 40 keyframes
+Cache scene-0588 30 / 40 keyframes
+Cache scene-0588 40 / 40 keyframes
+SHARD VERIFIED 5 / 55 {"scene": "scene-0588", "keyframes": 40, "camera_frames": 80, "detections": 600, "reference_rows": 428, "valid_metric": 599, "bytes": 1565790, "elapsed_s": 10.089646369000548, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0538 10 / 41 keyframes
+Cache scene-0538 20 / 41 keyframes
+Cache scene-0538 30 / 41 keyframes
+Cache scene-0538 40 / 41 keyframes
+SHARD VERIFIED 6 / 55 {"scene": "scene-0538", "keyframes": 41, "camera_frames": 82, "detections": 1398, "reference_rows": 1376, "valid_metric": 1393, "bytes": 3585290, "elapsed_s": 11.16773914800433, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0787 10 / 40 keyframes
+Cache scene-0787 20 / 40 keyframes
+Cache scene-0787 30 / 40 keyframes
+Cache scene-0787 40 / 40 keyframes
+SHARD VERIFIED 7 / 55 {"scene": "scene-0787", "keyframes": 40, "camera_frames": 80, "detections": 207, "reference_rows": 177, "valid_metric": 206, "bytes": 618321, "elapsed_s": 9.55671338699176, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0790 10 / 40 keyframes
+Cache scene-0790 20 / 40 keyframes
+Cache scene-0790 30 / 40 keyframes
+Cache scene-0790 40 / 40 keyframes
+SHARD VERIFIED 8 / 55 {"scene": "scene-0790", "keyframes": 40, "camera_frames": 80, "detections": 324, "reference_rows": 347, "valid_metric": 322, "bytes": 918816, "elapsed_s": 10.11590407800395, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0542 10 / 40 keyframes
+Cache scene-0542 20 / 40 keyframes
+Cache scene-0542 30 / 40 keyframes
+Cache scene-0542 40 / 40 keyframes
+SHARD VERIFIED 9 / 55 {"scene": "scene-0542", "keyframes": 40, "camera_frames": 80, "detections": 477, "reference_rows": 204, "valid_metric": 477, "bytes": 1240682, "elapsed_s": 9.821350077996613, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0259 10 / 40 keyframes
+Cache scene-0259 20 / 40 keyframes
+Cache scene-0259 30 / 40 keyframes
+Cache scene-0259 40 / 40 keyframes
+SHARD VERIFIED 10 / 55 {"scene": "scene-0259", "keyframes": 40, "camera_frames": 80, "detections": 1033, "reference_rows": 877, "valid_metric": 1033, "bytes": 2645204, "elapsed_s": 10.70256389399583, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0599 10 / 40 keyframes
+Cache scene-0599 20 / 40 keyframes
+Cache scene-0599 30 / 40 keyframes
+Cache scene-0599 40 / 40 keyframes
+SHARD VERIFIED 11 / 55 {"scene": "scene-0599", "keyframes": 40, "camera_frames": 80, "detections": 239, "reference_rows": 154, "valid_metric": 239, "bytes": 687590, "elapsed_s": 9.654393409000477, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0539 10 / 41 keyframes
+Cache scene-0539 20 / 41 keyframes
+Cache scene-0539 30 / 41 keyframes
+Cache scene-0539 40 / 41 keyframes
+SHARD VERIFIED 12 / 55 {"scene": "scene-0539", "keyframes": 41, "camera_frames": 82, "detections": 850, "reference_rows": 605, "valid_metric": 850, "bytes": 2174682, "elapsed_s": 10.71922610400361, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0791 10 / 40 keyframes
+Cache scene-0791 20 / 40 keyframes
+Cache scene-0791 30 / 40 keyframes
+Cache scene-0791 40 / 40 keyframes
+SHARD VERIFIED 13 / 55 {"scene": "scene-0791", "keyframes": 40, "camera_frames": 80, "detections": 212, "reference_rows": 198, "valid_metric": 212, "bytes": 633522, "elapsed_s": 9.600293245006469, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0546 10 / 41 keyframes
+Cache scene-0546 20 / 41 keyframes
+Cache scene-0546 30 / 41 keyframes
+Cache scene-0546 40 / 41 keyframes
+SHARD VERIFIED 14 / 55 {"scene": "scene-0546", "keyframes": 41, "camera_frames": 82, "detections": 1015, "reference_rows": 726, "valid_metric": 1013, "bytes": 2573150, "elapsed_s": 10.932290349999676, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0256 10 / 39 keyframes
+Cache scene-0256 20 / 39 keyframes
+Cache scene-0256 30 / 39 keyframes
+SHARD VERIFIED 15 / 55 {"scene": "scene-0256", "keyframes": 39, "camera_frames": 78, "detections": 358, "reference_rows": 163, "valid_metric": 358, "bytes": 956420, "elapsed_s": 9.477436250002938, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0596 10 / 41 keyframes
+Cache scene-0596 20 / 41 keyframes
+Cache scene-0596 30 / 41 keyframes
+Cache scene-0596 40 / 41 keyframes
+SHARD VERIFIED 16 / 55 {"scene": "scene-0596", "keyframes": 41, "camera_frames": 82, "detections": 853, "reference_rows": 594, "valid_metric": 853, "bytes": 2181336, "elapsed_s": 10.49536496300425, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0590 10 / 40 keyframes
+Cache scene-0590 20 / 40 keyframes
+Cache scene-0590 30 / 40 keyframes
+Cache scene-0590 40 / 40 keyframes
+SHARD VERIFIED 17 / 55 {"scene": "scene-0590", "keyframes": 40, "camera_frames": 80, "detections": 450, "reference_rows": 209, "valid_metric": 449, "bytes": 1179255, "elapsed_s": 9.891514104005182, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0591 10 / 41 keyframes
+Cache scene-0591 20 / 41 keyframes
+Cache scene-0591 30 / 41 keyframes
+Cache scene-0591 40 / 41 keyframes
+SHARD VERIFIED 18 / 55 {"scene": "scene-0591", "keyframes": 41, "camera_frames": 82, "detections": 514, "reference_rows": 267, "valid_metric": 514, "bytes": 1338410, "elapsed_s": 10.202706354990369, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0600 10 / 41 keyframes
+Cache scene-0600 20 / 41 keyframes
+Cache scene-0600 30 / 41 keyframes
+Cache scene-0600 40 / 41 keyframes
+SHARD VERIFIED 19 / 55 {"scene": "scene-0600", "keyframes": 41, "camera_frames": 82, "detections": 522, "reference_rows": 373, "valid_metric": 521, "bytes": 1380892, "elapsed_s": 9.984929038007976, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0261 10 / 40 keyframes
+Cache scene-0261 20 / 40 keyframes
+Cache scene-0261 30 / 40 keyframes
+Cache scene-0261 40 / 40 keyframes
+SHARD VERIFIED 20 / 55 {"scene": "scene-0261", "keyframes": 40, "camera_frames": 80, "detections": 534, "reference_rows": 250, "valid_metric": 533, "bytes": 1379572, "elapsed_s": 9.915907775997766, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0535 10 / 41 keyframes
+Cache scene-0535 20 / 41 keyframes
+Cache scene-0535 30 / 41 keyframes
+Cache scene-0535 40 / 41 keyframes
+SHARD VERIFIED 21 / 55 {"scene": "scene-0535", "keyframes": 41, "camera_frames": 82, "detections": 285, "reference_rows": 117, "valid_metric": 285, "bytes": 787100, "elapsed_s": 9.849112338997656, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0254 10 / 40 keyframes
+Cache scene-0254 20 / 40 keyframes
+Cache scene-0254 30 / 40 keyframes
+Cache scene-0254 40 / 40 keyframes
+SHARD VERIFIED 22 / 55 {"scene": "scene-0254", "keyframes": 40, "camera_frames": 80, "detections": 962, "reference_rows": 342, "valid_metric": 952, "bytes": 2376411, "elapsed_s": 9.964222377006081, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0525 10 / 40 keyframes
+Cache scene-0525 20 / 40 keyframes
+Cache scene-0525 30 / 40 keyframes
+Cache scene-0525 40 / 40 keyframes
+SHARD VERIFIED 23 / 55 {"scene": "scene-0525", "keyframes": 40, "camera_frames": 80, "detections": 1721, "reference_rows": 1468, "valid_metric": 1721, "bytes": 4339142, "elapsed_s": 11.38553521099675, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0534 10 / 41 keyframes
+Cache scene-0534 20 / 41 keyframes
+Cache scene-0534 30 / 41 keyframes
+Cache scene-0534 40 / 41 keyframes
+SHARD VERIFIED 24 / 55 {"scene": "scene-0534", "keyframes": 41, "camera_frames": 82, "detections": 450, "reference_rows": 414, "valid_metric": 450, "bytes": 1220539, "elapsed_s": 10.342314155001077, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0543 10 / 40 keyframes
+Cache scene-0543 20 / 40 keyframes
+Cache scene-0543 30 / 40 keyframes
+Cache scene-0543 40 / 40 keyframes
+SHARD VERIFIED 25 / 55 {"scene": "scene-0543", "keyframes": 40, "camera_frames": 80, "detections": 1032, "reference_rows": 594, "valid_metric": 1032, "bytes": 2584165, "elapsed_s": 10.175201830003061, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0528 10 / 40 keyframes
+Cache scene-0528 20 / 40 keyframes
+Cache scene-0528 30 / 40 keyframes
+Cache scene-0528 40 / 40 keyframes
+SHARD VERIFIED 26 / 55 {"scene": "scene-0528", "keyframes": 40, "camera_frames": 80, "detections": 583, "reference_rows": 376, "valid_metric": 581, "bytes": 1515021, "elapsed_s": 9.845611387005192, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0595 10 / 41 keyframes
+Cache scene-0595 20 / 41 keyframes
+Cache scene-0595 30 / 41 keyframes
+Cache scene-0595 40 / 41 keyframes
+SHARD VERIFIED 27 / 55 {"scene": "scene-0595", "keyframes": 41, "camera_frames": 82, "detections": 415, "reference_rows": 382, "valid_metric": 415, "bytes": 1136979, "elapsed_s": 10.216354434000095, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0593 10 / 40 keyframes
+Cache scene-0593 20 / 40 keyframes
+Cache scene-0593 30 / 40 keyframes
+Cache scene-0593 40 / 40 keyframes
+SHARD VERIFIED 28 / 55 {"scene": "scene-0593", "keyframes": 40, "camera_frames": 80, "detections": 342, "reference_rows": 211, "valid_metric": 342, "bytes": 933877, "elapsed_s": 9.906592801009538, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0258 10 / 40 keyframes
+Cache scene-0258 20 / 40 keyframes
+Cache scene-0258 30 / 40 keyframes
+Cache scene-0258 40 / 40 keyframes
+SHARD VERIFIED 29 / 55 {"scene": "scene-0258", "keyframes": 40, "camera_frames": 80, "detections": 853, "reference_rows": 313, "valid_metric": 852, "bytes": 2118214, "elapsed_s": 9.991604266993818, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0544 10 / 41 keyframes
+Cache scene-0544 20 / 41 keyframes
+Cache scene-0544 30 / 41 keyframes
+Cache scene-0544 40 / 41 keyframes
+SHARD VERIFIED 30 / 55 {"scene": "scene-0544", "keyframes": 41, "camera_frames": 82, "detections": 1061, "reference_rows": 622, "valid_metric": 1061, "bytes": 2658270, "elapsed_s": 10.739299902008497, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0594 10 / 40 keyframes
+Cache scene-0594 20 / 40 keyframes
+Cache scene-0594 30 / 40 keyframes
+Cache scene-0594 40 / 40 keyframes
+SHARD VERIFIED 31 / 55 {"scene": "scene-0594", "keyframes": 40, "camera_frames": 80, "detections": 368, "reference_rows": 271, "valid_metric": 368, "bytes": 1004734, "elapsed_s": 9.752427786996122, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0530 10 / 41 keyframes
+Cache scene-0530 20 / 41 keyframes
+Cache scene-0530 30 / 41 keyframes
+Cache scene-0530 40 / 41 keyframes
+SHARD VERIFIED 32 / 55 {"scene": "scene-0530", "keyframes": 41, "camera_frames": 82, "detections": 670, "reference_rows": 564, "valid_metric": 670, "bytes": 1752489, "elapsed_s": 10.237642502004746, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0260 10 / 40 keyframes
+Cache scene-0260 20 / 40 keyframes
+Cache scene-0260 30 / 40 keyframes
+Cache scene-0260 40 / 40 keyframes
+SHARD VERIFIED 33 / 55 {"scene": "scene-0260", "keyframes": 40, "camera_frames": 80, "detections": 856, "reference_rows": 671, "valid_metric": 854, "bytes": 2197727, "elapsed_s": 10.33999087700795, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0584 10 / 40 keyframes
+Cache scene-0584 20 / 40 keyframes
+Cache scene-0584 30 / 40 keyframes
+Cache scene-0584 40 / 40 keyframes
+SHARD VERIFIED 34 / 55 {"scene": "scene-0584", "keyframes": 40, "camera_frames": 80, "detections": 1095, "reference_rows": 747, "valid_metric": 1095, "bytes": 2761295, "elapsed_s": 10.811167091000243, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0587 10 / 41 keyframes
+Cache scene-0587 20 / 41 keyframes
+Cache scene-0587 30 / 41 keyframes
+Cache scene-0587 40 / 41 keyframes
+SHARD VERIFIED 35 / 55 {"scene": "scene-0587", "keyframes": 41, "camera_frames": 82, "detections": 545, "reference_rows": 604, "valid_metric": 545, "bytes": 1478178, "elapsed_s": 10.181235842013848, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0537 10 / 41 keyframes
+Cache scene-0537 20 / 41 keyframes
+Cache scene-0537 30 / 41 keyframes
+Cache scene-0537 40 / 41 keyframes
+SHARD VERIFIED 36 / 55 {"scene": "scene-0537", "keyframes": 41, "camera_frames": 82, "detections": 700, "reference_rows": 330, "valid_metric": 699, "bytes": 1775877, "elapsed_s": 10.352367155006505, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0533 10 / 40 keyframes
+Cache scene-0533 20 / 40 keyframes
+Cache scene-0533 30 / 40 keyframes
+Cache scene-0533 40 / 40 keyframes
+SHARD VERIFIED 37 / 55 {"scene": "scene-0533", "keyframes": 40, "camera_frames": 80, "detections": 781, "reference_rows": 737, "valid_metric": 780, "bytes": 2037749, "elapsed_s": 10.3642424330028, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0585 10 / 41 keyframes
+Cache scene-0585 20 / 41 keyframes
+Cache scene-0585 30 / 41 keyframes
+Cache scene-0585 40 / 41 keyframes
+SHARD VERIFIED 38 / 55 {"scene": "scene-0585", "keyframes": 41, "camera_frames": 82, "detections": 482, "reference_rows": 258, "valid_metric": 482, "bytes": 1265588, "elapsed_s": 10.366548446996603, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0532 10 / 40 keyframes
+Cache scene-0532 20 / 40 keyframes
+Cache scene-0532 30 / 40 keyframes
+Cache scene-0532 40 / 40 keyframes
+SHARD VERIFIED 39 / 55 {"scene": "scene-0532", "keyframes": 40, "camera_frames": 80, "detections": 490, "reference_rows": 392, "valid_metric": 490, "bytes": 1307675, "elapsed_s": 9.860270584002137, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0786 10 / 40 keyframes
+Cache scene-0786 20 / 40 keyframes
+Cache scene-0786 30 / 40 keyframes
+Cache scene-0786 40 / 40 keyframes
+SHARD VERIFIED 40 / 55 {"scene": "scene-0786", "keyframes": 40, "camera_frames": 80, "detections": 172, "reference_rows": 169, "valid_metric": 172, "bytes": 536743, "elapsed_s": 9.776105319993803, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0592 10 / 41 keyframes
+Cache scene-0592 20 / 41 keyframes
+Cache scene-0592 30 / 41 keyframes
+Cache scene-0592 40 / 41 keyframes
+SHARD VERIFIED 41 / 55 {"scene": "scene-0592", "keyframes": 41, "camera_frames": 82, "detections": 829, "reference_rows": 493, "valid_metric": 828, "bytes": 2105879, "elapsed_s": 10.448847129999194, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0255 10 / 40 keyframes
+Cache scene-0255 20 / 40 keyframes
+Cache scene-0255 30 / 40 keyframes
+Cache scene-0255 40 / 40 keyframes
+SHARD VERIFIED 42 / 55 {"scene": "scene-0255", "keyframes": 40, "camera_frames": 80, "detections": 442, "reference_rows": 316, "valid_metric": 442, "bytes": 1183457, "elapsed_s": 10.583133246997022, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0589 10 / 41 keyframes
+Cache scene-0589 20 / 41 keyframes
+Cache scene-0589 30 / 41 keyframes
+Cache scene-0589 40 / 41 keyframes
+SHARD VERIFIED 43 / 55 {"scene": "scene-0589", "keyframes": 41, "camera_frames": 82, "detections": 320, "reference_rows": 160, "valid_metric": 320, "bytes": 876104, "elapsed_s": 9.923425373999635, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0792 10 / 40 keyframes
+Cache scene-0792 20 / 40 keyframes
+Cache scene-0792 30 / 40 keyframes
+Cache scene-0792 40 / 40 keyframes
+SHARD VERIFIED 44 / 55 {"scene": "scene-0792", "keyframes": 40, "camera_frames": 80, "detections": 464, "reference_rows": 290, "valid_metric": 455, "bytes": 1226872, "elapsed_s": 9.792959995000274, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0264 10 / 40 keyframes
+Cache scene-0264 20 / 40 keyframes
+Cache scene-0264 30 / 40 keyframes
+Cache scene-0264 40 / 40 keyframes
+SHARD VERIFIED 45 / 55 {"scene": "scene-0264", "keyframes": 40, "camera_frames": 80, "detections": 1137, "reference_rows": 835, "valid_metric": 1131, "bytes": 2874324, "elapsed_s": 10.585585684995749, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0257 10 / 40 keyframes
+Cache scene-0257 20 / 40 keyframes
+Cache scene-0257 30 / 40 keyframes
+Cache scene-0257 40 / 40 keyframes
+SHARD VERIFIED 46 / 55 {"scene": "scene-0257", "keyframes": 40, "camera_frames": 80, "detections": 276, "reference_rows": 136, "valid_metric": 276, "bytes": 767694, "elapsed_s": 10.010946473004878, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0598 10 / 41 keyframes
+Cache scene-0598 20 / 41 keyframes
+Cache scene-0598 30 / 41 keyframes
+Cache scene-0598 40 / 41 keyframes
+SHARD VERIFIED 47 / 55 {"scene": "scene-0598", "keyframes": 41, "camera_frames": 82, "detections": 326, "reference_rows": 217, "valid_metric": 326, "bytes": 900954, "elapsed_s": 9.940503978010383, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0529 10 / 41 keyframes
+Cache scene-0529 20 / 41 keyframes
+Cache scene-0529 30 / 41 keyframes
+Cache scene-0529 40 / 41 keyframes
+SHARD VERIFIED 48 / 55 {"scene": "scene-0529", "keyframes": 41, "camera_frames": 82, "detections": 719, "reference_rows": 633, "valid_metric": 717, "bytes": 1878023, "elapsed_s": 10.402302096990752, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0536 10 / 40 keyframes
+Cache scene-0536 20 / 40 keyframes
+Cache scene-0536 30 / 40 keyframes
+Cache scene-0536 40 / 40 keyframes
+SHARD VERIFIED 49 / 55 {"scene": "scene-0536", "keyframes": 40, "camera_frames": 80, "detections": 458, "reference_rows": 316, "valid_metric": 456, "bytes": 1218992, "elapsed_s": 9.970758342009503, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0541 10 / 41 keyframes
+Cache scene-0541 20 / 41 keyframes
+Cache scene-0541 30 / 41 keyframes
+Cache scene-0541 40 / 41 keyframes
+SHARD VERIFIED 50 / 55 {"scene": "scene-0541", "keyframes": 41, "camera_frames": 82, "detections": 442, "reference_rows": 289, "valid_metric": 442, "bytes": 1179610, "elapsed_s": 9.949148836996756, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0527 10 / 41 keyframes
+Cache scene-0527 20 / 41 keyframes
+Cache scene-0527 30 / 41 keyframes
+Cache scene-0527 40 / 41 keyframes
+SHARD VERIFIED 51 / 55 {"scene": "scene-0527", "keyframes": 41, "camera_frames": 82, "detections": 821, "reference_rows": 761, "valid_metric": 821, "bytes": 2139138, "elapsed_s": 10.60089155699825, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0526 10 / 41 keyframes
+Cache scene-0526 20 / 41 keyframes
+Cache scene-0526 30 / 41 keyframes
+Cache scene-0526 40 / 41 keyframes
+SHARD VERIFIED 52 / 55 {"scene": "scene-0526", "keyframes": 41, "camera_frames": 82, "detections": 1171, "reference_rows": 591, "valid_metric": 1171, "bytes": 2904305, "elapsed_s": 10.923511236993363, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0545 10 / 41 keyframes
+Cache scene-0545 20 / 41 keyframes
+Cache scene-0545 30 / 41 keyframes
+Cache scene-0545 40 / 41 keyframes
+SHARD VERIFIED 53 / 55 {"scene": "scene-0545", "keyframes": 41, "camera_frames": 82, "detections": 1070, "reference_rows": 618, "valid_metric": 1070, "bytes": 2677975, "elapsed_s": 10.601705843000673, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0597 10 / 40 keyframes
+Cache scene-0597 20 / 40 keyframes
+Cache scene-0597 30 / 40 keyframes
+Cache scene-0597 40 / 40 keyframes
+SHARD VERIFIED 54 / 55 {"scene": "scene-0597", "keyframes": 40, "camera_frames": 80, "detections": 1033, "reference_rows": 656, "valid_metric": 1033, "bytes": 2601131, "elapsed_s": 10.253037143003894, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+Cache scene-0531 10 / 41 keyframes
+Cache scene-0531 20 / 41 keyframes
+Cache scene-0531 30 / 41 keyframes
+Cache scene-0531 40 / 41 keyframes
+SHARD VERIFIED 55 / 55 {"scene": "scene-0531", "keyframes": 41, "camera_frames": 82, "detections": 573, "reference_rows": 637, "valid_metric": 573, "bytes": 1547827, "elapsed_s": 10.413645795997581, "split_sha": "d8d87e27205a42be494e6b859e0405702a6b4d9b3e0879e73af2e56976b3dfa8"}
+CACHE COMPLETE {"keyframes": 2223, "camera_frames": 4446, "detections": 35303, "reference_rows": 24943, "valid_metric": 35240, "bytes": 91712407, "elapsed_s": 561.3142225410556, "cohort": "development", "scenes": 55, "peak_torch_allocated_bytes": 619284480, "wall_s": 561.3631831090024}

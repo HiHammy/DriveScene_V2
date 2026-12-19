@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 141, in <module>
+    if __name__=='__main__':main()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 119, in main
+    preregister()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 19, in preregister
+    if path.exists():assert read(path)['source_sha256']==sha(Path(__file__));return
+AssertionError

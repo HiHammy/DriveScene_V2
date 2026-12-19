@@ -1,0 +1,28 @@
+Verified 2000 holdout evidence files
+Verified 4000 holdout evidence files
+Verified 6000 holdout evidence files
+Verified 8000 holdout evidence files
+Verified 10000 holdout evidence files
+{
+  "status": "PASS",
+  "scope": "Read-only post-run review: rehash all frozen holdout evidence, independently reconcile aggregate CSV counts and frame/episode completeness; no performance gate",
+  "hashes_verified": 10405,
+  "bytes": 1371627550,
+  "frames": 3200,
+  "episodes": 80,
+  "actor_rows": 3840,
+  "depth_range_rows": 16000,
+  "summary_sha": "499eb6d56dfc3c809c0f30109d7ac466cd6df7dcf652d3fd90d80bbb89423107",
+  "qa_sha": "0cd8f7f262af020e3c3704b4c5b2980d26e130a2cae99a2d35547c0c01e9ae38",
+  "protocol_sha": "db4e56157f27975a0201140a27fe589fe6109ab0d39b3e06161e0784fcfa410a"
+}
+lead_braking_challenge 8.41 6567 75 2456 103 120
+lead_braking_control 8.448 5061 0 5969 319 320
+pedestrian_crossing_challenge 8.26 8547 0 252 90 93
+pedestrian_crossing_control 8.262 7607 0 198 74 77
+occlusion_reappearance_challenge 5.165 274771 47 16251 552 572
+occlusion_reappearance_control 5.189 278299 18 18156 639 640
+merge_cut_in_challenge 5.354 270681 228 3575 119 169
+merge_cut_in_control 5.245 240038 39 3498 142 165
+weather_challenge 6.791 5188 0 5418 320 320
+weather_control 8.228 6574 0 5417 320 320

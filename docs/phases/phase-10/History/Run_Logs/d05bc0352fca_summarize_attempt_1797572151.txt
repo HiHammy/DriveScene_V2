@@ -1,0 +1,21 @@
+10F summaries: {
+  "status": "PASS",
+  "phase9_transition_rows": 7800,
+  "phase10_transition_rows": 1470,
+  "instrumentation_exact_parity_rows": 1470,
+  "archive_gate_parity_rows": 1470,
+  "archive_transform_equal_tol_1e_6_rows": 1470,
+  "cadence_matched_intervals": 360,
+  "cadence_roadway_intervals": 264,
+  "cadence_step_rows": 2520,
+  "paired_roadway_chain_outcomes": {
+    "(1, 1, 1)": 91,
+    "(0, 1, 1)": 41,
+    "(0, 0, 0)": 68,
+    "(0, 0, 1)": 53,
+    "(1, 0, 0)": 5,
+    "(1, 1, 0)": 3,
+    "(1, 0, 1)": 1,
+    "(0, 1, 0)": 2
+  }
+}

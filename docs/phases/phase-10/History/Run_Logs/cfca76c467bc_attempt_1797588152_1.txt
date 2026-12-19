@@ -1,0 +1,30 @@
+checkpoint P10_001 0 offsets 
+checkpoint P10_002 0 offsets 
+checkpoint P10_003 0 offsets 
+checkpoint P10_004 0 offsets 
+checkpoint P10_005 0 offsets 
+checkpoint P10_006 0 offsets 
+checkpoint P10_007 197 offsets -1
+checkpoint P10_008 0 offsets 
+checkpoint P10_009 0 offsets 
+checkpoint P10_010 0 offsets 
+checkpoint P10_011 0 offsets 
+checkpoint P10_012 0 offsets 
+checkpoint P10_013 0 offsets 
+checkpoint P10_014 0 offsets 
+checkpoint P10_015 0 offsets 
+checkpoint P10_016 0 offsets 
+checkpoint P10_017 0 offsets 
+checkpoint P10_018 0 offsets 
+checkpoint P10_019 197 offsets -87
+checkpoint P10_020 0 offsets 
+checkpoint P10_021 0 offsets 
+checkpoint P10_022 0 offsets 
+checkpoint P10_023 197 offsets -1
+checkpoint P10_024 0 offsets 
+checkpoint P10_S001 0 offsets 
+checkpoint P10_S002 197 offsets -1
+checkpoint P10_S003 0 offsets 
+checkpoint P10_S004 0 offsets 
+checkpoint P10_S005 0 offsets 
+checkpoint P10_S006 0 offsets 

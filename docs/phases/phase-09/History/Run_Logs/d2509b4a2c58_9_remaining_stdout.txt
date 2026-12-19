@@ -1,0 +1,75 @@
+[phase9-work e98b881] Phase9CB-closeout-no-geometry-promotion
+ 5 files changed, 583 insertions(+)
+ create mode 100644 docs/V2/phase9_CB_disposition.md
+ create mode 100755 docs/V2/phase9_remaining_evidence/9CB_attempt2_summary.json
+ create mode 100755 docs/V2/phase9_remaining_evidence/9CB_fit.json
+ create mode 100755 docs/V2/phase9_remaining_evidence/9CB_summary.json
+{"stage": "9D_development_predict", "status": "RUNNING", "utc": "2026-12-17T15:51:56.752132+00:00", "elapsed_s": 0.061114013980841264, "attempt": 1}
+[phase9-work ed82cc5] Phase9 checkpoint 9D_development_predict
+ 3 files changed, 210 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9D_development_predict.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9D_development_predict_manifest.csv
+{"stage": "9D_development_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T15:57:42.922826+00:00", "elapsed_s": 369.7726494279923}
+{"stage": "9D_development_score", "status": "RUNNING", "utc": "2026-12-17T15:57:42.932915+00:00", "elapsed_s": 369.7827365459816, "attempt": 1}
+[phase9-work 0823da0] Phase9 checkpoint 9D_development_score
+ 3 files changed, 96 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9D_development_score.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9D_development_score_manifest.csv
+{"stage": "9D_development_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T15:58:07.896690+00:00", "elapsed_s": 396.87184866398457}
+{"stage": "9D_holdout_predict", "status": "RUNNING", "utc": "2026-12-17T15:58:07.906814+00:00", "elapsed_s": 396.88196893097484, "attempt": 1}
+[phase9-work 03329ca] Phase9 checkpoint 9D_holdout_predict
+ 3 files changed, 410 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9D_holdout_predict.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9D_holdout_predict_manifest.csv
+{"stage": "9D_holdout_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:09:29.158700+00:00", "elapsed_s": 1125.5712544929993}
+{"stage": "9D_holdout_score", "status": "RUNNING", "utc": "2026-12-17T16:09:29.170328+00:00", "elapsed_s": 1125.5828811309766, "attempt": 1}
+[phase9-work 71b4010] Phase9 checkpoint 9D_holdout_score
+ 3 files changed, 96 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9D_holdout_score.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9D_holdout_score_manifest.csv
+{"stage": "9D_holdout_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:10:21.268567+00:00", "elapsed_s": 1181.9899513849814}
+{"stage": "9E_development_predict", "status": "RUNNING", "utc": "2026-12-17T16:10:21.278156+00:00", "elapsed_s": 1181.9995382539928, "attempt": 1}
+[phase9-work d09155a] Phase9 checkpoint 9E_development_predict
+ 3 files changed, 18 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9E_development_predict.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9E_development_predict_manifest.csv
+{"stage": "9E_development_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:11:38.808057+00:00", "elapsed_s": 1266.0515287159942}
+{"stage": "9EF_development_score", "status": "RUNNING", "utc": "2026-12-17T16:11:38.817857+00:00", "elapsed_s": 1266.0612966229965, "attempt": 1}
+[phase9-work 00c9c21] Phase9 checkpoint 9EF_development_score
+ 3 files changed, 100 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9EF_development_score.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9EF_development_score_manifest.csv
+{"stage": "9EF_development_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:11:45.941520+00:00", "elapsed_s": 1273.1849619349814}
+[phase9-work ad7ab56] Phase9 checkpoint 9F_development
+ 3 files changed, 219 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9F_development.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9F_development_manifest.csv
+{"stage": "9E_holdout_predict", "status": "RUNNING", "utc": "2026-12-17T16:11:46.052014+00:00", "elapsed_s": 1273.295456178981, "attempt": 1}
+[phase9-work 9bf601a] Phase9 checkpoint 9E_holdout_predict
+ 3 files changed, 18 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9E_holdout_predict.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9E_holdout_predict_manifest.csv
+{"stage": "9E_holdout_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:13:52.082328+00:00", "elapsed_s": 1407.9968342249922}
+{"stage": "9EF_holdout_score", "status": "RUNNING", "utc": "2026-12-17T16:13:52.093261+00:00", "elapsed_s": 1408.0077635019843, "attempt": 1}
+[phase9-work c1e3419] Phase9 checkpoint 9EF_holdout_score
+ 3 files changed, 100 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9EF_holdout_score.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9EF_holdout_score_manifest.csv
+{"stage": "9EF_holdout_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:14:05.313152+00:00", "elapsed_s": 1423.3760378969891}
+[phase9-work 1371c9f] Phase9 checkpoint 9F_holdout
+ 3 files changed, 219 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9F_holdout.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9F_holdout_manifest.csv
+{"stage": "9G_integrated", "status": "RUNNING", "utc": "2026-12-17T16:14:05.474918+00:00", "elapsed_s": 1423.5378026929975, "attempt": 1}
+[phase9-work 649441f] Phase9 checkpoint 9G_integrated
+ 3 files changed, 131 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9G_integrated.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9G_integrated_manifest.csv
+{"stage": "9G_integrated", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:14:06.171532+00:00", "elapsed_s": 1424.2344188219868}
+{"stage": "9H_exports", "status": "RUNNING", "utc": "2026-12-17T16:14:06.180456+00:00", "elapsed_s": 1424.2433380829752, "attempt": 1}
+[phase9-work 7910156] Phase9 checkpoint 9H_exports
+ 3 files changed, 53 insertions(+)
+ create mode 100755 docs/V2/phase9_remaining_evidence/9H_exports.json
+ create mode 100644 docs/V2/phase9_remaining_evidence/9H_exports_manifest.csv
+{"stage": "9H_exports", "status": "PASS_EXECUTION", "utc": "2026-12-17T16:15:02.937993+00:00", "elapsed_s": 1485.3755279420002}
+{"stage": "9H", "status": "NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING", "utc": "2026-12-17T16:15:02.945700+00:00", "elapsed_s": 1485.3832350329903, "note": "No PDF or Phase10. Review actual plots/videos and scientific results before final closeout."}

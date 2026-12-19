@@ -1,0 +1,46 @@
+xFormers not available
+xFormers not available
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Phase9C RGB prediction development 1 40 40
+Phase9C RGB prediction development 2 40 80
+Phase9C RGB prediction development 3 40 120
+Phase9C RGB prediction development 4 40 160
+Phase9C RGB prediction development 5 40 200
+Phase9C RGB prediction development 6 40 240
+Phase9C RGB prediction development 7 40 280
+Phase9C RGB prediction development 8 40 320
+Phase9C RGB prediction development 9 40 360
+Phase9C RGB prediction development 10 40 400
+Phase9C RGB prediction development 11 40 440
+Phase9C RGB prediction development 12 40 480
+Phase9C RGB prediction development 13 40 520
+Phase9C RGB prediction development 14 40 560
+Phase9C RGB prediction development 15 40 600
+Phase9C RGB prediction development 16 40 640
+Phase9C RGB prediction development 17 40 680
+Phase9C RGB prediction development 18 40 720
+Phase9C RGB prediction development 19 40 760
+Phase9C RGB prediction development 20 40 800
+Phase9C RGB prediction development 21 40 840
+Phase9C RGB prediction development 22 40 880
+Phase9C RGB prediction development 23 40 920
+Phase9C RGB prediction development 24 40 960
+Phase9C RGB prediction development 25 40 1000
+Phase9C RGB prediction development 26 40 1040
+Phase9C RGB prediction development 27 40 1080
+Phase9C RGB prediction development 28 40 1120
+Phase9C RGB prediction development 29 40 1160
+Phase9C RGB prediction development 30 40 1200
+Phase9C RGB prediction development 31 40 1240
+Phase9C RGB prediction development 32 40 1280
+Phase9C RGB prediction development 33 40 1320
+Phase9C RGB prediction development 34 40 1360
+Phase9C RGB prediction development 35 40 1400
+Phase9C RGB prediction development 36 40 1440
+Phase9C RGB prediction development 37 40 1480
+Phase9C RGB prediction development 38 40 1520
+Phase9C RGB prediction development 39 40 1560
+Phase9C RGB prediction development 40 40 1600

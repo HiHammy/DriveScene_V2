@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_campaign_cpu.py", line 219, in <module>
+    {'A':a,'B':b,'C':c,'D':d}[sys.argv[1]]()
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_campaign_cpu.py", line 161, in c
+    sizes=[32,194];rng=np.random.default_rng(42);ordered=sorted(set(tr['scenes']));assert len(ordered)==194
+AssertionError

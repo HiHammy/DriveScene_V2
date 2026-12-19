@@ -1,0 +1,2 @@
+RUNNING [('A_reference', 'VERIFIED_COMPLETE'), ('B_metric_forecast', 'VERIFIED_COMPLETE'), ('B_Tesla_coordinate', 'RUNNING'), ('C_adaptive_cadence', 'RUNNING')]
+REQUIRES_DIAGNOSIS [('A_reference', 'VERIFIED_COMPLETE'), ('B_metric_forecast', 'VERIFIED_COMPLETE'), ('B_Tesla_coordinate', 'BLOCKED_REQUIRES_DIAGNOSIS'), ('C_adaptive_cadence', 'RUNNING')]

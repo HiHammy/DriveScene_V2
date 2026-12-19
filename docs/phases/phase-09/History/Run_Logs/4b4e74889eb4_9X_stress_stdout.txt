@@ -1,0 +1,2 @@
+{'stage': 'wait_9X', 'status': 'QUEUED', 'utc': '2026-12-17T16:23:03.011823+00:00'}
+{'stage': 'stress', 'status': 'STOPPED_WITH_ERROR', 'utc': '2026-12-17T16:48:14.341385+00:00', 'error': "RuntimeError('9X predecessor stopped; preserve stress protocol, do not use incomplete fresh data')"}

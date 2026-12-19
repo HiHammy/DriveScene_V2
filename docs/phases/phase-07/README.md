@@ -21,7 +21,7 @@
 ## Evidence and navigation
 - [PDF generation code](Report_Source.md) — scripts and editable files used to build the report.
 - [Technical report (PDF)](Technical_Report.pdf) — 81 original page positions. Research report.
-- [Historical project log](Project_Log.md)
+- [Project log](Project_Log.md)
 - [Source code](Source_Code.md) — file-by-file purpose, interface and research roles.
 - [Raw data (numerical data, plot inputs and results)](Data_and_Results.md) — saved experimental measurements and plot inputs; raw sensor recordings are not included.
 - [Experiment comparison summary](../phase-11/evidence/selected_controlled_ablation_register.csv) — selected controlled comparisons from across the research phases; aggregate results, not separate raw trials.

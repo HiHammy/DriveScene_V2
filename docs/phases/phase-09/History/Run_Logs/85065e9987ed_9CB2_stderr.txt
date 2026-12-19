@@ -1,0 +1,2 @@
+[WORKSPACE]/DriveScene-phase9/src/v2/phase9_CB_attempt2.py:15: RuntimeWarning: invalid value encountered in multiply
+  pts=rz*ground[:,:,None]+T[:3,3]

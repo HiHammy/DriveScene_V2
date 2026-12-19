@@ -1,0 +1,114 @@
+verified integrated clip P10_001 corrected False
+verified integrated clip P10_002 corrected False
+verified integrated clip P10_003 corrected False
+verified integrated clip P10_004 corrected False
+verified integrated clip P10_005 corrected False
+verified integrated clip P10_006 corrected False
+checkpoint P10_007 343 points 76143 fits 343
+checkpoint P10_007 affine accept 135 geometry gate 199
+P10_007 classical_D2_M0 updates 50 emitted 395
+P10_007 classical_D2_M2 updates 50 emitted 395
+P10_007 classical_D2_M4 updates 50 emitted 395
+P10_007 classical_D2_M8 updates 50 emitted 393
+P10_007 classical_D4_M0 updates 99 emitted 823
+P10_007 classical_D4_M4 updates 99 emitted 823
+P10_007 classical_D4_M8 updates 99 emitted 821
+P10_007 classical_D8_M0 updates 197 emitted 1692
+P10_007 classical_D8_M8 updates 197 emitted 1717
+P10_007 appearance_D2_M0 updates 50 emitted 410
+P10_007 appearance_D2_M2 updates 50 emitted 410
+P10_007 appearance_D2_M4 updates 50 emitted 410
+P10_007 appearance_D2_M8 updates 50 emitted 410
+P10_007 appearance_D4_M0 updates 99 emitted 843
+P10_007 appearance_D4_M4 updates 99 emitted 842
+P10_007 appearance_D4_M8 updates 99 emitted 842
+P10_007 appearance_D8_M0 updates 197 emitted 1744
+P10_007 appearance_D8_M8 updates 197 emitted 1744
+checkpoint P10_007 anchors 1147 variant rows 20646 joint 15101
+verified integrated clip P10_007 corrected True
+verified integrated clip P10_008 corrected False
+verified integrated clip P10_009 corrected False
+verified integrated clip P10_010 corrected False
+verified integrated clip P10_011 corrected False
+verified integrated clip P10_012 corrected False
+verified integrated clip P10_013 corrected False
+verified integrated clip P10_014 corrected False
+verified integrated clip P10_015 corrected False
+verified integrated clip P10_016 corrected False
+verified integrated clip P10_017 corrected False
+verified integrated clip P10_018 corrected False
+checkpoint P10_019 343 points 123692 fits 322
+checkpoint P10_019 affine accept 337 geometry gate 0
+P10_019 classical_D2_M0 updates 50 emitted 265
+P10_019 classical_D2_M2 updates 50 emitted 265
+P10_019 classical_D2_M4 updates 50 emitted 265
+P10_019 classical_D2_M8 updates 50 emitted 265
+P10_019 classical_D4_M0 updates 99 emitted 556
+P10_019 classical_D4_M4 updates 99 emitted 556
+P10_019 classical_D4_M8 updates 99 emitted 556
+P10_019 classical_D8_M0 updates 197 emitted 1128
+P10_019 classical_D8_M8 updates 197 emitted 1128
+P10_019 appearance_D2_M0 updates 50 emitted 266
+P10_019 appearance_D2_M2 updates 50 emitted 266
+P10_019 appearance_D2_M4 updates 50 emitted 266
+P10_019 appearance_D2_M8 updates 50 emitted 266
+P10_019 appearance_D4_M0 updates 99 emitted 556
+P10_019 appearance_D4_M4 updates 99 emitted 556
+P10_019 appearance_D4_M8 updates 99 emitted 556
+P10_019 appearance_D8_M0 updates 197 emitted 1124
+P10_019 appearance_D8_M8 updates 197 emitted 1124
+checkpoint P10_019 anchors 768 variant rows 13824 joint 10395
+verified integrated clip P10_019 corrected True
+verified integrated clip P10_020 corrected False
+verified integrated clip P10_021 corrected False
+verified integrated clip P10_022 corrected False
+checkpoint P10_023 343 points 87025 fits 325
+checkpoint P10_023 affine accept 225 geometry gate 115
+P10_023 classical_D2_M0 updates 50 emitted 59
+P10_023 classical_D2_M2 updates 50 emitted 72
+P10_023 classical_D2_M4 updates 50 emitted 73
+P10_023 classical_D2_M8 updates 50 emitted 72
+P10_023 classical_D4_M0 updates 99 emitted 134
+P10_023 classical_D4_M4 updates 99 emitted 169
+P10_023 classical_D4_M8 updates 99 emitted 167
+P10_023 classical_D8_M0 updates 197 emitted 338
+P10_023 classical_D8_M8 updates 197 emitted 370
+P10_023 appearance_D2_M0 updates 50 emitted 73
+P10_023 appearance_D2_M2 updates 50 emitted 80
+P10_023 appearance_D2_M4 updates 50 emitted 82
+P10_023 appearance_D2_M8 updates 50 emitted 81
+P10_023 appearance_D4_M0 updates 99 emitted 163
+P10_023 appearance_D4_M4 updates 99 emitted 176
+P10_023 appearance_D4_M8 updates 99 emitted 175
+P10_023 appearance_D8_M0 updates 197 emitted 370
+P10_023 appearance_D8_M8 updates 197 emitted 379
+checkpoint P10_023 anchors 264 variant rows 4752 joint 1683
+verified integrated clip P10_023 corrected True
+verified integrated clip P10_024 corrected False
+verified integrated clip P10_S001 corrected False
+checkpoint P10_S002 343 points 27926 fits 325
+checkpoint P10_S002 affine accept 335 geometry gate 65
+P10_S002 classical_D2_M0 updates 50 emitted 39
+P10_S002 classical_D2_M2 updates 50 emitted 42
+P10_S002 classical_D2_M4 updates 50 emitted 43
+P10_S002 classical_D2_M8 updates 50 emitted 42
+P10_S002 classical_D4_M0 updates 99 emitted 82
+P10_S002 classical_D4_M4 updates 99 emitted 85
+P10_S002 classical_D4_M8 updates 99 emitted 85
+P10_S002 classical_D8_M0 updates 197 emitted 234
+P10_S002 classical_D8_M8 updates 197 emitted 242
+P10_S002 appearance_D2_M0 updates 50 emitted 42
+P10_S002 appearance_D2_M2 updates 50 emitted 47
+P10_S002 appearance_D2_M4 updates 50 emitted 43
+P10_S002 appearance_D2_M8 updates 50 emitted 43
+P10_S002 appearance_D4_M0 updates 99 emitted 89
+P10_S002 appearance_D4_M4 updates 99 emitted 93
+P10_S002 appearance_D4_M8 updates 99 emitted 93
+P10_S002 appearance_D8_M0 updates 197 emitted 241
+P10_S002 appearance_D8_M8 updates 197 emitted 251
+checkpoint P10_S002 anchors 75 variant rows 1350 joint 18
+verified integrated clip P10_S002 corrected True
+verified integrated clip P10_S003 corrected False
+verified integrated clip P10_S004 corrected False
+verified integrated clip P10_S005 corrected False
+verified integrated clip P10_S006 corrected False

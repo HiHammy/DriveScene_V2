@@ -1,0 +1,13 @@
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+ONLINE development 5 / 55 scene-0588 elapsed 23.6
+ONLINE development 10 / 55 scene-0259 elapsed 48.5
+ONLINE development 15 / 55 scene-0256 elapsed 81.6
+ONLINE development 20 / 55 scene-0261 elapsed 106.7
+ONLINE development 25 / 55 scene-0543 elapsed 157.5
+ONLINE development 30 / 55 scene-0544 elapsed 208.9
+ONLINE development 35 / 55 scene-0587 elapsed 249.1
+ONLINE development 40 / 55 scene-0786 elapsed 282.6
+ONLINE development 45 / 55 scene-0264 elapsed 315.7
+ONLINE development 50 / 55 scene-0541 elapsed 338.2
+ONLINE development 55 / 55 scene-0531 elapsed 404.5
+ONLINE COMPLETE development

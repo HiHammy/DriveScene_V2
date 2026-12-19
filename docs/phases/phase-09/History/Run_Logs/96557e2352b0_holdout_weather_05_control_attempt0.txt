@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode holdout_weather_05_control tick 100 camera pairs 49
+  episode holdout_weather_05_control tick 200 camera pairs 98
+  episode holdout_weather_05_control tick 300 camera pairs 149
+  episode holdout_weather_05_control tick 400 camera pairs 198
+EPISODE PASS holdout_weather_05_control weather 200 RGB 40 keyframes 0 overlap ticks 0 occlusion proxy frames 132.76 MB

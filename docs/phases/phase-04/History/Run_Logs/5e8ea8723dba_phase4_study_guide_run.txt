@@ -1,0 +1,98 @@
+Page 01: Temporal tracking and identity association | layout bottom=2.65 in | figure scale=1.00
+Page 02: The complete V2 roadmap | layout bottom=1.50 in | figure scale=1.00
+Page 03: Upstream perception and limitations | layout bottom=2.62 in | figure scale=1.00
+Page 04: Literature and architecture choices | layout bottom=4.93 in | figure scale=1.00
+Page 05: Cameras and reference projection | layout bottom=1.24 in | figure scale=1.00
+Page 06: Detection and identity metrics | layout bottom=2.82 in | figure scale=1.00
+Page 07: HOTA: detection and association | layout bottom=2.79 in | figure scale=1.00
+Page 08: ByteTrack and the custom loop | layout bottom=2.83 in | figure scale=1.00
+Page 09: State representation | layout bottom=3.27 in | figure scale=1.00
+Page 10: Prediction and process uncertainty | layout bottom=2.44 in | figure scale=1.00
+Page 11: Measurement correction | layout bottom=0.83 in | figure scale=0.89
+Page 12: Inside and outside the gate | layout bottom=2.46 in | figure scale=1.00
+Page 13: Assignment and lifecycle | layout bottom=2.53 in | figure scale=1.00
+Page 14: Metric measurements are not centroids | layout bottom=1.05 in | figure scale=1.00
+Page 15: Hybrid hypothesis and initial smoke test | layout bottom=1.99 in | figure scale=1.00
+Page 16: Classical development and first holdout | layout bottom=2.51 in | figure scale=1.00
+Page 17: Where the original tracker failed | layout bottom=4.21 in | figure scale=1.00
+Page 18: Range-dependent reliability | layout bottom=1.93 in | figure scale=1.00
+Page 19: Supervised association dataset | layout bottom=4.03 in | figure scale=1.00
+Page 20: Appearance embedding and MLP | layout bottom=1.25 in | figure scale=1.00
+Page 21: Neural scoring equations | layout bottom=1.82 in | figure scale=1.00
+Page 22: What the network receives | layout bottom=1.69 in | figure scale=1.00
+Page 23: First learned candidate: failed confirmation | layout bottom=5.46 in | figure scale=1.00
+Page 24: Ranking loss | layout bottom=0.99 in | figure scale=0.96
+Page 25: Temporal cadence and missing observations | layout bottom=2.66 in | figure scale=1.00
+Page 26: Global camera-motion compensation | layout bottom=1.03 in | figure scale=0.93
+Page 27: Selected DS-Track-A architecture | layout bottom=1.29 in | figure scale=1.00
+Page 28: Independent confirmation and final benchmark | layout bottom=2.40 in | figure scale=1.00
+Page 29: Original benchmark: full comparison | layout bottom=1.60 in | figure scale=1.00
+Page 30: Paired statistics and class limitations | layout bottom=2.98 in | figure scale=1.00
+Page 31: Measured runtime | layout bottom=2.53 in | figure scale=1.00
+Page 32: Two cameras, one actor | layout bottom=2.03 in | figure scale=1.00
+Page 33: Cross-camera learned features | layout bottom=1.76 in | figure scale=1.00
+Page 34: Original overlap confirmation | layout bottom=2.93 in | figure scale=1.00
+Page 35: Temporal handoff remains exploratory | layout bottom=2.43 in | figure scale=1.00
+Page 36: Phase 4P: frozen scale protocol | layout bottom=3.84 in | figure scale=1.00
+Page 37: Compact cache and storage policy | layout bottom=6.34 in | figure scale=1.00
+Page 38: Expanded supervised pairs | layout bottom=6.38 in | figure scale=1.00
+Page 39: Learning curves: single and cross-camera | layout bottom=1.83 in | figure scale=1.00
+Page 40: Learning curves: handoff | layout bottom=3.81 in | figure scale=1.00
+Page 41: Predeclared online promotion gates | layout bottom=6.37 in | figure scale=1.00
+Page 42: Online single-camera comparison | layout bottom=1.24 in | figure scale=1.00
+Page 43: Independent single-camera test | layout bottom=3.44 in | figure scale=1.00
+Page 44: Cross-camera scale test | layout bottom=1.63 in | figure scale=1.00
+Page 45: Temporal handoff scale test | layout bottom=1.73 in | figure scale=1.00
+Page 46: Failure: duplicate identities after merging | layout bottom=3.89 in | figure scale=1.00
+Page 47: Independent verification and discrepancies | layout bottom=6.22 in | figure scale=1.00
+Page 48: What Phase 4 delivered | layout bottom=1.45 in | figure scale=1.00
+Page 49: Technical defense checklist | layout bottom=3.97 in | figure scale=1.00
+Page 50: Measured camera examples 1 | layout bottom=1.45 in | figure scale=1.00
+Page 51: Measured camera examples 2 | layout bottom=1.45 in | figure scale=1.00
+Page 52: Measured camera examples 3 | layout bottom=1.45 in | figure scale=1.00
+Page 53: Measured camera examples 4 | layout bottom=1.45 in | figure scale=1.00
+Page 54: Measured camera examples 5 | layout bottom=3.58 in | figure scale=1.00
+Page 55: Measured camera examples 6 | layout bottom=3.58 in | figure scale=1.00
+Page 56: Measured camera examples 7 | layout bottom=3.58 in | figure scale=1.00
+Page 57: Measured camera examples 8 | layout bottom=0.86 in | figure scale=0.93
+Page 58: Measured camera examples 9 | layout bottom=0.86 in | figure scale=0.93
+Page 59: Measured camera examples 10 | layout bottom=0.86 in | figure scale=0.93
+Page 60: Measured camera examples 11 | layout bottom=0.86 in | figure scale=0.93
+Page 61: Measured camera examples 12 | layout bottom=0.86 in | figure scale=0.93
+Page 62: Measured camera examples 13 | layout bottom=3.58 in | figure scale=1.00
+Page 63: Measured camera examples 14 | layout bottom=3.58 in | figure scale=1.00
+Page 64: Measured camera examples 15 | layout bottom=1.45 in | figure scale=1.00
+Page 65: Measured camera examples 1 | layout bottom=4.03 in | figure scale=1.00
+Page 66: Measured camera examples 2 | layout bottom=4.03 in | figure scale=1.00
+Page 67: Measured camera examples 3 | layout bottom=4.03 in | figure scale=1.00
+Page 68: Archived original preserved graphics 1 | layout bottom=1.58 in | figure scale=1.00
+Page 69: Archived original preserved graphics 2 | layout bottom=1.58 in | figure scale=1.00
+Page 70: Archived original preserved graphics 3 | layout bottom=1.41 in | figure scale=1.00
+Page 71: Archived original preserved graphics 4 | layout bottom=1.41 in | figure scale=1.00
+Page 72: Archived original preserved graphics 5 | layout bottom=2.03 in | figure scale=1.00
+Page 73: Archived original preserved graphics 6 | layout bottom=1.58 in | figure scale=1.00
+Page 74: Archived original preserved graphics 7 | layout bottom=1.58 in | figure scale=1.00
+Page 75: Archived original preserved graphics 8 | layout bottom=1.94 in | figure scale=1.00
+Page 76: Archived original preserved graphics 9 | layout bottom=1.58 in | figure scale=1.00
+Page 77: Archived original preserved graphics 10 | layout bottom=1.58 in | figure scale=1.00
+Page 78: Archived original preserved graphics 11 | layout bottom=1.79 in | figure scale=1.00
+Page 79: Archived original preserved graphics 12 | layout bottom=2.08 in | figure scale=1.00
+Page 80: Archived original preserved graphics 13 | layout bottom=1.58 in | figure scale=1.00
+Page 81: Archived original preserved graphics 14 | layout bottom=1.58 in | figure scale=1.00
+Page 82: Archived original preserved graphics 15 | layout bottom=1.82 in | figure scale=1.00
+Page 83: Archived original preserved graphics 16 | layout bottom=1.58 in | figure scale=1.00
+Page 84: Archived original preserved graphics 17 | layout bottom=1.73 in | figure scale=1.00
+Page 85: Archived original preserved graphics 18 | layout bottom=2.08 in | figure scale=1.00
+Page 86: Archived original preserved graphics 19 | layout bottom=5.60 in | figure scale=1.00
+Page 87: Evidence and reproduction map | layout bottom=5.23 in | figure scale=1.00
+Page 88: Phase 4P raw file reference | layout bottom=5.54 in | figure scale=1.00
+Page 89: Reproduction scripts and configuration | layout bottom=5.15 in | figure scale=1.00
+Page 90: Original source catalog 1 | layout bottom=4.23 in | figure scale=1.00
+Page 91: Original source catalog 2 | layout bottom=4.06 in | figure scale=1.00
+Page 92: Original source catalog 3 | layout bottom=4.06 in | figure scale=1.00
+Page 93: Original source catalog 4 | layout bottom=4.23 in | figure scale=1.00
+Page 94: Original source catalog 5 | layout bottom=4.23 in | figure scale=1.00
+Page 95: Original source catalog 6 | layout bottom=4.23 in | figure scale=1.00
+Page 96: Original source catalog 7 | layout bottom=6.19 in | figure scale=1.00
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+PDF COMPLETE {"pages": 96, "distinct_visuals": 198, "bytes": 30068531, "sha256": "ae2ffb92594eaf94b32e9223c42413df4ab64b70c51fb448cae86339fe3c9277", "windows": "[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase4_Review_Graphics/09_technical_study_guide/DriveScene_V2_Phase4_Technical_Study_Guide.pdf", "scope": "Standalone guide; saved conceptual redraws, measured plots, original stills, equations, 4P audit. PNG and JPG assets included; SVG alternates preserved outside PDF."}

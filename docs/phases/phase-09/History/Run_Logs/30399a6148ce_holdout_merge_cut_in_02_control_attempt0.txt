@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town04_Opt.bin 
+  episode holdout_merge_cut_in_02_control tick 100 camera pairs 48
+  episode holdout_merge_cut_in_02_control tick 200 camera pairs 98
+  episode holdout_merge_cut_in_02_control tick 300 camera pairs 148
+  episode holdout_merge_cut_in_02_control tick 400 camera pairs 198
+EPISODE PASS holdout_merge_cut_in_02_control merge_cut_in 200 RGB 40 keyframes 0 overlap ticks 0 occlusion proxy frames 157.57 MB

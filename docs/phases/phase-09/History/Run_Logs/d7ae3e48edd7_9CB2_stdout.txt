@@ -1,0 +1,96 @@
+9C-B attempt2 1 /40
+9C-B attempt2 2 /40
+9C-B attempt2 3 /40
+9C-B attempt2 4 /40
+9C-B attempt2 5 /40
+9C-B attempt2 6 /40
+9C-B attempt2 7 /40
+9C-B attempt2 8 /40
+9C-B attempt2 9 /40
+9C-B attempt2 10 /40
+9C-B attempt2 11 /40
+9C-B attempt2 12 /40
+9C-B attempt2 13 /40
+9C-B attempt2 14 /40
+9C-B attempt2 15 /40
+9C-B attempt2 16 /40
+9C-B attempt2 17 /40
+9C-B attempt2 18 /40
+9C-B attempt2 19 /40
+9C-B attempt2 20 /40
+9C-B attempt2 21 /40
+9C-B attempt2 22 /40
+9C-B attempt2 23 /40
+9C-B attempt2 24 /40
+9C-B attempt2 25 /40
+9C-B attempt2 26 /40
+9C-B attempt2 27 /40
+9C-B attempt2 28 /40
+9C-B attempt2 29 /40
+9C-B attempt2 30 /40
+9C-B attempt2 31 /40
+9C-B attempt2 32 /40
+9C-B attempt2 33 /40
+9C-B attempt2 34 /40
+9C-B attempt2 35 /40
+9C-B attempt2 36 /40
+9C-B attempt2 37 /40
+9C-B attempt2 38 /40
+9C-B attempt2 39 /40
+9C-B attempt2 40 /40
+{
+  "plane_road_boxcontact_gated": {
+    "free_tp": 183057,
+    "free_false": 787,
+    "free_unknown": 154044,
+    "free_pred": 337888,
+    "free_ref": 795837,
+    "occ_tp": 933,
+    "occ_false": 668,
+    "occ_unknown": 7003,
+    "occ_pred": 8604,
+    "occ_ref": 14750,
+    "frames": 800,
+    "free_recall": 0.23001820724595615,
+    "occ_recall": 0.06325423728813559,
+    "false_free": 0.05335593220338983,
+    "free_known_precision": 0.9957191967102543,
+    "occ_known_precision": 0.5827607745159276
+  },
+  "plane_road_boxcontact_ungated": {
+    "free_tp": 183057,
+    "free_false": 785,
+    "free_unknown": 154041,
+    "free_pred": 337883,
+    "free_ref": 795837,
+    "occ_tp": 938,
+    "occ_false": 668,
+    "occ_unknown": 7019,
+    "occ_pred": 8625,
+    "occ_ref": 14750,
+    "frames": 800,
+    "free_recall": 0.23001820724595615,
+    "occ_recall": 0.06359322033898306,
+    "false_free": 0.05322033898305085,
+    "free_known_precision": 0.9957300290466814,
+    "occ_known_precision": 0.5840597758405978
+  },
+  "plane_road_only": {
+    "free_tp": 183149,
+    "free_false": 838,
+    "free_unknown": 157786,
+    "free_pred": 341773,
+    "free_ref": 795837,
+    "occ_tp": 0,
+    "occ_false": 0,
+    "occ_unknown": 0,
+    "occ_pred": 0,
+    "occ_ref": 14750,
+    "frames": 800,
+    "free_recall": 0.23013380880758247,
+    "occ_recall": 0.0,
+    "false_free": 0.0568135593220339,
+    "free_known_precision": 0.9954453303766027,
+    "occ_known_precision": 0.0
+  }
+}

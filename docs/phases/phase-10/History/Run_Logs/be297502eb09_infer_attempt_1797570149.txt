@@ -1,0 +1,32 @@
+WARNING ⚠️ user config directory '[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Research_Run_v1/yolo_config/Ultralytics' is not writable, using '/tmp/Ultralytics'. Set YOLO_CONFIG_DIR to override.
+Creating new Ultralytics Settings v0.0.6 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/tmp/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+10C clip complete 1 24 P10_001 50
+10C clip complete 2 24 P10_002 50
+10C clip complete 3 24 P10_003 50
+10C clip complete 4 24 P10_004 50
+10C clip complete 5 24 P10_005 50
+10C clip complete 6 24 P10_006 50
+10C clip complete 7 24 P10_007 50
+10C clip complete 8 24 P10_008 50
+10C clip complete 9 24 P10_009 50
+10C clip complete 10 24 P10_010 50
+10C clip complete 11 24 P10_011 50
+10C clip complete 12 24 P10_012 50
+10C clip complete 13 24 P10_013 50
+10C clip complete 14 24 P10_014 50
+10C clip complete 15 24 P10_015 50
+10C clip complete 16 24 P10_016 50
+10C clip complete 17 24 P10_017 50
+10C clip complete 18 24 P10_018 50
+10C clip complete 19 24 P10_019 50
+10C clip complete 20 24 P10_020 50
+10C clip complete 21 24 P10_021 50
+10C clip complete 22 24 P10_022 50
+10C clip complete 23 24 P10_023 50
+10C clip complete 24 24 P10_024 50

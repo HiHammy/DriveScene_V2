@@ -1,0 +1,6 @@
+Error importing BURST due to missing underlying dependency: No module named 'tabulate'
+AUDIT 10 / 46
+AUDIT 20 / 46
+AUDIT 30 / 46
+AUDIT 40 / 46
+AUDIT COMPLETE {"scenes": 46, "single_scene_packets": 552, "cross_scene_packets": 506, "difference_fields": 52, "difference_types": {"id_switches": 13, "fragments": 11, "mota": 16, "tp": 4, "fn": 4, "fp": 4}, "bootstrap": {"logs": 5, "log_macro_mean": 0.011073920834401788, "ci95": [-0.00389685758630842, 0.025118165455608132], "wins": 19, "ties": 3, "losses": 24}, "scope": "Recomputed TrackEval HOTA from stored predictions; independent motmetrics with stored ignore exclusions; cross counts recomputed from global rows and link logs; no retraining. Does not independently rederive projected ground truth or ignore decisions."}

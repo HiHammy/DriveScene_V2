@@ -1,0 +1,2 @@
+INFO:  Listening at  0.0.0.0:2002 
+INFO:  session 0 : error sending data : An existing connection was forcibly closed by the remote host 

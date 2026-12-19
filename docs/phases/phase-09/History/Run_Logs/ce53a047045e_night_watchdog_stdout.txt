@@ -1,0 +1,10 @@
+{"utc": "2026-12-17T06:00:39.262090+00:00", "status": "RUNNING", "completed": 5, "planned": 80, "storage_bytes": 8375616371, "free_bytes": 233362268160, "pid": 19752, "seconds_since_progress": 15, "awake": true}
+{"utc": "2026-12-17T06:10:40.918413+00:00", "status": "RUNNING", "completed": 16, "planned": 80, "storage_bytes": 10209790158, "free_bytes": 231516753920, "pid": 19752, "seconds_since_progress": 41, "awake": true}
+{"utc": "2026-12-17T06:20:42.924540+00:00", "status": "RUNNING", "completed": 28, "planned": 80, "storage_bytes": 12010589752, "free_bytes": 229718343680, "pid": 19752, "seconds_since_progress": 6, "awake": true}
+{"utc": "2026-12-17T06:30:44.970705+00:00", "status": "RUNNING", "completed": 38, "planned": 80, "storage_bytes": 13509892567, "free_bytes": 228193517568, "pid": 19752, "seconds_since_progress": 69, "awake": true}
+{"utc": "2026-12-17T06:40:47.127164+00:00", "status": "RUNNING", "completed": 44, "planned": 80, "storage_bytes": 14454708506, "free_bytes": 227242496000, "pid": 19752, "seconds_since_progress": 20, "awake": true}
+{"utc": "2026-12-17T06:50:49.503327+00:00", "status": "RUNNING", "completed": 52, "planned": 80, "storage_bytes": 15718283634, "free_bytes": 225940336640, "pid": 19752, "seconds_since_progress": 20, "awake": true}
+{"utc": "2026-12-17T07:00:52.135111+00:00", "status": "RUNNING", "completed": 60, "planned": 80, "storage_bytes": 17113661711, "free_bytes": 224530694144, "pid": 19752, "seconds_since_progress": 48, "awake": true}
+{"utc": "2026-12-17T07:10:55.369034+00:00", "status": "RUNNING", "completed": 71, "planned": 80, "storage_bytes": 18729559538, "free_bytes": 222341611520, "pid": 19752, "seconds_since_progress": 47, "awake": true}
+{"utc": "2026-12-17T07:20:58.236160+00:00", "status": "AUDITING_COMPLETED_HOLDOUT", "completed": 80, "storage_bytes": 19587865483, "awake": true}
+{"utc": "2026-12-17T07:21:28.889991+00:00", "status": "9B_COMPLETE_READY_FOR_9C", "completed": 80, "checksums_verified": 19680, "storage_bytes": 19587865973, "awake": true}

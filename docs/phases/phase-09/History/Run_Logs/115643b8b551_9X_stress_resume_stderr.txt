@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_stress.py", line 80, in main
+    if q['status']=='STOPPED_WITH_ERROR':raise RuntimeError('9X predecessor stopped; preserve stress protocol, do not use incomplete fresh data')
+RuntimeError: 9X predecessor stopped; preserve stress protocol, do not use incomplete fresh data
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_stress.py", line 95, in <module>
+    if __name__=='__main__':main()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_stress.py", line 80, in main
+    if q['status']=='STOPPED_WITH_ERROR':raise RuntimeError('9X predecessor stopped; preserve stress protocol, do not use incomplete fresh data')
+RuntimeError: 9X predecessor stopped; preserve stress protocol, do not use incomplete fresh data

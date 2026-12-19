@@ -1,0 +1,9 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_B_capture_worker.py", line 32, in <module>
+    result=b.episode(c,w,m,routes,spec,out)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_B_capture.py", line 159, in episode
+    assert actor is not None,('spawn failed',role,bp.id);actors[role]=actor
+           ^^^^^^^^^^^^^^^^^
+AssertionError: ('spawn failed', 'target', 'vehicle.audi.tt')

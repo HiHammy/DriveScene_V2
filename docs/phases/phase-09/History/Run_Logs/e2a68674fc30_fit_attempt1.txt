@@ -1,0 +1,110 @@
+FIT CACHE development_lead_braking_00_challenge
+FIT CACHE development_lead_braking_00_control
+FIT CACHE development_lead_braking_01_challenge
+FIT CACHE development_lead_braking_01_control
+FIT CACHE development_lead_braking_02_challenge
+FIT CACHE development_lead_braking_02_control
+FIT CACHE development_lead_braking_03_challenge
+FIT CACHE development_lead_braking_03_control
+FIT CACHE development_merge_cut_in_00_challenge
+FIT CACHE development_merge_cut_in_00_control
+FIT CACHE development_merge_cut_in_01_challenge
+FIT CACHE development_merge_cut_in_01_control
+FIT CACHE development_merge_cut_in_02_challenge
+FIT CACHE development_merge_cut_in_02_control
+FIT CACHE development_merge_cut_in_03_challenge
+FIT CACHE development_merge_cut_in_03_control
+FIT CACHE development_occlusion_reappearance_00_challenge
+FIT CACHE development_occlusion_reappearance_00_control
+FIT CACHE development_occlusion_reappearance_01_challenge
+FIT CACHE development_occlusion_reappearance_01_control
+FIT CACHE development_occlusion_reappearance_02_challenge
+FIT CACHE development_occlusion_reappearance_02_control
+FIT CACHE development_occlusion_reappearance_03_challenge
+FIT CACHE development_occlusion_reappearance_03_control
+FIT CACHE development_pedestrian_crossing_00_challenge
+FIT CACHE development_pedestrian_crossing_00_control
+FIT CACHE development_pedestrian_crossing_01_challenge
+FIT CACHE development_pedestrian_crossing_01_control
+FIT CACHE development_pedestrian_crossing_02_challenge
+FIT CACHE development_pedestrian_crossing_02_control
+FIT CACHE development_pedestrian_crossing_03_challenge
+FIT CACHE development_pedestrian_crossing_03_control
+FIT CACHE development_weather_00_challenge
+FIT CACHE development_weather_00_control
+FIT CACHE development_weather_01_challenge
+FIT CACHE development_weather_01_control
+FIT CACHE development_weather_02_challenge
+FIT CACHE development_weather_02_control
+FIT CACHE development_weather_03_challenge
+FIT CACHE development_weather_03_control
+FIT depth_xy 1 5.571399688720703
+FIT depth_xy 2 5.348783016204834
+FIT depth_xy 3 4.994241714477539
+FIT depth_xy 4 4.641354084014893
+FIT depth_xy 5 4.472822189331055
+FIT depth_xy 6 4.400418758392334
+FIT depth_xy 7 4.328305244445801
+FIT depth_xy 8 4.252017021179199
+FIT depth_xy 9 4.185402870178223
+FIT depth_xy 10 4.178404331207275
+FIT depth_xy 11 4.200822353363037
+FIT depth_xy 12 4.160522937774658
+FIT depth_xy 13 4.1454620361328125
+FIT depth_xy 14 4.231674671173096
+FIT depth_xy 15 4.171331882476807
+FIT depth_xy 16 4.084024429321289
+FIT depth_xy 17 3.9843342304229736
+FIT depth_xy 18 4.011496543884277
+FIT depth_xy 19 3.9494218826293945
+FIT depth_xy 20 3.9526209831237793
+FIT depth_xy 21 3.908400297164917
+FIT depth_xy 22 3.998624324798584
+FIT depth_xy 23 3.9558184146881104
+FIT depth_xy 24 3.9967265129089355
+FIT depth_xy 25 4.011843204498291
+FIT semantic_geometry 1 5.1561760902404785
+FIT semantic_geometry 2 4.808629989624023
+FIT semantic_geometry 3 4.397861957550049
+FIT semantic_geometry 4 4.148336410522461
+FIT semantic_geometry 5 4.104899883270264
+FIT semantic_geometry 6 4.018121242523193
+FIT semantic_geometry 7 3.9703476428985596
+FIT semantic_geometry 8 4.143176078796387
+FIT semantic_geometry 9 4.010844707489014
+FIT semantic_geometry 10 3.8802173137664795
+FIT semantic_geometry 11 3.987107038497925
+FIT semantic_geometry 12 3.8929696083068848
+FIT semantic_geometry 13 3.859834909439087
+FIT semantic_geometry 14 4.0202226638793945
+FIT semantic_geometry 15 3.9505364894866943
+FIT semantic_geometry 16 3.8272690773010254
+FIT semantic_geometry 17 3.7952771186828613
+FIT semantic_geometry 18 3.7953505516052246
+FIT semantic_geometry 19 3.770524740219116
+FIT semantic_geometry 20 3.8549344539642334
+FIT semantic_geometry 21 3.8381829261779785
+FIT semantic_geometry 22 3.7484233379364014
+FIT semantic_geometry 23 3.7343544960021973
+FIT semantic_geometry 24 3.725238800048828
+FIT semantic_geometry 25 3.6909849643707275
+VALIDATION development_lead_braking_02_challenge
+VALIDATION development_lead_braking_02_control
+VALIDATION development_lead_braking_03_challenge
+VALIDATION development_lead_braking_03_control
+VALIDATION development_merge_cut_in_02_challenge
+VALIDATION development_merge_cut_in_02_control
+VALIDATION development_merge_cut_in_03_challenge
+VALIDATION development_merge_cut_in_03_control
+VALIDATION development_occlusion_reappearance_02_challenge
+VALIDATION development_occlusion_reappearance_02_control
+VALIDATION development_occlusion_reappearance_03_challenge
+VALIDATION development_occlusion_reappearance_03_control
+VALIDATION development_pedestrian_crossing_02_challenge
+VALIDATION development_pedestrian_crossing_02_control
+VALIDATION development_pedestrian_crossing_03_challenge
+VALIDATION development_pedestrian_crossing_03_control
+VALIDATION development_weather_02_challenge
+VALIDATION development_weather_02_control
+VALIDATION development_weather_03_challenge
+VALIDATION development_weather_03_control

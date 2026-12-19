@@ -1,0 +1,162 @@
+9D SCORE holdout 1 / 80
+9D SCORE holdout 2 / 80
+9D SCORE holdout 3 / 80
+9D SCORE holdout 4 / 80
+9D SCORE holdout 5 / 80
+9D SCORE holdout 6 / 80
+9D SCORE holdout 7 / 80
+9D SCORE holdout 8 / 80
+9D SCORE holdout 9 / 80
+9D SCORE holdout 10 / 80
+9D SCORE holdout 11 / 80
+9D SCORE holdout 12 / 80
+9D SCORE holdout 13 / 80
+9D SCORE holdout 14 / 80
+9D SCORE holdout 15 / 80
+9D SCORE holdout 16 / 80
+9D SCORE holdout 17 / 80
+9D SCORE holdout 18 / 80
+9D SCORE holdout 19 / 80
+9D SCORE holdout 20 / 80
+9D SCORE holdout 21 / 80
+9D SCORE holdout 22 / 80
+9D SCORE holdout 23 / 80
+9D SCORE holdout 24 / 80
+9D SCORE holdout 25 / 80
+9D SCORE holdout 26 / 80
+9D SCORE holdout 27 / 80
+9D SCORE holdout 28 / 80
+9D SCORE holdout 29 / 80
+9D SCORE holdout 30 / 80
+9D SCORE holdout 31 / 80
+9D SCORE holdout 32 / 80
+9D SCORE holdout 33 / 80
+9D SCORE holdout 34 / 80
+9D SCORE holdout 35 / 80
+9D SCORE holdout 36 / 80
+9D SCORE holdout 37 / 80
+9D SCORE holdout 38 / 80
+9D SCORE holdout 39 / 80
+9D SCORE holdout 40 / 80
+9D SCORE holdout 41 / 80
+9D SCORE holdout 42 / 80
+9D SCORE holdout 43 / 80
+9D SCORE holdout 44 / 80
+9D SCORE holdout 45 / 80
+9D SCORE holdout 46 / 80
+9D SCORE holdout 47 / 80
+9D SCORE holdout 48 / 80
+9D SCORE holdout 49 / 80
+9D SCORE holdout 50 / 80
+9D SCORE holdout 51 / 80
+9D SCORE holdout 52 / 80
+9D SCORE holdout 53 / 80
+9D SCORE holdout 54 / 80
+9D SCORE holdout 55 / 80
+9D SCORE holdout 56 / 80
+9D SCORE holdout 57 / 80
+9D SCORE holdout 58 / 80
+9D SCORE holdout 59 / 80
+9D SCORE holdout 60 / 80
+9D SCORE holdout 61 / 80
+9D SCORE holdout 62 / 80
+9D SCORE holdout 63 / 80
+9D SCORE holdout 64 / 80
+9D SCORE holdout 65 / 80
+9D SCORE holdout 66 / 80
+9D SCORE holdout 67 / 80
+9D SCORE holdout 68 / 80
+9D SCORE holdout 69 / 80
+9D SCORE holdout 70 / 80
+9D SCORE holdout 71 / 80
+9D SCORE holdout 72 / 80
+9D SCORE holdout 73 / 80
+9D SCORE holdout 74 / 80
+9D SCORE holdout 75 / 80
+9D SCORE holdout 76 / 80
+9D SCORE holdout 77 / 80
+9D SCORE holdout 78 / 80
+9D SCORE holdout 79 / 80
+9D SCORE holdout 80 / 80
+{
+  "classical_raw": {
+    "gt": 2796,
+    "pred": 5384,
+    "tp": 2608,
+    "fp": 2776,
+    "fn": 188,
+    "ignored_predictions": 0,
+    "id_switches": 8,
+    "fragments": 14,
+    "idtp": 2590,
+    "idfp": 2794,
+    "idfn": 206,
+    "idf1": 0.6332518337408313,
+    "mota": -0.06294706723891275,
+    "persistence": {
+      "eligible_miss": 119,
+      "projected_noneligible": 13,
+      "unsupported": 430
+    }
+  },
+  "ds_track_a": {
+    "gt": 2796,
+    "pred": 5422,
+    "tp": 2629,
+    "fp": 2793,
+    "fn": 167,
+    "ignored_predictions": 0,
+    "id_switches": 6,
+    "fragments": 13,
+    "idtp": 2617,
+    "idfp": 2805,
+    "idfn": 179,
+    "idf1": 0.6368946215624239,
+    "mota": -0.0608011444921317,
+    "persistence": {
+      "eligible_miss": 92,
+      "projected_noneligible": 13,
+      "unsupported": 445
+    }
+  },
+  "appearance_no_gmc": {
+    "gt": 2796,
+    "pred": 5421,
+    "tp": 2628,
+    "fp": 2793,
+    "fn": 168,
+    "ignored_predictions": 0,
+    "id_switches": 6,
+    "fragments": 13,
+    "idtp": 2616,
+    "idfp": 2805,
+    "idfn": 180,
+    "idf1": 0.6367287331142752,
+    "mota": -0.06115879828326176,
+    "persistence": {
+      "eligible_miss": 93,
+      "projected_noneligible": 13,
+      "unsupported": 444
+    }
+  },
+  "hybrid_raw": {
+    "gt": 2796,
+    "pred": 5435,
+    "tp": 2629,
+    "fp": 2806,
+    "fn": 167,
+    "ignored_predictions": 0,
+    "id_switches": 6,
+    "fragments": 13,
+    "idtp": 2617,
+    "idfp": 2818,
+    "idfn": 179,
+    "idf1": 0.6358887134005589,
+    "mota": -0.06545064377682408,
+    "persistence": {
+      "eligible_miss": 84,
+      "projected_noneligible": 15,
+      "unsupported": 473
+    }
+  }
+}

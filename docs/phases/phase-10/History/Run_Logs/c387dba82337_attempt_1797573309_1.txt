@@ -1,0 +1,152 @@
+xFormers not available
+xFormers not available
+P10_001 40 197 elapsed_s 4
+P10_001 80 197 elapsed_s 6
+P10_001 120 197 elapsed_s 8
+P10_001 160 197 elapsed_s 11
+completed 1 30 197
+P10_002 40 197 elapsed_s 17
+P10_002 80 197 elapsed_s 20
+P10_002 120 197 elapsed_s 22
+P10_002 160 197 elapsed_s 25
+completed 2 30 394
+P10_003 40 197 elapsed_s 31
+P10_003 80 197 elapsed_s 34
+P10_003 120 197 elapsed_s 36
+P10_003 160 197 elapsed_s 38
+completed 3 30 591
+P10_004 40 197 elapsed_s 46
+P10_004 80 197 elapsed_s 49
+P10_004 120 197 elapsed_s 51
+P10_004 160 197 elapsed_s 53
+completed 4 30 788
+P10_005 40 197 elapsed_s 62
+P10_005 80 197 elapsed_s 64
+P10_005 120 197 elapsed_s 66
+P10_005 160 197 elapsed_s 69
+completed 5 30 985
+P10_006 40 197 elapsed_s 77
+P10_006 80 197 elapsed_s 79
+P10_006 120 197 elapsed_s 81
+P10_006 160 197 elapsed_s 84
+completed 6 30 1182
+P10_007 40 197 elapsed_s 91
+P10_007 80 197 elapsed_s 93
+P10_007 120 197 elapsed_s 96
+P10_007 160 197 elapsed_s 98
+completed 7 30 1379
+P10_008 40 197 elapsed_s 105
+P10_008 80 197 elapsed_s 107
+P10_008 120 197 elapsed_s 110
+P10_008 160 197 elapsed_s 112
+completed 8 30 1576
+P10_009 40 197 elapsed_s 119
+P10_009 80 197 elapsed_s 121
+P10_009 120 197 elapsed_s 124
+P10_009 160 197 elapsed_s 126
+completed 9 30 1773
+P10_010 40 197 elapsed_s 133
+P10_010 80 197 elapsed_s 135
+P10_010 120 197 elapsed_s 138
+P10_010 160 197 elapsed_s 140
+completed 10 30 1970
+P10_011 40 197 elapsed_s 147
+P10_011 80 197 elapsed_s 150
+P10_011 120 197 elapsed_s 152
+P10_011 160 197 elapsed_s 154
+completed 11 30 2167
+P10_012 40 197 elapsed_s 161
+P10_012 80 197 elapsed_s 164
+P10_012 120 197 elapsed_s 166
+P10_012 160 197 elapsed_s 168
+completed 12 30 2364
+P10_013 40 197 elapsed_s 175
+P10_013 80 197 elapsed_s 178
+P10_013 120 197 elapsed_s 180
+P10_013 160 197 elapsed_s 183
+completed 13 30 2561
+P10_014 40 197 elapsed_s 190
+P10_014 80 197 elapsed_s 192
+P10_014 120 197 elapsed_s 195
+P10_014 160 197 elapsed_s 197
+completed 14 30 2758
+P10_015 40 197 elapsed_s 204
+P10_015 80 197 elapsed_s 206
+P10_015 120 197 elapsed_s 208
+P10_015 160 197 elapsed_s 211
+completed 15 30 2955
+P10_016 40 197 elapsed_s 218
+P10_016 80 197 elapsed_s 220
+P10_016 120 197 elapsed_s 222
+P10_016 160 197 elapsed_s 225
+completed 16 30 3152
+P10_017 40 197 elapsed_s 231
+P10_017 80 197 elapsed_s 234
+P10_017 120 197 elapsed_s 236
+P10_017 160 197 elapsed_s 239
+completed 17 30 3349
+P10_018 40 197 elapsed_s 245
+P10_018 80 197 elapsed_s 248
+P10_018 120 197 elapsed_s 250
+P10_018 160 197 elapsed_s 253
+completed 18 30 3546
+P10_019 40 197 elapsed_s 259
+P10_019 80 197 elapsed_s 262
+P10_019 120 197 elapsed_s 264
+P10_019 160 197 elapsed_s 267
+completed 19 30 3743
+P10_020 40 197 elapsed_s 274
+P10_020 80 197 elapsed_s 276
+P10_020 120 197 elapsed_s 279
+P10_020 160 197 elapsed_s 281
+completed 20 30 3940
+P10_021 40 197 elapsed_s 289
+P10_021 80 197 elapsed_s 291
+P10_021 120 197 elapsed_s 293
+P10_021 160 197 elapsed_s 296
+completed 21 30 4137
+P10_022 40 197 elapsed_s 303
+P10_022 80 197 elapsed_s 305
+P10_022 120 197 elapsed_s 308
+P10_022 160 197 elapsed_s 310
+completed 22 30 4334
+P10_023 40 197 elapsed_s 317
+P10_023 80 197 elapsed_s 320
+P10_023 120 197 elapsed_s 322
+P10_023 160 197 elapsed_s 325
+completed 23 30 4531
+P10_024 40 197 elapsed_s 332
+P10_024 80 197 elapsed_s 334
+P10_024 120 197 elapsed_s 337
+P10_024 160 197 elapsed_s 339
+completed 24 30 4728
+P10_S001 40 197 elapsed_s 346
+P10_S001 80 197 elapsed_s 349
+P10_S001 120 197 elapsed_s 351
+P10_S001 160 197 elapsed_s 353
+completed 25 30 4925
+P10_S002 40 197 elapsed_s 360
+P10_S002 80 197 elapsed_s 363
+P10_S002 120 197 elapsed_s 365
+P10_S002 160 197 elapsed_s 368
+completed 26 30 5122
+P10_S003 40 197 elapsed_s 374
+P10_S003 80 197 elapsed_s 377
+P10_S003 120 197 elapsed_s 379
+P10_S003 160 197 elapsed_s 382
+completed 27 30 5319
+P10_S004 40 197 elapsed_s 389
+P10_S004 80 197 elapsed_s 391
+P10_S004 120 197 elapsed_s 394
+P10_S004 160 197 elapsed_s 396
+completed 28 30 5516
+P10_S005 40 197 elapsed_s 403
+P10_S005 80 197 elapsed_s 406
+P10_S005 120 197 elapsed_s 408
+P10_S005 160 197 elapsed_s 411
+completed 29 30 5713
+P10_S006 40 197 elapsed_s 418
+P10_S006 80 197 elapsed_s 420
+P10_S006 120 197 elapsed_s 422
+P10_S006 160 197 elapsed_s 425
+completed 30 30 5910

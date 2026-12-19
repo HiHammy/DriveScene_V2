@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 143, in main
+    fresh()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 99, in fresh
+    f=r['frame'];T=ds_ego_from_optical(json.loads(r['ego_world_matrix']),json.loads(r['camera_world_matrix']))
+NameError: name 'json' is not defined
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 147, in <module>
+    if __name__=='__main__':main()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 143, in main
+    fresh()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 99, in fresh
+    f=r['frame'];T=ds_ego_from_optical(json.loads(r['ego_world_matrix']),json.loads(r['camera_world_matrix']))
+NameError: name 'json' is not defined

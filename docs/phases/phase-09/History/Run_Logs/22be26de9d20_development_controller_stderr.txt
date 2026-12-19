@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_B_dev_controller.py", line 56, in <module>
+    assert okay,('collection gate failed after retry',name)
+           ^^^^
+AssertionError: ('collection gate failed after retry', 'development_occlusion_reappearance_00_control')
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_B_dev_controller.py", line 56, in <module>
+    assert okay,('collection gate failed after retry',name)
+           ^^^^
+AssertionError: ('collection gate failed after retry', 'development_occlusion_reappearance_00_control')

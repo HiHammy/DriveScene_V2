@@ -1,0 +1,103 @@
+fresh_lead_braking_00_challenge 1 /80
+fresh_lead_braking_00_control 2 /80
+fresh_lead_braking_01_challenge 3 /80
+fresh_lead_braking_01_control 4 /80
+fresh_lead_braking_02_challenge 5 /80
+fresh_lead_braking_02_control 6 /80
+fresh_lead_braking_03_challenge 7 /80
+fresh_lead_braking_03_control 8 /80
+fresh_lead_braking_04_challenge 9 /80
+fresh_lead_braking_04_control 10 /80
+fresh_lead_braking_05_challenge 11 /80
+fresh_lead_braking_05_control 12 /80
+fresh_lead_braking_06_challenge 13 /80
+fresh_lead_braking_06_control 14 /80
+fresh_lead_braking_07_challenge 15 /80
+fresh_lead_braking_07_control 16 /80
+fresh_pedestrian_crossing_00_challenge 17 /80
+fresh_pedestrian_crossing_00_control 18 /80
+fresh_pedestrian_crossing_01_challenge 19 /80
+fresh_pedestrian_crossing_01_control 20 /80
+fresh_pedestrian_crossing_02_challenge 21 /80
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture.py", line 91, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture.py", line 86, in main
+    assert success,('two attempts failed',name)
+           ^^^^^^^
+AssertionError: ('two attempts failed', 'fresh_pedestrian_crossing_02_control')
+fresh_pedestrian_crossing_02_control 22 /80
+fresh_pedestrian_crossing_03_challenge 23 /80
+fresh_pedestrian_crossing_03_control 24 /80
+fresh_pedestrian_crossing_04_challenge 25 /80
+fresh_pedestrian_crossing_04_control 26 /80
+fresh_pedestrian_crossing_05_challenge 27 /80
+fresh_pedestrian_crossing_05_control 28 /80
+fresh_pedestrian_crossing_06_challenge 29 /80
+fresh_pedestrian_crossing_06_control 30 /80
+fresh_pedestrian_crossing_07_challenge 31 /80
+fresh_pedestrian_crossing_07_control 32 /80
+fresh_occlusion_reappearance_00_challenge 33 /80
+fresh_occlusion_reappearance_00_control 34 /80
+fresh_occlusion_reappearance_01_challenge 35 /80
+fresh_occlusion_reappearance_01_control 36 /80
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture.py", line 91, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture.py", line 86, in main
+    assert success,('two attempts failed',name)
+           ^^^^^^^
+AssertionError: ('two attempts failed', 'fresh_occlusion_reappearance_02_challenge')
+fresh_occlusion_reappearance_02_control 38 /80
+fresh_occlusion_reappearance_03_challenge 39 /80
+fresh_occlusion_reappearance_03_control 40 /80
+fresh_occlusion_reappearance_04_challenge 41 /80
+fresh_occlusion_reappearance_04_control 42 /80
+fresh_occlusion_reappearance_05_challenge 43 /80
+fresh_occlusion_reappearance_05_control 44 /80
+fresh_occlusion_reappearance_06_challenge 45 /80
+fresh_occlusion_reappearance_06_control 46 /80
+fresh_occlusion_reappearance_07_challenge 47 /80
+fresh_occlusion_reappearance_07_control 48 /80
+fresh_merge_cut_in_00_challenge 49 /80
+fresh_merge_cut_in_00_control 50 /80
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture.py", line 92, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture.py", line 87, in main
+    assert success,('two attempts failed',name)
+           ^^^^^^^
+AssertionError: ('two attempts failed', 'fresh_merge_cut_in_01_challenge')
+fresh_merge_cut_in_01_challenge 51 /80
+fresh_merge_cut_in_01_control 52 /80
+fresh_merge_cut_in_02_challenge 53 /80
+fresh_merge_cut_in_02_control 54 /80
+fresh_merge_cut_in_03_challenge 55 /80
+fresh_merge_cut_in_03_control 56 /80
+fresh_merge_cut_in_04_challenge 57 /80
+fresh_merge_cut_in_04_control 58 /80
+fresh_merge_cut_in_05_challenge 59 /80
+fresh_merge_cut_in_05_control 60 /80
+fresh_merge_cut_in_06_challenge 61 /80
+fresh_merge_cut_in_06_control 62 /80
+fresh_merge_cut_in_07_challenge 63 /80
+fresh_merge_cut_in_07_control 64 /80
+fresh_weather_00_challenge 65 /80
+fresh_weather_00_control 66 /80
+fresh_weather_01_challenge 67 /80
+fresh_weather_01_control 68 /80
+fresh_weather_02_challenge 69 /80
+fresh_weather_02_control 70 /80
+fresh_weather_03_challenge 71 /80
+fresh_weather_03_control 72 /80
+fresh_weather_04_challenge 73 /80
+fresh_weather_04_control 74 /80
+fresh_weather_05_challenge 75 /80
+fresh_weather_05_control 76 /80
+fresh_weather_06_challenge 77 /80
+fresh_weather_06_control 78 /80
+fresh_weather_07_challenge 79 /80
+fresh_weather_07_control 80 /80

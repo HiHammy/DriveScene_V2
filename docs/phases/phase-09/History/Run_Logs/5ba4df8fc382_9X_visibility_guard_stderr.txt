@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 130, in main
+    if a['status']=='STOPPED_WITH_ERROR':raise RuntimeError('Original expansion failed; no fresh scoring')
+RuntimeError: Original expansion failed; no fresh scoring
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 141, in <module>
+    if __name__=='__main__':main()
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_X_visibility_guard.py", line 130, in main
+    if a['status']=='STOPPED_WITH_ERROR':raise RuntimeError('Original expansion failed; no fresh scoring')
+RuntimeError: Original expansion failed; no fresh scoring

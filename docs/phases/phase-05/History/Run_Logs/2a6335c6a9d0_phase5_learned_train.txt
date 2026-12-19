@@ -1,0 +1,34 @@
+Loading nuScenes metadata for train replay
+5G TRAIN REPLAY 1 / 32 scene-0207 elapsed 6.9
+5G TRAIN REPLAY 2 / 32 scene-0203 elapsed 17.2
+5G TRAIN REPLAY 3 / 32 scene-0212 elapsed 24.8
+5G TRAIN REPLAY 4 / 32 scene-0199 elapsed 32.6
+5G TRAIN REPLAY 5 / 32 scene-0509 elapsed 40.4
+5G TRAIN REPLAY 6 / 32 scene-0499 elapsed 48.2
+5G TRAIN REPLAY 7 / 32 scene-0504 elapsed 57.5
+5G TRAIN REPLAY 8 / 32 scene-0501 elapsed 63.6
+5G TRAIN REPLAY 9 / 32 scene-0152 elapsed 71.7
+5G TRAIN REPLAY 10 / 32 scene-0150 elapsed 79.8
+5G TRAIN REPLAY 11 / 32 scene-0154 elapsed 88.1
+5G TRAIN REPLAY 12 / 32 scene-0149 elapsed 97.3
+5G TRAIN REPLAY 13 / 32 scene-0670 elapsed 103.6
+5G TRAIN REPLAY 14 / 32 scene-0672 elapsed 108.7
+5G TRAIN REPLAY 15 / 32 scene-0674 elapsed 122.3
+5G TRAIN REPLAY 16 / 32 scene-0671 elapsed 129.5
+5G TRAIN REPLAY 17 / 32 scene-0020 elapsed 136.1
+5G TRAIN REPLAY 18 / 32 scene-0033 elapsed 143.1
+5G TRAIN REPLAY 19 / 32 scene-0022 elapsed 152.0
+5G TRAIN REPLAY 20 / 32 scene-0028 elapsed 159.3
+5G TRAIN REPLAY 21 / 32 scene-0897 elapsed 169.4
+5G TRAIN REPLAY 22 / 32 scene-0896 elapsed 179.9
+5G TRAIN REPLAY 23 / 32 scene-0877 elapsed 187.4
+5G TRAIN REPLAY 24 / 32 scene-0891 elapsed 199.2
+5G TRAIN REPLAY 25 / 32 scene-0405 elapsed 207.9
+5G TRAIN REPLAY 26 / 32 scene-0411 elapsed 216.4
+5G TRAIN REPLAY 27 / 32 scene-0414 elapsed 225.5
+5G TRAIN REPLAY 28 / 32 scene-0412 elapsed 233.8
+5G TRAIN REPLAY 29 / 32 scene-0391 elapsed 241.8
+5G TRAIN REPLAY 30 / 32 scene-0389 elapsed 258.1
+5G TRAIN REPLAY 31 / 32 scene-0396 elapsed 268.4
+5G TRAIN REPLAY 32 / 32 scene-0398 elapsed 280.3
+5G TRAIN REPLAY COMPLETE

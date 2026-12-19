@@ -1,0 +1,3 @@
+{'stage': 'development', 'status': 'RUNNING', 'utc': '2026-12-17T17:20:37.124944+00:00'}
+{'stage': 'await_fresh', 'status': 'QUEUED', 'utc': '2026-12-17T17:20:37.133044+00:00', 'selected': 'shadow'}
+{'stage': 'visibility_guard', 'status': 'STOPPED_WITH_ERROR', 'utc': '2026-12-17T17:35:15.682028+00:00', 'error': "RuntimeError('Original expansion failed; no fresh scoring')"}

@@ -1,0 +1,9 @@
+{"stage": "wait_9H", "status": "QUEUED", "utc": "2026-12-17T17:16:36.654480+00:00", "pid": 44801, "elapsed_s": 0.005154001992195845, "dependency": "[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase9_Evidence/phase9_supervisor/status.json"}
+{"stage": "prepare", "status": "RUNNING", "utc": "2026-12-17T17:16:36.665017+00:00", "pid": 44801, "elapsed_s": 0.01567804900696501, "previous_state": "NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING", "previous_stage": "9H"}
+[phase9-work 88e2eda] Phase 9X isolated queued expansion protocol and scripts
+ 4 files changed, 71 insertions(+), 18 deletions(-)
+ create mode 100755 src/v2/phase9_X_capture_support_worker.py
+{"stage": "fit", "status": "RECOVERED_COMPLETE", "utc": "2026-12-17T17:16:36.819485+00:00", "pid": 44801, "elapsed_s": 0.1701450179971289}
+{"stage": "capture", "status": "RUNNING", "utc": "2026-12-17T17:16:36.826812+00:00", "pid": 44801, "elapsed_s": 0.17747088501346298, "attempt": 1}
+{"stage": "capture", "status": "FAILED_ATTEMPT", "utc": "2026-12-17T17:35:12.089565+00:00", "pid": 44801, "elapsed_s": 1201.7650446479965, "attempt": 1, "returncode": 1}
+{"stage": "supervisor", "status": "STOPPED_WITH_ERROR", "utc": "2026-12-17T17:35:12.102583+00:00", "pid": 44801, "elapsed_s": 1201.7780519280059, "error": "RuntimeError('stage failed: capture')"}

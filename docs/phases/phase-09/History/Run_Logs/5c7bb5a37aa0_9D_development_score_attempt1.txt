@@ -1,0 +1,122 @@
+9D SCORE development 1 / 40
+9D SCORE development 2 / 40
+9D SCORE development 3 / 40
+9D SCORE development 4 / 40
+9D SCORE development 5 / 40
+9D SCORE development 6 / 40
+9D SCORE development 7 / 40
+9D SCORE development 8 / 40
+9D SCORE development 9 / 40
+9D SCORE development 10 / 40
+9D SCORE development 11 / 40
+9D SCORE development 12 / 40
+9D SCORE development 13 / 40
+9D SCORE development 14 / 40
+9D SCORE development 15 / 40
+9D SCORE development 16 / 40
+9D SCORE development 17 / 40
+9D SCORE development 18 / 40
+9D SCORE development 19 / 40
+9D SCORE development 20 / 40
+9D SCORE development 21 / 40
+9D SCORE development 22 / 40
+9D SCORE development 23 / 40
+9D SCORE development 24 / 40
+9D SCORE development 25 / 40
+9D SCORE development 26 / 40
+9D SCORE development 27 / 40
+9D SCORE development 28 / 40
+9D SCORE development 29 / 40
+9D SCORE development 30 / 40
+9D SCORE development 31 / 40
+9D SCORE development 32 / 40
+9D SCORE development 33 / 40
+9D SCORE development 34 / 40
+9D SCORE development 35 / 40
+9D SCORE development 36 / 40
+9D SCORE development 37 / 40
+9D SCORE development 38 / 40
+9D SCORE development 39 / 40
+9D SCORE development 40 / 40
+{
+  "classical_raw": {
+    "gt": 1399,
+    "pred": 2430,
+    "tp": 1196,
+    "fp": 1234,
+    "fn": 203,
+    "ignored_predictions": 0,
+    "id_switches": 2,
+    "fragments": 37,
+    "idtp": 1187,
+    "idfp": 1243,
+    "idfn": 212,
+    "idf1": 0.6200052232958997,
+    "mota": -0.028591851322373074,
+    "persistence": {
+      "eligible_miss": 90,
+      "projected_noneligible": 13,
+      "unsupported": 141
+    }
+  },
+  "ds_track_a": {
+    "gt": 1399,
+    "pred": 2439,
+    "tp": 1204,
+    "fp": 1235,
+    "fn": 195,
+    "ignored_predictions": 0,
+    "id_switches": 2,
+    "fragments": 37,
+    "idtp": 1195,
+    "idfp": 1244,
+    "idfn": 204,
+    "idf1": 0.6227201667535175,
+    "mota": -0.02358827734095792,
+    "persistence": {
+      "eligible_miss": 83,
+      "projected_noneligible": 15,
+      "unsupported": 143
+    }
+  },
+  "appearance_no_gmc": {
+    "gt": 1399,
+    "pred": 2439,
+    "tp": 1204,
+    "fp": 1235,
+    "fn": 195,
+    "ignored_predictions": 0,
+    "id_switches": 2,
+    "fragments": 37,
+    "idtp": 1195,
+    "idfp": 1244,
+    "idfn": 204,
+    "idf1": 0.6227201667535175,
+    "mota": -0.02358827734095792,
+    "persistence": {
+      "eligible_miss": 83,
+      "projected_noneligible": 15,
+      "unsupported": 143
+    }
+  },
+  "hybrid_raw": {
+    "gt": 1399,
+    "pred": 2443,
+    "tp": 1204,
+    "fp": 1239,
+    "fn": 195,
+    "ignored_predictions": 0,
+    "id_switches": 2,
+    "fragments": 37,
+    "idtp": 1195,
+    "idfp": 1248,
+    "idfn": 204,
+    "idf1": 0.6220718375845914,
+    "mota": -0.026447462473195182,
+    "persistence": {
+      "eligible_miss": 82,
+      "projected_noneligible": 15,
+      "unsupported": 147
+    }
+  }
+}

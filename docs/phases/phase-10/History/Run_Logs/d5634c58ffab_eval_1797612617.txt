@@ -1,0 +1,43 @@
+Loading checkpoint: [WORKSPACE]/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best_lane.pt
+Device: cuda
+Development samples: 1000
+Image size: (288, 512)
+Checkpoint global epoch: 12
+Checkpoint saved foreground mIoU: unknown
+
+Loading SegFormer-B2 architecture...
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Evaluated 100/1000
+Evaluated 200/1000
+Evaluated 300/1000
+Evaluated 400/1000
+Evaluated 500/1000
+Evaluated 600/1000
+Evaluated 700/1000
+Evaluated 800/1000
+Evaluated 900/1000
+Evaluated 1000/1000
+
+======================================================================
+Full-development evaluation
+======================================================================
+pixel_acc=0.9519
+mIoU=0.6911
+foreground_mIoU=0.6010
+Class IoU [background, drivable, alternative, lane]: ['0.9612', '0.7767', '0.6762', '0.3501']
+======================================================================
+
+Saving representative prediction comparisons...
+  Saved: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations/worst_01_b20b1e63-4d8478a4.png
+  Saved: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations/worst_02_b20eae11-149766ce.png
+  Saved: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations/middle_01_ba508231-1b6ab5b0.png
+  Saved: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations/middle_02_c891763b-fea20b04.png
+  Saved: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations/best_01_c8618b44-a824d6ae.png
+  Saved: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations/best_02_c6874e8e-439ea4de.png
+
+Summary CSV: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/summary.csv
+Per-image lane IoU CSV: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/per_image_lane_iou.csv
+Visualizations: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Campaign_20261218_1045/B_frozen_dev/segformer_b2_8k_recovered_20261214_best_lane/visualizations

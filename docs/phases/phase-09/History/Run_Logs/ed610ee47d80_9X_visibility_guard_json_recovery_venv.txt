@@ -1,0 +1,89 @@
+Verified frozen source and upstream completion; resuming guard with json import.
+{'stage': 'development', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:36.153802+00:00'}
+{'stage': 'await_fresh', 'status': 'QUEUED', 'utc': '2026-12-17T23:41:36.162967+00:00', 'selected': 'shadow'}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:38.483821+00:00', 'episodes': 1, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:39.614738+00:00', 'episodes': 2, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:40.724502+00:00', 'episodes': 3, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:41.867432+00:00', 'episodes': 4, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:42.983164+00:00', 'episodes': 5, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:44.172024+00:00', 'episodes': 6, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:45.271405+00:00', 'episodes': 7, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:46.425479+00:00', 'episodes': 8, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:47.576028+00:00', 'episodes': 9, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:48.731960+00:00', 'episodes': 10, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:49.868193+00:00', 'episodes': 11, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:51.084852+00:00', 'episodes': 12, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:52.207409+00:00', 'episodes': 13, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:53.337954+00:00', 'episodes': 14, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:54.434300+00:00', 'episodes': 15, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:55.592996+00:00', 'episodes': 16, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:56.828067+00:00', 'episodes': 17, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:58.049239+00:00', 'episodes': 18, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:41:59.290099+00:00', 'episodes': 19, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:00.536447+00:00', 'episodes': 20, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:01.805020+00:00', 'episodes': 21, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:03.004917+00:00', 'episodes': 22, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:04.178300+00:00', 'episodes': 23, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:05.432120+00:00', 'episodes': 24, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:03.785947+00:00', 'episodes': 25, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:05.060737+00:00', 'episodes': 26, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:06.291221+00:00', 'episodes': 27, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:07.522887+00:00', 'episodes': 28, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:08.803896+00:00', 'episodes': 29, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:10.095595+00:00', 'episodes': 30, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:11.372950+00:00', 'episodes': 31, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:12.598272+00:00', 'episodes': 32, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:13.911547+00:00', 'episodes': 33, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:15.235470+00:00', 'episodes': 34, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:16.542325+00:00', 'episodes': 35, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:17.909158+00:00', 'episodes': 36, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:19.264915+00:00', 'episodes': 37, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:20.622599+00:00', 'episodes': 38, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:21.909484+00:00', 'episodes': 39, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:23.219504+00:00', 'episodes': 40, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:24.454663+00:00', 'episodes': 41, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:25.671330+00:00', 'episodes': 42, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:26.932654+00:00', 'episodes': 43, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:28.179646+00:00', 'episodes': 44, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:29.386641+00:00', 'episodes': 45, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:30.613625+00:00', 'episodes': 46, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:31.833759+00:00', 'episodes': 47, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:33.055351+00:00', 'episodes': 48, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:34.140370+00:00', 'episodes': 49, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:35.188378+00:00', 'episodes': 50, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:33.299181+00:00', 'episodes': 51, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:34.370029+00:00', 'episodes': 52, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:35.472925+00:00', 'episodes': 53, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:36.552399+00:00', 'episodes': 54, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:37.638950+00:00', 'episodes': 55, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:38.730354+00:00', 'episodes': 56, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:39.879257+00:00', 'episodes': 57, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:41.038614+00:00', 'episodes': 58, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:42.207137+00:00', 'episodes': 59, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:43.325867+00:00', 'episodes': 60, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:44.414772+00:00', 'episodes': 61, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:45.475191+00:00', 'episodes': 62, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:46.512437+00:00', 'episodes': 63, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:47.571972+00:00', 'episodes': 64, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:48.692590+00:00', 'episodes': 65, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:49.816785+00:00', 'episodes': 66, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:50.938193+00:00', 'episodes': 67, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:52.084912+00:00', 'episodes': 68, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:53.247310+00:00', 'episodes': 69, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:54.351372+00:00', 'episodes': 70, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:55.440454+00:00', 'episodes': 71, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:56.539769+00:00', 'episodes': 72, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:57.654742+00:00', 'episodes': 73, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:58.754129+00:00', 'episodes': 74, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:42:59.836797+00:00', 'episodes': 75, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:43:00.916863+00:00', 'episodes': 76, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:43:02.045061+00:00', 'episodes': 77, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:43:03.184002+00:00', 'episodes': 78, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:43:04.261276+00:00', 'episodes': 79, 'planned': 80}
+{'stage': 'fresh', 'status': 'RUNNING', 'utc': '2026-12-17T23:43:02.402275+00:00', 'episodes': 80, 'planned': 80}
+{'stage': 'visibility_guard', 'status': 'NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING', 'utc': '2026-12-17T23:43:02.806287+00:00', 'disposition': 'NO_PROMOTION'}
+Guard complete; restarting frozen Phase 11 numerical audit.
+{'status': 'QUEUED', 'utc': '2026-12-17T23:43:02.921520+00:00', 'dependency': '9X,stress,visibility_guard'}
+{'status': 'RUNNING', 'utc': '2026-12-17T23:43:02.933922+00:00'}
+{'status': 'COMPLETE_REVIEW_PENDING', 'utc': '2026-12-17T23:43:05.426959+00:00', 'checks': 236, 'unsupported_pairs': 5}
+Phase 11 final status: {'status': 'COMPLETE_REVIEW_PENDING', 'utc': '2026-12-17T23:43:05.426959+00:00', 'checks': 236, 'unsupported_pairs': 5}

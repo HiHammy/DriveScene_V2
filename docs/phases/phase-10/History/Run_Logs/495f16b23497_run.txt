@@ -1,0 +1,17 @@
+completed 1 / 73 common CA rows 1164
+completed 5 / 73 common CA rows 4312
+completed 10 / 73 common CA rows 4722
+completed 15 / 73 common CA rows 5668
+completed 20 / 73 common CA rows 15472
+completed 25 / 73 common CA rows 32906
+completed 30 / 73 common CA rows 36586
+completed 35 / 73 common CA rows 50074
+completed 40 / 73 common CA rows 66490
+completed 45 / 73 common CA rows 90960
+completed 50 / 73 common CA rows 94574
+completed 55 / 73 common CA rows 104832
+completed 60 / 73 common CA rows 124040
+completed 65 / 73 common CA rows 139634
+completed 70 / 73 common CA rows 143900
+completed 73 / 73 common CA rows 146262
+COMPLETE 146262 new method rows; replay checked 598480 values

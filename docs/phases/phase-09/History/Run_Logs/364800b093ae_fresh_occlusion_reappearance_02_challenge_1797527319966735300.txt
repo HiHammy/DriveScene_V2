@@ -1,0 +1,11 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town04_Opt.bin 
+  episode fresh_occlusion_reappearance_02_challenge tick 100 camera pairs 48
+  episode fresh_occlusion_reappearance_02_challenge tick 200 camera pairs 98
+  episode fresh_occlusion_reappearance_02_challenge tick 300 camera pairs 148
+  episode fresh_occlusion_reappearance_02_challenge tick 400 camera pairs 198
+EPISODE PASS fresh_occlusion_reappearance_02_challenge occlusion_reappearance 200 RGB 40 keyframes 0 overlap ticks 200 occlusion proxy frames 158.58 MB
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_B_capture_worker_rev2.py", line 36, in <module>
+    n=result['occlusion_proxy_rgb_frames'];assert (0<n<result['rgb_frames']) if spec['challenge'] else n==0,('occlusion support',result)
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('occlusion support', {'spec': {'id': 'fresh_occlusion_reappearance_02_challenge', 'pair_id': 'fresh_occlusion_reappearance_02', 'split': 'holdout', 'family': 'occlusion_reappearance', 'challenge': True, 'seed': 9261718, 'map': 'Town04_Opt', 'duration_s': 20.0, 'route': [40, 0, 6], 'start_index': 43, 'ego_speed_mps': 4.056, 'lead_gap_m': 18.163, 'brake_start_s': 2.834, 'crossing_x_m': 28.193, 'occluder_gap_m': 11.031, 'target_gap_m': 23.329, 'incursion_onset_s': 2.789, 'adjacent_lane_offset_m': -3.500000279266504, 'adjacent_lane_id': 5, 'occlusion_protocol': 'v2_two_same_direction_lanes'}, 'map': 'Carla/Maps/Town04_Opt', 'status': 'PASS', 'ticks': 400, 'rgb_frames': 200, 'primary_rgb_depth_pairs': 40, 'reference_actor_rows': 1200, 'footprint_overlap_ticks': 0, 'positive_future_overlap_windows': 0, 'occlusion_proxy_rgb_frames': 200, 'max_timestamp_error_s': 0.0, 'max_pose_error': 0.0, 'mean_tick_wall_s': 0.001745238095533014, 'bytes': 158580081})

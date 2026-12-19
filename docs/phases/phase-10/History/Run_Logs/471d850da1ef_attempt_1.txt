@@ -1,0 +1,64 @@
+xFormers not available
+xFormers not available
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+E P10_C092 65 73 80 480 elapsed_s 61
+E P10_C092 65 73 160 480 elapsed_s 77
+E P10_C092 65 73 240 480 elapsed_s 92
+E P10_C092 65 73 320 480 elapsed_s 105
+E P10_C092 65 73 400 480 elapsed_s 118
+E P10_C092 65 73 480 480 elapsed_s 131
+E complete P10_C092 65 73 frames 31101
+E P10_C094 66 73 80 480 elapsed_s 152
+E P10_C094 66 73 160 480 elapsed_s 165
+E P10_C094 66 73 240 480 elapsed_s 178
+E P10_C094 66 73 320 480 elapsed_s 190
+E P10_C094 66 73 400 480 elapsed_s 203
+E P10_C094 66 73 480 480 elapsed_s 216
+E complete P10_C094 66 73 frames 31581
+E P10_C096 67 73 80 480 elapsed_s 238
+E P10_C096 67 73 160 480 elapsed_s 251
+E P10_C096 67 73 240 480 elapsed_s 264
+E P10_C096 67 73 320 480 elapsed_s 277
+E P10_C096 67 73 400 480 elapsed_s 290
+E P10_C096 67 73 480 480 elapsed_s 303
+E complete P10_C096 67 73 frames 32061
+E P10_C098 68 73 80 479 elapsed_s 324
+E P10_C098 68 73 160 479 elapsed_s 337
+E P10_C098 68 73 240 479 elapsed_s 350
+E P10_C098 68 73 320 479 elapsed_s 363
+E P10_C098 68 73 400 479 elapsed_s 376
+E complete P10_C098 68 73 frames 32540
+E P10_C099 69 73 80 480 elapsed_s 411
+E P10_C099 69 73 160 480 elapsed_s 425
+E P10_C099 69 73 240 480 elapsed_s 439
+E P10_C099 69 73 320 480 elapsed_s 453
+E P10_C099 69 73 400 480 elapsed_s 467
+E P10_C099 69 73 480 480 elapsed_s 481
+E complete P10_C099 69 73 frames 33020
+E P10_C101 70 73 80 478 elapsed_s 502
+E P10_C101 70 73 160 478 elapsed_s 514
+E P10_C101 70 73 240 478 elapsed_s 527
+E P10_C101 70 73 320 478 elapsed_s 538
+E P10_C101 70 73 400 478 elapsed_s 551
+E complete P10_C101 70 73 frames 33498
+E P10_C102 71 73 80 476 elapsed_s 584
+E P10_C102 71 73 160 476 elapsed_s 596
+E P10_C102 71 73 240 476 elapsed_s 609
+E P10_C102 71 73 320 476 elapsed_s 622
+E P10_C102 71 73 400 476 elapsed_s 634
+E complete P10_C102 71 73 frames 33974
+E P10_C104 72 73 80 479 elapsed_s 667
+E P10_C104 72 73 160 479 elapsed_s 679
+E P10_C104 72 73 240 479 elapsed_s 692
+E P10_C104 72 73 320 479 elapsed_s 705
+E P10_C104 72 73 400 479 elapsed_s 717
+E complete P10_C104 72 73 frames 34453
+E P10_C105 73 73 80 476 elapsed_s 750
+E P10_C105 73 73 160 476 elapsed_s 762
+E P10_C105 73 73 240 476 elapsed_s 775
+E P10_C105 73 73 320 476 elapsed_s 787
+E P10_C105 73 73 400 476 elapsed_s 800
+E complete P10_C105 73 73 frames 34929

@@ -1,0 +1,414 @@
+xFormers not available
+xFormers not available
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+E P10_C003 1 73 80 479 elapsed_s 14
+E P10_C003 1 73 160 479 elapsed_s 27
+E P10_C003 1 73 240 479 elapsed_s 40
+E P10_C003 1 73 320 479 elapsed_s 53
+E P10_C003 1 73 400 479 elapsed_s 68
+E complete P10_C003 1 73 frames 479
+E P10_C004 2 73 80 476 elapsed_s 103
+E P10_C004 2 73 160 476 elapsed_s 116
+E P10_C004 2 73 240 476 elapsed_s 129
+E P10_C004 2 73 320 476 elapsed_s 142
+E P10_C004 2 73 400 476 elapsed_s 155
+E complete P10_C004 2 73 frames 955
+E P10_C005 3 73 80 478 elapsed_s 189
+E P10_C005 3 73 160 478 elapsed_s 202
+E P10_C005 3 73 240 478 elapsed_s 214
+E P10_C005 3 73 320 478 elapsed_s 231
+E P10_C005 3 73 400 478 elapsed_s 244
+E complete P10_C005 3 73 frames 1433
+E P10_C007 4 73 80 477 elapsed_s 276
+E P10_C007 4 73 160 477 elapsed_s 288
+E P10_C007 4 73 240 477 elapsed_s 302
+E P10_C007 4 73 320 477 elapsed_s 314
+E P10_C007 4 73 400 477 elapsed_s 327
+E complete P10_C007 4 73 frames 1910
+E P10_C009 5 73 80 477 elapsed_s 358
+E P10_C009 5 73 160 477 elapsed_s 370
+E P10_C009 5 73 240 477 elapsed_s 382
+E P10_C009 5 73 320 477 elapsed_s 394
+E P10_C009 5 73 400 477 elapsed_s 406
+E complete P10_C009 5 73 frames 2387
+E P10_C011 6 73 80 480 elapsed_s 436
+E P10_C011 6 73 160 480 elapsed_s 448
+E P10_C011 6 73 240 480 elapsed_s 460
+E P10_C011 6 73 320 480 elapsed_s 472
+E P10_C011 6 73 400 480 elapsed_s 484
+E P10_C011 6 73 480 480 elapsed_s 496
+E complete P10_C011 6 73 frames 2867
+E P10_C013 7 73 80 480 elapsed_s 514
+E P10_C013 7 73 160 480 elapsed_s 527
+E P10_C013 7 73 240 480 elapsed_s 540
+E P10_C013 7 73 320 480 elapsed_s 552
+E P10_C013 7 73 400 480 elapsed_s 564
+E P10_C013 7 73 480 480 elapsed_s 576
+E complete P10_C013 7 73 frames 3347
+E P10_C015 8 73 80 478 elapsed_s 596
+E P10_C015 8 73 160 478 elapsed_s 608
+E P10_C015 8 73 240 478 elapsed_s 620
+E P10_C015 8 73 320 478 elapsed_s 632
+E P10_C015 8 73 400 478 elapsed_s 644
+E complete P10_C015 8 73 frames 3825
+E P10_C018 9 73 80 457 elapsed_s 675
+E P10_C018 9 73 160 457 elapsed_s 687
+E P10_C018 9 73 240 457 elapsed_s 698
+E P10_C018 9 73 320 457 elapsed_s 709
+E P10_C018 9 73 400 457 elapsed_s 721
+E complete P10_C018 9 73 frames 4282
+E P10_C019 10 73 80 478 elapsed_s 748
+E P10_C019 10 73 160 478 elapsed_s 760
+E P10_C019 10 73 240 478 elapsed_s 771
+E P10_C019 10 73 320 478 elapsed_s 783
+E P10_C019 10 73 400 478 elapsed_s 794
+E complete P10_C019 10 73 frames 4760
+E P10_C020 11 73 80 480 elapsed_s 825
+E P10_C020 11 73 160 480 elapsed_s 837
+E P10_C020 11 73 240 480 elapsed_s 848
+E P10_C020 11 73 320 480 elapsed_s 860
+E P10_C020 11 73 400 480 elapsed_s 871
+E P10_C020 11 73 480 480 elapsed_s 883
+E complete P10_C020 11 73 frames 5240
+E P10_C022 12 73 80 479 elapsed_s 902
+E P10_C022 12 73 160 479 elapsed_s 914
+E P10_C022 12 73 240 479 elapsed_s 925
+E P10_C022 12 73 320 479 elapsed_s 937
+E P10_C022 12 73 400 479 elapsed_s 948
+E complete P10_C022 12 73 frames 5719
+E P10_C023 13 73 80 479 elapsed_s 979
+E P10_C023 13 73 160 479 elapsed_s 990
+E P10_C023 13 73 240 479 elapsed_s 1002
+E P10_C023 13 73 320 479 elapsed_s 1014
+E P10_C023 13 73 400 479 elapsed_s 1027
+E complete P10_C023 13 73 frames 6198
+E P10_C025 14 73 80 477 elapsed_s 1061
+E P10_C025 14 73 160 477 elapsed_s 1075
+E P10_C025 14 73 240 477 elapsed_s 1088
+E P10_C025 14 73 320 477 elapsed_s 1101
+E P10_C025 14 73 400 477 elapsed_s 1115
+E complete P10_C025 14 73 frames 6675
+E P10_C026 15 73 80 480 elapsed_s 1150
+E P10_C026 15 73 160 480 elapsed_s 1164
+E P10_C026 15 73 240 480 elapsed_s 1177
+E P10_C026 15 73 320 480 elapsed_s 1190
+E P10_C026 15 73 400 480 elapsed_s 1203
+E P10_C026 15 73 480 480 elapsed_s 1216
+E complete P10_C026 15 73 frames 7155
+E P10_C028 16 73 80 478 elapsed_s 1235
+E P10_C028 16 73 160 478 elapsed_s 1247
+E P10_C028 16 73 240 478 elapsed_s 1259
+E P10_C028 16 73 320 478 elapsed_s 1272
+E P10_C028 16 73 400 478 elapsed_s 1286
+E complete P10_C028 16 73 frames 7633
+E P10_C029 17 73 80 477 elapsed_s 1319
+E P10_C029 17 73 160 477 elapsed_s 1335
+E P10_C029 17 73 240 477 elapsed_s 1352
+E P10_C029 17 73 320 477 elapsed_s 1369
+E P10_C029 17 73 400 477 elapsed_s 1384
+E complete P10_C029 17 73 frames 8110
+E P10_C030 18 73 80 480 elapsed_s 1418
+E P10_C030 18 73 160 480 elapsed_s 1432
+E P10_C030 18 73 240 480 elapsed_s 1450
+E P10_C030 18 73 320 480 elapsed_s 1466
+E P10_C030 18 73 400 480 elapsed_s 1482
+E P10_C030 18 73 480 480 elapsed_s 1498
+E complete P10_C030 18 73 frames 8590
+E P10_C032 19 73 80 479 elapsed_s 1523
+E P10_C032 19 73 160 479 elapsed_s 1541
+E P10_C032 19 73 240 479 elapsed_s 1558
+E P10_C032 19 73 320 479 elapsed_s 1574
+E P10_C032 19 73 400 479 elapsed_s 1597
+E complete P10_C032 19 73 frames 9069
+E P10_C033 20 73 80 478 elapsed_s 1645
+E P10_C033 20 73 160 478 elapsed_s 1669
+E P10_C033 20 73 240 478 elapsed_s 1694
+E P10_C033 20 73 320 478 elapsed_s 1718
+E P10_C033 20 73 400 478 elapsed_s 1737
+E complete P10_C033 20 73 frames 9547
+E P10_C035 21 73 80 480 elapsed_s 1788
+E P10_C035 21 73 160 480 elapsed_s 1805
+E P10_C035 21 73 240 480 elapsed_s 1825
+E P10_C035 21 73 320 480 elapsed_s 1846
+E P10_C035 21 73 400 480 elapsed_s 1861
+E P10_C035 21 73 480 480 elapsed_s 1881
+E complete P10_C035 21 73 frames 10027
+E P10_C036 22 73 80 480 elapsed_s 1904
+E P10_C036 22 73 160 480 elapsed_s 1923
+E P10_C036 22 73 240 480 elapsed_s 1942
+E P10_C036 22 73 320 480 elapsed_s 1962
+E P10_C036 22 73 400 480 elapsed_s 1984
+E P10_C036 22 73 480 480 elapsed_s 2007
+E complete P10_C036 22 73 frames 10507
+E P10_C037 23 73 80 480 elapsed_s 2035
+E P10_C037 23 73 160 480 elapsed_s 2059
+E P10_C037 23 73 240 480 elapsed_s 2077
+E P10_C037 23 73 320 480 elapsed_s 2094
+E P10_C037 23 73 400 480 elapsed_s 2116
+E P10_C037 23 73 480 480 elapsed_s 2138
+E complete P10_C037 23 73 frames 10987
+E P10_C038 24 73 80 479 elapsed_s 2167
+E P10_C038 24 73 160 479 elapsed_s 2186
+E P10_C038 24 73 240 479 elapsed_s 2205
+E P10_C038 24 73 320 479 elapsed_s 2233
+E P10_C038 24 73 400 479 elapsed_s 2255
+E complete P10_C038 24 73 frames 11466
+E P10_C039 25 73 80 479 elapsed_s 2301
+E P10_C039 25 73 160 479 elapsed_s 2321
+E P10_C039 25 73 240 479 elapsed_s 2336
+E P10_C039 25 73 320 479 elapsed_s 2351
+E P10_C039 25 73 400 479 elapsed_s 2366
+E complete P10_C039 25 73 frames 11945
+E P10_C041 26 73 80 478 elapsed_s 2403
+E P10_C041 26 73 160 478 elapsed_s 2416
+E P10_C041 26 73 240 478 elapsed_s 2429
+E P10_C041 26 73 320 478 elapsed_s 2442
+E P10_C041 26 73 400 478 elapsed_s 2455
+E complete P10_C041 26 73 frames 12423
+E P10_C042 27 73 80 480 elapsed_s 2488
+E P10_C042 27 73 160 480 elapsed_s 2502
+E P10_C042 27 73 240 480 elapsed_s 2515
+E P10_C042 27 73 320 480 elapsed_s 2528
+E P10_C042 27 73 400 480 elapsed_s 2542
+E P10_C042 27 73 480 480 elapsed_s 2556
+E complete P10_C042 27 73 frames 12903
+E P10_C044 28 73 80 480 elapsed_s 2577
+E P10_C044 28 73 160 480 elapsed_s 2590
+E P10_C044 28 73 240 480 elapsed_s 2603
+E P10_C044 28 73 320 480 elapsed_s 2617
+E P10_C044 28 73 400 480 elapsed_s 2630
+E P10_C044 28 73 480 480 elapsed_s 2643
+E complete P10_C044 28 73 frames 13383
+E P10_C045 29 73 80 480 elapsed_s 2662
+E P10_C045 29 73 160 480 elapsed_s 2675
+E P10_C045 29 73 240 480 elapsed_s 2689
+E P10_C045 29 73 320 480 elapsed_s 2702
+E P10_C045 29 73 400 480 elapsed_s 2715
+E P10_C045 29 73 480 480 elapsed_s 2727
+E complete P10_C045 29 73 frames 13863
+E P10_C046 30 73 80 479 elapsed_s 2747
+E P10_C046 30 73 160 479 elapsed_s 2761
+E P10_C046 30 73 240 479 elapsed_s 2775
+E P10_C046 30 73 320 479 elapsed_s 2790
+E P10_C046 30 73 400 479 elapsed_s 2813
+E complete P10_C046 30 73 frames 14342
+E P10_C047 31 73 80 479 elapsed_s 2852
+E P10_C047 31 73 160 479 elapsed_s 2864
+E P10_C047 31 73 240 479 elapsed_s 2876
+E P10_C047 31 73 320 479 elapsed_s 2889
+E P10_C047 31 73 400 479 elapsed_s 2902
+E complete P10_C047 31 73 frames 14821
+E P10_C049 32 73 80 480 elapsed_s 2935
+E P10_C049 32 73 160 480 elapsed_s 2947
+E P10_C049 32 73 240 480 elapsed_s 2960
+E P10_C049 32 73 320 480 elapsed_s 2972
+E P10_C049 32 73 400 480 elapsed_s 2985
+E P10_C049 32 73 480 480 elapsed_s 2998
+E complete P10_C049 32 73 frames 15301
+E P10_C050 33 73 80 479 elapsed_s 3018
+E P10_C050 33 73 160 479 elapsed_s 3031
+E P10_C050 33 73 240 479 elapsed_s 3043
+E P10_C050 33 73 320 479 elapsed_s 3056
+E P10_C050 33 73 400 479 elapsed_s 3068
+E complete P10_C050 33 73 frames 15780
+E P10_C052 34 73 80 479 elapsed_s 3103
+E P10_C052 34 73 160 479 elapsed_s 3117
+E P10_C052 34 73 240 479 elapsed_s 3132
+E P10_C052 34 73 320 479 elapsed_s 3146
+E P10_C052 34 73 400 479 elapsed_s 3159
+E complete P10_C052 34 73 frames 16259
+E P10_C054 35 73 80 479 elapsed_s 3194
+E P10_C054 35 73 160 479 elapsed_s 3208
+E P10_C054 35 73 240 479 elapsed_s 3226
+E P10_C054 35 73 320 479 elapsed_s 3242
+E P10_C054 35 73 400 479 elapsed_s 3256
+E complete P10_C054 35 73 frames 16738
+E P10_C055 36 73 80 478 elapsed_s 3292
+E P10_C055 36 73 160 478 elapsed_s 3306
+E P10_C055 36 73 240 478 elapsed_s 3320
+E P10_C055 36 73 320 478 elapsed_s 3335
+E P10_C055 36 73 400 478 elapsed_s 3348
+E complete P10_C055 36 73 frames 17216
+E P10_C057 37 73 80 478 elapsed_s 3387
+E P10_C057 37 73 160 478 elapsed_s 3405
+E P10_C057 37 73 240 478 elapsed_s 3429
+E P10_C057 37 73 320 478 elapsed_s 3449
+E P10_C057 37 73 400 478 elapsed_s 3472
+E complete P10_C057 37 73 frames 17694
+E P10_C059 38 73 80 478 elapsed_s 3528
+E P10_C059 38 73 160 478 elapsed_s 3551
+E P10_C059 38 73 240 478 elapsed_s 3571
+E P10_C059 38 73 320 478 elapsed_s 3591
+E P10_C059 38 73 400 478 elapsed_s 3611
+E complete P10_C059 38 73 frames 18172
+E P10_C060 39 73 80 478 elapsed_s 3661
+E P10_C060 39 73 160 478 elapsed_s 3681
+E P10_C060 39 73 240 478 elapsed_s 3701
+E P10_C060 39 73 320 478 elapsed_s 3725
+E P10_C060 39 73 400 478 elapsed_s 3748
+E complete P10_C060 39 73 frames 18650
+E P10_C061 40 73 80 480 elapsed_s 3798
+E P10_C061 40 73 160 480 elapsed_s 3815
+E P10_C061 40 73 240 480 elapsed_s 3831
+E P10_C061 40 73 320 480 elapsed_s 3852
+E P10_C061 40 73 400 480 elapsed_s 3873
+E P10_C061 40 73 480 480 elapsed_s 3890
+E complete P10_C061 40 73 frames 19130
+E P10_C062 41 73 80 480 elapsed_s 3916
+E P10_C062 41 73 160 480 elapsed_s 3934
+E P10_C062 41 73 240 480 elapsed_s 3953
+E P10_C062 41 73 320 480 elapsed_s 3975
+E P10_C062 41 73 400 480 elapsed_s 3998
+E P10_C062 41 73 480 480 elapsed_s 4022
+E complete P10_C062 41 73 frames 19610
+E P10_C063 42 73 80 480 elapsed_s 4048
+E P10_C063 42 73 160 480 elapsed_s 4068
+E P10_C063 42 73 240 480 elapsed_s 4085
+E P10_C063 42 73 320 480 elapsed_s 4103
+E P10_C063 42 73 400 480 elapsed_s 4120
+E P10_C063 42 73 480 480 elapsed_s 4138
+E complete P10_C063 42 73 frames 20090
+E P10_C065 43 73 80 480 elapsed_s 4164
+E P10_C065 43 73 160 480 elapsed_s 4189
+E P10_C065 43 73 240 480 elapsed_s 4214
+E P10_C065 43 73 320 480 elapsed_s 4240
+E P10_C065 43 73 400 480 elapsed_s 4260
+E P10_C065 43 73 480 480 elapsed_s 4281
+E complete P10_C065 43 73 frames 20570
+E P10_C067 44 73 80 480 elapsed_s 4306
+E P10_C067 44 73 160 480 elapsed_s 4324
+E P10_C067 44 73 240 480 elapsed_s 4345
+E P10_C067 44 73 320 480 elapsed_s 4365
+E P10_C067 44 73 400 480 elapsed_s 4385
+E P10_C067 44 73 480 480 elapsed_s 4405
+E complete P10_C067 44 73 frames 21050
+E P10_C069 45 73 80 480 elapsed_s 4434
+E P10_C069 45 73 160 480 elapsed_s 4453
+E P10_C069 45 73 240 480 elapsed_s 4471
+E P10_C069 45 73 320 480 elapsed_s 4490
+E P10_C069 45 73 400 480 elapsed_s 4507
+E P10_C069 45 73 480 480 elapsed_s 4523
+E complete P10_C069 45 73 frames 21530
+E P10_C070 46 73 80 480 elapsed_s 4545
+E P10_C070 46 73 160 480 elapsed_s 4564
+E P10_C070 46 73 240 480 elapsed_s 4585
+E P10_C070 46 73 320 480 elapsed_s 4605
+E P10_C070 46 73 400 480 elapsed_s 4626
+E P10_C070 46 73 480 480 elapsed_s 4645
+E complete P10_C070 46 73 frames 22010
+E P10_C072 47 73 80 478 elapsed_s 4665
+E P10_C072 47 73 160 478 elapsed_s 4677
+E P10_C072 47 73 240 478 elapsed_s 4690
+E P10_C072 47 73 320 478 elapsed_s 4703
+E P10_C072 47 73 400 478 elapsed_s 4716
+E complete P10_C072 47 73 frames 22488
+E P10_C073 48 73 80 478 elapsed_s 4748
+E P10_C073 48 73 160 478 elapsed_s 4761
+E P10_C073 48 73 240 478 elapsed_s 4777
+E P10_C073 48 73 320 478 elapsed_s 4791
+E P10_C073 48 73 400 478 elapsed_s 4805
+E complete P10_C073 48 73 frames 22966
+E P10_C074 49 73 80 479 elapsed_s 4841
+E P10_C074 49 73 160 479 elapsed_s 4854
+E P10_C074 49 73 240 479 elapsed_s 4867
+E P10_C074 49 73 320 479 elapsed_s 4881
+E P10_C074 49 73 400 479 elapsed_s 4895
+E complete P10_C074 49 73 frames 23445
+E P10_C075 50 73 80 479 elapsed_s 4927
+E P10_C075 50 73 160 479 elapsed_s 4940
+E P10_C075 50 73 240 479 elapsed_s 4954
+E P10_C075 50 73 320 479 elapsed_s 4968
+E P10_C075 50 73 400 479 elapsed_s 4982
+E complete P10_C075 50 73 frames 23924
+E P10_C077 51 73 80 479 elapsed_s 5015
+E P10_C077 51 73 160 479 elapsed_s 5028
+E P10_C077 51 73 240 479 elapsed_s 5041
+E P10_C077 51 73 320 479 elapsed_s 5055
+E P10_C077 51 73 400 479 elapsed_s 5068
+E complete P10_C077 51 73 frames 24403
+E P10_C078 52 73 80 480 elapsed_s 5102
+E P10_C078 52 73 160 480 elapsed_s 5116
+E P10_C078 52 73 240 480 elapsed_s 5129
+E P10_C078 52 73 320 480 elapsed_s 5147
+E P10_C078 52 73 400 480 elapsed_s 5165
+E P10_C078 52 73 480 480 elapsed_s 5182
+E complete P10_C078 52 73 frames 24883
+E P10_C079 53 73 80 477 elapsed_s 5204
+E P10_C079 53 73 160 477 elapsed_s 5218
+E P10_C079 53 73 240 477 elapsed_s 5231
+E P10_C079 53 73 320 477 elapsed_s 5244
+E P10_C079 53 73 400 477 elapsed_s 5257
+E complete P10_C079 53 73 frames 25360
+E P10_C080 54 73 80 476 elapsed_s 5291
+E P10_C080 54 73 160 476 elapsed_s 5304
+E P10_C080 54 73 240 476 elapsed_s 5318
+E P10_C080 54 73 320 476 elapsed_s 5331
+E P10_C080 54 73 400 476 elapsed_s 5344
+E complete P10_C080 54 73 frames 25836
+E P10_C081 55 73 80 480 elapsed_s 5378
+E P10_C081 55 73 160 480 elapsed_s 5391
+E P10_C081 55 73 240 480 elapsed_s 5404
+E P10_C081 55 73 320 480 elapsed_s 5417
+E P10_C081 55 73 400 480 elapsed_s 5431
+E P10_C081 55 73 480 480 elapsed_s 5444
+E complete P10_C081 55 73 frames 26316
+E P10_C082 56 73 80 479 elapsed_s 5466
+E P10_C082 56 73 160 479 elapsed_s 5479
+E P10_C082 56 73 240 479 elapsed_s 5492
+E P10_C082 56 73 320 479 elapsed_s 5505
+E P10_C082 56 73 400 479 elapsed_s 5517
+E complete P10_C082 56 73 frames 26795
+E P10_C083 57 73 80 477 elapsed_s 5552
+E P10_C083 57 73 160 477 elapsed_s 5565
+E P10_C083 57 73 240 477 elapsed_s 5578
+E P10_C083 57 73 320 477 elapsed_s 5592
+E P10_C083 57 73 400 477 elapsed_s 5605
+E complete P10_C083 57 73 frames 27272
+E P10_C084 58 73 80 476 elapsed_s 5640
+E P10_C084 58 73 160 476 elapsed_s 5653
+E P10_C084 58 73 240 476 elapsed_s 5666
+E P10_C084 58 73 320 476 elapsed_s 5679
+E P10_C084 58 73 400 476 elapsed_s 5692
+E complete P10_C084 58 73 frames 27748
+E P10_C085 59 73 80 480 elapsed_s 5726
+E P10_C085 59 73 160 480 elapsed_s 5739
+E P10_C085 59 73 240 480 elapsed_s 5752
+E P10_C085 59 73 320 480 elapsed_s 5765
+E P10_C085 59 73 400 480 elapsed_s 5778
+E P10_C085 59 73 480 480 elapsed_s 5791
+E complete P10_C085 59 73 frames 28228
+E P10_C086 60 73 80 479 elapsed_s 5813
+E P10_C086 60 73 160 479 elapsed_s 5826
+E P10_C086 60 73 240 479 elapsed_s 5839
+E P10_C086 60 73 320 479 elapsed_s 5852
+E P10_C086 60 73 400 479 elapsed_s 5866
+E complete P10_C086 60 73 frames 28707
+E P10_C087 61 73 80 478 elapsed_s 5901
+E P10_C087 61 73 160 478 elapsed_s 5914
+E P10_C087 61 73 240 478 elapsed_s 5927
+E P10_C087 61 73 320 478 elapsed_s 5940
+E P10_C087 61 73 400 478 elapsed_s 5953
+E complete P10_C087 61 73 frames 29185
+E P10_C088 62 73 80 476 elapsed_s 5988
+E P10_C088 62 73 160 476 elapsed_s 6001
+E P10_C088 62 73 240 476 elapsed_s 6014
+E P10_C088 62 73 320 476 elapsed_s 6026
+E P10_C088 62 73 400 476 elapsed_s 6039
+E complete P10_C088 62 73 frames 29661
+E P10_C089 63 73 80 480 elapsed_s 6073
+E P10_C089 63 73 160 480 elapsed_s 6086
+E P10_C089 63 73 240 480 elapsed_s 6099
+E P10_C089 63 73 320 480 elapsed_s 6112
+E P10_C089 63 73 400 480 elapsed_s 6125
+E P10_C089 63 73 480 480 elapsed_s 6138
+E complete P10_C089 63 73 frames 30141
+E P10_C090 64 73 80 480 elapsed_s 6160
+E P10_C090 64 73 160 480 elapsed_s 6173
+E P10_C090 64 73 240 480 elapsed_s 6186
+E P10_C090 64 73 320 480 elapsed_s 6199
+E P10_C090 64 73 400 480 elapsed_s 6212
+E P10_C090 64 73 480 480 elapsed_s 6225
+E complete P10_C090 64 73 frames 30621

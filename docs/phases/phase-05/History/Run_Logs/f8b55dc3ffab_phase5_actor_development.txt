@@ -1,0 +1,21 @@
+Loading nuScenes metadata; evaluate development only
+DEVELOPMENT 1 / 19 scene-0517 elapsed 9.6
+DEVELOPMENT 2 / 19 scene-0518 elapsed 21.4
+DEVELOPMENT 3 / 19 scene-0515 elapsed 29.4
+DEVELOPMENT 4 / 19 scene-0514 elapsed 36.0
+DEVELOPMENT 5 / 19 scene-1020 elapsed 42.5
+DEVELOPMENT 6 / 19 scene-1023 elapsed 46.7
+DEVELOPMENT 7 / 19 scene-1022 elapsed 50.5
+DEVELOPMENT 8 / 19 scene-1021 elapsed 56.6
+DEVELOPMENT 9 / 19 scene-1018 elapsed 65.4
+DEVELOPMENT 10 / 19 scene-0288 elapsed 71.6
+DEVELOPMENT 11 / 19 scene-0305 elapsed 81.9
+DEVELOPMENT 12 / 19 scene-0300 elapsed 99.0
+DEVELOPMENT 13 / 19 scene-0290 elapsed 114.3
+DEVELOPMENT 14 / 19 scene-0303 elapsed 122.1
+DEVELOPMENT 15 / 19 scene-0476 elapsed 130.0
+DEVELOPMENT 16 / 19 scene-0465 elapsed 135.7
+DEVELOPMENT 17 / 19 scene-0462 elapsed 144.7
+DEVELOPMENT 18 / 19 scene-0479 elapsed 157.2
+DEVELOPMENT 19 / 19 scene-0468 elapsed 163.7
+DEVELOPMENT COMPLETE

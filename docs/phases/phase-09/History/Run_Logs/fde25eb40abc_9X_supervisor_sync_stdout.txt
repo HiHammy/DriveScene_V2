@@ -1,0 +1,47 @@
+{"stage": "wait_9H", "status": "QUEUED", "utc": "2026-12-17T20:59:36.913817+00:00", "pid": 46261, "elapsed_s": 0.003639972012024373, "dependency": "[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase9_Evidence/phase9_supervisor/status.json"}
+{"stage": "prepare", "status": "RUNNING", "utc": "2026-12-17T20:59:36.923718+00:00", "pid": 46261, "elapsed_s": 0.013527887989766896, "previous_state": "NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING", "previous_stage": "9H"}
+[phase9-work 85e4386] Phase 9X isolated queued expansion protocol and scripts
+ 3 files changed, 361 insertions(+), 5 deletions(-)
+ create mode 100755 src/v2/phase9_X_capture_sync_support_base.py
+ create mode 100755 src/v2/phase9_X_capture_sync_support_worker.py
+{"stage": "fit", "status": "RECOVERED_COMPLETE", "utc": "2026-12-17T20:59:37.132298+00:00", "pid": 46261, "elapsed_s": 0.2221085079945624}
+{"stage": "capture", "status": "RUNNING", "utc": "2026-12-17T20:59:37.144033+00:00", "pid": 46261, "elapsed_s": 0.2338401679880917, "attempt": 1}
+{"stage": "capture", "status": "PASS_EXECUTION", "utc": "2026-12-17T21:28:22.267340+00:00", "pid": 46261, "elapsed_s": 1887.7347881250316}
+{"stage": "integrity_audit", "status": "RUNNING", "utc": "2026-12-17T21:28:22.275565+00:00", "pid": 46261, "elapsed_s": 1887.7430046849768, "attempt": 1}
+{"stage": "integrity_audit", "status": "PASS_EXECUTION", "utc": "2026-12-17T21:31:06.300639+00:00", "pid": 46261, "elapsed_s": 2068.6340042540105}
+{"stage": "rgb_replay", "status": "RUNNING", "utc": "2026-12-17T21:31:06.309240+00:00", "pid": 46261, "elapsed_s": 2068.6426056600176, "attempt": 1}
+{"stage": "rgb_replay", "status": "PASS_EXECUTION", "utc": "2026-12-17T21:53:19.418273+00:00", "pid": 46261, "elapsed_s": 3530.140922232007}
+{"stage": "original_geometry_score", "status": "RUNNING", "utc": "2026-12-17T21:53:19.427309+00:00", "pid": 46261, "elapsed_s": 3530.149954662018, "attempt": 1}
+{"stage": "original_geometry_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T21:59:16.017358+00:00", "pid": 46261, "elapsed_s": 3921.374813990027}
+{"stage": "original_tracking_predict", "status": "RUNNING", "utc": "2026-12-17T21:59:16.025661+00:00", "pid": 46261, "elapsed_s": 3921.383111729985, "attempt": 1}
+{"stage": "original_tracking_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:08:57.692714+00:00", "pid": 46261, "elapsed_s": 4561.075765518006}
+{"stage": "original_tracking_score", "status": "RUNNING", "utc": "2026-12-17T22:08:57.701898+00:00", "pid": 46261, "elapsed_s": 4561.084945348033, "attempt": 1}
+{"stage": "original_tracking_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:09:48.929134+00:00", "pid": 46261, "elapsed_s": 4618.17494244501}
+{"stage": "original_motion_predict", "status": "RUNNING", "utc": "2026-12-17T22:09:48.937663+00:00", "pid": 46261, "elapsed_s": 4618.183467914991, "attempt": 1}
+{"stage": "original_motion_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:12:07.006730+00:00", "pid": 46261, "elapsed_s": 4767.738995174004}
+{"stage": "original_motion_uncertainty_score", "status": "RUNNING", "utc": "2026-12-17T22:12:07.015082+00:00", "pid": 46261, "elapsed_s": 4767.747342524002, "attempt": 1}
+{"stage": "original_motion_uncertainty_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:12:19.362153+00:00", "pid": 46261, "elapsed_s": 4783.046717602003}
+{"stage": "adapted_geometry_score", "status": "RUNNING", "utc": "2026-12-17T22:12:19.370966+00:00", "pid": 46261, "elapsed_s": 4783.05552442203, "attempt": 1}
+{"stage": "adapted_geometry_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:18:14.398854+00:00", "pid": 46261, "elapsed_s": 5172.956819355022}
+{"stage": "adapted_tracking_predict", "status": "RUNNING", "utc": "2026-12-17T22:18:14.406889+00:00", "pid": 46261, "elapsed_s": 5172.964850675024, "attempt": 1}
+{"stage": "adapted_tracking_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:27:54.545572+00:00", "pid": 46261, "elapsed_s": 5811.507883835002}
+{"stage": "adapted_tracking_score", "status": "RUNNING", "utc": "2026-12-17T22:27:54.553734+00:00", "pid": 46261, "elapsed_s": 5811.516041214985, "attempt": 1}
+{"stage": "adapted_tracking_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:28:46.683833+00:00", "pid": 46261, "elapsed_s": 5869.511872632022}
+{"stage": "adapted_motion_predict", "status": "RUNNING", "utc": "2026-12-17T22:28:46.691828+00:00", "pid": 46261, "elapsed_s": 5869.519863581983, "attempt": 1}
+{"stage": "adapted_motion_predict", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:31:02.922080+00:00", "pid": 46261, "elapsed_s": 6017.471118961985}
+{"stage": "adapted_motion_uncertainty_score", "status": "RUNNING", "utc": "2026-12-17T22:31:02.931351+00:00", "pid": 46261, "elapsed_s": 6017.4803854720085, "attempt": 1}
+{"stage": "adapted_motion_uncertainty_score", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:31:15.557572+00:00", "pid": 46261, "elapsed_s": 6032.9864039749955}
+{"stage": "paired_analysis", "status": "RUNNING", "utc": "2026-12-17T22:31:15.567818+00:00", "pid": 46261, "elapsed_s": 6032.9966566350195, "attempt": 1}
+{"stage": "paired_analysis", "status": "PASS_EXECUTION", "utc": "2026-12-17T22:31:18.073821+00:00", "pid": 46261, "elapsed_s": 6035.502652605006}
+{"stage": "manifest", "status": "RUNNING", "utc": "2026-12-17T22:31:18.081996+00:00", "pid": 46261, "elapsed_s": 6035.510842764983}
+[phase9-work 1399bb1] Phase 9X fresh confirmation evidence and limitations
+ 9 files changed, 51560 insertions(+)
+ create mode 100755 docs/V2/phase9_X_evidence/collection_audit.json
+ create mode 100755 docs/V2/phase9_X_evidence/collection_fresh_plan.json
+ create mode 100755 docs/V2/phase9_X_evidence/collection_protocol.json
+ create mode 100755 docs/V2/phase9_X_evidence/fit_protocol.json
+ create mode 100755 docs/V2/phase9_X_evidence/fit_summary.json
+ create mode 100644 docs/V2/phase9_X_evidence/manifest.csv
+ create mode 100755 docs/V2/phase9_X_evidence/summary.json
+ create mode 100644 docs/V2/phase9_X_expansion.md
+{"stage": "9X", "status": "NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING", "utc": "2026-12-17T22:39:22.768516+00:00", "pid": 46261, "elapsed_s": 6567.042332641024, "promotion": "NO_PROMOTION", "original_9H_status": "NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING"}

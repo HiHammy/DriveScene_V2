@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_remaining_smoke.py", line 14, in <module>
+    D.DATA=R/'data';D.OUT=R/'9D';D.evaluate_split('development')
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_D_transfer.py", line 130, in evaluate_split
+    tr=rows(dest/ep.name/'tracks.csv');mem=rows(dest/ep.name/'memory.csv');ref=evalref(ep,split)
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_D_transfer.py", line 103, in evalref
+    from phase9_C_score import ray_box
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_C_score.py", line 8, in <module>
+    from phase9_C_predict import DATA,OUT,ROOT,sha,dump,rows
+  File "[WORKSPACE]/DriveScene-phase9/src/v2/phase9_C_predict.py", line 8, in <module>
+    from ultralytics import YOLO
+ModuleNotFoundError: No module named 'ultralytics'

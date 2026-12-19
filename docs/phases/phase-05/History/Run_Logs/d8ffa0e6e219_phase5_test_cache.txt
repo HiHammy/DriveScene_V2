@@ -1,0 +1,126 @@
+Loading frozen models and nuScenes metadata
+xFormers not available
+xFormers not available
+Cache scene-0195 10 / 40 keyframes
+Cache scene-0195 20 / 40 keyframes
+Cache scene-0195 30 / 40 keyframes
+Cache scene-0195 40 / 40 keyframes
+SHARD VERIFIED 1 / 25 {"scene": "scene-0195", "keyframes": 40, "camera_frames": 40, "detections": 97, "reference_rows": 98, "valid_metric": 97, "bytes": 295569, "elapsed_s": 6.445080399993458, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0190 10 / 40 keyframes
+Cache scene-0190 20 / 40 keyframes
+Cache scene-0190 30 / 40 keyframes
+Cache scene-0190 40 / 40 keyframes
+SHARD VERIFIED 2 / 25 {"scene": "scene-0190", "keyframes": 40, "camera_frames": 40, "detections": 159, "reference_rows": 78, "valid_metric": 159, "bytes": 433001, "elapsed_s": 4.830983409992768, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0194 10 / 40 keyframes
+Cache scene-0194 20 / 40 keyframes
+Cache scene-0194 30 / 40 keyframes
+Cache scene-0194 40 / 40 keyframes
+SHARD VERIFIED 3 / 25 {"scene": "scene-0194", "keyframes": 40, "camera_frames": 40, "detections": 322, "reference_rows": 263, "valid_metric": 322, "bytes": 842167, "elapsed_s": 4.9699993200047174, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0191 10 / 40 keyframes
+Cache scene-0191 20 / 40 keyframes
+Cache scene-0191 30 / 40 keyframes
+Cache scene-0191 40 / 40 keyframes
+SHARD VERIFIED 4 / 25 {"scene": "scene-0191", "keyframes": 40, "camera_frames": 40, "detections": 173, "reference_rows": 93, "valid_metric": 173, "bytes": 468022, "elapsed_s": 4.811729890003335, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0196 10 / 40 keyframes
+Cache scene-0196 20 / 40 keyframes
+Cache scene-0196 30 / 40 keyframes
+Cache scene-0196 40 / 40 keyframes
+SHARD VERIFIED 5 / 25 {"scene": "scene-0196", "keyframes": 40, "camera_frames": 40, "detections": 94, "reference_rows": 38, "valid_metric": 94, "bytes": 276727, "elapsed_s": 4.762913319995278, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0994 10 / 40 keyframes
+Cache scene-0994 20 / 40 keyframes
+Cache scene-0994 30 / 40 keyframes
+Cache scene-0994 40 / 40 keyframes
+SHARD VERIFIED 6 / 25 {"scene": "scene-0994", "keyframes": 40, "camera_frames": 40, "detections": 15, "reference_rows": 9, "valid_metric": 15, "bytes": 91099, "elapsed_s": 4.649955199987744, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0999 10 / 40 keyframes
+Cache scene-0999 20 / 40 keyframes
+Cache scene-0999 30 / 40 keyframes
+Cache scene-0999 40 / 40 keyframes
+SHARD VERIFIED 7 / 25 {"scene": "scene-0999", "keyframes": 40, "camera_frames": 40, "detections": 97, "reference_rows": 40, "valid_metric": 97, "bytes": 283962, "elapsed_s": 4.90680563999922, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1010 10 / 40 keyframes
+Cache scene-1010 20 / 40 keyframes
+Cache scene-1010 30 / 40 keyframes
+Cache scene-1010 40 / 40 keyframes
+SHARD VERIFIED 8 / 25 {"scene": "scene-1010", "keyframes": 40, "camera_frames": 40, "detections": 31, "reference_rows": 59, "valid_metric": 31, "bytes": 137557, "elapsed_s": 4.735096189993783, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1006 10 / 41 keyframes
+Cache scene-1006 20 / 41 keyframes
+Cache scene-1006 30 / 41 keyframes
+Cache scene-1006 40 / 41 keyframes
+SHARD VERIFIED 9 / 25 {"scene": "scene-1006", "keyframes": 41, "camera_frames": 41, "detections": 142, "reference_rows": 120, "valid_metric": 142, "bytes": 403935, "elapsed_s": 5.141132919990923, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1005 10 / 40 keyframes
+Cache scene-1005 20 / 40 keyframes
+Cache scene-1005 30 / 40 keyframes
+Cache scene-1005 40 / 40 keyframes
+SHARD VERIFIED 10 / 25 {"scene": "scene-1005", "keyframes": 40, "camera_frames": 40, "detections": 208, "reference_rows": 185, "valid_metric": 208, "bytes": 566338, "elapsed_s": 4.9910719100007555, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0045 10 / 39 keyframes
+Cache scene-0045 20 / 39 keyframes
+Cache scene-0045 30 / 39 keyframes
+SHARD VERIFIED 11 / 25 {"scene": "scene-0045", "keyframes": 39, "camera_frames": 39, "detections": 270, "reference_rows": 225, "valid_metric": 270, "bytes": 712742, "elapsed_s": 5.1279297299915925, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0049 10 / 39 keyframes
+Cache scene-0049 20 / 39 keyframes
+Cache scene-0049 30 / 39 keyframes
+SHARD VERIFIED 12 / 25 {"scene": "scene-0049", "keyframes": 39, "camera_frames": 39, "detections": 194, "reference_rows": 120, "valid_metric": 194, "bytes": 520304, "elapsed_s": 4.777546839992283, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0048 10 / 40 keyframes
+Cache scene-0048 20 / 40 keyframes
+Cache scene-0048 30 / 40 keyframes
+Cache scene-0048 40 / 40 keyframes
+SHARD VERIFIED 13 / 25 {"scene": "scene-0048", "keyframes": 40, "camera_frames": 40, "detections": 127, "reference_rows": 48, "valid_metric": 127, "bytes": 354267, "elapsed_s": 4.7976519799995, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0047 10 / 40 keyframes
+Cache scene-0047 20 / 40 keyframes
+Cache scene-0047 30 / 40 keyframes
+Cache scene-0047 40 / 40 keyframes
+SHARD VERIFIED 14 / 25 {"scene": "scene-0047", "keyframes": 40, "camera_frames": 40, "detections": 159, "reference_rows": 167, "valid_metric": 159, "bytes": 450646, "elapsed_s": 4.923224790007225, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0052 10 / 40 keyframes
+Cache scene-0052 20 / 40 keyframes
+Cache scene-0052 30 / 40 keyframes
+Cache scene-0052 40 / 40 keyframes
+SHARD VERIFIED 15 / 25 {"scene": "scene-0052", "keyframes": 40, "camera_frames": 40, "detections": 82, "reference_rows": 81, "valid_metric": 82, "bytes": 257866, "elapsed_s": 4.7916021999990335, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0135 10 / 39 keyframes
+Cache scene-0135 20 / 39 keyframes
+Cache scene-0135 30 / 39 keyframes
+SHARD VERIFIED 16 / 25 {"scene": "scene-0135", "keyframes": 39, "camera_frames": 39, "detections": 309, "reference_rows": 281, "valid_metric": 307, "bytes": 814104, "elapsed_s": 4.904280920003657, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0139 10 / 40 keyframes
+Cache scene-0139 20 / 40 keyframes
+Cache scene-0139 30 / 40 keyframes
+Cache scene-0139 40 / 40 keyframes
+SHARD VERIFIED 17 / 25 {"scene": "scene-0139", "keyframes": 40, "camera_frames": 40, "detections": 119, "reference_rows": 199, "valid_metric": 119, "bytes": 365770, "elapsed_s": 4.894913980009733, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0132 10 / 40 keyframes
+Cache scene-0132 20 / 40 keyframes
+Cache scene-0132 30 / 40 keyframes
+Cache scene-0132 40 / 40 keyframes
+SHARD VERIFIED 18 / 25 {"scene": "scene-0132", "keyframes": 40, "camera_frames": 40, "detections": 433, "reference_rows": 293, "valid_metric": 433, "bytes": 1099769, "elapsed_s": 5.135384100009105, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0130 10 / 40 keyframes
+Cache scene-0130 20 / 40 keyframes
+Cache scene-0130 30 / 40 keyframes
+Cache scene-0130 40 / 40 keyframes
+SHARD VERIFIED 19 / 25 {"scene": "scene-0130", "keyframes": 40, "camera_frames": 40, "detections": 787, "reference_rows": 693, "valid_metric": 787, "bytes": 1988456, "elapsed_s": 5.490908940002555, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-0133 10 / 40 keyframes
+Cache scene-0133 20 / 40 keyframes
+Cache scene-0133 30 / 40 keyframes
+Cache scene-0133 40 / 40 keyframes
+SHARD VERIFIED 20 / 25 {"scene": "scene-0133", "keyframes": 40, "camera_frames": 40, "detections": 530, "reference_rows": 341, "valid_metric": 529, "bytes": 1330224, "elapsed_s": 5.30506184999831, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1048 10 / 40 keyframes
+Cache scene-1048 20 / 40 keyframes
+Cache scene-1048 30 / 40 keyframes
+Cache scene-1048 40 / 40 keyframes
+SHARD VERIFIED 21 / 25 {"scene": "scene-1048", "keyframes": 40, "camera_frames": 40, "detections": 480, "reference_rows": 384, "valid_metric": 480, "bytes": 1225910, "elapsed_s": 5.206170530000236, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1057 10 / 41 keyframes
+Cache scene-1057 20 / 41 keyframes
+Cache scene-1057 30 / 41 keyframes
+Cache scene-1057 40 / 41 keyframes
+SHARD VERIFIED 22 / 25 {"scene": "scene-1057", "keyframes": 41, "camera_frames": 41, "detections": 17, "reference_rows": 10, "valid_metric": 17, "bytes": 97270, "elapsed_s": 4.80041034000169, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1052 10 / 40 keyframes
+Cache scene-1052 20 / 40 keyframes
+Cache scene-1052 30 / 40 keyframes
+Cache scene-1052 40 / 40 keyframes
+SHARD VERIFIED 23 / 25 {"scene": "scene-1052", "keyframes": 40, "camera_frames": 40, "detections": 136, "reference_rows": 130, "valid_metric": 136, "bytes": 391055, "elapsed_s": 4.9279640299937455, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1058 10 / 40 keyframes
+Cache scene-1058 20 / 40 keyframes
+Cache scene-1058 30 / 40 keyframes
+Cache scene-1058 40 / 40 keyframes
+SHARD VERIFIED 24 / 25 {"scene": "scene-1058", "keyframes": 40, "camera_frames": 40, "detections": 40, "reference_rows": 33, "valid_metric": 40, "bytes": 152908, "elapsed_s": 4.762150030001067, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+Cache scene-1047 10 / 41 keyframes
+Cache scene-1047 20 / 41 keyframes
+Cache scene-1047 30 / 41 keyframes
+Cache scene-1047 40 / 41 keyframes
+SHARD VERIFIED 25 / 25 {"scene": "scene-1047", "keyframes": 41, "camera_frames": 41, "detections": 337, "reference_rows": 243, "valid_metric": 337, "bytes": 872449, "elapsed_s": 5.240530349998153, "split_sha": "86761e50908a363bd01503c6ad7d72a4bded871e85ee7351a4b9ed578979101e"}
+CACHE COMPLETE {"keyframes": 1000, "camera_frames": 1000, "detections": 5358, "reference_rows": 4231, "valid_metric": 5355, "bytes": 14432117, "elapsed_s": 125.33049880996987, "cohort": "test", "scenes": 25, "peak_torch_allocated_bytes": 618088448, "wall_s": 125.34590441999899}

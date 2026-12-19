@@ -1,0 +1,18 @@
+concepts 12
+original_core 58
+expanded 78
+motion_and_cadence 96
+forecast_campaign 112
+reference 122
+closure_forecast 140
+compute 154
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_generate_final_atlas_v2.py", line 359, in <module>
+    concepts();base();expanded();motion();forecast();reference();closure_forecast();compute();media();finish()
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_generate_final_atlas_v2.py", line 337, in media
+    if p:copy(cat,f'{clip.name} relative depth representative frame',p[len(p)//2],'Archived relative-depth visualization; not calibrated metric depth.')
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_generate_final_atlas_v2.py", line 66, in copy
+    register(dest,cat,title,'preserved_png',[p],lim)
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_generate_final_atlas_v2.py", line 50, in register
+    assert w>=350 and h>=200,(p,w,h)
+AssertionError: (PosixPath('[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Final_Figure_Atlas_20261218_v2/11_Individual_Relative_Depth_Examples/215_p10_001_relative_depth_representative_frame.png'), 320, 240)

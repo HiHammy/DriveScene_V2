@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode fresh_lead_braking_04_challenge tick 100 camera pairs 48
+  episode fresh_lead_braking_04_challenge tick 200 camera pairs 98
+  episode fresh_lead_braking_04_challenge tick 300 camera pairs 148
+  episode fresh_lead_braking_04_challenge tick 400 camera pairs 198
+EPISODE PASS fresh_lead_braking_04_challenge lead_braking 200 RGB 40 keyframes 50 overlap ticks 0 occlusion proxy frames 200.38 MB

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_I_motion.py", line 181, in <module>
+    if __name__=='__main__':main()
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_I_motion.py", line 177, in main
+    x=d/c['clip_id'];x.mkdir(exist_ok=True);f,g,k=clip(c,run,x,d.parent,mask,motion);F+=f;G+=g;C+=k
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_I_motion.py", line 128, in clip
+    if i in matched[rate]:geo.extend(alt(points,key))
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_I_motion.py", line 74, in alt
+    cv2.setRNGSeed(42);H,im=cv2.estimateAffinePartial2D(a,b,method=cv2.RANSAC,ransacReprojThreshold=2.,maxIters=2000,confidence=.99,refineIters=10)
+cv2.error: OpenCV(4.10.0) /io/opencv/modules/calib3d/src/ptsetreg.cpp:1108: error: (-215:Assertion failed) count >= 0 && to.checkVector(2) == count in function 'estimateAffinePartial2D'
+

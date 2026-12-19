@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town04_Opt.bin 
+  episode holdout_occlusion_reappearance_07_challenge tick 100 camera pairs 48
+  episode holdout_occlusion_reappearance_07_challenge tick 200 camera pairs 98
+  episode holdout_occlusion_reappearance_07_challenge tick 300 camera pairs 148
+  episode holdout_occlusion_reappearance_07_challenge tick 400 camera pairs 198
+EPISODE PASS holdout_occlusion_reappearance_07_challenge occlusion_reappearance 200 RGB 40 keyframes 0 overlap ticks 46 occlusion proxy frames 160.85 MB

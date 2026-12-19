@@ -1,0 +1,42 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town04_Opt.bin 
+ERROR: failed to destroy actor 124 : time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to 127.0.0.1:2000 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+ERROR: failed to destroy actor 125 : time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to 127.0.0.1:2000 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+ERROR: failed to destroy actor 126 : time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to 127.0.0.1:2000 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+INFO:  streaming client: connection failed: No connection could be made because the target machine actively refused it 
+settings cleanup RuntimeError('time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to 127.0.0.1:2000')
+Traceback (most recent call last):
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_X_capture_support_worker.py", line 32, in <module>
+    result=b.episode(c,w,m,routes,spec,out)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[LOCAL_ARCHIVE]\Downloads\DriveScene_Phase9_Preparation\phase9_B_capture.py", line 167, in episode
+    world.apply_settings(settings)
+RuntimeError: time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to 127.0.0.1:2000
+INFO:  streaming client: connection failed: The I/O operation has been aborted because of either a thread exit or an application request 

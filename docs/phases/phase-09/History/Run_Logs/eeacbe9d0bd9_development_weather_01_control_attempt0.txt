@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode development_weather_01_control tick 100 camera pairs 48
+  episode development_weather_01_control tick 200 camera pairs 99
+  episode development_weather_01_control tick 300 camera pairs 148
+  episode development_weather_01_control tick 400 camera pairs 198
+EPISODE PASS development_weather_01_control weather 200 RGB 40 keyframes 0 overlap ticks 0 occlusion proxy frames 128.32 MB

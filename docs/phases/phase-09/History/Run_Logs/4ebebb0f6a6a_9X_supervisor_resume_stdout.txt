@@ -1,0 +1,6 @@
+{"stage": "wait_9H", "status": "QUEUED", "utc": "2026-12-17T16:50:47.141623+00:00", "pid": 44304, "elapsed_s": 0.003272039000876248, "dependency": "[LOCAL_ARCHIVE]/Downloads/DriveScene_Phase9_Evidence/phase9_supervisor/status.json"}
+{"stage": "prepare", "status": "RUNNING", "utc": "2026-12-17T16:50:47.151352+00:00", "pid": 44304, "elapsed_s": 0.012992595991818234, "previous_state": "NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING", "previous_stage": "9H"}
+{"stage": "fit", "status": "RECOVERED_COMPLETE", "utc": "2026-12-17T16:50:47.191910+00:00", "pid": 44304, "elapsed_s": 0.053556178987491876}
+{"stage": "capture", "status": "RUNNING", "utc": "2026-12-17T16:50:47.205998+00:00", "pid": 44304, "elapsed_s": 0.06764296599430963, "attempt": 1}
+{"stage": "capture", "status": "FAILED_ATTEMPT", "utc": "2026-12-17T17:10:25.450832+00:00", "pid": 44304, "elapsed_s": 1267.1543638540024, "attempt": 1, "returncode": 1}
+{"stage": "supervisor", "status": "STOPPED_WITH_ERROR", "utc": "2026-12-17T17:10:25.465193+00:00", "pid": 44304, "elapsed_s": 1267.168709266989, "error": "RuntimeError('stage failed: capture')"}

@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode development_pedestrian_crossing_02_challenge tick 100 camera pairs 49
+  episode development_pedestrian_crossing_02_challenge tick 200 camera pairs 98
+  episode development_pedestrian_crossing_02_challenge tick 300 camera pairs 148
+  episode development_pedestrian_crossing_02_challenge tick 400 camera pairs 198
+EPISODE PASS development_pedestrian_crossing_02_challenge pedestrian_crossing 200 RGB 40 keyframes 25 overlap ticks 0 occlusion proxy frames 215.28 MB

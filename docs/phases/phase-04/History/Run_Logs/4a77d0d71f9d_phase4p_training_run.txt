@@ -1,0 +1,115 @@
+DATA single small 26 pairs 9982 positive 4926 dev 11937
+TRAIN single small logistic_full 10 / 40 dev_bce 0.23546
+TRAIN single small logistic_full 20 / 40 dev_bce 0.20902
+TRAIN single small logistic_full 30 / 40 dev_bce 0.20465
+TRAIN single small logistic_full 40 / 40 dev_bce 0.2042
+MODEL COMPLETE single small logistic_full AUC 0.97533 AP 0.97736
+TRAIN single small motion 10 / 40 dev_bce 0.27594
+TRAIN single small motion 20 / 40 dev_bce 0.26789
+TRAIN single small motion 30 / 40 dev_bce 0.26841
+TRAIN single small motion 40 / 40 dev_bce 0.27214
+MODEL COMPLETE single small motion AUC 0.95999 AP 0.96213
+TRAIN single small appearance 10 / 40 dev_bce 0.20611
+TRAIN single small appearance 20 / 40 dev_bce 0.19956
+TRAIN single small appearance 30 / 40 dev_bce 0.20023
+TRAIN single small appearance 40 / 40 dev_bce 0.20936
+MODEL COMPLETE single small appearance AUC 0.97671 AP 0.97823
+TRAIN single small full 10 / 40 dev_bce 0.16889
+TRAIN single small full 20 / 40 dev_bce 0.1712
+TRAIN single small full 30 / 40 dev_bce 0.17857
+TRAIN single small full 40 / 40 dev_bce 0.18323
+MODEL COMPLETE single small full AUC 0.98351 AP 0.98448
+TRAIN single small appearance_bce30 10 / 30 dev_bce 0.20611
+TRAIN single small appearance_bce30 20 / 30 dev_bce 0.19956
+TRAIN single small appearance_bce30 30 / 30 dev_bce 0.20023
+MODEL COMPLETE single small appearance_bce30 AUC 0.97671 AP 0.97823
+TRAIN single small appearance_rank 10 / 30 dev_bce 0.21323
+TRAIN single small appearance_rank 20 / 30 dev_bce 0.21642
+TRAIN single small appearance_rank 30 / 30 dev_bce 0.22045
+MODEL COMPLETE single small appearance_rank AUC 0.97608 AP 0.97759
+DATA single intermediate 100 pairs 34696 positive 17820 dev 11937
+TRAIN single intermediate appearance 10 / 40 dev_bce 0.18636
+TRAIN single intermediate appearance 20 / 40 dev_bce 0.18373
+TRAIN single intermediate appearance 30 / 40 dev_bce 0.18196
+TRAIN single intermediate appearance 40 / 40 dev_bce 0.19008
+MODEL COMPLETE single intermediate appearance AUC 0.9787 AP 0.97948
+TRAIN single intermediate appearance_bce30 10 / 30 dev_bce 0.18636
+TRAIN single intermediate appearance_bce30 20 / 30 dev_bce 0.18373
+TRAIN single intermediate appearance_bce30 30 / 30 dev_bce 0.18196
+MODEL COMPLETE single intermediate appearance_bce30 AUC 0.9787 AP 0.97948
+TRAIN single intermediate appearance_rank 10 / 30 dev_bce 0.1915
+TRAIN single intermediate appearance_rank 20 / 30 dev_bce 0.18282
+TRAIN single intermediate appearance_rank 30 / 30 dev_bce 0.18833
+MODEL COMPLETE single intermediate appearance_rank AUC 0.97843 AP 0.97905
+DATA single large 257 pairs 98487 positive 48992 dev 11937
+TRAIN single large logistic_full 10 / 40 dev_bce 0.19421
+TRAIN single large logistic_full 20 / 40 dev_bce 0.19458
+TRAIN single large logistic_full 30 / 40 dev_bce 0.19406
+TRAIN single large logistic_full 40 / 40 dev_bce 0.19459
+MODEL COMPLETE single large logistic_full AUC 0.97736 AP 0.97901
+TRAIN single large motion 10 / 40 dev_bce 0.23824
+TRAIN single large motion 20 / 40 dev_bce 0.23388
+TRAIN single large motion 30 / 40 dev_bce 0.23018
+TRAIN single large motion 40 / 40 dev_bce 0.2338
+MODEL COMPLETE single large motion AUC 0.96832 AP 0.96968
+TRAIN single large appearance 10 / 40 dev_bce 0.1845
+TRAIN single large appearance 20 / 40 dev_bce 0.1809
+TRAIN single large appearance 30 / 40 dev_bce 0.17533
+TRAIN single large appearance 40 / 40 dev_bce 0.1762
+MODEL COMPLETE single large appearance AUC 0.98128 AP 0.98207
+TRAIN single large full 10 / 40 dev_bce 0.14468
+TRAIN single large full 20 / 40 dev_bce 0.14249
+TRAIN single large full 30 / 40 dev_bce 0.14083
+TRAIN single large full 40 / 40 dev_bce 0.14388
+MODEL COMPLETE single large full AUC 0.98773 AP 0.9878
+TRAIN single large appearance_bce30 10 / 30 dev_bce 0.1845
+TRAIN single large appearance_bce30 20 / 30 dev_bce 0.1809
+TRAIN single large appearance_bce30 30 / 30 dev_bce 0.17533
+MODEL COMPLETE single large appearance_bce30 AUC 0.98128 AP 0.98207
+TRAIN single large appearance_rank 10 / 30 dev_bce 0.18466
+TRAIN single large appearance_rank 20 / 30 dev_bce 0.17921
+TRAIN single large appearance_rank 30 / 30 dev_bce 0.17665
+MODEL COMPLETE single large appearance_rank AUC 0.98164 AP 0.98242
+DATA cross small 8 pairs 613 positive 70 dev 2061
+TRAIN cross small cross_mlp 10 / 30 dev_bce 0.52586
+TRAIN cross small cross_mlp 20 / 30 dev_bce 0.42806
+TRAIN cross small cross_mlp 30 / 30 dev_bce 0.47875
+MODEL COMPLETE cross small cross_mlp AUC 0.97911 AP 0.91122
+DATA cross intermediate 64 pairs 2130 positive 360 dev 2061
+TRAIN cross intermediate cross_mlp 10 / 30 dev_bce 0.23138
+TRAIN cross intermediate cross_mlp 20 / 30 dev_bce 0.19027
+TRAIN cross intermediate cross_mlp 30 / 30 dev_bce 0.18374
+MODEL COMPLETE cross intermediate cross_mlp AUC 0.99117 AP 0.96224
+DATA cross large 257 pairs 9872 positive 1625 dev 2061
+TRAIN cross large cross_mlp 10 / 30 dev_bce 0.1837
+TRAIN cross large cross_mlp 20 / 30 dev_bce 0.1768
+TRAIN cross large cross_mlp 30 / 30 dev_bce 0.16214
+MODEL COMPLETE cross large cross_mlp AUC 0.99417 AP 0.97425
+DATA handoff small 8 pairs 345 positive 33 dev 938
+TRAIN handoff small handoff_logistic 10 / 30 dev_bce 1.54521
+TRAIN handoff small handoff_logistic 20 / 30 dev_bce 1.32886
+TRAIN handoff small handoff_logistic 30 / 30 dev_bce 1.18661
+MODEL COMPLETE handoff small handoff_logistic AUC 0.8952 AP 0.68131
+TRAIN handoff small handoff_mlp 10 / 30 dev_bce 1.81173
+TRAIN handoff small handoff_mlp 20 / 30 dev_bce 1.61617
+TRAIN handoff small handoff_mlp 30 / 30 dev_bce 1.37119
+MODEL COMPLETE handoff small handoff_mlp AUC 0.92722 AP 0.78405
+DATA handoff intermediate 64 pairs 1011 positive 155 dev 938
+TRAIN handoff intermediate handoff_logistic 10 / 30 dev_bce 0.89588
+TRAIN handoff intermediate handoff_logistic 20 / 30 dev_bce 0.76447
+TRAIN handoff intermediate handoff_logistic 30 / 30 dev_bce 0.70454
+MODEL COMPLETE handoff intermediate handoff_logistic AUC 0.92373 AP 0.77043
+TRAIN handoff intermediate handoff_mlp 10 / 30 dev_bce 0.74009
+TRAIN handoff intermediate handoff_mlp 20 / 30 dev_bce 0.5804
+TRAIN handoff intermediate handoff_mlp 30 / 30 dev_bce 0.57217
+MODEL COMPLETE handoff intermediate handoff_mlp AUC 0.94062 AP 0.81469
+DATA handoff large 257 pairs 4672 positive 695 dev 938
+TRAIN handoff large handoff_logistic 10 / 30 dev_bce 0.64169
+TRAIN handoff large handoff_logistic 20 / 30 dev_bce 0.58376
+TRAIN handoff large handoff_logistic 30 / 30 dev_bce 0.56122
+MODEL COMPLETE handoff large handoff_logistic AUC 0.94278 AP 0.80656
+TRAIN handoff large handoff_mlp 10 / 30 dev_bce 0.49162
+TRAIN handoff large handoff_mlp 20 / 30 dev_bce 0.48784
+TRAIN handoff large handoff_mlp 30 / 30 dev_bce 0.48667
+MODEL COMPLETE handoff large handoff_mlp AUC 0.96152 AP 0.87777
+TRAINING COMPLETE 24 models; test still sealed

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "page_count": 142,
+  "pdf_bytes": 46308479,
+  "pdf_sha256": "1716134db4527d06c000656f6ae9570e25b1893334261b76ae5000f0ff16d068",
+  "unique_figure_captions": 127,
+  "expected_figures": 127,
+  "rendered_pages": 142,
+  "anomalies": [],
+  "tex_warnings": [],
+  "figure_page_index_sha256": "f8371015956fc95bd89d0d1b82359d531340d3e158921e8106d3502c8a144085",
+  "atlas_manifest_sha256": "6e304feb5ddb7146a8d05296df2617d8fec12cb9bac6539949cc96a4b481d430"
+}

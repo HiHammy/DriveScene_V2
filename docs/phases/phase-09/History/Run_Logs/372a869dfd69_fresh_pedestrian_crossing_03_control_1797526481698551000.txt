@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode fresh_pedestrian_crossing_03_control tick 100 camera pairs 48
+  episode fresh_pedestrian_crossing_03_control tick 200 camera pairs 98
+  episode fresh_pedestrian_crossing_03_control tick 300 camera pairs 148
+  episode fresh_pedestrian_crossing_03_control tick 400 camera pairs 198
+EPISODE PASS fresh_pedestrian_crossing_03_control pedestrian_crossing 200 RGB 40 keyframes 0 overlap ticks 0 occlusion proxy frames 199.85 MB

@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town04_Opt.bin 
+  episode holdout_occlusion_reappearance_03_control tick 100 camera pairs 48
+  episode holdout_occlusion_reappearance_03_control tick 200 camera pairs 98
+  episode holdout_occlusion_reappearance_03_control tick 300 camera pairs 148
+  episode holdout_occlusion_reappearance_03_control tick 400 camera pairs 198
+EPISODE PASS holdout_occlusion_reappearance_03_control occlusion_reappearance 200 RGB 40 keyframes 0 overlap ticks 0 occlusion proxy frames 161.05 MB

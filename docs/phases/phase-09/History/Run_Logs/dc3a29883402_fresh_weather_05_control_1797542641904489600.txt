@@ -1,0 +1,6 @@
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town01_Opt.bin 
+  episode fresh_weather_05_control tick 100 camera pairs 49
+  episode fresh_weather_05_control tick 200 camera pairs 98
+  episode fresh_weather_05_control tick 300 camera pairs 149
+  episode fresh_weather_05_control tick 400 camera pairs 198
+EPISODE PASS fresh_weather_05_control weather 200 RGB 40 keyframes 0 overlap ticks 0 occlusion proxy frames 127.65 MB

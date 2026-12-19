@@ -1,0 +1,968 @@
+{'stage': 'wait_9X', 'status': 'QUEUED', 'utc': '2026-12-17T21:00:53.802466+00:00'}
+{'stage': 'original_iid20', 'status': 'RUNNING', 'utc': '2026-12-17T22:39:28.687420+00:00'}
+9E PRED holdout fresh_lead_braking_00_challenge 54
+9E PRED holdout fresh_lead_braking_00_control 246
+9E PRED holdout fresh_lead_braking_01_challenge 330
+9E PRED holdout fresh_lead_braking_01_control 522
+9E PRED holdout fresh_lead_braking_02_challenge 582
+9E PRED holdout fresh_lead_braking_02_control 774
+9E PRED holdout fresh_lead_braking_03_challenge 840
+9E PRED holdout fresh_lead_braking_03_control 1050
+9E PRED holdout fresh_lead_braking_04_challenge 1152
+9E PRED holdout fresh_lead_braking_04_control 1374
+9E PRED holdout fresh_lead_braking_05_challenge 1530
+9E PRED holdout fresh_lead_braking_05_control 1812
+9E PRED holdout fresh_lead_braking_06_challenge 1878
+9E PRED holdout fresh_lead_braking_06_control 2082
+9E PRED holdout fresh_lead_braking_07_challenge 2136
+9E PRED holdout fresh_lead_braking_07_control 2322
+9E PRED holdout fresh_merge_cut_in_00_challenge 2808
+9E PRED holdout fresh_merge_cut_in_00_control 3216
+9E PRED holdout fresh_merge_cut_in_01_challenge 3648
+9E PRED holdout fresh_merge_cut_in_01_control 4110
+9E PRED holdout fresh_merge_cut_in_02_challenge 4524
+9E PRED holdout fresh_merge_cut_in_02_control 4956
+9E PRED holdout fresh_merge_cut_in_03_challenge 5472
+9E PRED holdout fresh_merge_cut_in_03_control 5850
+9E PRED holdout fresh_merge_cut_in_04_challenge 6288
+9E PRED holdout fresh_merge_cut_in_04_control 6678
+9E PRED holdout fresh_merge_cut_in_05_challenge 7086
+9E PRED holdout fresh_merge_cut_in_05_control 7482
+9E PRED holdout fresh_merge_cut_in_06_challenge 7974
+9E PRED holdout fresh_merge_cut_in_06_control 8358
+9E PRED holdout fresh_merge_cut_in_07_challenge 8778
+9E PRED holdout fresh_merge_cut_in_07_control 9204
+9E PRED holdout fresh_occlusion_reappearance_00_challenge 9804
+9E PRED holdout fresh_occlusion_reappearance_00_control 10506
+9E PRED holdout fresh_occlusion_reappearance_01_challenge 11178
+9E PRED holdout fresh_occlusion_reappearance_01_control 11814
+9E PRED holdout fresh_occlusion_reappearance_02_challenge 12216
+9E PRED holdout fresh_occlusion_reappearance_02_control 12648
+9E PRED holdout fresh_occlusion_reappearance_03_challenge 13206
+9E PRED holdout fresh_occlusion_reappearance_03_control 13884
+9E PRED holdout fresh_occlusion_reappearance_04_challenge 14574
+9E PRED holdout fresh_occlusion_reappearance_04_control 15276
+9E PRED holdout fresh_occlusion_reappearance_05_challenge 15924
+9E PRED holdout fresh_occlusion_reappearance_05_control 16692
+9E PRED holdout fresh_occlusion_reappearance_06_challenge 17304
+9E PRED holdout fresh_occlusion_reappearance_06_control 18000
+9E PRED holdout fresh_occlusion_reappearance_07_challenge 18726
+9E PRED holdout fresh_occlusion_reappearance_07_control 19494
+9E PRED holdout fresh_pedestrian_crossing_00_challenge 19584
+9E PRED holdout fresh_pedestrian_crossing_00_control 19650
+9E PRED holdout fresh_pedestrian_crossing_01_challenge 19698
+9E PRED holdout fresh_pedestrian_crossing_01_control 19722
+9E PRED holdout fresh_pedestrian_crossing_02_challenge 19752
+9E PRED holdout fresh_pedestrian_crossing_02_control 19776
+9E PRED holdout fresh_pedestrian_crossing_03_challenge 19818
+9E PRED holdout fresh_pedestrian_crossing_03_control 19836
+9E PRED holdout fresh_pedestrian_crossing_04_challenge 19962
+9E PRED holdout fresh_pedestrian_crossing_04_control 20058
+9E PRED holdout fresh_pedestrian_crossing_05_challenge 20238
+9E PRED holdout fresh_pedestrian_crossing_05_control 20412
+9E PRED holdout fresh_pedestrian_crossing_06_challenge 20478
+9E PRED holdout fresh_pedestrian_crossing_06_control 20526
+9E PRED holdout fresh_pedestrian_crossing_07_challenge 20562
+9E PRED holdout fresh_pedestrian_crossing_07_control 20586
+9E PRED holdout fresh_weather_00_challenge 20772
+9E PRED holdout fresh_weather_00_control 21006
+9E PRED holdout fresh_weather_01_challenge 21264
+9E PRED holdout fresh_weather_01_control 21564
+9E PRED holdout fresh_weather_02_challenge 21828
+9E PRED holdout fresh_weather_02_control 22134
+9E PRED holdout fresh_weather_03_challenge 22326
+9E PRED holdout fresh_weather_03_control 22518
+9E PRED holdout fresh_weather_04_challenge 22698
+9E PRED holdout fresh_weather_04_control 22890
+9E PRED holdout fresh_weather_05_challenge 23076
+9E PRED holdout fresh_weather_05_control 23262
+9E PRED holdout fresh_weather_06_challenge 23448
+9E PRED holdout fresh_weather_06_control 23634
+9E PRED holdout fresh_weather_07_challenge 23838
+9E PRED holdout fresh_weather_07_control 24030
+9E/F SCORE holdout fresh_lead_braking_00_challenge 54 27
+9E/F SCORE holdout fresh_lead_braking_00_control 246 108
+9E/F SCORE holdout fresh_lead_braking_01_challenge 312 141
+9E/F SCORE holdout fresh_lead_braking_01_control 486 216
+9E/F SCORE holdout fresh_lead_braking_02_challenge 540 243
+9E/F SCORE holdout fresh_lead_braking_02_control 720 321
+9E/F SCORE holdout fresh_lead_braking_03_challenge 786 354
+9E/F SCORE holdout fresh_lead_braking_03_control 996 444
+9E/F SCORE holdout fresh_lead_braking_04_challenge 1056 474
+9E/F SCORE holdout fresh_lead_braking_04_control 1254 555
+9E/F SCORE holdout fresh_lead_braking_05_challenge 1302 579
+9E/F SCORE holdout fresh_lead_braking_05_control 1500 663
+9E/F SCORE holdout fresh_lead_braking_06_challenge 1560 693
+9E/F SCORE holdout fresh_lead_braking_06_control 1764 777
+9E/F SCORE holdout fresh_lead_braking_07_challenge 1812 801
+9E/F SCORE holdout fresh_lead_braking_07_control 1938 855
+9E/F SCORE holdout fresh_merge_cut_in_00_challenge 1998 885
+9E/F SCORE holdout fresh_merge_cut_in_00_control 2082 927
+9E/F SCORE holdout fresh_merge_cut_in_01_challenge 2166 969
+9E/F SCORE holdout fresh_merge_cut_in_01_control 2262 1017
+9E/F SCORE holdout fresh_merge_cut_in_02_challenge 2334 1053
+9E/F SCORE holdout fresh_merge_cut_in_02_control 2424 1098
+9E/F SCORE holdout fresh_merge_cut_in_03_challenge 2490 1131
+9E/F SCORE holdout fresh_merge_cut_in_03_control 2562 1167
+9E/F SCORE holdout fresh_merge_cut_in_04_challenge 2634 1203
+9E/F SCORE holdout fresh_merge_cut_in_04_control 2718 1245
+9E/F SCORE holdout fresh_merge_cut_in_05_challenge 2778 1275
+9E/F SCORE holdout fresh_merge_cut_in_05_control 2862 1317
+9E/F SCORE holdout fresh_merge_cut_in_06_challenge 2940 1356
+9E/F SCORE holdout fresh_merge_cut_in_06_control 3012 1392
+9E/F SCORE holdout fresh_merge_cut_in_07_challenge 3084 1428
+9E/F SCORE holdout fresh_merge_cut_in_07_control 3174 1473
+9E/F SCORE holdout fresh_occlusion_reappearance_00_challenge 3420 1572
+9E/F SCORE holdout fresh_occlusion_reappearance_00_control 3732 1704
+9E/F SCORE holdout fresh_occlusion_reappearance_01_challenge 4026 1824
+9E/F SCORE holdout fresh_occlusion_reappearance_01_control 4308 1938
+9E/F SCORE holdout fresh_occlusion_reappearance_02_challenge 4404 1974
+9E/F SCORE holdout fresh_occlusion_reappearance_02_control 4536 2025
+9E/F SCORE holdout fresh_occlusion_reappearance_03_challenge 4806 2133
+9E/F SCORE holdout fresh_occlusion_reappearance_03_control 5172 2286
+9E/F SCORE holdout fresh_occlusion_reappearance_04_challenge 5316 2340
+9E/F SCORE holdout fresh_occlusion_reappearance_04_control 5472 2403
+9E/F SCORE holdout fresh_occlusion_reappearance_05_challenge 5730 2514
+9E/F SCORE holdout fresh_occlusion_reappearance_05_control 6072 2658
+9E/F SCORE holdout fresh_occlusion_reappearance_06_challenge 6348 2769
+9E/F SCORE holdout fresh_occlusion_reappearance_06_control 6720 2931
+9E/F SCORE holdout fresh_occlusion_reappearance_07_challenge 7026 3063
+9E/F SCORE holdout fresh_occlusion_reappearance_07_control 7362 3213
+9E/F SCORE holdout fresh_pedestrian_crossing_00_challenge 7422 3243
+9E/F SCORE holdout fresh_pedestrian_crossing_00_control 7458 3261
+9E/F SCORE holdout fresh_pedestrian_crossing_01_challenge 7506 3285
+9E/F SCORE holdout fresh_pedestrian_crossing_01_control 7530 3297
+9E/F SCORE holdout fresh_pedestrian_crossing_02_challenge 7542 3303
+9E/F SCORE holdout fresh_pedestrian_crossing_02_control 7542 3303
+9E/F SCORE holdout fresh_pedestrian_crossing_03_challenge 7548 3306
+9E/F SCORE holdout fresh_pedestrian_crossing_03_control 7548 3306
+9E/F SCORE holdout fresh_pedestrian_crossing_04_challenge 7584 3324
+9E/F SCORE holdout fresh_pedestrian_crossing_04_control 7608 3336
+9E/F SCORE holdout fresh_pedestrian_crossing_05_challenge 7650 3357
+9E/F SCORE holdout fresh_pedestrian_crossing_05_control 7698 3381
+9E/F SCORE holdout fresh_pedestrian_crossing_06_challenge 7764 3414
+9E/F SCORE holdout fresh_pedestrian_crossing_06_control 7812 3438
+9E/F SCORE holdout fresh_pedestrian_crossing_07_challenge 7812 3438
+9E/F SCORE holdout fresh_pedestrian_crossing_07_control 7812 3438
+9E/F SCORE holdout fresh_weather_00_challenge 7998 3516
+9E/F SCORE holdout fresh_weather_00_control 8190 3600
+9E/F SCORE holdout fresh_weather_01_challenge 8358 3666
+9E/F SCORE holdout fresh_weather_01_control 8562 3756
+9E/F SCORE holdout fresh_weather_02_challenge 8742 3828
+9E/F SCORE holdout fresh_weather_02_control 8904 3891
+9E/F SCORE holdout fresh_weather_03_challenge 9096 3972
+9E/F SCORE holdout fresh_weather_03_control 9288 4053
+9E/F SCORE holdout fresh_weather_04_challenge 9468 4128
+9E/F SCORE holdout fresh_weather_04_control 9660 4206
+9E/F SCORE holdout fresh_weather_05_challenge 9846 4284
+9E/F SCORE holdout fresh_weather_05_control 10032 4362
+9E/F SCORE holdout fresh_weather_06_challenge 10218 4437
+9E/F SCORE holdout fresh_weather_06_control 10404 4521
+9E/F SCORE holdout fresh_weather_07_challenge 10608 4605
+9E/F SCORE holdout fresh_weather_07_control 10776 4674
+{'stage': 'original_burst2s', 'status': 'RUNNING', 'utc': '2026-12-17T22:42:40.165743+00:00'}
+9E PRED holdout fresh_lead_braking_00_challenge 78
+9E PRED holdout fresh_lead_braking_00_control 288
+9E PRED holdout fresh_lead_braking_01_challenge 396
+9E PRED holdout fresh_lead_braking_01_control 624
+9E PRED holdout fresh_lead_braking_02_challenge 702
+9E PRED holdout fresh_lead_braking_02_control 918
+9E PRED holdout fresh_lead_braking_03_challenge 996
+9E PRED holdout fresh_lead_braking_03_control 1200
+9E PRED holdout fresh_lead_braking_04_challenge 1338
+9E PRED holdout fresh_lead_braking_04_control 1602
+9E PRED holdout fresh_lead_braking_05_challenge 1782
+9E PRED holdout fresh_lead_braking_05_control 2088
+9E PRED holdout fresh_lead_braking_06_challenge 2166
+9E PRED holdout fresh_lead_braking_06_control 2370
+9E PRED holdout fresh_lead_braking_07_challenge 2454
+9E PRED holdout fresh_lead_braking_07_control 2718
+9E PRED holdout fresh_merge_cut_in_00_challenge 3210
+9E PRED holdout fresh_merge_cut_in_00_control 3666
+9E PRED holdout fresh_merge_cut_in_01_challenge 4164
+9E PRED holdout fresh_merge_cut_in_01_control 4638
+9E PRED holdout fresh_merge_cut_in_02_challenge 5118
+9E PRED holdout fresh_merge_cut_in_02_control 5574
+9E PRED holdout fresh_merge_cut_in_03_challenge 6078
+9E PRED holdout fresh_merge_cut_in_03_control 6546
+9E PRED holdout fresh_merge_cut_in_04_challenge 7020
+9E PRED holdout fresh_merge_cut_in_04_control 7452
+9E PRED holdout fresh_merge_cut_in_05_challenge 7926
+9E PRED holdout fresh_merge_cut_in_05_control 8352
+9E PRED holdout fresh_merge_cut_in_06_challenge 8868
+9E PRED holdout fresh_merge_cut_in_06_control 9336
+9E PRED holdout fresh_merge_cut_in_07_challenge 9840
+9E PRED holdout fresh_merge_cut_in_07_control 10296
+9E PRED holdout fresh_occlusion_reappearance_00_challenge 11028
+9E PRED holdout fresh_occlusion_reappearance_00_control 11826
+9E PRED holdout fresh_occlusion_reappearance_01_challenge 12582
+9E PRED holdout fresh_occlusion_reappearance_01_control 13392
+9E PRED holdout fresh_occlusion_reappearance_02_challenge 13884
+9E PRED holdout fresh_occlusion_reappearance_02_control 14400
+9E PRED holdout fresh_occlusion_reappearance_03_challenge 15048
+9E PRED holdout fresh_occlusion_reappearance_03_control 15804
+9E PRED holdout fresh_occlusion_reappearance_04_challenge 16494
+9E PRED holdout fresh_occlusion_reappearance_04_control 17262
+9E PRED holdout fresh_occlusion_reappearance_05_challenge 18006
+9E PRED holdout fresh_occlusion_reappearance_05_control 18792
+9E PRED holdout fresh_occlusion_reappearance_06_challenge 19452
+9E PRED holdout fresh_occlusion_reappearance_06_control 20160
+9E PRED holdout fresh_occlusion_reappearance_07_challenge 20958
+9E PRED holdout fresh_occlusion_reappearance_07_control 21846
+9E PRED holdout fresh_pedestrian_crossing_00_challenge 21936
+9E PRED holdout fresh_pedestrian_crossing_00_control 22008
+9E PRED holdout fresh_pedestrian_crossing_01_challenge 22056
+9E PRED holdout fresh_pedestrian_crossing_01_control 22104
+9E PRED holdout fresh_pedestrian_crossing_02_challenge 22128
+9E PRED holdout fresh_pedestrian_crossing_02_control 22152
+9E PRED holdout fresh_pedestrian_crossing_03_challenge 22194
+9E PRED holdout fresh_pedestrian_crossing_03_control 22224
+9E PRED holdout fresh_pedestrian_crossing_04_challenge 22374
+9E PRED holdout fresh_pedestrian_crossing_04_control 22494
+9E PRED holdout fresh_pedestrian_crossing_05_challenge 22698
+9E PRED holdout fresh_pedestrian_crossing_05_control 22872
+9E PRED holdout fresh_pedestrian_crossing_06_challenge 22950
+9E PRED holdout fresh_pedestrian_crossing_06_control 23016
+9E PRED holdout fresh_pedestrian_crossing_07_challenge 23058
+9E PRED holdout fresh_pedestrian_crossing_07_control 23088
+9E PRED holdout fresh_weather_00_challenge 23292
+9E PRED holdout fresh_weather_00_control 23550
+9E PRED holdout fresh_weather_01_challenge 23832
+9E PRED holdout fresh_weather_01_control 24138
+9E PRED holdout fresh_weather_02_challenge 24456
+9E PRED holdout fresh_weather_02_control 24816
+9E PRED holdout fresh_weather_03_challenge 25020
+9E PRED holdout fresh_weather_03_control 25224
+9E PRED holdout fresh_weather_04_challenge 25428
+9E PRED holdout fresh_weather_04_control 25632
+9E PRED holdout fresh_weather_05_challenge 25836
+9E PRED holdout fresh_weather_05_control 26040
+9E PRED holdout fresh_weather_06_challenge 26244
+9E PRED holdout fresh_weather_06_control 26448
+9E PRED holdout fresh_weather_07_challenge 26652
+9E PRED holdout fresh_weather_07_control 26880
+9E/F SCORE holdout fresh_lead_braking_00_challenge 72 36
+9E/F SCORE holdout fresh_lead_braking_00_control 276 120
+9E/F SCORE holdout fresh_lead_braking_01_challenge 354 159
+9E/F SCORE holdout fresh_lead_braking_01_control 558 243
+9E/F SCORE holdout fresh_lead_braking_02_challenge 624 276
+9E/F SCORE holdout fresh_lead_braking_02_control 828 360
+9E/F SCORE holdout fresh_lead_braking_03_challenge 906 399
+9E/F SCORE holdout fresh_lead_braking_03_control 1110 483
+9E/F SCORE holdout fresh_lead_braking_04_challenge 1194 525
+9E/F SCORE holdout fresh_lead_braking_04_control 1398 609
+9E/F SCORE holdout fresh_lead_braking_05_challenge 1470 645
+9E/F SCORE holdout fresh_lead_braking_05_control 1674 735
+9E/F SCORE holdout fresh_lead_braking_06_challenge 1746 771
+9E/F SCORE holdout fresh_lead_braking_06_control 1950 855
+9E/F SCORE holdout fresh_lead_braking_07_challenge 2028 894
+9E/F SCORE holdout fresh_lead_braking_07_control 2220 975
+9E/F SCORE holdout fresh_merge_cut_in_00_challenge 2286 1008
+9E/F SCORE holdout fresh_merge_cut_in_00_control 2388 1059
+9E/F SCORE holdout fresh_merge_cut_in_01_challenge 2484 1107
+9E/F SCORE holdout fresh_merge_cut_in_01_control 2586 1158
+9E/F SCORE holdout fresh_merge_cut_in_02_challenge 2664 1197
+9E/F SCORE holdout fresh_merge_cut_in_02_control 2766 1248
+9E/F SCORE holdout fresh_merge_cut_in_03_challenge 2838 1284
+9E/F SCORE holdout fresh_merge_cut_in_03_control 2940 1335
+9E/F SCORE holdout fresh_merge_cut_in_04_challenge 3000 1365
+9E/F SCORE holdout fresh_merge_cut_in_04_control 3096 1413
+9E/F SCORE holdout fresh_merge_cut_in_05_challenge 3180 1455
+9E/F SCORE holdout fresh_merge_cut_in_05_control 3276 1503
+9E/F SCORE holdout fresh_merge_cut_in_06_challenge 3360 1545
+9E/F SCORE holdout fresh_merge_cut_in_06_control 3456 1593
+9E/F SCORE holdout fresh_merge_cut_in_07_challenge 3552 1641
+9E/F SCORE holdout fresh_merge_cut_in_07_control 3654 1692
+9E/F SCORE holdout fresh_occlusion_reappearance_00_challenge 3990 1824
+9E/F SCORE holdout fresh_occlusion_reappearance_00_control 4380 1983
+9E/F SCORE holdout fresh_occlusion_reappearance_01_challenge 4704 2109
+9E/F SCORE holdout fresh_occlusion_reappearance_01_control 5082 2262
+9E/F SCORE holdout fresh_occlusion_reappearance_02_challenge 5202 2304
+9E/F SCORE holdout fresh_occlusion_reappearance_02_control 5358 2364
+9E/F SCORE holdout fresh_occlusion_reappearance_03_challenge 5640 2469
+9E/F SCORE holdout fresh_occlusion_reappearance_03_control 6018 2622
+9E/F SCORE holdout fresh_occlusion_reappearance_04_challenge 6174 2682
+9E/F SCORE holdout fresh_occlusion_reappearance_04_control 6336 2745
+9E/F SCORE holdout fresh_occlusion_reappearance_05_challenge 6648 2871
+9E/F SCORE holdout fresh_occlusion_reappearance_05_control 6996 3009
+9E/F SCORE holdout fresh_occlusion_reappearance_06_challenge 7284 3120
+9E/F SCORE holdout fresh_occlusion_reappearance_06_control 7656 3276
+9E/F SCORE holdout fresh_occlusion_reappearance_07_challenge 7968 3405
+9E/F SCORE holdout fresh_occlusion_reappearance_07_control 8334 3564
+9E/F SCORE holdout fresh_pedestrian_crossing_00_challenge 8394 3594
+9E/F SCORE holdout fresh_pedestrian_crossing_00_control 8436 3615
+9E/F SCORE holdout fresh_pedestrian_crossing_01_challenge 8484 3639
+9E/F SCORE holdout fresh_pedestrian_crossing_01_control 8532 3663
+9E/F SCORE holdout fresh_pedestrian_crossing_02_challenge 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_02_control 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_03_challenge 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_03_control 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_04_challenge 8592 3693
+9E/F SCORE holdout fresh_pedestrian_crossing_04_control 8628 3711
+9E/F SCORE holdout fresh_pedestrian_crossing_05_challenge 8688 3741
+9E/F SCORE holdout fresh_pedestrian_crossing_05_control 8718 3756
+9E/F SCORE holdout fresh_pedestrian_crossing_06_challenge 8796 3795
+9E/F SCORE holdout fresh_pedestrian_crossing_06_control 8862 3828
+9E/F SCORE holdout fresh_pedestrian_crossing_07_challenge 8862 3828
+9E/F SCORE holdout fresh_pedestrian_crossing_07_control 8862 3828
+9E/F SCORE holdout fresh_weather_00_challenge 9066 3912
+9E/F SCORE holdout fresh_weather_00_control 9270 3996
+9E/F SCORE holdout fresh_weather_01_challenge 9474 4080
+9E/F SCORE holdout fresh_weather_01_control 9678 4164
+9E/F SCORE holdout fresh_weather_02_challenge 9882 4251
+9E/F SCORE holdout fresh_weather_02_control 10068 4326
+9E/F SCORE holdout fresh_weather_03_challenge 10272 4410
+9E/F SCORE holdout fresh_weather_03_control 10476 4494
+9E/F SCORE holdout fresh_weather_04_challenge 10680 4578
+9E/F SCORE holdout fresh_weather_04_control 10884 4662
+9E/F SCORE holdout fresh_weather_05_challenge 11088 4752
+9E/F SCORE holdout fresh_weather_05_control 11292 4836
+9E/F SCORE holdout fresh_weather_06_challenge 11496 4920
+9E/F SCORE holdout fresh_weather_06_control 11700 5004
+9E/F SCORE holdout fresh_weather_07_challenge 11904 5094
+9E/F SCORE holdout fresh_weather_07_control 12108 5178
+{'stage': 'original_depth_bias20', 'status': 'RUNNING', 'utc': '2026-12-17T22:45:51.201474+00:00'}
+9E PRED holdout fresh_lead_braking_00_challenge 84
+9E PRED holdout fresh_lead_braking_00_control 324
+9E PRED holdout fresh_lead_braking_01_challenge 432
+9E PRED holdout fresh_lead_braking_01_control 690
+9E PRED holdout fresh_lead_braking_02_challenge 768
+9E PRED holdout fresh_lead_braking_02_control 1014
+9E PRED holdout fresh_lead_braking_03_challenge 1092
+9E PRED holdout fresh_lead_braking_03_control 1326
+9E PRED holdout fresh_lead_braking_04_challenge 1464
+9E PRED holdout fresh_lead_braking_04_control 1758
+9E PRED holdout fresh_lead_braking_05_challenge 1932
+9E PRED holdout fresh_lead_braking_05_control 2256
+9E PRED holdout fresh_lead_braking_06_challenge 2334
+9E PRED holdout fresh_lead_braking_06_control 2568
+9E PRED holdout fresh_lead_braking_07_challenge 2652
+9E PRED holdout fresh_lead_braking_07_control 2922
+9E PRED holdout fresh_merge_cut_in_00_challenge 3480
+9E PRED holdout fresh_merge_cut_in_00_control 3996
+9E PRED holdout fresh_merge_cut_in_01_challenge 4554
+9E PRED holdout fresh_merge_cut_in_01_control 5082
+9E PRED holdout fresh_merge_cut_in_02_challenge 5622
+9E PRED holdout fresh_merge_cut_in_02_control 6132
+9E PRED holdout fresh_merge_cut_in_03_challenge 6696
+9E PRED holdout fresh_merge_cut_in_03_control 7224
+9E PRED holdout fresh_merge_cut_in_04_challenge 7782
+9E PRED holdout fresh_merge_cut_in_04_control 8274
+9E PRED holdout fresh_merge_cut_in_05_challenge 8808
+9E PRED holdout fresh_merge_cut_in_05_control 9306
+9E PRED holdout fresh_merge_cut_in_06_challenge 9882
+9E PRED holdout fresh_merge_cut_in_06_control 10404
+9E PRED holdout fresh_merge_cut_in_07_challenge 10968
+9E PRED holdout fresh_merge_cut_in_07_control 11484
+9E PRED holdout fresh_occlusion_reappearance_00_challenge 12276
+9E PRED holdout fresh_occlusion_reappearance_00_control 13194
+9E PRED holdout fresh_occlusion_reappearance_01_challenge 14070
+9E PRED holdout fresh_occlusion_reappearance_01_control 14976
+9E PRED holdout fresh_occlusion_reappearance_02_challenge 15504
+9E PRED holdout fresh_occlusion_reappearance_02_control 16098
+9E PRED holdout fresh_occlusion_reappearance_03_challenge 16866
+9E PRED holdout fresh_occlusion_reappearance_03_control 17742
+9E PRED holdout fresh_occlusion_reappearance_04_challenge 18552
+9E PRED holdout fresh_occlusion_reappearance_04_control 19434
+9E PRED holdout fresh_occlusion_reappearance_05_challenge 20304
+9E PRED holdout fresh_occlusion_reappearance_05_control 21210
+9E PRED holdout fresh_occlusion_reappearance_06_challenge 21972
+9E PRED holdout fresh_occlusion_reappearance_06_control 22788
+9E PRED holdout fresh_occlusion_reappearance_07_challenge 23724
+9E PRED holdout fresh_occlusion_reappearance_07_control 24744
+9E PRED holdout fresh_pedestrian_crossing_00_challenge 24834
+9E PRED holdout fresh_pedestrian_crossing_00_control 24912
+9E PRED holdout fresh_pedestrian_crossing_01_challenge 24972
+9E PRED holdout fresh_pedestrian_crossing_01_control 25020
+9E PRED holdout fresh_pedestrian_crossing_02_challenge 25068
+9E PRED holdout fresh_pedestrian_crossing_02_control 25092
+9E PRED holdout fresh_pedestrian_crossing_03_challenge 25146
+9E PRED holdout fresh_pedestrian_crossing_03_control 25170
+9E PRED holdout fresh_pedestrian_crossing_04_challenge 25332
+9E PRED holdout fresh_pedestrian_crossing_04_control 25482
+9E PRED holdout fresh_pedestrian_crossing_05_challenge 25644
+9E PRED holdout fresh_pedestrian_crossing_05_control 25788
+9E PRED holdout fresh_pedestrian_crossing_06_challenge 25866
+9E PRED holdout fresh_pedestrian_crossing_06_control 25932
+9E PRED holdout fresh_pedestrian_crossing_07_challenge 25974
+9E PRED holdout fresh_pedestrian_crossing_07_control 26004
+9E PRED holdout fresh_weather_00_challenge 26238
+9E PRED holdout fresh_weather_00_control 26526
+9E PRED holdout fresh_weather_01_challenge 26868
+9E PRED holdout fresh_weather_01_control 27198
+9E PRED holdout fresh_weather_02_challenge 27552
+9E PRED holdout fresh_weather_02_control 27888
+9E PRED holdout fresh_weather_03_challenge 28122
+9E PRED holdout fresh_weather_03_control 28356
+9E PRED holdout fresh_weather_04_challenge 28590
+9E PRED holdout fresh_weather_04_control 28824
+9E PRED holdout fresh_weather_05_challenge 29058
+9E PRED holdout fresh_weather_05_control 29292
+9E PRED holdout fresh_weather_06_challenge 29526
+9E PRED holdout fresh_weather_06_control 29760
+9E PRED holdout fresh_weather_07_challenge 29994
+9E PRED holdout fresh_weather_07_control 30252
+9E/F SCORE holdout fresh_lead_braking_00_challenge 72 36
+9E/F SCORE holdout fresh_lead_braking_00_control 306 135
+9E/F SCORE holdout fresh_lead_braking_01_challenge 384 174
+9E/F SCORE holdout fresh_lead_braking_01_control 618 273
+9E/F SCORE holdout fresh_lead_braking_02_challenge 684 306
+9E/F SCORE holdout fresh_lead_braking_02_control 918 405
+9E/F SCORE holdout fresh_lead_braking_03_challenge 996 444
+9E/F SCORE holdout fresh_lead_braking_03_control 1230 543
+9E/F SCORE holdout fresh_lead_braking_04_challenge 1314 585
+9E/F SCORE holdout fresh_lead_braking_04_control 1548 684
+9E/F SCORE holdout fresh_lead_braking_05_challenge 1620 720
+9E/F SCORE holdout fresh_lead_braking_05_control 1854 819
+9E/F SCORE holdout fresh_lead_braking_06_challenge 1926 855
+9E/F SCORE holdout fresh_lead_braking_06_control 2160 954
+9E/F SCORE holdout fresh_lead_braking_07_challenge 2238 993
+9E/F SCORE holdout fresh_lead_braking_07_control 2460 1089
+9E/F SCORE holdout fresh_merge_cut_in_00_challenge 2526 1122
+9E/F SCORE holdout fresh_merge_cut_in_00_control 2628 1173
+9E/F SCORE holdout fresh_merge_cut_in_01_challenge 2724 1221
+9E/F SCORE holdout fresh_merge_cut_in_01_control 2826 1272
+9E/F SCORE holdout fresh_merge_cut_in_02_challenge 2904 1311
+9E/F SCORE holdout fresh_merge_cut_in_02_control 3006 1362
+9E/F SCORE holdout fresh_merge_cut_in_03_challenge 3078 1398
+9E/F SCORE holdout fresh_merge_cut_in_03_control 3180 1449
+9E/F SCORE holdout fresh_merge_cut_in_04_challenge 3270 1494
+9E/F SCORE holdout fresh_merge_cut_in_04_control 3366 1542
+9E/F SCORE holdout fresh_merge_cut_in_05_challenge 3450 1584
+9E/F SCORE holdout fresh_merge_cut_in_05_control 3552 1635
+9E/F SCORE holdout fresh_merge_cut_in_06_challenge 3636 1677
+9E/F SCORE holdout fresh_merge_cut_in_06_control 3738 1728
+9E/F SCORE holdout fresh_merge_cut_in_07_challenge 3834 1776
+9E/F SCORE holdout fresh_merge_cut_in_07_control 3936 1827
+9E/F SCORE holdout fresh_occlusion_reappearance_00_challenge 4272 1959
+9E/F SCORE holdout fresh_occlusion_reappearance_00_control 4722 2148
+9E/F SCORE holdout fresh_occlusion_reappearance_01_challenge 5106 2304
+9E/F SCORE holdout fresh_occlusion_reappearance_01_control 5520 2475
+9E/F SCORE holdout fresh_occlusion_reappearance_02_challenge 5640 2517
+9E/F SCORE holdout fresh_occlusion_reappearance_02_control 5820 2589
+9E/F SCORE holdout fresh_occlusion_reappearance_03_challenge 6162 2724
+9E/F SCORE holdout fresh_occlusion_reappearance_03_control 6600 2907
+9E/F SCORE holdout fresh_occlusion_reappearance_04_challenge 6786 2982
+9E/F SCORE holdout fresh_occlusion_reappearance_04_control 6978 3060
+9E/F SCORE holdout fresh_occlusion_reappearance_05_challenge 7350 3210
+9E/F SCORE holdout fresh_occlusion_reappearance_05_control 7758 3378
+9E/F SCORE holdout fresh_occlusion_reappearance_06_challenge 8100 3516
+9E/F SCORE holdout fresh_occlusion_reappearance_06_control 8532 3702
+9E/F SCORE holdout fresh_occlusion_reappearance_07_challenge 8904 3861
+9E/F SCORE holdout fresh_occlusion_reappearance_07_control 9330 4050
+9E/F SCORE holdout fresh_pedestrian_crossing_00_challenge 9390 4080
+9E/F SCORE holdout fresh_pedestrian_crossing_00_control 9438 4104
+9E/F SCORE holdout fresh_pedestrian_crossing_01_challenge 9498 4134
+9E/F SCORE holdout fresh_pedestrian_crossing_01_control 9546 4158
+9E/F SCORE holdout fresh_pedestrian_crossing_02_challenge 9564 4167
+9E/F SCORE holdout fresh_pedestrian_crossing_02_control 9564 4167
+9E/F SCORE holdout fresh_pedestrian_crossing_03_challenge 9582 4176
+9E/F SCORE holdout fresh_pedestrian_crossing_03_control 9582 4176
+9E/F SCORE holdout fresh_pedestrian_crossing_04_challenge 9630 4200
+9E/F SCORE holdout fresh_pedestrian_crossing_04_control 9666 4218
+9E/F SCORE holdout fresh_pedestrian_crossing_05_challenge 9726 4248
+9E/F SCORE holdout fresh_pedestrian_crossing_05_control 9774 4272
+9E/F SCORE holdout fresh_pedestrian_crossing_06_challenge 9852 4311
+9E/F SCORE holdout fresh_pedestrian_crossing_06_control 9918 4344
+9E/F SCORE holdout fresh_pedestrian_crossing_07_challenge 9918 4344
+9E/F SCORE holdout fresh_pedestrian_crossing_07_control 9918 4344
+9E/F SCORE holdout fresh_weather_00_challenge 10152 4443
+9E/F SCORE holdout fresh_weather_00_control 10386 4542
+9E/F SCORE holdout fresh_weather_01_challenge 10620 4641
+9E/F SCORE holdout fresh_weather_01_control 10854 4740
+9E/F SCORE holdout fresh_weather_02_challenge 11088 4839
+9E/F SCORE holdout fresh_weather_02_control 11304 4929
+9E/F SCORE holdout fresh_weather_03_challenge 11538 5028
+9E/F SCORE holdout fresh_weather_03_control 11772 5127
+9E/F SCORE holdout fresh_weather_04_challenge 12006 5226
+9E/F SCORE holdout fresh_weather_04_control 12240 5325
+9E/F SCORE holdout fresh_weather_05_challenge 12474 5424
+9E/F SCORE holdout fresh_weather_05_control 12708 5523
+9E/F SCORE holdout fresh_weather_06_challenge 12942 5622
+9E/F SCORE holdout fresh_weather_06_control 13176 5721
+9E/F SCORE holdout fresh_weather_07_challenge 13410 5820
+9E/F SCORE holdout fresh_weather_07_control 13644 5919
+{'stage': 'adapted_iid20', 'status': 'RUNNING', 'utc': '2026-12-17T22:49:33.598477+00:00'}
+9E PRED holdout fresh_lead_braking_00_challenge 54
+9E PRED holdout fresh_lead_braking_00_control 246
+9E PRED holdout fresh_lead_braking_01_challenge 330
+9E PRED holdout fresh_lead_braking_01_control 522
+9E PRED holdout fresh_lead_braking_02_challenge 582
+9E PRED holdout fresh_lead_braking_02_control 774
+9E PRED holdout fresh_lead_braking_03_challenge 840
+9E PRED holdout fresh_lead_braking_03_control 1050
+9E PRED holdout fresh_lead_braking_04_challenge 1152
+9E PRED holdout fresh_lead_braking_04_control 1374
+9E PRED holdout fresh_lead_braking_05_challenge 1530
+9E PRED holdout fresh_lead_braking_05_control 1812
+9E PRED holdout fresh_lead_braking_06_challenge 1878
+9E PRED holdout fresh_lead_braking_06_control 2082
+9E PRED holdout fresh_lead_braking_07_challenge 2136
+9E PRED holdout fresh_lead_braking_07_control 2322
+9E PRED holdout fresh_merge_cut_in_00_challenge 2808
+9E PRED holdout fresh_merge_cut_in_00_control 3216
+9E PRED holdout fresh_merge_cut_in_01_challenge 3648
+9E PRED holdout fresh_merge_cut_in_01_control 4110
+9E PRED holdout fresh_merge_cut_in_02_challenge 4524
+9E PRED holdout fresh_merge_cut_in_02_control 4956
+9E PRED holdout fresh_merge_cut_in_03_challenge 5472
+9E PRED holdout fresh_merge_cut_in_03_control 5850
+9E PRED holdout fresh_merge_cut_in_04_challenge 6288
+9E PRED holdout fresh_merge_cut_in_04_control 6678
+9E PRED holdout fresh_merge_cut_in_05_challenge 7086
+9E PRED holdout fresh_merge_cut_in_05_control 7482
+9E PRED holdout fresh_merge_cut_in_06_challenge 7974
+9E PRED holdout fresh_merge_cut_in_06_control 8358
+9E PRED holdout fresh_merge_cut_in_07_challenge 8778
+9E PRED holdout fresh_merge_cut_in_07_control 9204
+9E PRED holdout fresh_occlusion_reappearance_00_challenge 9804
+9E PRED holdout fresh_occlusion_reappearance_00_control 10506
+9E PRED holdout fresh_occlusion_reappearance_01_challenge 11178
+9E PRED holdout fresh_occlusion_reappearance_01_control 11814
+9E PRED holdout fresh_occlusion_reappearance_02_challenge 12216
+9E PRED holdout fresh_occlusion_reappearance_02_control 12648
+9E PRED holdout fresh_occlusion_reappearance_03_challenge 13206
+9E PRED holdout fresh_occlusion_reappearance_03_control 13884
+9E PRED holdout fresh_occlusion_reappearance_04_challenge 14574
+9E PRED holdout fresh_occlusion_reappearance_04_control 15276
+9E PRED holdout fresh_occlusion_reappearance_05_challenge 15924
+9E PRED holdout fresh_occlusion_reappearance_05_control 16692
+9E PRED holdout fresh_occlusion_reappearance_06_challenge 17304
+9E PRED holdout fresh_occlusion_reappearance_06_control 18000
+9E PRED holdout fresh_occlusion_reappearance_07_challenge 18726
+9E PRED holdout fresh_occlusion_reappearance_07_control 19494
+9E PRED holdout fresh_pedestrian_crossing_00_challenge 19584
+9E PRED holdout fresh_pedestrian_crossing_00_control 19650
+9E PRED holdout fresh_pedestrian_crossing_01_challenge 19698
+9E PRED holdout fresh_pedestrian_crossing_01_control 19722
+9E PRED holdout fresh_pedestrian_crossing_02_challenge 19752
+9E PRED holdout fresh_pedestrian_crossing_02_control 19776
+9E PRED holdout fresh_pedestrian_crossing_03_challenge 19818
+9E PRED holdout fresh_pedestrian_crossing_03_control 19836
+9E PRED holdout fresh_pedestrian_crossing_04_challenge 19962
+9E PRED holdout fresh_pedestrian_crossing_04_control 20058
+9E PRED holdout fresh_pedestrian_crossing_05_challenge 20238
+9E PRED holdout fresh_pedestrian_crossing_05_control 20412
+9E PRED holdout fresh_pedestrian_crossing_06_challenge 20478
+9E PRED holdout fresh_pedestrian_crossing_06_control 20526
+9E PRED holdout fresh_pedestrian_crossing_07_challenge 20562
+9E PRED holdout fresh_pedestrian_crossing_07_control 20586
+9E PRED holdout fresh_weather_00_challenge 20772
+9E PRED holdout fresh_weather_00_control 21006
+9E PRED holdout fresh_weather_01_challenge 21252
+9E PRED holdout fresh_weather_01_control 21552
+9E PRED holdout fresh_weather_02_challenge 21816
+9E PRED holdout fresh_weather_02_control 22122
+9E PRED holdout fresh_weather_03_challenge 22314
+9E PRED holdout fresh_weather_03_control 22506
+9E PRED holdout fresh_weather_04_challenge 22686
+9E PRED holdout fresh_weather_04_control 22878
+9E PRED holdout fresh_weather_05_challenge 23064
+9E PRED holdout fresh_weather_05_control 23250
+9E PRED holdout fresh_weather_06_challenge 23436
+9E PRED holdout fresh_weather_06_control 23622
+9E PRED holdout fresh_weather_07_challenge 23826
+9E PRED holdout fresh_weather_07_control 24018
+9E/F SCORE holdout fresh_lead_braking_00_challenge 54 27
+9E/F SCORE holdout fresh_lead_braking_00_control 246 108
+9E/F SCORE holdout fresh_lead_braking_01_challenge 312 141
+9E/F SCORE holdout fresh_lead_braking_01_control 486 216
+9E/F SCORE holdout fresh_lead_braking_02_challenge 540 243
+9E/F SCORE holdout fresh_lead_braking_02_control 720 321
+9E/F SCORE holdout fresh_lead_braking_03_challenge 786 354
+9E/F SCORE holdout fresh_lead_braking_03_control 996 444
+9E/F SCORE holdout fresh_lead_braking_04_challenge 1056 474
+9E/F SCORE holdout fresh_lead_braking_04_control 1254 555
+9E/F SCORE holdout fresh_lead_braking_05_challenge 1302 579
+9E/F SCORE holdout fresh_lead_braking_05_control 1500 663
+9E/F SCORE holdout fresh_lead_braking_06_challenge 1560 693
+9E/F SCORE holdout fresh_lead_braking_06_control 1764 777
+9E/F SCORE holdout fresh_lead_braking_07_challenge 1812 801
+9E/F SCORE holdout fresh_lead_braking_07_control 1938 855
+9E/F SCORE holdout fresh_merge_cut_in_00_challenge 1998 885
+9E/F SCORE holdout fresh_merge_cut_in_00_control 2082 927
+9E/F SCORE holdout fresh_merge_cut_in_01_challenge 2166 969
+9E/F SCORE holdout fresh_merge_cut_in_01_control 2262 1017
+9E/F SCORE holdout fresh_merge_cut_in_02_challenge 2334 1053
+9E/F SCORE holdout fresh_merge_cut_in_02_control 2424 1098
+9E/F SCORE holdout fresh_merge_cut_in_03_challenge 2490 1131
+9E/F SCORE holdout fresh_merge_cut_in_03_control 2562 1167
+9E/F SCORE holdout fresh_merge_cut_in_04_challenge 2634 1203
+9E/F SCORE holdout fresh_merge_cut_in_04_control 2718 1245
+9E/F SCORE holdout fresh_merge_cut_in_05_challenge 2778 1275
+9E/F SCORE holdout fresh_merge_cut_in_05_control 2862 1317
+9E/F SCORE holdout fresh_merge_cut_in_06_challenge 2940 1356
+9E/F SCORE holdout fresh_merge_cut_in_06_control 3012 1392
+9E/F SCORE holdout fresh_merge_cut_in_07_challenge 3084 1428
+9E/F SCORE holdout fresh_merge_cut_in_07_control 3174 1473
+9E/F SCORE holdout fresh_occlusion_reappearance_00_challenge 3420 1572
+9E/F SCORE holdout fresh_occlusion_reappearance_00_control 3732 1704
+9E/F SCORE holdout fresh_occlusion_reappearance_01_challenge 4026 1824
+9E/F SCORE holdout fresh_occlusion_reappearance_01_control 4308 1938
+9E/F SCORE holdout fresh_occlusion_reappearance_02_challenge 4404 1974
+9E/F SCORE holdout fresh_occlusion_reappearance_02_control 4536 2025
+9E/F SCORE holdout fresh_occlusion_reappearance_03_challenge 4806 2133
+9E/F SCORE holdout fresh_occlusion_reappearance_03_control 5172 2286
+9E/F SCORE holdout fresh_occlusion_reappearance_04_challenge 5316 2340
+9E/F SCORE holdout fresh_occlusion_reappearance_04_control 5472 2403
+9E/F SCORE holdout fresh_occlusion_reappearance_05_challenge 5730 2514
+9E/F SCORE holdout fresh_occlusion_reappearance_05_control 6072 2658
+9E/F SCORE holdout fresh_occlusion_reappearance_06_challenge 6348 2769
+9E/F SCORE holdout fresh_occlusion_reappearance_06_control 6720 2931
+9E/F SCORE holdout fresh_occlusion_reappearance_07_challenge 7026 3063
+9E/F SCORE holdout fresh_occlusion_reappearance_07_control 7362 3213
+9E/F SCORE holdout fresh_pedestrian_crossing_00_challenge 7422 3243
+9E/F SCORE holdout fresh_pedestrian_crossing_00_control 7458 3261
+9E/F SCORE holdout fresh_pedestrian_crossing_01_challenge 7506 3285
+9E/F SCORE holdout fresh_pedestrian_crossing_01_control 7530 3297
+9E/F SCORE holdout fresh_pedestrian_crossing_02_challenge 7542 3303
+9E/F SCORE holdout fresh_pedestrian_crossing_02_control 7542 3303
+9E/F SCORE holdout fresh_pedestrian_crossing_03_challenge 7548 3306
+9E/F SCORE holdout fresh_pedestrian_crossing_03_control 7548 3306
+9E/F SCORE holdout fresh_pedestrian_crossing_04_challenge 7584 3324
+9E/F SCORE holdout fresh_pedestrian_crossing_04_control 7608 3336
+9E/F SCORE holdout fresh_pedestrian_crossing_05_challenge 7650 3357
+9E/F SCORE holdout fresh_pedestrian_crossing_05_control 7698 3381
+9E/F SCORE holdout fresh_pedestrian_crossing_06_challenge 7764 3414
+9E/F SCORE holdout fresh_pedestrian_crossing_06_control 7812 3438
+9E/F SCORE holdout fresh_pedestrian_crossing_07_challenge 7812 3438
+9E/F SCORE holdout fresh_pedestrian_crossing_07_control 7812 3438
+9E/F SCORE holdout fresh_weather_00_challenge 7998 3516
+9E/F SCORE holdout fresh_weather_00_control 8190 3600
+9E/F SCORE holdout fresh_weather_01_challenge 8358 3666
+9E/F SCORE holdout fresh_weather_01_control 8562 3756
+9E/F SCORE holdout fresh_weather_02_challenge 8742 3828
+9E/F SCORE holdout fresh_weather_02_control 8904 3891
+9E/F SCORE holdout fresh_weather_03_challenge 9096 3972
+9E/F SCORE holdout fresh_weather_03_control 9288 4053
+9E/F SCORE holdout fresh_weather_04_challenge 9468 4128
+9E/F SCORE holdout fresh_weather_04_control 9660 4206
+9E/F SCORE holdout fresh_weather_05_challenge 9846 4284
+9E/F SCORE holdout fresh_weather_05_control 10032 4362
+9E/F SCORE holdout fresh_weather_06_challenge 10218 4437
+9E/F SCORE holdout fresh_weather_06_control 10404 4521
+9E/F SCORE holdout fresh_weather_07_challenge 10608 4605
+9E/F SCORE holdout fresh_weather_07_control 10776 4674
+{'stage': 'adapted_burst2s', 'status': 'RUNNING', 'utc': '2026-12-17T22:52:51.371353+00:00'}
+9E PRED holdout fresh_lead_braking_00_challenge 78
+9E PRED holdout fresh_lead_braking_00_control 288
+9E PRED holdout fresh_lead_braking_01_challenge 396
+9E PRED holdout fresh_lead_braking_01_control 624
+9E PRED holdout fresh_lead_braking_02_challenge 702
+9E PRED holdout fresh_lead_braking_02_control 918
+9E PRED holdout fresh_lead_braking_03_challenge 996
+9E PRED holdout fresh_lead_braking_03_control 1200
+9E PRED holdout fresh_lead_braking_04_challenge 1338
+9E PRED holdout fresh_lead_braking_04_control 1602
+9E PRED holdout fresh_lead_braking_05_challenge 1782
+9E PRED holdout fresh_lead_braking_05_control 2088
+9E PRED holdout fresh_lead_braking_06_challenge 2166
+9E PRED holdout fresh_lead_braking_06_control 2370
+9E PRED holdout fresh_lead_braking_07_challenge 2454
+9E PRED holdout fresh_lead_braking_07_control 2718
+9E PRED holdout fresh_merge_cut_in_00_challenge 3210
+9E PRED holdout fresh_merge_cut_in_00_control 3666
+9E PRED holdout fresh_merge_cut_in_01_challenge 4164
+9E PRED holdout fresh_merge_cut_in_01_control 4638
+9E PRED holdout fresh_merge_cut_in_02_challenge 5118
+9E PRED holdout fresh_merge_cut_in_02_control 5574
+9E PRED holdout fresh_merge_cut_in_03_challenge 6078
+9E PRED holdout fresh_merge_cut_in_03_control 6546
+9E PRED holdout fresh_merge_cut_in_04_challenge 7020
+9E PRED holdout fresh_merge_cut_in_04_control 7452
+9E PRED holdout fresh_merge_cut_in_05_challenge 7926
+9E PRED holdout fresh_merge_cut_in_05_control 8352
+9E PRED holdout fresh_merge_cut_in_06_challenge 8868
+9E PRED holdout fresh_merge_cut_in_06_control 9336
+9E PRED holdout fresh_merge_cut_in_07_challenge 9840
+9E PRED holdout fresh_merge_cut_in_07_control 10296
+9E PRED holdout fresh_occlusion_reappearance_00_challenge 11028
+9E PRED holdout fresh_occlusion_reappearance_00_control 11826
+9E PRED holdout fresh_occlusion_reappearance_01_challenge 12582
+9E PRED holdout fresh_occlusion_reappearance_01_control 13392
+9E PRED holdout fresh_occlusion_reappearance_02_challenge 13884
+9E PRED holdout fresh_occlusion_reappearance_02_control 14400
+9E PRED holdout fresh_occlusion_reappearance_03_challenge 15048
+9E PRED holdout fresh_occlusion_reappearance_03_control 15804
+9E PRED holdout fresh_occlusion_reappearance_04_challenge 16494
+9E PRED holdout fresh_occlusion_reappearance_04_control 17262
+9E PRED holdout fresh_occlusion_reappearance_05_challenge 18006
+9E PRED holdout fresh_occlusion_reappearance_05_control 18792
+9E PRED holdout fresh_occlusion_reappearance_06_challenge 19452
+9E PRED holdout fresh_occlusion_reappearance_06_control 20160
+9E PRED holdout fresh_occlusion_reappearance_07_challenge 20958
+9E PRED holdout fresh_occlusion_reappearance_07_control 21846
+9E PRED holdout fresh_pedestrian_crossing_00_challenge 21936
+9E PRED holdout fresh_pedestrian_crossing_00_control 22008
+9E PRED holdout fresh_pedestrian_crossing_01_challenge 22056
+9E PRED holdout fresh_pedestrian_crossing_01_control 22104
+9E PRED holdout fresh_pedestrian_crossing_02_challenge 22128
+9E PRED holdout fresh_pedestrian_crossing_02_control 22152
+9E PRED holdout fresh_pedestrian_crossing_03_challenge 22194
+9E PRED holdout fresh_pedestrian_crossing_03_control 22224
+9E PRED holdout fresh_pedestrian_crossing_04_challenge 22374
+9E PRED holdout fresh_pedestrian_crossing_04_control 22494
+9E PRED holdout fresh_pedestrian_crossing_05_challenge 22698
+9E PRED holdout fresh_pedestrian_crossing_05_control 22872
+9E PRED holdout fresh_pedestrian_crossing_06_challenge 22950
+9E PRED holdout fresh_pedestrian_crossing_06_control 23016
+9E PRED holdout fresh_pedestrian_crossing_07_challenge 23058
+9E PRED holdout fresh_pedestrian_crossing_07_control 23088
+9E PRED holdout fresh_weather_00_challenge 23292
+9E PRED holdout fresh_weather_00_control 23550
+9E PRED holdout fresh_weather_01_challenge 23814
+9E PRED holdout fresh_weather_01_control 24120
+9E PRED holdout fresh_weather_02_challenge 24438
+9E PRED holdout fresh_weather_02_control 24798
+9E PRED holdout fresh_weather_03_challenge 25002
+9E PRED holdout fresh_weather_03_control 25206
+9E PRED holdout fresh_weather_04_challenge 25410
+9E PRED holdout fresh_weather_04_control 25614
+9E PRED holdout fresh_weather_05_challenge 25818
+9E PRED holdout fresh_weather_05_control 26022
+9E PRED holdout fresh_weather_06_challenge 26226
+9E PRED holdout fresh_weather_06_control 26430
+9E PRED holdout fresh_weather_07_challenge 26634
+9E PRED holdout fresh_weather_07_control 26862
+9E/F SCORE holdout fresh_lead_braking_00_challenge 72 36
+9E/F SCORE holdout fresh_lead_braking_00_control 276 120
+9E/F SCORE holdout fresh_lead_braking_01_challenge 354 159
+9E/F SCORE holdout fresh_lead_braking_01_control 558 243
+9E/F SCORE holdout fresh_lead_braking_02_challenge 624 276
+9E/F SCORE holdout fresh_lead_braking_02_control 828 360
+9E/F SCORE holdout fresh_lead_braking_03_challenge 906 399
+9E/F SCORE holdout fresh_lead_braking_03_control 1110 483
+9E/F SCORE holdout fresh_lead_braking_04_challenge 1194 525
+9E/F SCORE holdout fresh_lead_braking_04_control 1398 609
+9E/F SCORE holdout fresh_lead_braking_05_challenge 1470 645
+9E/F SCORE holdout fresh_lead_braking_05_control 1674 735
+9E/F SCORE holdout fresh_lead_braking_06_challenge 1746 771
+9E/F SCORE holdout fresh_lead_braking_06_control 1950 855
+9E/F SCORE holdout fresh_lead_braking_07_challenge 2028 894
+9E/F SCORE holdout fresh_lead_braking_07_control 2220 975
+9E/F SCORE holdout fresh_merge_cut_in_00_challenge 2286 1008
+9E/F SCORE holdout fresh_merge_cut_in_00_control 2388 1059
+9E/F SCORE holdout fresh_merge_cut_in_01_challenge 2484 1107
+9E/F SCORE holdout fresh_merge_cut_in_01_control 2586 1158
+9E/F SCORE holdout fresh_merge_cut_in_02_challenge 2664 1197
+9E/F SCORE holdout fresh_merge_cut_in_02_control 2766 1248
+9E/F SCORE holdout fresh_merge_cut_in_03_challenge 2838 1284
+9E/F SCORE holdout fresh_merge_cut_in_03_control 2940 1335
+9E/F SCORE holdout fresh_merge_cut_in_04_challenge 3000 1365
+9E/F SCORE holdout fresh_merge_cut_in_04_control 3096 1413
+9E/F SCORE holdout fresh_merge_cut_in_05_challenge 3180 1455
+9E/F SCORE holdout fresh_merge_cut_in_05_control 3276 1503
+9E/F SCORE holdout fresh_merge_cut_in_06_challenge 3360 1545
+9E/F SCORE holdout fresh_merge_cut_in_06_control 3456 1593
+9E/F SCORE holdout fresh_merge_cut_in_07_challenge 3552 1641
+9E/F SCORE holdout fresh_merge_cut_in_07_control 3654 1692
+9E/F SCORE holdout fresh_occlusion_reappearance_00_challenge 3990 1824
+9E/F SCORE holdout fresh_occlusion_reappearance_00_control 4380 1983
+9E/F SCORE holdout fresh_occlusion_reappearance_01_challenge 4704 2109
+9E/F SCORE holdout fresh_occlusion_reappearance_01_control 5082 2262
+9E/F SCORE holdout fresh_occlusion_reappearance_02_challenge 5202 2304
+9E/F SCORE holdout fresh_occlusion_reappearance_02_control 5358 2364
+9E/F SCORE holdout fresh_occlusion_reappearance_03_challenge 5640 2469
+9E/F SCORE holdout fresh_occlusion_reappearance_03_control 6018 2622
+9E/F SCORE holdout fresh_occlusion_reappearance_04_challenge 6174 2682
+9E/F SCORE holdout fresh_occlusion_reappearance_04_control 6336 2745
+9E/F SCORE holdout fresh_occlusion_reappearance_05_challenge 6648 2871
+9E/F SCORE holdout fresh_occlusion_reappearance_05_control 6996 3009
+9E/F SCORE holdout fresh_occlusion_reappearance_06_challenge 7284 3120
+9E/F SCORE holdout fresh_occlusion_reappearance_06_control 7656 3276
+9E/F SCORE holdout fresh_occlusion_reappearance_07_challenge 7968 3405
+9E/F SCORE holdout fresh_occlusion_reappearance_07_control 8334 3564
+9E/F SCORE holdout fresh_pedestrian_crossing_00_challenge 8394 3594
+9E/F SCORE holdout fresh_pedestrian_crossing_00_control 8436 3615
+9E/F SCORE holdout fresh_pedestrian_crossing_01_challenge 8484 3639
+9E/F SCORE holdout fresh_pedestrian_crossing_01_control 8532 3663
+9E/F SCORE holdout fresh_pedestrian_crossing_02_challenge 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_02_control 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_03_challenge 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_03_control 8544 3669
+9E/F SCORE holdout fresh_pedestrian_crossing_04_challenge 8592 3693
+9E/F SCORE holdout fresh_pedestrian_crossing_04_control 8628 3711
+9E/F SCORE holdout fresh_pedestrian_crossing_05_challenge 8688 3741
+9E/F SCORE holdout fresh_pedestrian_crossing_05_control 8718 3756
+9E/F SCORE holdout fresh_pedestrian_crossing_06_challenge 8796 3795
+9E/F SCORE holdout fresh_pedestrian_crossing_06_control 8862 3828
+9E/F SCORE holdout fresh_pedestrian_crossing_07_challenge 8862 3828
+9E/F SCORE holdout fresh_pedestrian_crossing_07_control 8862 3828
+9E/F SCORE holdout fresh_weather_00_challenge 9066 3912
+9E/F SCORE holdout fresh_weather_00_control 9270 3996
+9E/F SCORE holdout fresh_weather_01_challenge 9474 4080
+9E/F SCORE holdout fresh_weather_01_control 9678 4164
+9E/F SCORE holdout fresh_weather_02_challenge 9882 4251
+9E/F SCORE holdout fresh_weather_02_control 10068 4326
+9E/F SCORE holdout fresh_weather_03_challenge 10272 4410
+9E/F SCORE holdout fresh_weather_03_control 10476 4494
+9E/F SCORE holdout fresh_weather_04_challenge 10680 4578
+9E/F SCORE holdout fresh_weather_04_control 10884 4662
+9E/F SCORE holdout fresh_weather_05_challenge 11088 4752
+9E/F SCORE holdout fresh_weather_05_control 11292 4836
+9E/F SCORE holdout fresh_weather_06_challenge 11496 4920
+9E/F SCORE holdout fresh_weather_06_control 11700 5004
+9E/F SCORE holdout fresh_weather_07_challenge 11904 5094
+9E/F SCORE holdout fresh_weather_07_control 12108 5178
+{'stage': 'adapted_depth_bias20', 'status': 'RUNNING', 'utc': '2026-12-17T22:58:46.034016+00:00'}
+9E PRED holdout fresh_lead_braking_00_challenge 84
+9E PRED holdout fresh_lead_braking_00_control 324
+9E PRED holdout fresh_lead_braking_01_challenge 432
+9E PRED holdout fresh_lead_braking_01_control 690
+9E PRED holdout fresh_lead_braking_02_challenge 768
+9E PRED holdout fresh_lead_braking_02_control 1014
+9E PRED holdout fresh_lead_braking_03_challenge 1092
+9E PRED holdout fresh_lead_braking_03_control 1326
+9E PRED holdout fresh_lead_braking_04_challenge 1464
+9E PRED holdout fresh_lead_braking_04_control 1758
+9E PRED holdout fresh_lead_braking_05_challenge 1938
+9E PRED holdout fresh_lead_braking_05_control 2274
+9E PRED holdout fresh_lead_braking_06_challenge 2352
+9E PRED holdout fresh_lead_braking_06_control 2586
+9E PRED holdout fresh_lead_braking_07_challenge 2670
+9E PRED holdout fresh_lead_braking_07_control 2964
+9E PRED holdout fresh_merge_cut_in_00_challenge 3522
+9E PRED holdout fresh_merge_cut_in_00_control 4038
+9E PRED holdout fresh_merge_cut_in_01_challenge 4578
+9E PRED holdout fresh_merge_cut_in_01_control 5082
+9E PRED holdout fresh_merge_cut_in_02_challenge 5622
+9E PRED holdout fresh_merge_cut_in_02_control 6132
+9E PRED holdout fresh_merge_cut_in_03_challenge 6678
+9E PRED holdout fresh_merge_cut_in_03_control 7182
+9E PRED holdout fresh_merge_cut_in_04_challenge 7740
+9E PRED holdout fresh_merge_cut_in_04_control 8232
+9E PRED holdout fresh_merge_cut_in_05_challenge 8760
+9E PRED holdout fresh_merge_cut_in_05_control 9252
+9E PRED holdout fresh_merge_cut_in_06_challenge 9828
+9E PRED holdout fresh_merge_cut_in_06_control 10350
+9E PRED holdout fresh_merge_cut_in_07_challenge 10902
+9E PRED holdout fresh_merge_cut_in_07_control 11418
+9E PRED holdout fresh_occlusion_reappearance_00_challenge 12210
+9E PRED holdout fresh_occlusion_reappearance_00_control 13128
+9E PRED holdout fresh_occlusion_reappearance_01_challenge 14004
+9E PRED holdout fresh_occlusion_reappearance_01_control 14898
+9E PRED holdout fresh_occlusion_reappearance_02_challenge 15426
+9E PRED holdout fresh_occlusion_reappearance_02_control 16020
+9E PRED holdout fresh_occlusion_reappearance_03_challenge 16776
+9E PRED holdout fresh_occlusion_reappearance_03_control 17640
+9E PRED holdout fresh_occlusion_reappearance_04_challenge 18450
+9E PRED holdout fresh_occlusion_reappearance_04_control 19332
+9E PRED holdout fresh_occlusion_reappearance_05_challenge 20196
+9E PRED holdout fresh_occlusion_reappearance_05_control 21096
+9E PRED holdout fresh_occlusion_reappearance_06_challenge 21858
+9E PRED holdout fresh_occlusion_reappearance_06_control 22674
+9E PRED holdout fresh_occlusion_reappearance_07_challenge 23610
+9E PRED holdout fresh_occlusion_reappearance_07_control 24630
+9E PRED holdout fresh_pedestrian_crossing_00_challenge 24720
+9E PRED holdout fresh_pedestrian_crossing_00_control 24798
+9E PRED holdout fresh_pedestrian_crossing_01_challenge 24858
+9E PRED holdout fresh_pedestrian_crossing_01_control 24906
+9E PRED holdout fresh_pedestrian_crossing_02_challenge 24954
+9E PRED holdout fresh_pedestrian_crossing_02_control 24978
+9E PRED holdout fresh_pedestrian_crossing_03_challenge 25038
+9E PRED holdout fresh_pedestrian_crossing_03_control 25068
+9E PRED holdout fresh_pedestrian_crossing_04_challenge 25230
+9E PRED holdout fresh_pedestrian_crossing_04_control 25380
+9E PRED holdout fresh_pedestrian_crossing_05_challenge 25614
+9E PRED holdout fresh_pedestrian_crossing_05_control 25836
+9E PRED holdout fresh_pedestrian_crossing_06_challenge 25914
+9E PRED holdout fresh_pedestrian_crossing_06_control 25980
+9E PRED holdout fresh_pedestrian_crossing_07_challenge 26022
+9E PRED holdout fresh_pedestrian_crossing_07_control 26052
+9E PRED holdout fresh_weather_00_challenge 26286
+9E PRED holdout fresh_weather_00_control 26574
+9E PRED holdout fresh_weather_01_challenge 26880
+9E PRED holdout fresh_weather_01_control 27216
+9E PRED holdout fresh_weather_02_challenge 27570
+9E PRED holdout fresh_weather_02_control 27990
+9E PRED holdout fresh_weather_03_challenge 28224
+9E PRED holdout fresh_weather_03_control 28458
+9E PRED holdout fresh_weather_04_challenge 28692
+9E PRED holdout fresh_weather_04_control 28926
+9E PRED holdout fresh_weather_05_challenge 29160
+9E PRED holdout fresh_weather_05_control 29394
+9E PRED holdout fresh_weather_06_challenge 29628
+9E PRED holdout fresh_weather_06_control 29862
+9E PRED holdout fresh_weather_07_challenge 30096
+9E PRED holdout fresh_weather_07_control 30354
+9E/F SCORE holdout fresh_lead_braking_00_challenge 72 36
+9E/F SCORE holdout fresh_lead_braking_00_control 306 135
+9E/F SCORE holdout fresh_lead_braking_01_challenge 384 174
+9E/F SCORE holdout fresh_lead_braking_01_control 618 273
+9E/F SCORE holdout fresh_lead_braking_02_challenge 684 306
+9E/F SCORE holdout fresh_lead_braking_02_control 918 405
+9E/F SCORE holdout fresh_lead_braking_03_challenge 996 444
+9E/F SCORE holdout fresh_lead_braking_03_control 1230 543
+9E/F SCORE holdout fresh_lead_braking_04_challenge 1314 585
+9E/F SCORE holdout fresh_lead_braking_04_control 1548 684
+9E/F SCORE holdout fresh_lead_braking_05_challenge 1620 720
+9E/F SCORE holdout fresh_lead_braking_05_control 1854 819
+9E/F SCORE holdout fresh_lead_braking_06_challenge 1926 855
+9E/F SCORE holdout fresh_lead_braking_06_control 2160 954
+9E/F SCORE holdout fresh_lead_braking_07_challenge 2238 993
+9E/F SCORE holdout fresh_lead_braking_07_control 2460 1089
+9E/F SCORE holdout fresh_merge_cut_in_00_challenge 2526 1122
+9E/F SCORE holdout fresh_merge_cut_in_00_control 2628 1173
+9E/F SCORE holdout fresh_merge_cut_in_01_challenge 2724 1221
+9E/F SCORE holdout fresh_merge_cut_in_01_control 2826 1272
+9E/F SCORE holdout fresh_merge_cut_in_02_challenge 2904 1311
+9E/F SCORE holdout fresh_merge_cut_in_02_control 3006 1362
+9E/F SCORE holdout fresh_merge_cut_in_03_challenge 3078 1398
+9E/F SCORE holdout fresh_merge_cut_in_03_control 3180 1449
+9E/F SCORE holdout fresh_merge_cut_in_04_challenge 3270 1494
+9E/F SCORE holdout fresh_merge_cut_in_04_control 3366 1542
+9E/F SCORE holdout fresh_merge_cut_in_05_challenge 3450 1584
+9E/F SCORE holdout fresh_merge_cut_in_05_control 3552 1635
+9E/F SCORE holdout fresh_merge_cut_in_06_challenge 3636 1677
+9E/F SCORE holdout fresh_merge_cut_in_06_control 3738 1728
+9E/F SCORE holdout fresh_merge_cut_in_07_challenge 3834 1776
+9E/F SCORE holdout fresh_merge_cut_in_07_control 3936 1827
+9E/F SCORE holdout fresh_occlusion_reappearance_00_challenge 4272 1959
+9E/F SCORE holdout fresh_occlusion_reappearance_00_control 4722 2148
+9E/F SCORE holdout fresh_occlusion_reappearance_01_challenge 5106 2304
+9E/F SCORE holdout fresh_occlusion_reappearance_01_control 5520 2475
+9E/F SCORE holdout fresh_occlusion_reappearance_02_challenge 5640 2517
+9E/F SCORE holdout fresh_occlusion_reappearance_02_control 5820 2589
+9E/F SCORE holdout fresh_occlusion_reappearance_03_challenge 6162 2724
+9E/F SCORE holdout fresh_occlusion_reappearance_03_control 6600 2907
+9E/F SCORE holdout fresh_occlusion_reappearance_04_challenge 6786 2982
+9E/F SCORE holdout fresh_occlusion_reappearance_04_control 6978 3060
+9E/F SCORE holdout fresh_occlusion_reappearance_05_challenge 7350 3210
+9E/F SCORE holdout fresh_occlusion_reappearance_05_control 7758 3378
+9E/F SCORE holdout fresh_occlusion_reappearance_06_challenge 8100 3516
+9E/F SCORE holdout fresh_occlusion_reappearance_06_control 8532 3702
+9E/F SCORE holdout fresh_occlusion_reappearance_07_challenge 8904 3861
+9E/F SCORE holdout fresh_occlusion_reappearance_07_control 9330 4050
+9E/F SCORE holdout fresh_pedestrian_crossing_00_challenge 9390 4080
+9E/F SCORE holdout fresh_pedestrian_crossing_00_control 9438 4104
+9E/F SCORE holdout fresh_pedestrian_crossing_01_challenge 9498 4134
+9E/F SCORE holdout fresh_pedestrian_crossing_01_control 9546 4158
+9E/F SCORE holdout fresh_pedestrian_crossing_02_challenge 9564 4167
+9E/F SCORE holdout fresh_pedestrian_crossing_02_control 9564 4167
+9E/F SCORE holdout fresh_pedestrian_crossing_03_challenge 9582 4176
+9E/F SCORE holdout fresh_pedestrian_crossing_03_control 9582 4176
+9E/F SCORE holdout fresh_pedestrian_crossing_04_challenge 9630 4200
+9E/F SCORE holdout fresh_pedestrian_crossing_04_control 9666 4218
+9E/F SCORE holdout fresh_pedestrian_crossing_05_challenge 9726 4248
+9E/F SCORE holdout fresh_pedestrian_crossing_05_control 9774 4272
+9E/F SCORE holdout fresh_pedestrian_crossing_06_challenge 9852 4311
+9E/F SCORE holdout fresh_pedestrian_crossing_06_control 9918 4344
+9E/F SCORE holdout fresh_pedestrian_crossing_07_challenge 9918 4344
+9E/F SCORE holdout fresh_pedestrian_crossing_07_control 9918 4344
+9E/F SCORE holdout fresh_weather_00_challenge 10152 4443
+9E/F SCORE holdout fresh_weather_00_control 10386 4542
+9E/F SCORE holdout fresh_weather_01_challenge 10620 4641
+9E/F SCORE holdout fresh_weather_01_control 10854 4740
+9E/F SCORE holdout fresh_weather_02_challenge 11088 4839
+9E/F SCORE holdout fresh_weather_02_control 11304 4929
+9E/F SCORE holdout fresh_weather_03_challenge 11538 5028
+9E/F SCORE holdout fresh_weather_03_control 11772 5127
+9E/F SCORE holdout fresh_weather_04_challenge 12006 5226
+9E/F SCORE holdout fresh_weather_04_control 12240 5325
+9E/F SCORE holdout fresh_weather_05_challenge 12474 5424
+9E/F SCORE holdout fresh_weather_05_control 12708 5523
+9E/F SCORE holdout fresh_weather_06_challenge 12942 5622
+9E/F SCORE holdout fresh_weather_06_control 13176 5721
+9E/F SCORE holdout fresh_weather_07_challenge 13410 5820
+9E/F SCORE holdout fresh_weather_07_control 13644 5919
+{'stage': 'stress', 'status': 'NUMERICAL_AND_EXPORTS_COMPLETE_REVIEW_PENDING', 'utc': '2026-12-17T23:03:34.346171+00:00'}

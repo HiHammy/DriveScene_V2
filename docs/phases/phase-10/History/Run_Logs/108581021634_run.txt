@@ -1,0 +1,71 @@
+CUES 1 / 73 P10_C003 6.16
+CUES 5 / 73 P10_C009 5.97
+CUES 10 / 73 P10_C019 5.92
+CUES 15 / 73 P10_C026 5.92
+CUES 20 / 73 P10_C033 5.94
+CUES 25 / 73 P10_C039 5.74
+CUES 30 / 73 P10_C046 5.95
+CUES 35 / 73 P10_C054 6.0
+CUES 40 / 73 P10_C061 6.11
+CUES 45 / 73 P10_C069 5.96
+CUES 50 / 73 P10_C075 5.91
+CUES 55 / 73 P10_C081 5.61
+CUES 60 / 73 P10_C086 5.61
+CUES 65 / 73 P10_C092 5.97
+CUES 70 / 73 P10_C101 5.99
+SCHEDULE FROZEN 5.087760416666667 [{'clip': 'P10_C050', 'group': 'candidate_drive_02', 'stratum': 'low', 'score': 0.43815624999999997, 'warmup': 8, 'timed': 48, 'repeats': 2}, {'clip': 'P10_C018', 'group': 'candidate_drive_02', 'stratum': 'high', 'score': 22.046497159090908, 'warmup': 8, 'timed': 48, 'repeats': 2}, {'clip': 'P10_C082', 'group': 'candidate_drive_03', 'stratum': 'low', 'score': 0.34513920454545455, 'warmup': 8, 'timed': 48, 'repeats': 2}, {'clip': 'P10_C078', 'group': 'candidate_drive_03', 'stratum': 'high', 'score': 15.921185606060604, 'warmup': 8, 'timed': 48, 'repeats': 2}]
+REPLAY 1 / 73 P10_C003
+REPLAY 5 / 73 P10_C009
+REPLAY 10 / 73 P10_C019
+REPLAY 15 / 73 P10_C026
+REPLAY 20 / 73 P10_C033
+REPLAY 25 / 73 P10_C039
+REPLAY 30 / 73 P10_C046
+REPLAY 35 / 73 P10_C054
+REPLAY 40 / 73 P10_C061
+REPLAY 45 / 73 P10_C069
+REPLAY 50 / 73 P10_C075
+REPLAY 55 / 73 P10_C081
+REPLAY 60 / 73 P10_C086
+REPLAY 65 / 73 P10_C092
+REPLAY 70 / 73 P10_C101
+REPLAY COMPLETE [{"scope": "evaluation", "arm": "D8", "clips": 65, "frames": 31104, "measurement_frames": 31104, "measurement_reduction_pct": 0.0, "achieved_nominal_hz": 8.0, "references": 147612, "matched": 136267, "agreement_pct": 92.31431048966209, "loss_vs_D8_pp": 0.0, "predictions": 237134, "unmatched_predictions": 100867, "matched_center_mean_px": 4.096544710778891, "matched_center_p95_px": 15.902822527182545, "all_arm_common_count": 123751, "all_arm_common_mean_px": 3.545806186353432, "all_arm_common_p95_px": 13.605370714799957, "pair_d8_matched_count": 136267, "pair_d8_center_mean_px": 4.0965447107788915, "pair_candidate_center_mean_px": 4.0965447107788915, "pair_candidate_minus_d8_mean_px": 0.0, "pair_candidate_minus_d8_p95_px": 0.0}, {"scope": "evaluation", "arm": "D6", "clips": 65, "frames": 31104, "measurement_frames": 23319, "measurement_reduction_pct": 25.028935185185187, "achieved_nominal_hz": 5.997685185185185, "references": 147612, "matched": 132719, "agreement_pct": 89.91071186624394, "loss_vs_D8_pp": 2.40359862341815, "predictions": 226374, "unmatched_predictions": 93655, "matched_center_mean_px": 4.25321874630506, "matched_center_p95_px": 16.356629122181992, "all_arm_common_count": 123751, "all_arm_common_mean_px": 3.822282143211224, "all_arm_common_p95_px": 14.733642510389606, "pair_d8_matched_count": 130250, "pair_d8_center_mean_px": 3.8275123819466286, "pair_candidate_center_mean_px": 4.111397011665667, "pair_candidate_minus_d8_mean_px": 0.28388462971903855, "pair_candidate_minus_d8_p95_px": 3.210806023372212}, {"scope": "evaluation", "arm": "D4", "clips": 65, "frames": 31104, "measurement_frames": 15563, "measurement_reduction_pct": 49.96463477366255, "achieved_nominal_hz": 4.002829218106996, "references": 147612, "matched": 128195, "agreement_pct": 86.84592038587648, "loss_vs_D8_pp": 5.4683901037856, "predictions": 213213, "unmatched_predictions": 85018, "matched_center_mean_px": 4.491733184737403, "matched_center_p95_px": 17.411322626102592, "all_arm_common_count": 123751, "all_arm_common_mean_px": 4.275074227540396, "all_arm_common_p95_px": 16.526086915115926, "pair_d8_matched_count": 125766, "pair_d8_center_mean_px": 3.6522935913713703, "pair_candidate_center_mean_px": 4.378913566873033, "pair_candidate_minus_d8_mean_px": 0.7266199755016639, "pair_candidate_minus_d8_p95_px": 5.207091814905563}, {"scope": "evaluation", "arm": "A4to8", "clips": 65, "frames": 31104, "measurement_frames": 22054, "measurement_reduction_pct": 29.09593621399177, "achieved_nominal_hz": 5.6723251028806585, "references": 147612, "matched": 132911, "agreement_pct": 90.04078259220118, "loss_vs_D8_pp": 2.273527897460911, "predictions": 225409, "unmatched_predictions": 92498, "matched_center_mean_px": 4.353529609012642, "matched_center_p95_px": 16.719602760770208, "all_arm_common_count": 123751, "all_arm_common_mean_px": 3.927044425524722, "all_arm_common_p95_px": 15.140575533661034, "pair_d8_matched_count": 131360, "pair_d8_center_mean_px": 3.9136956951885447, "pair_candidate_center_mean_px": 4.277298205384654, "pair_candidate_minus_d8_mean_px": 0.3636025101961093, "pair_candidate_minus_d8_p95_px": 3.078110274342074}]
+xFormers not available
+xFormers not available
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at nvidia/segformer-b2-finetuned-ade-512-512 and are newly initialized because the shapes did not match:
+- decode_head.classifier.weight: found shape torch.Size([150, 768, 1, 1]) in the checkpoint and torch.Size([4, 768, 1, 1]) in the model instantiated
+- decode_head.classifier.bias: found shape torch.Size([150]) in the checkpoint and torch.Size([4]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+TIMING RUN 1 / 32 P10_C050 D8 ms 135.22
+TIMING RUN 2 / 32 P10_C050 D6 ms 125.28
+TIMING RUN 3 / 32 P10_C050 D4 ms 118.66
+TIMING RUN 4 / 32 P10_C050 A4to8 ms 119.36
+TIMING RUN 5 / 32 P10_C050 D4 ms 118.09
+TIMING RUN 6 / 32 P10_C050 A4to8 ms 118.98
+TIMING RUN 7 / 32 P10_C050 D8 ms 135.57
+TIMING RUN 8 / 32 P10_C050 D6 ms 128.75
+TIMING RUN 9 / 32 P10_C018 D6 ms 116.45
+TIMING RUN 10 / 32 P10_C018 D4 ms 114.23
+TIMING RUN 11 / 32 P10_C018 A4to8 ms 119.74
+TIMING RUN 12 / 32 P10_C018 D8 ms 120.47
+TIMING RUN 13 / 32 P10_C018 A4to8 ms 118.35
+TIMING RUN 14 / 32 P10_C018 D8 ms 120.5
+TIMING RUN 15 / 32 P10_C018 D6 ms 117.52
+TIMING RUN 16 / 32 P10_C018 D4 ms 113.42
+TIMING RUN 17 / 32 P10_C082 D4 ms 119.95
+TIMING RUN 18 / 32 P10_C082 A4to8 ms 118.99
+TIMING RUN 19 / 32 P10_C082 D8 ms 132.84
+TIMING RUN 20 / 32 P10_C082 D6 ms 124.61
+TIMING RUN 21 / 32 P10_C082 D8 ms 130.13
+TIMING RUN 22 / 32 P10_C082 D6 ms 124.67
+TIMING RUN 23 / 32 P10_C082 D4 ms 118.24
+TIMING RUN 24 / 32 P10_C082 A4to8 ms 116.97
+TIMING RUN 25 / 32 P10_C078 A4to8 ms 126.85
+TIMING RUN 26 / 32 P10_C078 D8 ms 124.92
+TIMING RUN 27 / 32 P10_C078 D6 ms 120.85
+TIMING RUN 28 / 32 P10_C078 D4 ms 117.33
+TIMING RUN 29 / 32 P10_C078 D6 ms 120.03
+TIMING RUN 30 / 32 P10_C078 D4 ms 116.13
+TIMING RUN 31 / 32 P10_C078 A4to8 ms 128.58
+TIMING RUN 32 / 32 P10_C078 D8 ms 126.36
+COMPLETE {"D8": {"pass_development_proxy_and_scoped_timing": false, "loss_vs_D8_pp": 0.0, "measurement_reduction_pct": 0.0, "measured_scoped_saving_pct": 0.0}, "D6": {"pass_development_proxy_and_scoped_timing": false, "loss_vs_D8_pp": 2.40359862341815, "measurement_reduction_pct": 25.028935185185187, "measured_scoped_saving_pct": 4.6631066800333905}, "D4": {"pass_development_proxy_and_scoped_timing": false, "loss_vs_D8_pp": 5.4683901037856, "measurement_reduction_pct": 49.96463477366255, "measured_scoped_saving_pct": 8.768582404822578}, "A4to8": {"pass_development_proxy_and_scoped_timing": false, "loss_vs_D8_pp": 2.273527897460911, "measurement_reduction_pct": 29.09593621399177, "measured_scoped_saving_pct": 5.67114485529453}}

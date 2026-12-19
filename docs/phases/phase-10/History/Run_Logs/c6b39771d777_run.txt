@@ -1,0 +1,9 @@
+TRAIN {'partition': 'train', 'frozen_scenes': 194, 'represented_scenes': 192, 'supported_scenes': 189, 'logs': 12, 'metric_rows': 33866, 'history_rows': 29764, 'complete_query_window': 24812, 'reference_supported': 15238, 'no_anchor_reference': 9004, 'no_complete_query_window': 4952, 'incomplete_future_reference': 570, 'no_history': 4102, 'reference_support_pct': 61.41383201676608, 'rotation_roundtrip_mps': 7.105427357601002e-15, 'target_rotation_max_m': 1.9057620903595307e-06} DEV {'partition': 'development', 'frozen_scenes': 19, 'represented_scenes': 19, 'supported_scenes': 18, 'logs': 4, 'metric_rows': 3456, 'history_rows': 3073, 'complete_query_window': 2568, 'reference_supported': 1398, 'no_anchor_reference': 1118, 'no_complete_query_window': 505, 'incomplete_future_reference': 52, 'no_history': 383, 'reference_support_pct': 54.4392523364486, 'rotation_roundtrip_mps': 3.552713678800501e-15, 'target_rotation_max_m': 1.884921275063789e-06}
+Traceback (most recent call last):
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_closure_forecast.py", line 259, in <module>
+    try:main()
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_closure_forecast.py", line 222, in main
+    base,da=ctrl(dv,oldgate);npred,dp,classes=newpred(dv,md);pred={**base,**npred}
+  File "[WORKSPACE]/DriveScene-phase10/src/v2/phase10_closure_forecast.py", line 150, in ctrl
+    rel,ab=errs(d,pred['old_gated_kf']);al['old_gated_kf']=float(abs(rel[k,-1].mean()-float(old['displacement_FDE_m'])));assert al['old_gated_kf']<1e-5
+AssertionError

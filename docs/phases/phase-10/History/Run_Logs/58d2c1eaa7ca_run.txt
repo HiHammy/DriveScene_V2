@@ -1,0 +1,47 @@
+clips 1 /73 elapsed 15.3
+clips 5 /73 elapsed 56.0
+clips 10 /73 elapsed 62.9
+clips 15 /73 elapsed 79.8
+clips 20 /73 elapsed 267.0
+clips 25 /73 elapsed 546.6
+clips 30 /73 elapsed 595.1
+clips 35 /73 elapsed 672.0
+clips 40 /73 elapsed 959.5
+clips 45 /73 elapsed 1292.3
+clips 50 /73 elapsed 1366.3
+clips 55 /73 elapsed 1435.8
+clips 60 /73 elapsed 1513.4
+clips 65 /73 elapsed 1585.5
+clips 70 /73 elapsed 1609.2
+clips 73 /73 elapsed 1617.5
+COMPLETE 73 clips
+{"cohort": "all_8hz_frames", "arm": "D8_M0_age2", "references": 153907, "matched": 141708, "agreement_pct": 92.07378481810444, "mean_center_px": 4.2418889572687455, "common_count": 36156, "common_mean_px": 2.0775610446015036}
+{"cohort": "all_8hz_frames", "arm": "D8_M8_age2", "references": 153907, "matched": 143266, "agreement_pct": 93.0860844535986, "mean_center_px": 3.8736767863219526, "common_count": 36156, "common_mean_px": 1.7665551278995437}
+{"cohort": "all_8hz_frames", "arm": "D2_M0_age2", "references": 153907, "matched": 121468, "agreement_pct": 78.9229859590532, "mean_center_px": 5.12122971648205, "common_count": 36156, "common_mean_px": 3.0987869498528258}
+{"cohort": "all_8hz_frames", "arm": "D2_M8_age2", "references": 153907, "matched": 123426, "agreement_pct": 80.19518280520055, "mean_center_px": 4.80888403640174, "common_count": 36156, "common_mean_px": 2.638594712889955}
+{"cohort": "all_8hz_frames", "arm": "D1_M0_age2", "references": 153907, "matched": 103038, "agreement_pct": 66.94822197820761, "mean_center_px": 5.519035785195855, "common_count": 36156, "common_mean_px": 3.7868339096490096}
+{"cohort": "all_8hz_frames", "arm": "D1_M8_age2", "references": 153907, "matched": 103301, "agreement_pct": 67.11910439421209, "mean_center_px": 5.126233381136795, "common_count": 36156, "common_mean_px": 3.342525244493131}
+{"cohort": "all_8hz_frames", "arm": "D0.5_M0_age2", "references": 153907, "matched": 46041, "agreement_pct": 29.914818689208417, "mean_center_px": 5.4336680042765275, "common_count": 36156, "common_mean_px": 3.9158840747714154}
+{"cohort": "all_8hz_frames", "arm": "D0.5_M8_age2", "references": 153907, "matched": 44814, "agreement_pct": 29.117583995529767, "mean_center_px": 5.018452604496816, "common_count": 36156, "common_mean_px": 3.739190814539393}
+{"cohort": "all_8hz_frames", "arm": "D0.5_M0_age2.25", "references": 153907, "matched": 81254, "agreement_pct": 52.79421988603507, "mean_center_px": 5.693223005113813, "common_count": 36156, "common_mean_px": 4.335998455859488}
+{"cohort": "all_8hz_frames", "arm": "D0.5_M8_age2.25", "references": 153907, "matched": 77864, "agreement_pct": 50.59159102574932, "mean_center_px": 5.186499334938768, "common_count": 36156, "common_mean_px": 4.0826706455256785}
+{"cohort": "all_arms_measured", "arm": "D8_M0_age2", "references": 9605, "matched": 8810, "agreement_pct": 91.72306090577824, "mean_center_px": 4.083156062414636, "common_count": 3633, "common_mean_px": 3.0293123074207084}
+{"cohort": "all_arms_measured", "arm": "D8_M8_age2", "references": 9605, "matched": 8921, "agreement_pct": 92.87870900572618, "mean_center_px": 3.7345794724518933, "common_count": 3633, "common_mean_px": 2.720863592811599}
+{"cohort": "all_arms_measured", "arm": "D2_M0_age2", "references": 9605, "matched": 8560, "agreement_pct": 89.12024986985945, "mean_center_px": 3.7807807604041477, "common_count": 3633, "common_mean_px": 3.0973417480374357}
+{"cohort": "all_arms_measured", "arm": "D2_M8_age2", "references": 9605, "matched": 8582, "agreement_pct": 89.3492972410203, "mean_center_px": 3.4203450858339353, "common_count": 3633, "common_mean_px": 2.750648474303759}
+{"cohort": "all_arms_measured", "arm": "D1_M0_age2", "references": 9605, "matched": 8185, "agreement_pct": 85.21603331598126, "mean_center_px": 3.042750757330837, "common_count": 3633, "common_mean_px": 2.6536938122795655}
+{"cohort": "all_arms_measured", "arm": "D1_M8_age2", "references": 9605, "matched": 8160, "agreement_pct": 84.95575221238938, "mean_center_px": 2.7632271618443394, "common_count": 3633, "common_mean_px": 2.3899117661899365}
+{"cohort": "all_arms_measured", "arm": "D0.5_M0_age2", "references": 9605, "matched": 4445, "agreement_pct": 46.277980218636124, "mean_center_px": 1.0686132348280917, "common_count": 3633, "common_mean_px": 0.8936164643475595}
+{"cohort": "all_arms_measured", "arm": "D0.5_M8_age2", "references": 9605, "matched": 4437, "agreement_pct": 46.19469026548673, "mean_center_px": 0.9327359548371577, "common_count": 3633, "common_mean_px": 0.7584394051170963}
+{"cohort": "all_arms_measured", "arm": "D0.5_M0_age2.25", "references": 9605, "matched": 7834, "agreement_pct": 81.56168662155127, "mean_center_px": 2.0357890028505725, "common_count": 3633, "common_mean_px": 1.730183693472751}
+{"cohort": "all_arms_measured", "arm": "D0.5_M8_age2.25", "references": 9605, "matched": 7726, "agreement_pct": 80.43727225403435, "mean_center_px": 1.6852283685974574, "common_count": 3633, "common_mean_px": 1.4775931228130774}
+{"cohort": "common_sparse_unobserved", "arm": "D8_M0_age2", "references": 115194, "matched": 106272, "agreement_pct": 92.25480493775717, "mean_center_px": 4.232575865211053, "common_count": 26144, "common_mean_px": 1.9521768048440613}
+{"cohort": "common_sparse_unobserved", "arm": "D8_M8_age2", "references": 115194, "matched": 107470, "agreement_pct": 93.29478965918364, "mean_center_px": 3.8685031052152414, "common_count": 26144, "common_mean_px": 1.6501872248915577}
+{"cohort": "common_sparse_unobserved", "arm": "D2_M0_age2", "references": 115194, "matched": 87257, "agreement_pct": 75.74786881261177, "mean_center_px": 5.642427468653399, "common_count": 26144, "common_mean_px": 3.359397722327462}
+{"cohort": "common_sparse_unobserved", "arm": "D2_M8_age2", "references": 115194, "matched": 89138, "agreement_pct": 77.380766359359, "mean_center_px": 5.3180836233211295, "common_count": 26144, "common_mean_px": 2.8656913768067205}
+{"cohort": "common_sparse_unobserved", "arm": "D1_M0_age2", "references": 115194, "matched": 74469, "agreement_pct": 64.64659617688422, "mean_center_px": 5.951026445135664, "common_count": 26144, "common_mean_px": 4.016358533287246}
+{"cohort": "common_sparse_unobserved", "arm": "D1_M8_age2", "references": 115194, "matched": 74691, "agreement_pct": 64.83931454763268, "mean_center_px": 5.515546238866263, "common_count": 26144, "common_mean_px": 3.5419166468794656}
+{"cohort": "common_sparse_unobserved", "arm": "D0.5_M0_age2", "references": 115194, "matched": 33451, "agreement_pct": 29.0388388284112, "mean_center_px": 5.829161964396291, "common_count": 26144, "common_mean_px": 4.167563108234281}
+{"cohort": "common_sparse_unobserved", "arm": "D0.5_M8_age2", "references": 115194, "matched": 32477, "agreement_pct": 28.19330867927149, "mean_center_px": 5.405814030412301, "common_count": 26144, "common_mean_px": 3.973375706646109}
+{"cohort": "common_sparse_unobserved", "arm": "D0.5_M0_age2.25", "references": 115194, "matched": 59073, "agreement_pct": 51.28131673524663, "mean_center_px": 6.018436830424421, "common_count": 26144, "common_mean_px": 4.5425253953219435}
+{"cohort": "common_sparse_unobserved", "arm": "D0.5_M8_age2.25", "references": 115194, "matched": 56475, "agreement_pct": 49.02599093702797, "mean_center_px": 5.525470089168136, "common_count": 26144, "common_mean_px": 4.286079528155718}

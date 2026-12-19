@@ -1,0 +1,35 @@
+LAYOUT 234 pages, main 88 appendix 142 figures 277
+{'status': 'RENDERING', 'completed': 1, 'total': 234, 'elapsed_s': 15.9}
+{'status': 'RENDERING', 'completed': 20, 'total': 234, 'elapsed_s': 18.1}
+{'status': 'RENDERING', 'completed': 40, 'total': 234, 'elapsed_s': 20.9}
+{'status': 'RENDERING', 'completed': 60, 'total': 234, 'elapsed_s': 23.2}
+{'status': 'RENDERING', 'completed': 80, 'total': 234, 'elapsed_s': 25.7}
+{'status': 'RENDERING', 'completed': 100, 'total': 234, 'elapsed_s': 28.3}
+{'status': 'RENDERING', 'completed': 120, 'total': 234, 'elapsed_s': 31.3}
+{'status': 'RENDERING', 'completed': 140, 'total': 234, 'elapsed_s': 34.7}
+{'status': 'RENDERING', 'completed': 160, 'total': 234, 'elapsed_s': 37.2}
+{'status': 'RENDERING', 'completed': 180, 'total': 234, 'elapsed_s': 40.2}
+{'status': 'RENDERING', 'completed': 200, 'total': 234, 'elapsed_s': 42.7}
+{'status': 'RENDERING', 'completed': 220, 'total': 234, 'elapsed_s': 46.5}
+{'status': 'RENDERING', 'completed': 234, 'total': 234, 'elapsed_s': 49.6}
+{
+  "status": "PDF_BUILT_AWAITING_RENDER_REVIEW",
+  "pdf": "DriveScene_V2_Phase10_Technical_Report.pdf",
+  "pages": 234,
+  "front_pages": 4,
+  "main_pages": 88,
+  "appendix_pages": 142,
+  "narrative_sections": 42,
+  "figures": 277,
+  "unique_figures": 277,
+  "embedded_main_figures": 58,
+  "pdf_bytes": 86893927,
+  "pdf_sha256": "9e356435313ad0c19656d77aa9553e4f91cc546ea357beaf54c52db7ebff5b0c",
+  "markdown_sha256": "af4b9955b0a69e2b9f8eea633f1a3f14669f8f998a88437668cd577188c91b3e",
+  "figure_index_sha256": "c58312612cea7e4fdab183ddb71314a4ad91a9589ffd9bfede625c04442b5697",
+  "source_content_sha256": "c21fe8a891d16450c27d9535ce1ec60c990ad8c1679ded76cbc2baff651aee0a",
+  "figure_manifest_sha256": "9f96d8baa0e917a5426ea07032f0722e6f22fb6e9403b2a61a56920a0b5b333f",
+  "preview_count": 234,
+  "elapsed_s": 79.1,
+  "scientific_disposition": "NO_PROMOTION; owner review pending; no public publication or independent Tesla safety/metric truth claim."
+}

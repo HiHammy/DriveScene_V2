@@ -1,0 +1,9 @@
+HOLDOUT AUDIT 10 /80 2460 hashes
+HOLDOUT AUDIT 20 /80 4920 hashes
+HOLDOUT AUDIT 30 /80 7380 hashes
+HOLDOUT AUDIT 40 /80 9840 hashes
+HOLDOUT AUDIT 50 /80 12300 hashes
+HOLDOUT AUDIT 60 /80 14760 hashes
+HOLDOUT AUDIT 70 /80 17220 hashes
+HOLDOUT AUDIT 80 /80 19680 hashes
+HOLDOUT AUDIT PASS {"status": "PASS", "scope": "holdout generation integrity only: no model inference, model scoring, tuning, or per-scene outcomes exported", "episodes": 80, "rgb": 16000, "keyframes": 3200, "ticks": 32000, "actor_rows": 70400, "all_sha256_verified": 19680, "total_9B_bytes": 19587865973, "holdout_data_bytes": 11883675475, "cap_bytes": 21474836480, "free_bytes": 221504249856, "storage_note": "Actual combined storage at completion", "plan_hash": {"development": "d4e16092cb99c338aa7b65f1d97535a62dfd5cc56f688c0b13847bcb90f91ad9", "holdout": "af5a591a9ec61ca24cd6d832d43c6d22755270c48ff8ce126021bacb8632ceda"}, "elapsed_seconds": 30.57799999997951}
