@@ -1,0 +1,357 @@
+{
+  "map": "Carla/Maps/Town01_Opt",
+  "routes": [
+    {
+      "road_id": 1,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 158,
+      "yaw_span_deg": 0.0243377685546875,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 157.0,
+      "first_xyz": [
+        325.6310729980469,
+        -2.011321544647217,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": -179.96954345703125
+    },
+    {
+      "road_id": 1,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 158,
+      "yaw_span_deg": 0.0243377685546875,
+      "first_s": 157.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        168.62979125976562,
+        1.9569960832595825,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 0.0061187744140625
+    },
+    {
+      "road_id": 3,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 69,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 68.0,
+      "first_xyz": [
+        79.37936401367188,
+        -2.042275905609131,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 179.9813232421875
+    },
+    {
+      "road_id": 3,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 69,
+      "yaw_span_deg": 0.0,
+      "first_s": 68.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        11.380663871765137,
+        1.9798858165740967,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 359.9813232421875
+    },
+    {
+      "road_id": 4,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 225,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 224.0,
+      "first_xyz": [
+        101.41910552978516,
+        133.41490173339844,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 0.025599390268325806
+    },
+    {
+      "road_id": 4,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 225,
+      "yaw_span_deg": 0.0,
+      "first_s": 224.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        325.4208679199219,
+        129.51498413085938,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 180.02560424804688
+    },
+    {
+      "road_id": 5,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 70,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 69.0,
+      "first_xyz": [
+        10.008929252624512,
+        330.53997802734375,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 0.03069334849715233
+    },
+    {
+      "road_id": 5,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 70,
+      "yaw_span_deg": 0.0,
+      "first_s": 69.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        79.01106262207031,
+        326.5769348144531,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 180.03070068359375
+    },
+    {
+      "road_id": 6,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 225,
+      "yaw_span_deg": 0.03069334849715233,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 224.0,
+      "first_xyz": [
+        101.6189193725586,
+        330.58905029296875,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 0.03069334849715233
+    },
+    {
+      "road_id": 6,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 225,
+      "yaw_span_deg": 0.03070068359375,
+      "first_s": 224.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        325.6199951171875,
+        326.6099853515625,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 180.0
+    },
+    {
+      "road_id": 8,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 309,
+      "yaw_span_deg": 0.09102630615234375,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 308.0,
+      "first_xyz": [
+        396.3500061035156,
+        318.5392150878906,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": -90.02226257324219
+    },
+    {
+      "road_id": 8,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 309,
+      "yaw_span_deg": 0.09102630615234375,
+      "first_s": 308.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        392.3791809082031,
+        10.537638664245605,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 90.06876373291016
+    },
+    {
+      "road_id": 10,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 158,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 157.0,
+      "first_xyz": [
+        167.1702423095703,
+        59.49064636230469,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": -0.006981649901717901
+    },
+    {
+      "road_id": 10,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 158,
+      "yaw_span_deg": 0.0,
+      "first_s": 157.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        324.16973876953125,
+        55.47151565551758,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 179.99301147460938
+    },
+    {
+      "road_id": 12,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 225,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 224.0,
+      "first_xyz": [
+        101.41983795166016,
+        199.14088439941406,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 0.004655823577195406
+    },
+    {
+      "road_id": 12,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 225,
+      "yaw_span_deg": 0.0,
+      "first_s": 224.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        325.4201354980469,
+        195.15908813476562,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 180.00465393066406
+    },
+    {
+      "road_id": 15,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 308,
+      "yaw_span_deg": 0.05199432373046875,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 307.0,
+      "first_xyz": [
+        -2.0299999713897705,
+        9.959229469299316,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 90.02206420898438
+    },
+    {
+      "road_id": 15,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 308,
+      "yaw_span_deg": 0.03741455078125,
+      "first_s": 307.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        2.0100836753845215,
+        316.9602355957031,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 270.0074768066406
+    },
+    {
+      "road_id": 19,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 109,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 108.0,
+      "first_xyz": [
+        334.7735900878906,
+        209.15875244140625,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 90.03459930419922
+    },
+    {
+      "road_id": 19,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 109,
+      "yaw_span_deg": 0.0,
+      "first_s": 108.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        338.7083435058594,
+        317.1611633300781,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 270.03460693359375
+    },
+    {
+      "road_id": 24,
+      "section_id": 0,
+      "lane_id": -1,
+      "count": 109,
+      "yaw_span_deg": 0.0,
+      "first_s": 2.220446049250313e-15,
+      "last_s": 108.0,
+      "first_xyz": [
+        88.40167236328125,
+        208.33030700683594,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 89.99127960205078
+    },
+    {
+      "road_id": 24,
+      "section_id": 0,
+      "lane_id": 1,
+      "count": 109,
+      "yaw_span_deg": 0.0,
+      "first_s": 108.0,
+      "last_s": 2.220446049250313e-15,
+      "first_xyz": [
+        92.4180908203125,
+        316.3297119140625,
+        0.0
+      ],
+      "same_direction_adjacent_count": 0,
+      "first_yaw": 269.99127197265625
+    }
+  ]
+}

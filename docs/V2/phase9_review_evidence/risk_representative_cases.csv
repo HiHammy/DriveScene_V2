@@ -1,0 +1,5 @@
+case,variant,scenario_supported,episode,keyframe,frame,track_id,reference_id,actor_class,role,uncertainty_method,group,joint_covered,point_coverage,mean_area_m2,nominal,possible_exact,possible_outer,truth_actual_disk,truth_cv_ego_disk,truth_target_footprint
+recovered_positive,original,True,fresh_pedestrian_crossing_00_challenge,7,793,1,170,walker.pedestrian.0041,target,conditioned_propagated_ellipse,3,1,1.0,352.07655700602845,0,0,1,1,1,1
+recovered_positive,adapted,True,fresh_pedestrian_crossing_00_challenge,7,793,1,170,walker.pedestrian.0041,target,conditioned_propagated_ellipse,3,1,1.0,352.07655700602845,0,1,1,1,1,1
+new_false_positive,original,True,fresh_lead_braking_00_control,4,788,1,170,vehicle.audi.tt,target,conditioned_propagated_ellipse,5,1,1.0,653.2945183016624,0,0,0,0,0,0
+new_false_positive,adapted,True,fresh_lead_braking_00_control,4,788,1,170,vehicle.audi.tt,target,conditioned_propagated_ellipse,3,1,1.0,352.07655700602845,0,1,1,0,0,0

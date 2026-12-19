@@ -1,0 +1,12 @@
+{
+  "status": "PASS_EXECUTION",
+  "rows": 31008,
+  "history_rows": 5168,
+  "counts": {
+    "observed": 5422,
+    "first_or_gap": 244,
+    "no_metric": 10
+  },
+  "model_sha": "ebe86b15c292220e38d3e0d09bd58c8fac6a273d4431f2e5fa510ab2357b40dd",
+  "scope": "RGB-only original 9C measurements; exact depth reconstructed from calibrated box center and saved ego XY; scaled Phase6 HGB frozen; CARLA adapter uses detection confidence as score proxy. No reference reads."
+}

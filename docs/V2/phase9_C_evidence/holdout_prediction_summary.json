@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "split": "holdout",
+  "episodes": 80,
+  "frames": 3200,
+  "elapsed_s": 1119.601882471994,
+  "smoke": false,
+  "weight_sha": {
+    "[LOCAL_ARCHIVE]/DriveScene/models/v2/phase2_metric_depth_head_finetune_run2/epoch1_range_balanced.pth": "f628a4e5bd5edb033f7ca1c9649b0710015d45c7c4609122b193b058e177de83",
+    "[LOCAL_ARCHIVE]/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best.pt": "6d83858a79d58052ee045165d0308faa69cf6c50517fa4579a1ebdbdc99f9f79",
+    "[LOCAL_ARCHIVE]/DriveScene/models/v1/yolov8m.pt": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5"
+  },
+  "scope": "RGB-only; original frozen Phase3 surface_1, current frame; no truth reads. sampled depth stride 4 plus full segmentation retained."
+}

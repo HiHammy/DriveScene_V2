@@ -1,0 +1,141 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,"01 / OVERVIEW | Controlled simulation and perception transfer | Michael Arrant. It builds a metric representation of a driving scene from image semantics, object",False
+2,01 / OVERVIEW | Twelve-phase research roadmap | Version 1 used YOLOv8m detections and ByteTrack on BDD100K to follow objects in video. Phase 0,False
+3,01 / OVERVIEW | Research scope by phase | A later stage inherits the capabilities and limitations of earlier stages. BDD100K supplied diverse,False
+4,"01 / OVERVIEW | Why this architecture was chosen | The existing architecture has explicit interfaces between perception, spatial inference, association,",False
+5,01 / OVERVIEW | Reading map and research disposition | The report follows the engineering chronology. Early attempts to make the simulator and geometry,False
+6,"01 / OVERVIEW | The car we found and the road we got wrong | At 4.55 seconds in fresh lead-braking pair 05, the camera sees a dark sedan directly ahead. The",False
+7,"01 / OVERVIEW | The four overhead maps of frame 794 | The same raw camera frame is replayed with the original frozen depth, the learned adapted depth",False
+8,01 / OVERVIEW | A map assertion is more than a distance | For frame 794 the original labels all 31 supported actor cells UNKNOWN. Adaptation produces nine,False
+9,02 / 9A / SIMULATION | Simulator readiness and controlled failure | Phase 9A began with CARLA 0.9.16 on the Windows RTX 2080 SUPER workstation with a matching,False
+10,"02 / 9A / SIMULATION | Reference separation is essential | The frozen predictor is permitted to consume images, audited calibration and causal metadata. The",False
+11,"02 / 9A / SIMULATION | Three clocks per episode | Each formal episode spans 20 seconds, sampled at 20 Hz physics, 10 Hz RGB recording and 2 Hz",False
+12,"02 / 9A / SIMULATION | Allocation, pairing and freeze chronology | The formal data comprise 40 development episodes, 80 original holdout episodes and 80 fresh",False
+13,"02 / 9A / SIMULATION | Camera projection and visible geometry | The pixel coordinates (u,v) encode a direction from the camera. The calibrated intrinsic matrix K",False
+14,02 / 9A / SIMULATION | Which convention does rendered depth follow? | Optical-axis depth Z measures the component along the camera forward axis. Radial distance rho,False
+15,02 / 9A / SIMULATION | Ground contact and metric surface anchors | The camera calibration and ego pose determine a ray in the vehicle coordinate system. A,False
+16,"03 / 9B / SCENARIOS | Paired scenarios and controls | CARLA allows intended challenge and related control scenes with matched route, seeds and starting",False
+17,03 / 9B / SCENARIOS | Pilot: lead braking | The measured reference object is ahead of the ego vehicle. The rendered reference surface and,False
+18,03 / 9B / SCENARIOS | Pilot: merge and cut-in | A vehicle approaches or enters the ego path from an adjacent lateral position. Small changes to,False
+19,03 / 9B / SCENARIOS | Pilot: occlusion and reappearance | The truck can obscure the smaller target so its rendered visible support varies over time. The,False
+20,03 / 9B / SCENARIOS | Pilot: pedestrian crossing | A pedestrian at the side of the road may occupy only a few spatial cells. A high-confidence image,False
+21,"03 / 9B / SCENARIOS | Pilot: adverse appearance | Wet surfaces, streetlights, reflections and darkness change the distribution of image features. A",False
+22,03 / 9B / SCENARIOS | The development collection needed a repair | The first revision stopped after 17 of 40 attempted development episodes. Occlusion spawn failed,False
+23,03 / 9B / SCENARIOS | Supported reference is not dense free space | The reference ground proxy uses rendered depth samples whose transformed ego z coordinate lies,False
+24,"04 / 9C / BASELINE | Original transfer: the first smoke test | The 20-keyframe development smoke used the first challenge of each family. Frozen SegFormer-B2,",False
+25,"04 / 9C / BASELINE | Original holdout: detection and geometry disagree | The frozen original 80-episode holdout contains 3,200 primary camera frames. Visible eligible-actor",False
+26,04 / 9C / BASELINE | The meaning of depth statistics | Depth MAE averages absolute errors over valid sampled rendered-depth pixels. RMSE squares errors,False
+27,04 / 9C / BASELINE | Original map: lead braking frame 802 | The actual camera overlay contains a plausible visible car detection. The projected occupied,False
+28,04 / 9C / BASELINE | Original map: merge frame 775 | Broad boxes over the roadside railings produce extensive orange occupied structures far from the,False
+29,04 / 9C / BASELINE | Original map: occlusion frame 567 | The truck and smaller vehicle introduce multiple depths and large ambiguous image regions. Their,False
+30,04 / 9C / BASELINE | Original map: pedestrian frame 753 | The pedestrian's narrow image evidence produces a streak-like metric projection and limited,False
+31,04 / 9C / BASELINE | Original map: weather frame 860 | The segmentation overlay identifies parts of the road and a vehicle despite the changed,False
+32,"04 / 9C / BASELINE | Recall, precision and false free answer different | questions",False
+33,05 / 9C-B / ATTRIBUTION | Oracle depth isolates part of the failure | The 9C-B diagnostic uses the 20 development validation episodes on a matched lattice. It changes,False
+34,"05 / 9C-B / ATTRIBUTION | Simpler depth corrections were insufficient | Before introducing a neural adapter, development-only interventions explored a scale fit, monotonic",False
+35,"05 / 9C-B / ATTRIBUTION | False FREE limits the recovery | The scale fit produced about 8.73% false FREE, the monotonic fit 1.69%, causal ground-scale 9.17%",False
+36,"05 / 9C-B / ATTRIBUTION | Why contact estimates become unstable | For a level plane and a downward-looking ray, a camera at height h intersects the ground at",False
+37,06 / 9D / TRACKING | Association after a change of visual domain | The 9D comparison isolates association by supplying shared frozen detections to alternative,False
+38,"06 / 9D / TRACKING | Quantifying association quality | Multiple object tracking accuracy (MOTA) penalizes false positives, false negatives and ID switches",False
+39,"06 / 9D / TRACKING | A visible close target the detector missed | Fresh merge_cut_in_02 challenge, simulator frame 717, contains reference actor 125, a Tesla Model",False
+40,"06 / 9D / TRACKING | Reappearance and an identity switch | In the supported fresh occlusion pair 01 challenge, reference actor 126 has no evaluator match at",False
+41,07 / 9E-G / FORECASTS | Forecast eligibility and the six future times | A forecast starts from a current world-plane point and estimated velocity drawn from an eligible,False
+42,07 / 9E-G / FORECASTS | Absolute forecast error and motion-only error | Absolute ADE compares the forecast and reference centers at every query time. The observed point,False
+43,"07 / 9E-G / FORECASTS | Original holdout forecast estimator comparison | The frozen motion estimators are evaluated over the same 2,195 complete original-holdout",False
+44,07 / 9E-G / FORECASTS | The error-cancellation mechanism | Suppose a true vehicle starts at zero and moves 6 m. An estimate begins 8 m too far forward. With,False
+45,07 / 9E-G / FORECASTS | Replace one variable at a time | The original transfer geometry is severely biased. A reference-anchor intervention replaces only the,False
+46,"07 / 9E-G / FORECASTS | HGB: replacing the starting position by family | Replacing the initial point dramatically improves HGB absolute ADE in lead braking, pedestrian",False
+47,07 / 9E-G / FORECASTS | HGB: velocity replacement reveals the cut-in | weakness,False
+48,"07 / 9E-G / FORECASTS | Measured cancellation: fresh weather frame 698 | The exact supported fresh weather pair 00 challenge at frame 698, actor 170, was selected because",False
+49,"08 / 9F / UNCERTAINTY | Why Phase 8 uncertainty is carried forward | Phase 8 used a fixed circle, a fixed propagated ellipse and a range/history-conditioned propagated",False
+50,"08 / 9F / UNCERTAINTY | Propagating position and velocity uncertainty | Under a constant-velocity projection, the forecast residual at time t is the current residual plus t",False
+51,"08 / 9F / UNCERTAINTY | Pointwise coverage and six-point joint coverage | For each future horizon, the reference position is tested against its own region. The pointwise rate",False
+52,08 / 9F / UNCERTAINTY | Conflict proxy and synchronized ego motion | The future actor region is compared against the causal ego projection at the same horizon. The ego,False
+53,"08 / 9F / UNCERTAINTY | Original holdout: sensitivity increases false alarms | At 2,195 original-holdout windows, the disk reference contains 90 positives and 2,105 negatives.",False
+54,09 / 9H / ORIGINAL MEDIA | Original temporal review methodology | The 9H media export selected two illustrative original held-out episodes per family with lower and,False
+55,09 / 9H / ORIGINAL MEDIA | Original temporal evidence: lead braking | The raw and tracking examples show repeated observations over the episode. The vehicle remains,False
+56,09 / 9H / ORIGINAL MEDIA | Original temporal evidence: cut-in | The car changes lateral position relative to ego while foreground and roadside boundaries remain,False
+57,09 / 9H / ORIGINAL MEDIA | Original temporal evidence: occlusion | The orange truck and another target can be visible in changing combinations. A three-frame sheet,False
+58,09 / 9H / ORIGINAL MEDIA | Original temporal evidence: pedestrian | Crossings can occur between the coarse frame samples. The thin actor occupies a small part of the,False
+59,09 / 9H / ORIGINAL MEDIA | Original temporal evidence: weather | The weather sheets include significantly different illumination and visual textures. The selected,False
+60,10 / 9X / ADAPTATION | Why train a depth correction? | The original held-out model geometry was far worse than its image detection matching.,False
+61,10 / 9X / ADAPTATION | Residual target and network output | The residual learns how much to multiply the frozen predicted depth. In log space the target,False
+62,"10 / 9X / ADAPTATION | Feature design and model size | The semantic-geometry candidate uses twelve inputs: log predicted depth, two normalized camera",False
+63,"10 / 9X / ADAPTATION | Robust objective in log space | Smooth L1 loss behaves quadratically for small residual errors, then linearly once the magnitude",False
+64,"10 / 9X / ADAPTATION | Training and checkpoint selection | Existing development pairs 00/01 in each family provide 20 fit episodes. The fit samples 200 frames,",False
+65,"10 / 9X / ADAPTATION | Development validation on the full lattice | The held-out development validation lattice includes 49,087,633 common valid samples. Original",False
+66,10 / 9X / ADAPTATION | The gate failed before confirmation | Both candidates lower MAE by at least 10% and improve each spatial recall by at least five,False
+67,"11 / 9X / FRESH CAPTURE | Fresh frozen confirmation and failed event support | A new 80-episode CARLA collection used 40 matched pairs, eight per family. All 80 episodes passed",False
+68,11 / 9X / FRESH CAPTURE | All fresh lead-braking pairs | Rows represent all eight matched pairs in this family. The left three columns sample challenge at,False
+69,11 / 9X / FRESH CAPTURE | All fresh merge/cut-in pairs | Each pair follows the highway scene with the intended merge contrast. Some challenges visibly,False
+70,11 / 9X / FRESH CAPTURE | All fresh occlusion/reappearance pairs | Five rows explicitly carry the unsupported-event designation. The truck appears consistent across,False
+71,11 / 9X / FRESH CAPTURE | All fresh pedestrian crossing pairs | Pedestrian interactions often occur within a short window. The contact sheet uses coarse time,False
+72,"11 / 9X / FRESH CAPTURE | All fresh weather pairs | The challenge clips use altered illumination and wet-road appearance, while controls use related",False
+73,"12 / 9X / DEPTH RESULTS | Fresh paired transfer: a mixed headline | Across 3,200 fresh primary frames, original and adapted share exactly 196,780,205 valid depth",False
+74,"12 / 9X / DEPTH RESULTS | Depth MAE by reference range | When grouped by rendered reference distance, MAE decreases in 1–10, 10–20 and 20–40 m, then",False
+75,12 / 9X / DEPTH RESULTS | Squared errors reveal more than the mean | RMSE decreases only in the closest band. At 10–20 and 20–40 m the average absolute error,False
+76,12 / 9X / DEPTH RESULTS | Where the total absolute error improvement comes | from,False
+77,12 / 9X / DEPTH RESULTS | Remove the nearest pixels and the gain nearly | disappears,False
+78,"12 / 9X / DEPTH RESULTS | Two scenario families lose depth accuracy | Pooled depth MAE decreases in lead braking, pedestrian crossing and weather. Merge/cut-in and",False
+79,13 / 9X / OCCUPANCY | Spatial recall improves and incorrect FREE | increases,False
+80,13 / 9X / OCCUPANCY | Occupied recovery by family | The adapted grid occupies more of the measured actor surface in all five families. Lead braking,False
+81,"13 / 9X / OCCUPANCY | The false-free problem grows across families | The most severe false-free increase occurs in the merge/cut-in family. It changes from four to 3,464",False
+82,"13 / 9X / OCCUPANCY | Known FREE precision can be misleading | The fresh adapted map has 843,450 supported ground hits and 9,954 actor-surface errors among its",False
+83,13 / 9X / OCCUPANCY | Pair-level tradeoff | Each challenge/control pair is treated as one statistical unit. Episode depth and spatial rates are,False
+84,"13 / 9X / OCCUPANCY | No pair improves both chosen measures | In the 40-pair calculation, 24 pairs have lower depth MAE and more incorrect FREE as a fraction of",False
+85,"13 / 9X / OCCUPANCY | Pair-resampled statistical uncertainty | The fresh evaluation uses 40 matched pairs and 5,000 bootstrap resamples of those pair-level",False
+86,"13 / 9X / OCCUPANCY | Supported-event subset is a robustness check | The primary fresh aggregate keeps all 80 collected episodes, including the five failed occlusion",False
+87,14 / 9X / GUARD TEST | A conservative visibility guard | An adapted grid may clear cells that coincide with occupied actor evidence. A guard was tested to,False
+88,14 / 9X / GUARD TEST | Every guard misses the acceptance ceiling | The fresh shadow rule withdraws approximately 1.34% of correctly recovered FREE ground cells.,False
+89,"14 / 9X / GUARD TEST | Why one simple guard cannot close the mechanism | The merge family still has 36.58% incorrect FREE with the preselected shadow guard, and 33.45%",False
+90,15 / 15 CASES / GEOMETRY | How representative cases were selected | The review joins original/adapted per-frame and per-actor ledgers by episode and exact simulator,False
+91,15 / 15 CASES / GEOMETRY | How to read the four-map plates | Each plate places the original observed RGB and model boxes above aligned,False
+92,"15 / 15 CASES / GEOMETRY | Lead braking: frame 800, partial recovery | Fresh lead-braking pair 02 challenge at 3.05 s. The camera clearly detects the blue sedan, and a",False
+93,"15 / 15 CASES / GEOMETRY | Lead braking: frame 785, successful local | mitigation",False
+94,"15 / 15 CASES / GEOMETRY | Lead braking: frame 794, the defining contradiction | Fresh lead-braking pair 05 challenge at 4.55 s has a visible sedan, detector confidence 0.94 and",False
+95,"15 / 15 CASES / GEOMETRY | Cut-in: frame 722, near-perfect anchor but | incomplete surface",False
+96,"15 / 15 CASES / GEOMETRY | Cut-in: frame 715, limited recovery at extreme | proximity",False
+97,"15 / 15 CASES / GEOMETRY | Cut-in: frame 578, 14 wrongly cleared actor cells | Fresh cut-in pair 01 challenge at 5.05 s. The black sedan appears laterally offset and detected, with",False
+98,"15 / 15 CASES / GEOMETRY | Occlusion: frame 945, better spatial reconstruction | Fresh occlusion pair 01 challenge at 19.55 s. The orange truck and a partially visible blue sedan",False
+99,"15 / 15 CASES / GEOMETRY | Occlusion: frame 684, strong local recovery | Fresh occlusion pair 00 challenge at 11.55 s. The truck and small target are both detected, while",False
+100,"15 / 15 CASES / GEOMETRY | Occlusion: frame 906, error the guard cannot | remove",False
+101,"15 / 15 CASES / GEOMETRY | Pedestrian: frame 768, large relative recovery but | poor absolute error",False
+102,"15 / 15 CASES / GEOMETRY | Pedestrian: frame 725, typical-depth example | Fresh pedestrian pair 06 challenge at 6.05 s. The person near the right edge is visually clear and",False
+103,"15 / 15 CASES / GEOMETRY | Pedestrian: frame 746, three of four cells falsely | free",False
+104,"15 / 15 CASES / GEOMETRY | Weather: frame 708, recovering dark-scene scale | Fresh weather pair 00 challenge at 1.05 s. The wet road and streetlights produce reflections. The",False
+105,"15 / 15 CASES / GEOMETRY | Weather: frame 859, favorable local surface | recovery",False
+106,"15 / 15 CASES / GEOMETRY | Weather: frame 1087, lowest whole-frame MAE but | persistent failure",False
+107,16 / 9X / PROPAGATION | Fresh forecasts: localization improves much more | than motion,False
+108,16 / 9X / PROPAGATION | Stress testing downstream dependencies | The stress experiments apply controlled perturbations to the histories and metric observations after,False
+109,"16 / 9X / PROPAGATION | Stress retention and error results | IID20 retains 1,796 of 2,274 histories and 1,558 of 1,973 complete future windows. The burst retains",False
+110,"17 / COVERAGE AUDIT | A second q factor invalidated historical coverage | During independent visual and mathematical review, the historical Phase 9F evaluator was found to",False
+111,17 / COVERAGE AUDIT | Independent all-cohort correction | The audit joined each saved coverage-risk row with its six future geometry rows using exact,False
+112,17 / COVERAGE AUDIT | Pointwise is not joint coverage in the corrected | audit,False
+113,17 / COVERAGE AUDIT | Corrected coverage across all ten cohorts | The table reports unit-ellipse simultaneous coverage for each uncertainty method. All methods had,False
+114,17 / COVERAGE AUDIT | Stress and corrected uncertainty coverage | The conditioned fresh original joint coverage during IID20 is 88.32% and burst2s 86.73%. Positive,False
+115,"17 / COVERAGE AUDIT | Independent geometry check and scope in Phase 8 | To verify ellipse-disk geometry independently, the audit eigendecomposes S and expresses the",False
+116,18 / 9X / CONFLICT | Fresh risk: smaller region and more false alarms | The corrected geometry moves deterministic future paths closer to reference positions. The,False
+117,18 / 9X / CONFLICT | Matched conflict decisions reveal the exact tradeoff | The same 80 actual-disk-positive windows contain 75 retained true flags and five recovered,False
+118,"18 / 9X / CONFLICT | Recovered positive: pedestrian frame 793 | Fresh pedestrian pair 00 challenge, frame 793, actor 170. Saved HGB forecast and six conditioned",False
+119,"18 / 9X / CONFLICT | New false positive: lead-braking control frame 788 | Fresh lead-braking pair 00 control, frame 788, actor 170. The exact actual-disk reference is",False
+120,19 / ENGINEERING CLOSEOUT | What worked and what did not | The experimental program accomplished its measurement goal. Simulator capture and coordinate,False
+121,"19 / ENGINEERING CLOSEOUT | Limits of the experiment | The controlled experiment uses scripted CARLA maps, camera appearance and actor",False
+122,"19 / ENGINEERING CLOSEOUT | Independent integrity audits and reproducibility | The original holdout geometry QA independently recomputed all 3,200 grids and score counts,",False
+123,19 / ENGINEERING CLOSEOUT | Source archives and report reconstruction | Canonical Windows evidence remains in Downloads/DriveScene_Phase9_Evidence with,False
+124,19 / ENGINEERING CLOSEOUT | Phase 9 findings and the next research question | A camera model can detect an object without locating it in physical space. A depth,False
+125,20 / SUPPLEMENT / EVIDENCE | Supplemental pilot contact sheet | The original pilot contact sheet preserves actual simulator output across the five scenario families. It,False
+126,"20 / SUPPLEMENT / EVIDENCE | Supplemental case sheet: Lead braking | Three distinct event-indexed cases summarize recovery, typical error and the highest selected",False
+127,20 / SUPPLEMENT / EVIDENCE | Supplemental case sheet: Merge / cut-in | The three plates show very close vehicles and broad rail detections. Their point improvements,False
+128,20 / SUPPLEMENT / EVIDENCE | Supplemental case sheet: Occlusion / reappearance | These supported cases illustrate varying degrees of recovery and residual false FREE. The,False
+129,20 / SUPPLEMENT / EVIDENCE | Supplemental case sheet: Pedestrian crossing | Small actor support and narrow silhouettes make the counts particularly important. The selected,False
+130,"20 / SUPPLEMENT / EVIDENCE | Supplemental case sheet: Weather | Dark, wet-road cases show dramatic geometry improvement as well as a persistent false-free case.",False
+131,20 / SUPPLEMENT / EVIDENCE | Paired change distributions: metric depth | This supplemental plot shows original-to-adapted paired depth MAE changes across the fresh,False
+132,20 / SUPPLEMENT / EVIDENCE | Paired change distributions: FREE recall | The archived paired plot preserves the change in supported free-space recovery. Extremely sparse,False
+133,"20 / SUPPLEMENT / EVIDENCE | Paired change distributions: occupied recall | The adapted map recovers more supported visible surfaces, but even favorable individual cases",False
+134,20 / SUPPLEMENT / EVIDENCE | Paired change distributions: false FREE | This plot preserves the variation in wrong free-space assertions across matched pairs. Some pair,False
+135,20 / SUPPLEMENT / EVIDENCE | Supplemental forecast comparison | The numerical comparison preserves multiple forecast methods and metrics. Original and adapted,False
+136,20 / SUPPLEMENT / EVIDENCE | Supplemental geometry attribution | The archived development geometry attribution plot documents the diagnostic comparison. Oracle,False
+137,20 / SUPPLEMENT / EVIDENCE | Supplemental family results overview | The family overview emphasizes why an overall improvement does not apply uniformly across every,False
+138,20 / SUPPLEMENT / EVIDENCE | Supplemental depth range overview | These range measurements describe the same shared valid depth lattice. Nearby samples dominate,False
+139,20 / SUPPLEMENT / EVIDENCE | Supplemental training overview | The archived training plot is retained with the full-validation and gate results. Sampled checkpoint,False
+140,20 / SUPPLEMENT / EVIDENCE | Representative-case collection overview | This overview preserves all selected representative cases in a single review image. Read individual,False

@@ -1,0 +1,32 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,"01 / OVERVIEW | Road and lane perception | the camera sees: which image pixels represent the main road, alternative drivable area, lane",False
+2,"01 / OVERVIEW | The complete V2 roadmap | Phase 0 froze the V1 baseline and is preparatory, outside the twelve numbered development",False
+3,"02 / FOUNDATIONS | The V1 starting point | V1 established object detection and tracking, plus coarse semantic segmentation. The frozen V1",False
+4,"02 / FOUNDATIONS | Pixels, classes and semantic masks | Conceptual RGB image and four-class semantic mask. Colors identify categories, not physical lane identities.",False
+5,"02 / FOUNDATIONS | Dataset and experimental governance | Actual BDD100K subset allocation: 8,000 training, 1,000 development and 1,000 designated holdout images.",False
+6,"02 / FOUNDATIONS | Intersection over Union and class imbalance | Illustrative example: four correct lane pixels, three false positives and one missed pixel.",False
+7,03 / SEMANTIC REBUILD | Experiment 1: scaling DeepLabV3 | Our first hypothesis was that the V1 model was data-limited. We increased the training set to,False
+8,"03 / SEMANTIC REBUILD | Transfer learning and class-weighted losses | Two-stage training. First train the new classifier while freezing the pretrained backbone, then update the entire",False
+9,03 / SEMANTIC REBUILD | Did additional data help? | Measured V1 versus 8k DeepLabV3 development comparison.,False
+10,03 / SEMANTIC REBUILD | Experiment 2: attention and SegFormer-B2 | Conceptual local convolution versus content-dependent attention. CNNs also build large receptive fields through,False
+11,"03 / SEMANTIC REBUILD | The semantic rebuild outcome | SegFormer-B2 used ADE20K-pretrained weights with a new four-class head, the same 8k/1k split",False
+12,04 / RESULTS | Checkpoint recovery and learning curves | The exact historical SegFormer weights and some original evaluation records could not be,False
+13,"04 / RESULTS | Class-level performance and errors | Recovered checkpoint class IoU across the original 1,000-image development split.",False
+14,05 / VISUAL EVIDENCE | Measured examples: interpreting the panels | Original recovered-model visualization strips assembled into a measured comparison. Each row is a different,False
+15,05 / VISUAL EVIDENCE | Measured examples: stronger predictions | These development examples have higher per-image lane overlap. The first is a nighttime,False
+16,05 / VISUAL EVIDENCE | Measured examples: stronger to typical | The final higher-overlap example and two middle examples illustrate the range of segmentation,False
+17,05 / VISUAL EVIDENCE | Measured examples: typical to poor | Middle-ranked predictions can look plausible while producing limited pixel overlap. The zero-IoU,False
+18,05 / VISUAL EVIDENCE | Measured examples: zero lane overlap | These remaining saved worst-ranked examples have no annotated lane pixels and predict some,False
+19,"06 / STRUCTURED LANES | Why semantics are not lane topology | A single semantic lane class versus individual boundary identities. The right-hand representation is conceptual, not",False
+20,06 / STRUCTURED LANES | Experiment 3: UFLD V2 feasibility | Row anchors sample an x-coordinate where a lane intersects a predefined horizontal row. UFLD V2 also uses,False
+21,"06 / STRUCTURED LANES | What the lane inventory showed | Measured audit of the 9,000 combined training and development images.",False
+22,"06 / STRUCTURED LANES | Experiment 4: CLRerNet lane priors | Conceptual prior refinement: begin with candidate lane geometry, refine it using image features, and aim for",False
+23,"06 / STRUCTURED LANES | BDD path semantics and Bezier curves | BDD poly2d annotations include path types, not merely x/y vertices. L denotes line operations",False
+24,06 / STRUCTURED LANES | Correcting the lane target adapter | Extrapolating beyond visible segments creates invented supervision. Valid row indices must be retained.,False
+25,06 / STRUCTURED LANES | Eight-image memorization: the no-go decision | Conceptual expected fit versus observed failure pattern.,False
+26,"07 / CLASSICAL SUPPLEMENT | Later supplement: classical lane detection | After the main Phase 1 closeout, a separate OpenCV investigation revisited classical lane",False
+27,07 / CLASSICAL SUPPLEMENT | Classical results versus learned perception | Exploratory comparison of historical IoU values. The stronger classical result used a different 800-image,False
+28,07 / CLASSICAL SUPPLEMENT | Robust curve fitting: where geometry helped | Conceptual comparison: least squares is influenced by outliers; RANSAC seeks a consensus fit.,False
+29,"08 / HANDOFF | How Phase 1 feeds Phase 3 | Semantics, metric depth and BEV evidence are complementary representations.",False
+30,08 / HANDOFF | Engineering conclusion and study checklist | Area,False
+31,"08 / HANDOFF | Evidence archive and reproducibility | This guide embeds every exported Phase 1 figure, including 36 review graphics and 14 original",False

@@ -1,0 +1,213 @@
+{
+  "status": "PASS_EXECUTION",
+  "scope": "Frozen Phase8 90% joint parameter transfer. Possible region intersection is not probability; target footprint event separate from 2m disk, causal CV ego vs actual scripted future. No safety claim.",
+  "methods": {
+    "conditioned_propagated_ellipse": {
+      "n": 1012,
+      "joint_coverage": 1.0,
+      "area_m2": 498.68318152656735,
+      "unique_positive_actors": 12,
+      "truth_actual_disk_nominal": {
+        "n": 1012,
+        "tp": 20,
+        "fp": 20,
+        "fn": 26,
+        "tn": 946
+      },
+      "truth_actual_disk_possible_exact": {
+        "n": 1012,
+        "tp": 42,
+        "fp": 491,
+        "fn": 4,
+        "tn": 475
+      },
+      "truth_actual_disk_possible_outer": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 552,
+        "fn": 0,
+        "tn": 414
+      },
+      "truth_cv_ego_disk_nominal": {
+        "n": 1012,
+        "tp": 20,
+        "fp": 20,
+        "fn": 26,
+        "tn": 946
+      },
+      "truth_cv_ego_disk_possible_exact": {
+        "n": 1012,
+        "tp": 42,
+        "fp": 491,
+        "fn": 4,
+        "tn": 475
+      },
+      "truth_cv_ego_disk_possible_outer": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 552,
+        "fn": 0,
+        "tn": 414
+      },
+      "truth_target_footprint_nominal": {
+        "n": 855,
+        "tp": 35,
+        "fp": 5,
+        "fn": 32,
+        "tn": 783
+      },
+      "truth_target_footprint_possible_exact": {
+        "n": 855,
+        "tp": 63,
+        "fp": 313,
+        "fn": 4,
+        "tn": 475
+      },
+      "truth_target_footprint_possible_outer": {
+        "n": 855,
+        "tp": 67,
+        "fp": 374,
+        "fn": 0,
+        "tn": 414
+      }
+    },
+    "fixed_circle": {
+      "n": 1012,
+      "joint_coverage": 1.0,
+      "area_m2": 1513.149730561607,
+      "unique_positive_actors": 12,
+      "truth_actual_disk_nominal": {
+        "n": 1012,
+        "tp": 20,
+        "fp": 20,
+        "fn": 26,
+        "tn": 946
+      },
+      "truth_actual_disk_possible_exact": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 576,
+        "fn": 0,
+        "tn": 390
+      },
+      "truth_actual_disk_possible_outer": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 576,
+        "fn": 0,
+        "tn": 390
+      },
+      "truth_cv_ego_disk_nominal": {
+        "n": 1012,
+        "tp": 20,
+        "fp": 20,
+        "fn": 26,
+        "tn": 946
+      },
+      "truth_cv_ego_disk_possible_exact": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 576,
+        "fn": 0,
+        "tn": 390
+      },
+      "truth_cv_ego_disk_possible_outer": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 576,
+        "fn": 0,
+        "tn": 390
+      },
+      "truth_target_footprint_nominal": {
+        "n": 855,
+        "tp": 35,
+        "fp": 5,
+        "fn": 32,
+        "tn": 783
+      },
+      "truth_target_footprint_possible_exact": {
+        "n": 855,
+        "tp": 67,
+        "fp": 398,
+        "fn": 0,
+        "tn": 390
+      },
+      "truth_target_footprint_possible_outer": {
+        "n": 855,
+        "tp": 67,
+        "fp": 398,
+        "fn": 0,
+        "tn": 390
+      }
+    },
+    "fixed_propagated_ellipse": {
+      "n": 1012,
+      "joint_coverage": 1.0,
+      "area_m2": 735.1134273906048,
+      "unique_positive_actors": 12,
+      "truth_actual_disk_nominal": {
+        "n": 1012,
+        "tp": 20,
+        "fp": 20,
+        "fn": 26,
+        "tn": 946
+      },
+      "truth_actual_disk_possible_exact": {
+        "n": 1012,
+        "tp": 44,
+        "fp": 663,
+        "fn": 2,
+        "tn": 303
+      },
+      "truth_actual_disk_possible_outer": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 675,
+        "fn": 0,
+        "tn": 291
+      },
+      "truth_cv_ego_disk_nominal": {
+        "n": 1012,
+        "tp": 20,
+        "fp": 20,
+        "fn": 26,
+        "tn": 946
+      },
+      "truth_cv_ego_disk_possible_exact": {
+        "n": 1012,
+        "tp": 44,
+        "fp": 663,
+        "fn": 2,
+        "tn": 303
+      },
+      "truth_cv_ego_disk_possible_outer": {
+        "n": 1012,
+        "tp": 46,
+        "fp": 675,
+        "fn": 0,
+        "tn": 291
+      },
+      "truth_target_footprint_nominal": {
+        "n": 855,
+        "tp": 35,
+        "fp": 5,
+        "fn": 32,
+        "tn": 783
+      },
+      "truth_target_footprint_possible_exact": {
+        "n": 855,
+        "tp": 65,
+        "fp": 485,
+        "fn": 2,
+        "tn": 303
+      },
+      "truth_target_footprint_possible_outer": {
+        "n": 855,
+        "tp": 67,
+        "fp": 497,
+        "fn": 0,
+        "tn": 291
+      }
+    }
+  }
+}

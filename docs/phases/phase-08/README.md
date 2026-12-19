@@ -1,0 +1,19 @@
+# Phase 08 — Uncertainty regions
+
+**Research question:** Represent future trajectory uncertainty with geometric regions and assess sharpness/coverage.
+
+**What we tried:** Compare fixed and conditioned ellipse designs, joint coverage, region area and geometric conflict flags.
+
+**Decision:** Retain uncertainty as research geometry; not a calibrated collision-risk predictor.
+
+**Headline result:** AB07 demonstrates an uncertainty coverage/sharpness tradeoff; Phase 9 identified a separate transfer-evaluator membership error.
+
+**What this does not prove:** Geometric membership/coverage is not a probability of safe motion.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 68 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.

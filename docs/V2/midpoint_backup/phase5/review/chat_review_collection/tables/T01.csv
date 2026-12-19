@@ -1,8 +1,0 @@
-Phase,Question answered
-1 — Segmentation,What type of surface am I looking at?
-2 — Metric geometry,Where is the measured surface in 3D?
-3 — Occupancy,What spatial evidence is available?
-4 — Tracking,Which observations belong to the same actor?
-5 — Persistence,Which previous actors should remain represented when observations are missing?
-6 — Motion,How are those actors moving?
-7 — Prediction,Where might they move next?

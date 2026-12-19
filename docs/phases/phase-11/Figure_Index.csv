@@ -1,0 +1,128 @@
+﻿figure_id,page,title,visual_withheld_on_public_page
+F001,11,Lane support sensitivity,False
+F002,12,Phase 2 — Holdout depth error by range,False
+F003,13,Phase 2 — Aggregation changes the apparent benefit,False
+F004,14,Phase 3 — Point versus surface evidence,False
+F005,16,Phase 4 — Does GMC improve the frozen tracker?,False
+F006,17,Phase 5 — Memory retention trades off with unsupported emissions,False
+F007,19,Phase 6 — Velocity estimator substitution,False
+F008,20,Forecast performance,False
+F009,42,Exact squared-error decomposition,False
+F010,22,Uncertainty by anchor error,False
+F011,28,"Phase 9 — Correct ellipse membership, not model changes",False
+F012,26,False FREE guard,False
+F013,30,Phase 10 — Proxy optimism across recording logs,False
+F014,32,Metric forecast sensitivity,False
+F015,34,Tesla forecast sensitivity,False
+F016,36,Cadence quality sensitivity,False
+F017,37,Paired scoped timing,False
+F018,49,"Phase 1 — archived best-stratum lane segmentation, best_01_c8618b44-a824d6ae",False
+F019,50,"Phase 1 — archived best-stratum lane segmentation, best_02_c6874e8e-439ea4de",False
+F020,51,"Phase 1 — archived middle-stratum lane segmentation, middle_01_c6bb7ee7-9fec7fdb",False
+F021,52,"Phase 1 — archived middle-stratum lane segmentation, middle_02_ba508231-1b6ab5b0",False
+F022,53,"Phase 1 — archived worst-stratum lane segmentation, worst_01_b20b1e63-4d8478a4",False
+F023,54,"Phase 1 — archived worst-stratum lane segmentation, worst_02_b20eae11-149766ce",False
+F024,56,Phase 2 — Official 3D-box projection context,False
+F025,57,Phase 2 — Sparse LiDAR projected over camera context,False
+F026,58,Phase 2 — Metric-depth output example,False
+F027,59,Phase 2 — Relative-depth output example,False
+F028,60,Phase 2 — Near-range internal-validation depth example,False
+F029,61,Phase 2 — Highest-error internal-validation depth example,False
+F030,64,Phase 3 — false free visible support · R001_P3_scene-0630,False
+F031,65,Phase 3 — false free visible support · R002_P3_scene-1064,False
+F032,66,Phase 3 — false free visible support · R003_P3_scene-0102,False
+F033,67,Phase 3 — false free visible support · R004_P3_scene-0562,False
+F034,68,Phase 3 — false free visible support · R005_P3_scene-1068,False
+F035,69,Phase 3 — false free visible support · R006_P3_scene-0268,False
+F036,73,Phase 6 — velocity or closing error · R021_P6_scene-0813,False
+F037,74,Phase 6 — velocity or closing error · R022_P6_scene-0580,False
+F038,75,Phase 6 — velocity or closing error · R023_P6_scene-0803,False
+F039,76,Phase 6 — velocity or closing error · R024_P6_scene-1053,False
+F040,77,Phase 6 — velocity or closing error · R025_P6_scene-0811,False
+F041,78,Phase 6 — velocity or closing error · R026_P6_scene-0380,False
+F042,80,Phase 7 — trajectory anchor or motion error · R027_P7_scene-0447,False
+F043,81,Phase 7 — trajectory anchor or motion error · R028_P7_scene-0947,False
+F044,82,Phase 7 — trajectory anchor or motion error · R029_P7_scene-0450,False
+F045,83,Phase 7 — trajectory anchor or motion error · R030_P7_scene-0363,False
+F046,84,Phase 7 — trajectory anchor or motion error · R031_P7_scene-0945,False
+F047,85,Phase 7 — trajectory anchor or motion error · R032_P7_scene-0448,False
+F048,87,Phase 8 — trajectory region miss · R033_P8_scene-0332,False
+F049,88,Phase 8 — trajectory region miss · R034_P8_scene-0910,False
+F050,89,Phase 8 — trajectory region miss · R035_P8_scene-0911,False
+F051,90,Phase 8 — trajectory region miss · R036_P8_scene-0625,False
+F052,91,Phase 8 — trajectory region miss · R037_P8_scene-0269,False
+F053,92,Phase 8 — trajectory region miss · R038_P8_scene-0971,False
+F054,93,Phase 9 — lead braking · large recovery · fresh_lead_braking_02_challenge / 800,False
+F055,94,Phase 9 — lead braking · typical depth · fresh_lead_braking_07_challenge / 785,False
+F056,95,Phase 9 — lead braking · false free failure · fresh_lead_braking_05_challenge / 794,False
+F057,96,Phase 9 — merge cut in · large recovery · fresh_merge_cut_in_04_challenge / 722,False
+F058,97,Phase 9 — merge cut in · typical depth · fresh_merge_cut_in_00_challenge / 715,False
+F059,98,Phase 9 — merge cut in · false free failure · fresh_merge_cut_in_01_challenge / 578,False
+F060,99,Phase 9 — occlusion reappearance · large recovery · fresh_occlusion_reappearance_01_challenge / 945,False
+F061,100,Phase 9 — occlusion reappearance · typical depth · fresh_occlusion_reappearance_00_challenge / 684,False
+F062,101,Phase 9 — occlusion reappearance · false free failure · fresh_occlusion_reappearance_03_challenge / 906,False
+F063,102,Phase 9 — pedestrian crossing · large recovery · fresh_pedestrian_crossing_04_challenge / 768,False
+F064,103,Phase 9 — pedestrian crossing · typical depth · fresh_pedestrian_crossing_06_challenge / 725,False
+F065,104,Phase 9 — pedestrian crossing · false free failure · fresh_pedestrian_crossing_01_challenge / 746,False
+F066,105,Phase 9 — weather · large recovery · fresh_weather_00_challenge / 708,False
+F067,106,Phase 9 — weather · typical depth · fresh_weather_02_challenge / 859,False
+F068,107,Phase 9 — weather · false free failure · fresh_weather_04_challenge / 1087,False
+F069,108,Phase 9 — Unmatched eligible detection target,False
+F070,109,Phase 9 — Identity-switch frame sequence,False
+F071,110,Phase 9 — Anchor/displacement cancellation case,False
+F072,111,Phase 9 — New false-positive risk region example,False
+F073,112,Phase 9 — Recovered positive risk-region example,False
+F074,120,Phase 10 — Figure 06 gmc high consensus accepted,True
+F075,121,Phase 10 — Figure 07 gmc low consensus rejected,True
+F076,122,Phase 10 — Figure 08 gmc all cadences rejected,True
+F077,123,Phase 10 — Figure 09 gmc shorter cadence chain recovery,True
+F078,124,Phase 10 — Figure 12 corrected depth correspondences,True
+F079,125,Phase 10 — Figure 18 forecast actual frame examples,True
+F080,126,Phase 10 — Figure 22 component propagation,True
+F081,127,Phase 10 — P10_003 Perception + tracks representative frame,True
+F082,128,Phase 10 — P10_003 Segmentation mask representative frame,True
+F083,129,Phase 10 — P10_011 Perception + tracks representative frame,True
+F084,130,Phase 10 — P10_011 Segmentation mask representative frame,True
+F085,8,Archived hash audit — records by provenance source,False
+F086,141,Historical artifact inventory — retained evidence types,False
+F087,10,Master comparison matrix — evidence kind by phase,False
+F088,41,Cross-phase failure register — diagnostic record counts,False
+F089,142,Targeted review — exact visual support versus unresolved media,False
+F090,55,Phase 1 — lane disagreement among flagged images only,False
+F091,62,Phase 2 — depth threshold accuracy by reference range,False
+F092,63,Phase 2 — development calibration options,False
+F093,70,Phase 3 — temporal carry changes occupancy evidence,False
+F094,15,Phase 3 — compare aligned and unaligned temporal carry,False
+F095,71,Phase 4 — full tracking design contrast,False
+F096,72,Phase 5 — observed-only and selected learned persistence contrasts,False
+F097,79,Phase 6 — velocity estimator versus zero-motion baseline,False
+F098,21,Phase 7 — retained CV-HGB versus LSTM by horizon,False
+F099,86,Phase 7 — cancellation can make oracle anchor correction worse,False
+F100,24,Phase 9 — fresh CARLA depth regression by scenario family,False
+F101,113,Phase 9 — fresh CARLA false FREE by scenario family,False
+F102,26,Phase 9 — free and occupied-surface recall by scenario family,False
+F103,114,Phase 9 — sensitivity to event-supported pairs,False
+F104,115,Phase 9 — original geometry: stress-induced forecast ADE change,False
+F105,44,Phase 9 — adapted geometry: stress-induced forecast ADE change,False
+F106,24,Phase 9 — original CARLA: absolute/displacement ranking reversal,False
+F107,116,Phase 9 — oracle-only mechanism diagnostic,False
+F108,117,Phase 9 — historical CARLA tracking transfer,False
+F109,118,Phase 9 — historical risk-region flags: actual disk,False
+F110,119,Phase 9 — historical risk-region flags: target footprint,False
+F111,28,Phase 9 — corrected joint membership across retained cohorts,False
+F112,30,Phase 10 — projected-reference recall and dense-detector agreement,False
+F113,131,Phase 10 — shared blind spots on projected-reference objects,False
+F114,31,Phase 10 — proxy/reference gap across log omission checks,False
+F115,33,Phase 10 — robust-gate comparison: Displacement FDE,False
+F116,132,Phase 10 — robust-gate comparison: Absolute FDE,False
+F117,133,Phase 10 — coordinate forecast against all archived comparators,False
+F118,35,Phase 10 — weighting by proxy anchors versus equal clips,False
+F119,134,Phase 10 — proxy-anchor support and clip-level forecast regression,False
+F120,135,Phase 10 — detector agreement loss across evaluation chronology groups,False
+F121,136,Phase 10 — per-clip cadence agreement loss and reference support,False
+F122,38,Phase 10 — scoped timing versus evaluation agreement loss,False
+F123,137,Phase 10 historical — Accepted pair fraction (%),False
+F124,138,Phase 10 historical — Mean pair-median residual (px),False
+F125,39,Phase 10 historical — low-rate residual on all-rate common support,False
+F126,139,Phase 10 historical — mixed-cadence common sparse unobserved support,False
+F127,140,Phase 10 historical — archived constant-acceleration forecast comparisons,False

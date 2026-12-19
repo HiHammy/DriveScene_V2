@@ -1,0 +1,46 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,01 / OVERVIEW | Calibration and metric geometry | road and lane pixels. Phase 2 asks where observations lie in physical space: how can a,False
+2,"01 / OVERVIEW | The complete V2 roadmap | Phase 0 froze the V1 baseline and is preparatory, outside the twelve numbered phases. Phases",False
+3,02 / FOUNDATIONS | Monocular geometry is ambiguous | A single camera projects a three-dimensional scene onto a two-dimensional image. Apparent,False
+4,"02 / FOUNDATIONS | Coordinate frames and optical depth | Camera: X right, Y down, Z forward. Ego vehicle: X forward, Y left, Z up.",False
+5,02 / FOUNDATIONS | Camera intrinsics and pinhole projection | A physical point maps to a pixel through a virtual image plane.,False
+6,02 / FOUNDATIONS | The calibrated principal point | Actual first camera calibration drawn over an illustrative image.,False
+7,02 / FOUNDATIONS | Backprojection: from pixels to meters | One pixel defines a ray; a depth estimate selects a point.,False
+8,02 / FOUNDATIONS | Rigid transformations and validation | Global -> ego -> camera -> pixel.,False
+9,02 / FOUNDATIONS | Measured camera geometry overlays | Original manually projected annotated 3D cuboid.,False
+10,03 / DEPTH BASELINE | Experiment 2: relative depth | Illustrative relative scores versus physical distances.,False
+11,"03 / DEPTH BASELINE | Experiment 3: outdoor metric depth | Simplified Depth Anything V2: DINOv2 ViT-S encoder, DPT depth head, dense output.",False
+12,03 / DEPTH BASELINE | Early metric-depth hypotheses | Recorded initial single-frame diagnostics; seven vehicles in the original baseline.,False
+13,03 / DEPTH BASELINE | LiDAR provides sparse physical reference | Conceptual camera image and LiDAR point cloud.,False
+14,03 / DEPTH BASELINE | Inspecting original depth measurements | Original measured projection of LiDAR returns onto the first camera image.,False
+15,03 / DEPTH BASELINE | Raw data visualized directly | Twenty-one actual records sampled every 150 rows from the first-frame CSV. All three interactive states preserved.,False
+16,"03 / DEPTH BASELINE | Evaluating metric depth | Hypothetical absolute errors: 3, 2 and 7 m.",False
+17,04 / CALIBRATION | Zero-shot development benchmark | Measured zero-shot range-dependent MAE across eight development scenes.,False
+18,"04 / CALIBRATION | Scene-level split and linear calibration | Actual six calibration/training, two internal-validation and two reserved holdout scenes.",False
+19,"04 / CALIBRATION | Global calibration failed to generalize | Actual internal-validation MAE across 244,639 comparisons.",False
+20,04 / CALIBRATION | Monotonic calibration and extrapolation | Actual saved calibration knots with original clamped and corrected slope-one tails.,False
+21,05 / MODEL ADAPTATION | Sparse LiDAR supervision | Dense prediction and sparse physical labels; illustrative density.,False
+22,05 / MODEL ADAPTATION | Head-only depth adaptation | Frozen DINOv2 encoder; trainable DPT depth head.,False
+23,05 / MODEL ADAPTATION | Why logarithmic depth errors matter | Illustrative equal absolute errors at different true distances.,False
+24,05 / MODEL ADAPTATION | Point weighting versus equal-bin weighting | Actual global label proportions versus equal weighting when all five bins participate.,False
+25,05 / MODEL ADAPTATION | Training Run 1: mixed objective | Equal combination of global and range-balanced SiLog.,False
+26,05 / MODEL ADAPTATION | Training Run 2: balanced objective | Remove the global point-weighted loss.,False
+27,05 / MODEL ADAPTATION | Reproduction and model selection | Actual reproduced one-epoch candidate versus raw VKITTI on internal validation.,False
+28,"06 / RESULTS | Final independent scene holdout | Measured MAE reduction, derived from the original full-precision JSON.",False
+29,06 / RESULTS | Range-specific holdout limitations | Four of five true-depth bins improved; 40-60 m regressed.,False
+30,07 / OBJECT GEOMETRY | Object-associated metric XYZ | Central median depth and image anchor from a supplied bounding rectangle.,False
+31,07 / OBJECT GEOMETRY | Object-position error decomposition | Coordinate MAEs recomputed from all 336 original observations.,False
+32,07 / OBJECT GEOMETRY | Depth sampling ablation | Conceptual sampling regions; central percentiles also tested.,False
+33,07 / OBJECT GEOMETRY | Visible surface versus physical center | The visible surface is not the latent physical actor center.,False
+34,08 / VISUAL EVIDENCE | Measured visual-validation selection | Measured frame-mean object Z errors for six selected internal-validation examples.,False
+35,08 / VISUAL EVIDENCE | Measured example 01: near range | scene-0655 | 3 annotated objects | median true Z 13.13 m | mean absolute object Z error 4.71,False
+36,08 / VISUAL EVIDENCE | Measured example 02: near-mid range | scene-0655 | 4 annotated objects | median true Z 21.06 m | mean absolute object Z error 3.57,False
+37,08 / VISUAL EVIDENCE | Measured example 03: mid range | scene-0655 | 7 annotated objects | median true Z 30.13 m | mean absolute object Z error 2.07,False
+38,08 / VISUAL EVIDENCE | Measured example 04: mid-far range | scene-0655 | 4 annotated objects | median true Z 44.93 m | mean absolute object Z error 2.87,False
+39,08 / VISUAL EVIDENCE | Measured example 05: far range | scene-0796 | 4 annotated objects | median true Z 64.25 m | mean absolute object Z error 6.54,False
+40,08 / VISUAL EVIDENCE | Measured example 06: highest error | scene-0655 | 3 annotated objects | median true Z 42.84 m | mean absolute object Z error 15.65,False
+41,08 / VISUAL EVIDENCE | Why image alignment is not enough | Conceptual illustration of near-aligned image projections with large metric displacement.,False
+42,"09 / HANDOFF | Handoff into spatial evidence | Semantic evidence, metric geometry and spatial evidence are complementary.",False
+43,09 / HANDOFF | Engineering conclusion and study checklist | Research objective,False
+44,09 / HANDOFF | Raw measurements and reproducibility | Original evidence file,False
+45,09 / HANDOFF | Archive and closeout boundary | Folder,False

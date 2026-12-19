@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "Read-only post-run review: rehash all frozen holdout evidence, independently reconcile aggregate CSV counts and frame/episode completeness; no performance gate",
+  "hashes_verified": 10405,
+  "bytes": 1371627550,
+  "frames": 3200,
+  "episodes": 80,
+  "actor_rows": 3840,
+  "depth_range_rows": 16000,
+  "summary_sha": "499eb6d56dfc3c809c0f30109d7ac466cd6df7dcf652d3fd90d80bbb89423107",
+  "qa_sha": "0cd8f7f262af020e3c3704b4c5b2980d26e130a2cae99a2d35547c0c01e9ae38",
+  "protocol_sha": "db4e56157f27975a0201140a27fe589fe6109ab0d39b3e06161e0784fcfa410a"
+}

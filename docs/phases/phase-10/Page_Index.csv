@@ -1,0 +1,229 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,PHASE 10 | Real-world transfer & | measurement validation,False
+2,RESEARCH REPORT | CONTENTS | Technical narrative,False
+3,RESEARCH REPORT | CONTENTS | Technical narrative (continued),False
+4,RESEARCH REPORT | EVIDENCE APPENDIX | Figure navigator,False
+5,RESEARCH REPORT | PROJECT CONTEXT | What is DriveScene?,False
+6,RESEARCH REPORT | PROJECT CONTEXT | What is DriveScene? (continued),False
+7,RESEARCH REPORT | PROJECT CONTEXT | Twelve-phase roadmap (continued),False
+8,RESEARCH REPORT | PHASE 10 OVERVIEW | Executive summary: the conclusion,False
+9,RESEARCH REPORT | PHASE 10 OVERVIEW | Phase 10 evolution: why reopen the,False
+10,RESEARCH REPORT | PHASE 10 OVERVIEW | Phase 10 evolution: why reopen the,False
+11,"RESEARCH REPORT | ORIGINAL PILOT + SCALE-UP | Sources, cohort design and accessible",False
+12,"RESEARCH REPORT | ORIGINAL PILOT + SCALE-UP | Sources, cohort design and accessible",False
+13,RESEARCH REPORT | ORIGINAL PILOT | 10A-10E: frozen pilot design,True
+14,RESEARCH REPORT | ORIGINAL PILOT | 10A-10E: frozen pilot design (continued),False
+15,RESEARCH REPORT | ORIGINAL PILOT | What the actual pilot imagery showed,True
+16,RESEARCH REPORT | ORIGINAL PILOT | What the actual pilot imagery showed,True
+17,RESEARCH REPORT | ORIGINAL PILOT | 10F: global motion compensation (GMC),False
+18,RESEARCH REPORT | ORIGINAL PILOT | 10F: global motion compensation (GMC),True
+19,RESEARCH REPORT | EXPANDED PILOT | 10G: calibration feasibility and actual time,False
+20,RESEARCH REPORT | EXPANDED PILOT | 10G: calibration feasibility and actual time,True
+21,"RESEARCH REPORT | EXPANDED PILOT | 10H: relative depth, not calibrated range",False
+22,"RESEARCH REPORT | EXPANDED PILOT | 10H: relative depth, not calibrated range",True
+23,RESEARCH REPORT | EXPANDED PILOT | 10H results: consistency has an important,False
+24,RESEARCH REPORT | EXPANDED PILOT | 10H results: consistency has an important,False
+25,RESEARCH REPORT | EXPANDED PILOT | 10I: motion estimation and,False
+26,RESEARCH REPORT | EXPANDED PILOT | 10I: motion estimation and,False
+27,RESEARCH REPORT | EXPANDED PILOT | 10J: factorized tracking architecture,False
+28,RESEARCH REPORT | EXPANDED PILOT | 10J: factorized tracking architecture,False
+29,"RESEARCH REPORT | EXPANDED PILOT | 10J results: more observations, not",False
+30,"RESEARCH REPORT | EXPANDED PILOT | 10J results: more observations, not",True
+31,RESEARCH REPORT | EXPANDED PILOT | 10K: causal prediction and error,False
+32,RESEARCH REPORT | EXPANDED PILOT | 10K: causal prediction and error,False
+33,RESEARCH REPORT | EXPANDED PILOT | 10K results: why causal motion did not,True
+34,RESEARCH REPORT | EXPANDED PILOT | 10K results: why causal motion did not,True
+35,"RESEARCH REPORT | EXPANDED PILOT | 10L: paired perturbation, not weather",True
+36,RESEARCH REPORT | EXPANDED PILOT | 10L: exact-source alignment failure and,True
+37,RESEARCH REPORT | EXPANDED PILOT | 10L: exact-source alignment failure and,False
+38,RESEARCH REPORT | EXPANDED PILOT | 10M: blind independent reference was,False
+39,"RESEARCH REPORT | EXPANDED PILOT | 10N: downstream propagation, matched",False
+40,"RESEARCH REPORT | EXPANDED PILOT | 10N: downstream propagation, matched",False
+41,"RESEARCH REPORT | EXPANDED PILOT | 10N: downstream propagation, matched",True
+42,RESEARCH REPORT | DATA AND ALGORITHMS | Post-pilot campaign A-E: what was actually,False
+43,RESEARCH REPORT | DATA AND ALGORITHMS | Post-pilot campaign A-E: what was actually,False
+44,RESEARCH REPORT | DATA AND ALGORITHMS | Campaign B and D: frozen BDD and,False
+45,RESEARCH REPORT | DATA AND ALGORITHMS | Campaign B and D: frozen BDD and,False
+46,"RESEARCH REPORT | DATA AND ALGORITHMS | Campaign C: larger labeled roster, not",False
+47,"RESEARCH REPORT | DATA AND ALGORITHMS | Campaign C: larger labeled roster, not",False
+48,RESEARCH REPORT | DATA AND ALGORITHMS | Post-campaign motion forecast:,True
+49,RESEARCH REPORT | POST-PILOT MOTION | LK versus ORB versus SIFT: method and,False
+50,RESEARCH REPORT | POST-PILOT MOTION | LK versus ORB versus SIFT: method and,True
+51,RESEARCH REPORT | POST-PILOT MOTION | LK versus ORB versus SIFT: method and,True
+52,RESEARCH REPORT | POST-PILOT MOTION | How low can we go? Matched cadence,False
+53,RESEARCH REPORT | POST-PILOT MOTION | How low can we go? Matched cadence,False
+54,RESEARCH REPORT | POST-PILOT MOTION | How low can we go? Matched cadence,False
+55,RESEARCH REPORT | POST-PILOT MOTION | Mixed measurement and state rates,False
+56,RESEARCH REPORT | POST-PILOT MOTION | Mixed measurement and state rates,False
+57,RESEARCH REPORT | POST-PILOT MOTION | Mixed measurement and state rates,False
+58,RESEARCH REPORT | POST-PILOT FORECAST | Kalman regression: investigate the,False
+59,RESEARCH REPORT | POST-PILOT FORECAST | Kalman regression: investigate the,True
+60,RESEARCH REPORT | CLOSURE A | Final workstream A: measurement truth,False
+61,"RESEARCH REPORT | CLOSURE A | A: shared misses, denominator traps and",False
+62,"RESEARCH REPORT | CLOSURE A | A: shared misses, denominator traps and",False
+63,RESEARCH REPORT | CLOSURE B | Final workstream B: metric-space causal,False
+64,RESEARCH REPORT | CLOSURE B | Final workstream B: metric-space causal,False
+65,RESEARCH REPORT | CLOSURE B | Final workstream B: metric-space causal,False
+66,"RESEARCH REPORT | CLOSURE B | B: metric error versus displacement, and",False
+67,"RESEARCH REPORT | CLOSURE B | B: metric error versus displacement, and",False
+68,"RESEARCH REPORT | CLOSURE B | B: metric error versus displacement, and",False
+69,RESEARCH REPORT | CLOSURE B | B: why motion regimes and tail support,False
+70,RESEARCH REPORT | CLOSURE B | B: why motion regimes and tail support,False
+71,RESEARCH REPORT | CLOSURE B | B: why motion regimes and tail support,False
+72,RESEARCH REPORT | CLOSURE B | B: causal coordinate-restoration diagnostic,False
+73,RESEARCH REPORT | CLOSURE B | B: causal coordinate-restoration diagnostic,False
+74,"RESEARCH REPORT | CLOSURE B | B: final Tesla negative result, not an",False
+75,"RESEARCH REPORT | CLOSURE B | B: final Tesla negative result, not an",False
+76,RESEARCH REPORT | CLOSURE C | Final workstream C: adaptive scheduling,False
+77,RESEARCH REPORT | CLOSURE C | Final workstream C: adaptive scheduling,False
+78,RESEARCH REPORT | CLOSURE C | C: measured quality/cost tradeoff,False
+79,RESEARCH REPORT | CLOSURE C | C: actual timing scope and bottleneck,False
+80,RESEARCH REPORT | CLOSURE C | C: actual timing scope and bottleneck,False
+81,"RESEARCH REPORT | RESEARCH SYNTHESIS | Engineering findings, failures and",False
+82,"RESEARCH REPORT | RESEARCH SYNTHESIS | Engineering findings, failures and",True
+83,RESEARCH REPORT | REPRODUCIBILITY | What the 416 integrity checks do and do,False
+84,RESEARCH REPORT | REPRODUCIBILITY | Reproduction map and evidence locations,False
+85,RESEARCH REPORT | CLOSURE DECISION | Final disposition and next research,False
+86,RESEARCH REPORT | CLOSURE DECISION | Final disposition and next research,False
+87,RESEARCH REPORT | EVIDENCE APPENDIX | Concepts and roadmap,False
+88,RESEARCH REPORT | EVIDENCE APPENDIX | Concepts and roadmap,True
+89,RESEARCH REPORT | EVIDENCE APPENDIX | Intake and original pilot,False
+90,RESEARCH REPORT | EVIDENCE APPENDIX | Intake and original pilot,False
+91,RESEARCH REPORT | EVIDENCE APPENDIX | Intake and original pilot,False
+92,RESEARCH REPORT | EVIDENCE APPENDIX | Intake and original pilot,False
+93,RESEARCH REPORT | EVIDENCE APPENDIX | Intake and original pilot,False
+94,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+95,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+96,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+97,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+98,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+99,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+100,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+101,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+102,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+103,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+104,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+105,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+106,RESEARCH REPORT | EVIDENCE APPENDIX | Original core figures,True
+107,RESEARCH REPORT | EVIDENCE APPENDIX | Original individual demonstrations,True
+108,RESEARCH REPORT | EVIDENCE APPENDIX | Original individual demonstrations,True
+109,RESEARCH REPORT | EVIDENCE APPENDIX | Original individual demonstrations,True
+110,RESEARCH REPORT | EVIDENCE APPENDIX | Original individual demonstrations,True
+111,RESEARCH REPORT | EVIDENCE APPENDIX | Original individual demonstrations,True
+112,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,False
+113,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,False
+114,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,False
+115,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,False
+116,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,True
+117,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,True
+118,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,True
+119,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,True
+120,RESEARCH REPORT | EVIDENCE APPENDIX | Expanded 10G-10N,True
+121,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,False
+122,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,False
+123,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,False
+124,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,False
+125,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,False
+126,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,True
+127,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot motion and cadence,True
+128,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot forecasting and campaign,False
+129,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot forecasting and campaign,False
+130,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot forecasting and campaign,False
+131,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot forecasting and campaign,False
+132,RESEARCH REPORT | EVIDENCE APPENDIX | Post-pilot forecasting and campaign,True
+133,RESEARCH REPORT | EVIDENCE APPENDIX | Closure A - measurement truth,False
+134,RESEARCH REPORT | EVIDENCE APPENDIX | Closure A - measurement truth,False
+135,RESEARCH REPORT | EVIDENCE APPENDIX | Closure A - measurement truth,False
+136,RESEARCH REPORT | EVIDENCE APPENDIX | Closure A - measurement truth,False
+137,RESEARCH REPORT | EVIDENCE APPENDIX | Closure A - measurement truth,False
+138,RESEARCH REPORT | EVIDENCE APPENDIX | Closure A - measurement truth,True
+139,RESEARCH REPORT | EVIDENCE APPENDIX | Closure B - motion forecasting,False
+140,RESEARCH REPORT | EVIDENCE APPENDIX | Closure B - motion forecasting,False
+141,RESEARCH REPORT | EVIDENCE APPENDIX | Closure B - motion forecasting,False
+142,RESEARCH REPORT | EVIDENCE APPENDIX | Closure B - motion forecasting,False
+143,RESEARCH REPORT | EVIDENCE APPENDIX | Closure B - motion forecasting,True
+144,RESEARCH REPORT | EVIDENCE APPENDIX | Closure B - motion forecasting,True
+145,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+146,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+147,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+148,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+149,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+150,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+151,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+152,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,False
+153,RESEARCH REPORT | EVIDENCE APPENDIX | Closure C - computational cost,True
+154,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+155,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+156,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+157,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+158,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+159,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+160,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+161,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+162,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+163,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+164,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+165,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+166,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+167,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+168,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+169,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+170,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+171,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+172,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+173,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+174,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+175,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+176,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+177,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+178,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+179,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+180,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+181,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+182,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+183,RESEARCH REPORT | EVIDENCE APPENDIX | Individual annotated frame examples,True
+184,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+185,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+186,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+187,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+188,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+189,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+190,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+191,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+192,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+193,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+194,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+195,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+196,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+197,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+198,RESEARCH REPORT | EVIDENCE APPENDIX | Individual relative-depth examples,True
+199,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+200,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+201,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+202,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+203,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+204,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+205,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+206,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+207,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+208,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+209,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+210,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+211,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+212,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+213,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+214,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+215,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+216,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+217,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+218,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+219,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+220,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+221,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+222,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+223,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+224,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+225,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+226,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+227,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True
+228,RESEARCH REPORT | EVIDENCE APPENDIX | Original per-clip review plates,True

@@ -1,0 +1,19 @@
+# Phase 04 — Temporal object tracking
+
+**Research question:** Keep actor identities through changing observations.
+
+**What we tried:** Custom hybrid motion/association tracker, multi-camera feasibility, and matched GMC on/off contrast.
+
+**Decision:** Retain the frozen hybrid tracker; no global GMC promotion.
+
+**Headline result:** Phase 11 AB03: the GMC contrast did not improve ID-switch performance reliably; the paired IDF1 interval spans zero.
+
+**What this does not prove:** Reference-conditioned MOT scores do not establish perfect identity, or safe tracking across all cameras.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 96 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.

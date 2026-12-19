@@ -1,0 +1,33 @@
+{
+  "status": "frozen candidate before generation",
+  "episodes": 120,
+  "development": 40,
+  "holdout": 80,
+  "duration_s": 20,
+  "primary_rate_hz": 2,
+  "rgb_rate_hz": 10,
+  "truth_rate_hz": 20,
+  "primary_rgb_depth": "original PNG",
+  "secondary_rgb": "JPEG quality 75 4:2:0; diagnostic only",
+  "storage_cap_bytes": 21474836480,
+  "storage_includes_9B_pilots": true,
+  "gates": {
+    "required": "200 RGB / 40 lossless pairs / 400 ticks each; exact frame cadence and timestamps; challenge and control event support; weather paired geometry and seeds; zero holdout before dev reference QA",
+    "occlusion": "center-ray proxy transition for challenge and no hidden center-ray frames for control; not exact visibility mask",
+    "cut_in": "same-direction lane occupancy change, geometric overlap challenge and no overlap control",
+    "lead_and_pedestrian": "positive vs zero footprint overlap",
+    "weather": "matched trajectories and actor identities by seed and geometry, no extra speed difference"
+  },
+  "limitations": "Scripted kinematic scenarios, overlap not physical collision, repeated roads and simulator assets, no real-world safety claims; holdout group disjoint by Town01 road and Town04 carriageway not independent maps; highrate JPEG is diagnostic. Storage estimate uncertain, stop and keep partial collection if cap threatened.",
+  "holdout_release": "manual action after development collection reference QA; no learned-model scoring here",
+  "plan_hash": {
+    "development": "d4e16092cb99c338aa7b65f1d97535a62dfd5cc56f688c0b13847bcb90f91ad9",
+    "holdout": "af5a591a9ec61ca24cd6d832d43c6d22755270c48ff8ce126021bacb8632ceda"
+  },
+  "revision": 2,
+  "change": "Occlusion only: replace off-road Town01 offset with Town04 same-direction adjacent lane center, same pair map/route/start/seed/speed, truck-target gap 7 m. Development/holdout Town04 carriageways remain disjoint. All other rows unchanged. Previous Town01 occlusion challenge retained as superseded development evidence, not included in formal collection. No holdout capture or scoring started.",
+  "previous_plan_hash": {
+    "development": "ffae20845d14fa39212c55861b7ea9fe86656f2d68a03e9cec9cdf1d374a85c6",
+    "holdout": "768a714126369ec5a4cd35d0e4d2c2bbda99c30cc3dbab192642fd3623de4cf4"
+  }
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "episode": "pilot_00_lead_braking",
+    "source": "pilot/pilot_00_lead_braking",
+    "videos": [
+      {
+        "path": "review/pilot_00_lead_braking/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 21170267
+      },
+      {
+        "path": "review/pilot_00_lead_braking/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 20165283
+      }
+    ]
+  },
+  {
+    "episode": "pilot_01_pedestrian_crossing",
+    "source": "pilot/pilot_01_pedestrian_crossing",
+    "videos": [
+      {
+        "path": "review/pilot_01_pedestrian_crossing/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 32454870
+      },
+      {
+        "path": "review/pilot_01_pedestrian_crossing/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 29246709
+      }
+    ]
+  },
+  {
+    "episode": "pilot_02_occlusion_reappearance",
+    "source": "pilot_retry2/pilot_02_occlusion_reappearance",
+    "videos": [
+      {
+        "path": "review/pilot_02_occlusion_reappearance/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 17310359
+      },
+      {
+        "path": "review/pilot_02_occlusion_reappearance/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 16595598
+      }
+    ]
+  },
+  {
+    "episode": "pilot_03_lateral_incursion",
+    "source": "pilot_retry2/pilot_03_lateral_incursion",
+    "videos": [
+      {
+        "path": "review/pilot_03_lateral_incursion/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 16863836
+      },
+      {
+        "path": "review/pilot_03_lateral_incursion/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 16068212
+      }
+    ]
+  },
+  {
+    "episode": "pilot_04_weather",
+    "source": "pilot_retry2/pilot_04_weather",
+    "videos": [
+      {
+        "path": "review/pilot_04_weather/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 10973166
+      },
+      {
+        "path": "review/pilot_04_weather/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 10131684
+      }
+    ]
+  },
+  {
+    "episode": "merge_00",
+    "source": "merge_pilot/merge_00",
+    "videos": [
+      {
+        "path": "review/merge_00/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 16706453
+      },
+      {
+        "path": "review/merge_00/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 15994863
+      }
+    ]
+  },
+  {
+    "episode": "merge_01",
+    "source": "merge_control_retry/merge_01",
+    "videos": [
+      {
+        "path": "review/merge_01/camera_rgb.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 16866292
+      },
+      {
+        "path": "review/merge_01/reference_overlay.mp4",
+        "frames": 100,
+        "fps": 10.0,
+        "bytes": 16063610
+      }
+    ]
+  }
+]

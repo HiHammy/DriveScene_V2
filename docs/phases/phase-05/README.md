@@ -1,0 +1,19 @@
+# Phase 05 — Persistent state
+
+**Research question:** Preserve observed versus hypothesized state during missing measurements.
+
+**What we tried:** Time-to-live (TTL) persistence and natural-gap support, separating actual observations from hypotheses.
+
+**Decision:** Keep observed/hypothesis separation; longer retention increases unsupported burden.
+
+**Headline result:** AB04 shows retention/unsupported-state trade-off on matched reference-supported gaps.
+
+**What this does not prove:** A retained hypothesis is not confirmation of actor existence or an independently calibrated probability.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 87 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.

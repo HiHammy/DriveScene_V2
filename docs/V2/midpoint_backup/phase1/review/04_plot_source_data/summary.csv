@@ -1,2 +1,0 @@
-checkpoint,development_samples,pixel_accuracy,mean_iou,foreground_mean_iou,background_iou,drivable_iou,alternative_iou,lane_iou
-/home/michael/DriveScene/models/v2/segformer_b2_8k_recovered_20261214_best.pt,1000,0.951940185546875,0.691073839388974,0.6010281406974269,0.9612109354636156,0.7767215543738604,0.676247411818037,0.3501154559003834

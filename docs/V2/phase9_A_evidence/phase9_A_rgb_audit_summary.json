@@ -1,0 +1,98 @@
+{
+  "scope": "Live 9A static development smoke only; no 9B or 9G evaluation data",
+  "status": "PASS",
+  "version_server": "0.9.16",
+  "version_client": "0.9.16",
+  "map": "Carla/Maps/Town01_Opt",
+  "available_maps": [
+    "Town01",
+    "Town01_Opt",
+    "Town02",
+    "Town02_Opt",
+    "Town03",
+    "Town03_Opt",
+    "Town04",
+    "Town04_Opt",
+    "Town05",
+    "Town05_Opt",
+    "Town10HD",
+    "Town10HD_Opt",
+    "AnnotationColorLandscape"
+  ],
+  "launch_command": [
+    "C:\\Users\\Michael\\CARLA_0.9.16\\CarlaUE4.exe",
+    "-quality-level=Low",
+    "-windowed",
+    "-ResX=640",
+    "-ResY=360",
+    "-nosound",
+    "-carla-rpc-port=2000",
+    "-fps=20"
+  ],
+  "pair_count": 20,
+  "ticks": 50,
+  "received_rgb": 25,
+  "simulation_step_s": 0.05,
+  "camera_period_s": 0.1,
+  "image_size": [
+    640,
+    360
+  ],
+  "hfov_deg": 90,
+  "K": [
+    [
+      320.00000000000006,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      320.00000000000006,
+      180.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gates": {
+    "frame_pair_count": true,
+    "cadence_10hz": true,
+    "snapshot_sensor_timestamp": true,
+    "camera_ego_extrinsic": true,
+    "transform_chain": true,
+    "projection_backprojection": true
+  },
+  "max_timestamp_error_s": 0.0,
+  "max_mount_error": 1.5273690223693848e-07,
+  "mean_tick_wall_s": 0.004380000000819564,
+  "sim_seconds_per_wall_second": 11.415525112019234,
+  "utc_completed": "2026-12-17T04:01:24.279141+00:00",
+  "sha256": {
+    "calibration.npz": "39275584342884fe638f5ab47e9fc50fa6cadf532efc35ce508310e91bce37bd",
+    "rgb_sync.csv": "c0f9050eeb82ebb24b0f226a7cde05565d737f1c52fc852c2b9b17198de7ed4f",
+    "server_stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rgb/000401.png": "3d3a10f3af40f95f98353298d4110a85220b26111635a26d19749d77135bc267",
+    "rgb/000403.png": "69e5f24514fde584ae7533ef926c7a8eb0b4549ed2fd61b9fa4d10521ac27982",
+    "rgb/000405.png": "4c087db5ba894d25c496918b3fc3328860039ac076598d25c10ae006040cbc12",
+    "rgb/000407.png": "b46611a48a795025e1aaddc8b7b3f7bc7ce8c194dc6720c4ed04cf0690247d48",
+    "rgb/000409.png": "bad7423412dd0f542849756ec06297812c635af33e8dd2e231024a3a074ac962",
+    "rgb/000411.png": "7cba058a1c08d6f9d42f72aa00c3ed4b506898cd9b19d925d2b01fb46baeac8a",
+    "rgb/000413.png": "a497e99ca2d1535d5741104fd6abe90921c8a52f251eb3d080626512dfb4d0a1",
+    "rgb/000415.png": "898f2cb4585d38e4582bc9ecb62eb32a7a3eeeeac804602117368a0a5212dd67",
+    "rgb/000417.png": "d6076dab470e0b1d2a8c9e9c398ca89fa0aeb60892d1c417fa6ee4bd70468f82",
+    "rgb/000419.png": "13f2c3fa1e51cf6a7d6bf4ed1674672b3cf8747961a029d9b3a71335903eb511",
+    "rgb/000421.png": "ad65fdc1996e4dbe89ee7e80680da880c4b95272210c92d687f4210996a8f15b",
+    "rgb/000423.png": "378794f44d1bb428f8a57baa499ddf2f49ba90dfd31e3ef75aba2b11e19ef50c",
+    "rgb/000425.png": "48dc036d6787290789bbf4470f7f857e163c393cfb84bee0ab4b6c24f4d4099d",
+    "rgb/000427.png": "2b56fceae52f187ec47d3553a3d38e9404eff6b87228f13dc8cc23cee4486b25",
+    "rgb/000429.png": "d9f7e407a427ba49d9ebe37fa670a17e91910076aa94e5895a8d40eee7f52592",
+    "rgb/000431.png": "f9540ccdec48ca67722f069e733e8b4ec3b19bcb472ff1a6b306c1037f9e5442",
+    "rgb/000433.png": "fcd344a220544a44388a51bfc8b17c319dbae5ad2449901edf16fafc4d0341e2",
+    "rgb/000435.png": "b34ee2e6522aebf78292d29cf161890ba30fd6c70d6e7ddc4624d7d66d4712df",
+    "rgb/000437.png": "9b3415a710da42b0e90e785479881ca3d55fb872d18f59827a96e78dbc8b6de4",
+    "rgb/000439.png": "86af3b7b0c18d388ec5551c24f7e7ca23284397f649842ca2ae03626b5de23ba"
+  },
+  "server_cleanup_errors": []
+}

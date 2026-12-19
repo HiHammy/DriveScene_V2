@@ -1,4 +1,0 @@
-cohort,positive,negative,unknown
-Train + internal validation,3923,3818,6025
-Development,1806,1822,3708
-Held-out test,1505,1834,2518

@@ -1,0 +1,105 @@
+{
+  "episodes": [
+    {
+      "episode": "pilot_00_lead_braking",
+      "bytes": 114538353,
+      "highrate_jpeg_bytes": 37618133,
+      "estimated": [
+        {
+          "quality": 82,
+          "estimated_episode_bytes": 96299368
+        },
+        {
+          "quality": 75,
+          "estimated_episode_bytes": 93394844
+        },
+        {
+          "quality": 70,
+          "estimated_episode_bytes": 92561424
+        }
+      ]
+    },
+    {
+      "episode": "pilot_01_pedestrian_crossing",
+      "bytes": 136534903,
+      "highrate_jpeg_bytes": 47852861,
+      "estimated": [
+        {
+          "quality": 82,
+          "estimated_episode_bytes": 113539642
+        },
+        {
+          "quality": 75,
+          "estimated_episode_bytes": 110068318
+        },
+        {
+          "quality": 70,
+          "estimated_episode_bytes": 108974674
+        }
+      ]
+    },
+    {
+      "episode": "pilot_02_occlusion_reappearance",
+      "bytes": 97311844,
+      "highrate_jpeg_bytes": 33462586,
+      "estimated": [
+        {
+          "quality": 82,
+          "estimated_episode_bytes": 81052378
+        },
+        {
+          "quality": 75,
+          "estimated_episode_bytes": 78401934
+        },
+        {
+          "quality": 70,
+          "estimated_episode_bytes": 77661362
+        }
+      ]
+    },
+    {
+      "episode": "pilot_04_weather",
+      "bytes": 61307131,
+      "highrate_jpeg_bytes": 25836765,
+      "estimated": [
+        {
+          "quality": 82,
+          "estimated_episode_bytes": 47317570
+        },
+        {
+          "quality": 75,
+          "estimated_episode_bytes": 45098794
+        },
+        {
+          "quality": 70,
+          "estimated_episode_bytes": 44347266
+        }
+      ]
+    },
+    {
+      "episode": "merge_00",
+      "bytes": 107646458,
+      "highrate_jpeg_bytes": 35127432,
+      "estimated": [
+        {
+          "quality": 82,
+          "estimated_episode_bytes": 89881674
+        },
+        {
+          "quality": 75,
+          "estimated_episode_bytes": 87377246
+        },
+        {
+          "quality": 70,
+          "estimated_episode_bytes": 86654202
+        }
+      ]
+    }
+  ],
+  "projected": {
+    "82": 20548350336,
+    "75": 19888374528,
+    "70": 19689548544
+  },
+  "warning": "Estimates from subsampled decoded JPEGs; not source pixels or final scenes, no guarantee. Lossless 2Hz RGB and depth retained."
+}

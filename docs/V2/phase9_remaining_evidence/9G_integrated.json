@@ -1,0 +1,126 @@
+{
+  "status": "PASS_EXECUTION",
+  "scope": "Frozen pipeline diagnostic across all 120 episodes, 4800 keyframes; previously accessed geometry holdout not fresh for a tuned candidate. Separate oracle anchor/velocity diagnostics on matched supported future windows only.",
+  "data_rows": [
+    {
+      "split": "development",
+      "family": "lead_braking",
+      "windows": 206,
+      "episodes": 8,
+      "anchor_error": 12.785319823204233,
+      "ade": 11.063312279458437,
+      "oracle_anchor_ade": 1.434995748268588,
+      "oracle_velocity_ade": 12.173435132213012,
+      "oracle_both_ade": 0.2761112780557117,
+      "velocity_error": 0.8710916945262758
+    },
+    {
+      "split": "development",
+      "family": "merge_cut_in",
+      "windows": 122,
+      "episodes": 8,
+      "anchor_error": 0.8566708982361554,
+      "ade": 5.060753947078354,
+      "oracle_anchor_ade": 4.440636433678321,
+      "oracle_velocity_ade": 1.0823773021765608,
+      "oracle_both_ade": 0.3766526236518169,
+      "velocity_error": 2.5388556858430094
+    },
+    {
+      "split": "development",
+      "family": "occlusion_reappearance",
+      "windows": 452,
+      "episodes": 8,
+      "anchor_error": 2.1238206843371525,
+      "ade": 2.0632442755729863,
+      "oracle_anchor_ade": 2.930210696586062,
+      "oracle_velocity_ade": 1.7917207158151085,
+      "oracle_both_ade": 0.016217433729142448,
+      "velocity_error": 1.692574217476633
+    },
+    {
+      "split": "development",
+      "family": "pedestrian_crossing",
+      "windows": 62,
+      "episodes": 8,
+      "anchor_error": 12.58817505518564,
+      "ade": 11.722057808607504,
+      "oracle_anchor_ade": 2.2049375770883475,
+      "oracle_velocity_ade": 12.701872719955345,
+      "oracle_both_ade": 0.2757570663858042,
+      "velocity_error": 1.1622373915495254
+    },
+    {
+      "split": "development",
+      "family": "weather",
+      "windows": 312,
+      "episodes": 8,
+      "anchor_error": 24.092813229699857,
+      "ade": 21.606591958817145,
+      "oracle_anchor_ade": 2.805580748174595,
+      "oracle_velocity_ade": 24.39156295689615,
+      "oracle_both_ade": 0.0004429851016865171,
+      "velocity_error": 1.5809104308064765
+    },
+    {
+      "split": "holdout",
+      "family": "lead_braking",
+      "windows": 406,
+      "episodes": 16,
+      "anchor_error": 14.338338632456008,
+      "ade": 12.760345107781177,
+      "oracle_anchor_ade": 1.3922149272763165,
+      "oracle_velocity_ade": 13.685183083516423,
+      "oracle_both_ade": 0.28326767265444575,
+      "velocity_error": 0.8605539980099979
+    },
+    {
+      "split": "holdout",
+      "family": "merge_cut_in",
+      "windows": 244,
+      "episodes": 16,
+      "anchor_error": 1.4453517136329814,
+      "ade": 3.4082680531774896,
+      "oracle_anchor_ade": 4.200379180743919,
+      "oracle_velocity_ade": 1.6688989941534262,
+      "oracle_both_ade": 0.36739590581979165,
+      "velocity_error": 2.3930554145493255
+    },
+    {
+      "split": "holdout",
+      "family": "occlusion_reappearance",
+      "windows": 1109,
+      "episodes": 16,
+      "anchor_error": 10.110455098163815,
+      "ade": 6.202175598542846,
+      "oracle_anchor_ade": 3.487226273389901,
+      "oracle_velocity_ade": 9.502987238915505,
+      "oracle_both_ade": 0.013725461980245579,
+      "velocity_error": 2.005989873021634
+    },
+    {
+      "split": "holdout",
+      "family": "pedestrian_crossing",
+      "windows": 148,
+      "episodes": 16,
+      "anchor_error": 16.768653091621353,
+      "ade": 15.511767654033935,
+      "oracle_anchor_ade": 2.541720146946579,
+      "oracle_velocity_ade": 16.895132352139694,
+      "oracle_both_ade": 0.32433459014318683,
+      "velocity_error": 1.3754032745019025
+    },
+    {
+      "split": "holdout",
+      "family": "weather",
+      "windows": 624,
+      "episodes": 16,
+      "anchor_error": 22.844554205232317,
+      "ade": 20.269986209433284,
+      "oracle_anchor_ade": 2.695941988111694,
+      "oracle_velocity_ade": 22.87587086652384,
+      "oracle_both_ade": 0.0005125594309318125,
+      "velocity_error": 1.5191114199400328
+    }
+  ]
+}

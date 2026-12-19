@@ -1,0 +1,11 @@
+{
+  "status": "READY",
+  "utc": "2026-12-17T07:21:28.890956+00:00",
+  "development_audit": "PASS",
+  "holdout_audit": "PASS",
+  "plan_hash": {
+    "development": "d4e16092cb99c338aa7b65f1d97535a62dfd5cc56f688c0b13847bcb90f91ad9",
+    "holdout": "af5a591a9ec61ca24cd6d832d43c6d22755270c48ff8ce126021bacb8632ceda"
+  },
+  "no_model_scoring": true
+}

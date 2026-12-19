@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "scope": "3 corrected 10 s engineering pilot episodes, excluded from final split",
+  "episodes": 3,
+  "total_rgb": 300,
+  "total_keyframes": 60,
+  "total_truth_rows": 1400,
+  "total_bytes": 253066263,
+  "projected_120x20s_bytes_from_pilot": 20245301040,
+  "elapsed_wall_s": 69.71899999992456,
+  "lateral_incursion_not_true_merge": true,
+  "results": [
+    {
+      "spec": {
+        "id": "pilot_02_occlusion_reappearance",
+        "split": "pilot_only",
+        "family": "occlusion_reappearance",
+        "challenge": true,
+        "seed": 916002,
+        "duration_s": 10.0,
+        "route": [
+          15,
+          0,
+          -1
+        ],
+        "start_index": 21
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 600,
+      "footprint_overlap_ticks": 0,
+      "positive_future_overlap_windows": 0,
+      "occlusion_proxy_rgb_frames": 50,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.0021272727293597366,
+      "bytes": 97311844
+    },
+    {
+      "spec": {
+        "id": "pilot_03_lateral_incursion",
+        "split": "pilot_only",
+        "family": "lateral_incursion",
+        "challenge": true,
+        "seed": 916003,
+        "duration_s": 10.0,
+        "route": [
+          15,
+          0,
+          1
+        ],
+        "start_index": 24
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 400,
+      "footprint_overlap_ticks": 41,
+      "positive_future_overlap_windows": 41,
+      "occlusion_proxy_rgb_frames": 0,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.0019954545444554905,
+      "bytes": 94447288
+    },
+    {
+      "spec": {
+        "id": "pilot_04_weather",
+        "split": "pilot_only",
+        "family": "weather",
+        "challenge": true,
+        "seed": 916004,
+        "duration_s": 10.0,
+        "route": [
+          4,
+          0,
+          -1
+        ],
+        "start_index": 27
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 400,
+      "footprint_overlap_ticks": 0,
+      "positive_future_overlap_windows": 0,
+      "occlusion_proxy_rgb_frames": 0,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.0020636363642882894,
+      "bytes": 61307131
+    }
+  ]
+}

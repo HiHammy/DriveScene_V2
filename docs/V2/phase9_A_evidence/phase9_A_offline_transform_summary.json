@@ -1,0 +1,54 @@
+{
+  "scope": "SDK offline coordinate and calibration cross-check; not a live sensor or scene dataset",
+  "sdk_client_version": "0.9.16",
+  "seed": 9137,
+  "transform_cases": 240,
+  "points_per_case": 64,
+  "points": 15360,
+  "width": 1600,
+  "height": 900,
+  "horizontal_fov_deg": 90,
+  "focal_length_px": 800.0000000000001,
+  "known_axis_projection_pass": true,
+  "metrics": {
+    "world_error_m": {
+      "mean": 5.246827248046525e-06,
+      "max": 2.5117617914709038e-05,
+      "p99": 1.218226920113601e-05
+    },
+    "camera_error_m": {
+      "mean": 7.884214538613033e-06,
+      "max": 2.7570866619134502e-05,
+      "p99": 1.9577204744103882e-05
+    },
+    "pixel_error_px": {
+      "mean": 0.00034195591986076223,
+      "max": 0.047294081494813275,
+      "p99": 0.004518074881016854
+    },
+    "sdk_world_precision_pixel_error_px": {
+      "mean": 0.0002160191424037529,
+      "max": 0.019467375127154945,
+      "p99": 0.0028365476628567352
+    },
+    "backprojection_error_m": {
+      "mean": 3.9534088713167066e-15,
+      "max": 2.467793789664406e-14,
+      "p99": 1.4383281002407285e-14
+    },
+    "chain_error": {
+      "mean": 2.8336129738922484e-14,
+      "max": 1.1368683772161603e-13,
+      "p99": 8.526512829121202e-14
+    }
+  },
+  "sha256_csv": "b82cb21af97038a7b6539b01141b5d6e26e30c23c584437f624a5f209da22170",
+  "gates": {
+    "sdk_world_m": true,
+    "sdk_camera_m": true,
+    "sdk_projection_px": true,
+    "backprojection_m": true,
+    "extrinsic_chain": true
+  },
+  "all_pass": true
+}

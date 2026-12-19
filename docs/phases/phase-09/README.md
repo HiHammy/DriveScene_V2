@@ -1,0 +1,22 @@
+# Phase 09 — Simulation transfer
+
+**Research question:** Stress frozen perception and motion components under CARLA scenarios.
+
+**What we tried:** Original and fresh cohorts, depth/geometry adaptation, visibility guards, transfer stress and uncertainty audit.
+
+**Decision:** Reject adaptation/guard promotion; preserve failed candidates and evaluator correction.
+
+**Headline result:** Fresh clearance guard false-FREE improved 18.13% to 10.55%, but failed the 2% criterion. Corrected adapted joint coverage 97.26% (not 100%).
+
+**What this does not prove:** Rendered/sparse reference support does not establish dense occupancy or safety.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 140 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+- [Gate-by-gate scientific disposition](../../V2/phase9_scientific_disposition.md)
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.
+
+This public report removes local path text where detected; original report remains unchanged locally.

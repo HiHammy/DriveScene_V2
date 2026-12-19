@@ -1,0 +1,9 @@
+{
+  "status": "FROZEN_BEFORE_COLLECTION",
+  "plan_sha256": "e898fc7125c6a8a42daf76f35e17b3ba57480b33f406dd7be356573cbe67fa46",
+  "episodes": 80,
+  "pairs": 40,
+  "source_template_sha": "af5a591a9ec61ca24cd6d832d43c6d22755270c48ff8ce126021bacb8632ceda",
+  "capture_worker_sha": "f16c5670df744cd91c9572dbc0235b73431c2c77b7193ca3e4d588b8dbdb7384",
+  "limitations": "Fresh scenarios: new seeds, unique route starts, re-randomized scripted event parameters, reused CARLA maps and route families. Not independent maps or real-world validation. Gate failures preserved; no model-based exclusions."
+}

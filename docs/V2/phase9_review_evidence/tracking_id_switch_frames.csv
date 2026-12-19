@@ -1,0 +1,6 @@
+episode,keyframe,frame,reference_id,matched_tracks,id_switch,scenario_supported
+fresh_occlusion_reappearance_01_challenge,12,675,126,,0,True
+fresh_occlusion_reappearance_01_challenge,13,685,126,,0,True
+fresh_occlusion_reappearance_01_challenge,14,695,126,6,1,True
+fresh_occlusion_reappearance_01_challenge,15,705,126,6,0,True
+fresh_occlusion_reappearance_01_challenge,16,715,126,6,0,True

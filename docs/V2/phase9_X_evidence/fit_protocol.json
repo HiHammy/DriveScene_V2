@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_BEFORE_FRESH_PREDICTION",
+  "selected": "semantic_geometry",
+  "files": {
+    "depth_xy.pt": "8847f392804944fd9a202a93c73b34c9c6f6f59c25bd58159af03c63b5dd756b",
+    "semantic_geometry.pt": "d1418169c8301e639481f3ebcb3e4223cf5b97faba82bd3361ae6fe5d55a7a16",
+    "validation_per_frame.csv": "683de56e47775eafb281dfe98504487aacc8d9ed1e0c10f3dd04fb623a7860fe",
+    "training_history.csv": "9a3ba68a9d48d43499df0b6d6c5d15d6a977a6c57a0ec48af74250ec96c06755",
+    "summary.json": "8f63ca69de0ddeb5244317b9b294566649a7b68b45487238eb1860f4c4274393"
+  },
+  "source_sha256": "5bfe45b14f0663bca7fc492606f6e348f0d55605d3153c6f85a2f6a0f005b489",
+  "fresh_plan_sha256": "e898fc7125c6a8a42daf76f35e17b3ba57480b33f406dd7be356573cbe67fa46",
+  "selection": "Development paired 00/01 fit, 02/03 validation; best sampled validation checkpoint each of 2 MLPs; gate above, then lowest validation MAE. No fresh labels used."
+}

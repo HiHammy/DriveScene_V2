@@ -1,0 +1,51 @@
+{
+  "phase": "9A",
+  "status": "PASS for simulator startup + offline coordinate math + stationary live RGB/reference-depth readiness; 9B not started",
+  "offline_gates": {
+    "sdk_world_m": true,
+    "sdk_camera_m": true,
+    "sdk_projection_px": true,
+    "backprojection_m": true,
+    "extrinsic_chain": true
+  },
+  "rgb_gates": {
+    "frame_pair_count": true,
+    "cadence_10hz": true,
+    "snapshot_sensor_timestamp": true,
+    "camera_ego_extrinsic": true,
+    "transform_chain": true,
+    "projection_backprojection": true
+  },
+  "dual_gates": {
+    "pair_count": true,
+    "camera_frame_cadence": true,
+    "sensor_timestamp_alignment": true,
+    "rgb_depth_pose_alignment": true,
+    "camera_ego_mount_alignment": true,
+    "depth_nontrivial": true,
+    "rgb_nontrivial": true
+  },
+  "offline_transform_cases": 240,
+  "offline_points": 15360,
+  "offline_max_world_error_m": 2.5117617914709038e-05,
+  "offline_max_projection_error_px": 0.047294081494813275,
+  "rgb_pairs": 20,
+  "rgb_depth_pairs": 20,
+  "resolution": [
+    1600,
+    900
+  ],
+  "rgb_depth_max_timestamp_difference_s": 0.0,
+  "rgb_depth_max_pose_difference": 0.0,
+  "max_camera_mount_matrix_error": 1.5256227925419807e-07,
+  "camera_period_s": 0.1,
+  "physics_step_s": 0.05,
+  "map": "Carla/Maps/Town01_Opt",
+  "server_client_version": "0.9.16",
+  "native_install": "C:\\Users\\Michael\\CARLA_0.9.16",
+  "python_client": "C:\\Users\\Michael\\CARLA-client-bundled-3.12\\python.exe",
+  "archive": "Windows and WSL locally hash-verified; not an independent off-device backup.",
+  "config_change": "CARLA local DefaultEngine.ini GameDefaultMap and ServerDefaultMap changed to Town01_Opt; original preserved. Low graphics, native windowed, fresh bundled Python 3.12 connection following ready RPC.",
+  "limitations": "Stationary development smoke, no DriveScene inference or detector accuracy claims; Town10HD offscreen dual capture crashed with access violation, causation not isolated; not validated for high-density traffic/weather or other maps. RGB/Depth output 1600x900 not proof of throughput; tick-only timing excludes file I/O and startup. No physical-driving safety claim.",
+  "camera_assets": "60 original raw PNGs (20 low-resolution RGB + 20 full-resolution RGB + 20 matching encoded depth), sensor poses and timestamps, two 2-second 10-fps review MP4s and paired calibration still."
+}

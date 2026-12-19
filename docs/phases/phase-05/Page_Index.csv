@@ -1,0 +1,88 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,01 / OVERVIEW | Persistent actor world state | alone does not say what exists beyond the current view. Phase 1 recognizes road and lane,False
+2,01 / OVERVIEW | The complete DriveScene roadmap | Phase,False
+3,"01 / OVERVIEW | What is object permanence? | An actor is a tracked object such as a vehicle, pedestrian, bicycle or motorcycle. A detector",False
+4,"01 / OVERVIEW | From perception to persistence | F02 | Conceptual illustration: Upstream integration. Dependencies, not end-to-end joint training.",False
+5,02 / FOUNDATIONS | What the upstream models measure | Segmentation assigns a class to each pixel. The road and lane classes help identify drivable,False
+6,"02 / FOUNDATIONS | Actor state and its history | F03 | Conceptual illustration: Actor record. Illustrative numbers, not measurements.",False
+7,02 / FOUNDATIONS | Actor-state field reference | T02 | Reviewed table: Actor state variables.,False
+8,02 / FOUNDATIONS | Metric coordinates and ego motion | F04 | Conceptual illustration: Ego-motion geometry.,False
+9,"02 / FOUNDATIONS | Camera, ego and global transformations | E03 | Mathematical reference: Camera to ego.",False
+10,03 / CLASSICAL MEMORY | Time to live and the lifecycle | E06 | Mathematical reference: Actor age.,False
+11,03 / CLASSICAL MEMORY | TTL illustration: short windows | X03_02 | Conceptual illustration: TTL slider state 0.5s.,False
+12,03 / CLASSICAL MEMORY | TTL illustration: intermediate windows | X03_04 | Conceptual illustration: TTL slider state 1.5s.,False
+13,03 / CLASSICAL MEMORY | TTL illustration: long windows | X03_06 | Conceptual illustration: TTL slider state 2.5s.,False
+14,03 / CLASSICAL MEMORY | Uncertainty propagation | F05 | Conceptual illustration: Uncertainty growth.,False
+15,03 / CLASSICAL MEMORY | Range-dependent measurement uncertainty | F06 | Measured result: Training-derived uncertainty proxy. Source: plot_sources/F06.csv.,False
+16,03 / CLASSICAL MEMORY | Kalman-style measurement correction | E10 | Mathematical reference: Kalman gain.,False
+17,03 / CLASSICAL MEMORY | Why stationary smoothing failed | F07 | Conceptual illustration: Smoothing lag.,False
+18,"04 / EXPERIMENT DESIGN | Data, splits and exposure limits | X04 | Measured result: Dataset allocation. Source: plot_sources/X04.csv.",False
+19,04 / EXPERIMENT DESIGN | Frozen integration and engineering checks | The engineering pilot reproduced 123 saved DS-Track-A raw box outputs exactly on a previously,False
+20,"04 / EXPERIMENT DESIGN | Controlled missing-observation experiment | F09 | Conceptual illustration: Controlled outage scenarios. Actual mask starts 10,26; imagery remains available.",False
+21,04 / EXPERIMENT DESIGN | Reference anchors and what counts as support | X05 | Conceptual illustration: Evaluation categories. Categories are not verified existence truth.,False
+22,04 / EXPERIMENT DESIGN | Classical persistence development curves | F10 | Measured result: Development supported-gap coverage. Source: plot_sources/F10.csv.,False
+23,04 / EXPERIMENT DESIGN | Classical development operating points | T04 | Reviewed table: Classical development comparison.,False
+24,"05 / LEARNED RELEVANCE | The supervised learning task | F11 | Conceptual illustration: Learned relevance gate. Illustrative scores, threshold 0.2.",False
+25,05 / LEARNED RELEVANCE | Causal input feature vector | F12 | Conceptual illustration: Feature vector.,False
+26,05 / LEARNED RELEVANCE | Supervised labels and unknowns | E13 | Mathematical reference: Supervised labels.,False
+27,05 / LEARNED RELEVANCE | Model A: logistic regression | E14 | Mathematical reference: Logistic regression.,False
+28,05 / LEARNED RELEVANCE | Model B: multilayer perceptron | F14 | Conceptual illustration: MLP architecture. Representative neurons; 1537 trainable parameters.,False
+29,05 / LEARNED RELEVANCE | MLP trainable parameter count | T06 | Reviewed table: MLP parameter count.,False
+30,05 / LEARNED RELEVANCE | Model C: gated recurrent unit | F15 | Conceptual illustration: GRU architecture.,False
+31,06 / TRAINING AND SELECTION | Training objective and protocol | E19 | Mathematical reference: Weighted BCE.,False
+32,06 / TRAINING AND SELECTION | Measured MLP training dynamics | F16 | Measured result: MLP training and internal validation BCE. Source: plot_sources/F16.csv.,False
+33,06 / TRAINING AND SELECTION | Comparing validation histories | F17 | Measured result: Model validation curves. Source: plot_sources/F17.csv.,False
+34,06 / TRAINING AND SELECTION | Frozen promotion metrics | E20 | Mathematical reference: Supported retention.,False
+35,06 / TRAINING AND SELECTION | Selecting the operating threshold | F18 | Measured result: Threshold trade-off. Source: plot_sources/F18.csv.,False
+36,"06 / TRAINING AND SELECTION | Sealing the test before inference | Freeze the selected checkpoint, normalization, model source, cache configuration and threshold",False
+37,07 / HELD-OUT RESULTS | Held-out supported-gap coverage | F19 | Measured result: Held-out supported-gap coverage. Source: plot_sources/F19.csv.,False
+38,07 / HELD-OUT RESULTS | What hypotheses were retained? | F20 | Measured result: Test hypothesis composition. Source: plot_sources/F20.csv.,False
+39,07 / HELD-OUT RESULTS | Held-out promotion gates and uncertainty | F21 | Measured result: Point-estimate gates and 95% intervals. Source: plot_sources/F21.csv.,False
+40,08 / SPATIAL INTEGRATION | Two layers in a common BEV grid | F22 | Conceptual illustration: Distinct BEV layers.,False
+41,"08 / SPATIAL INTEGRATION | Real camera input: scene-0132, frame 34 | CAM_F23 | Actual camera evidence: Actual source camera for figure 23. Unmodified source photo from the",False
+42,"08 / SPATIAL INTEGRATION | Measured bird’s-eye-view reconstruction | F23 | Measured result: Measured scene-0132 frame 34. 1m presence pooling, actor markers enlarged; source NPZ",False
+43,08 / SPATIAL INTEGRATION | Seven retained hypotheses in the example | T11 | Reviewed table: Seven actual missing-actor hypotheses.,False
+44,08 / SPATIAL INTEGRATION | Sparse-reference agreement of actor layers | F24 | Measured result: BEV layer agreement with sparse reference. Source: plot_sources/F24.csv.,False
+45,"08 / SPATIAL INTEGRATION | What the current grid can and cannot prove | Current grid across 1,000 frames",False
+46,09 / FAILURE ANALYSIS | The long-gap identity failure | F25 | Measured result: Held-out delayed reacquisition. Source: plot_sources/F25.csv.,False
+47,"09 / FAILURE ANALYSIS | Persistence is not reidentification | F26 | Conceptual illustration: Long-gap identity failure. Same physical actor, different tracker ID; conceptual.",False
+48,09 / FAILURE ANALYSIS | Projected extent is not physical extent | F27 | Conceptual illustration: Image-plane extent geometry.,False
+49,09 / FAILURE ANALYSIS | Measured image-plane dimension proxies | F28 | Measured result: Median image-plane span proxies. Source: plot_sources/F28.csv.,False
+50,10 / ACTUAL CAMERA EVIDENCE | Poor retention cohort: scene-0047 | X07_01 | Measured result: Poor retention example card. Source: plot_sources/X07_01.csv.,False
+51,10 / ACTUAL CAMERA EVIDENCE | Poor cohort | scene-0047 frame 00 | RAW_poor_scene-0047_000 | Actual camera evidence: poor_scene-0047_000 unmodified nuScenes photograph.,False
+52,10 / ACTUAL CAMERA EVIDENCE | Poor cohort | scene-0047 frame 20 | RAW_poor_scene-0047_020 | Actual camera evidence: poor_scene-0047_020 unmodified nuScenes photograph.,False
+53,10 / ACTUAL CAMERA EVIDENCE | Poor cohort | scene-0047 frame 39 | RAW_poor_scene-0047_039 | Actual camera evidence: poor_scene-0047_039 unmodified nuScenes photograph.,False
+54,10 / ACTUAL CAMERA EVIDENCE | Typical retention cohort: scene-0132 | X07_02 | Measured result: Typical retention example card. Source: plot_sources/X07_02.csv.,False
+55,10 / ACTUAL CAMERA EVIDENCE | Typical cohort | scene-0132 frame 00 | RAW_typical_scene-0132_000 | Actual camera evidence: typical_scene-0132_000 unmodified nuScenes,False
+56,10 / ACTUAL CAMERA EVIDENCE | Typical cohort | scene-0132 frame 20 | RAW_typical_scene-0132_020 | Actual camera evidence: typical_scene-0132_020 unmodified nuScenes,False
+57,10 / ACTUAL CAMERA EVIDENCE | Typical cohort | scene-0132 frame 39 | RAW_typical_scene-0132_039 | Actual camera evidence: typical_scene-0132_039 unmodified nuScenes,False
+58,10 / ACTUAL CAMERA EVIDENCE | Better retention cohort: scene-1010 | X07_03 | Measured result: Better retention example card. Source: plot_sources/X07_03.csv.,False
+59,10 / ACTUAL CAMERA EVIDENCE | Better cohort | scene-1010 frame 00 | RAW_better_scene-1010_000 | Actual camera evidence: better_scene-1010_000 unmodified nuScenes photograph.,False
+60,10 / ACTUAL CAMERA EVIDENCE | Better cohort | scene-1010 frame 20 | RAW_better_scene-1010_020 | Actual camera evidence: better_scene-1010_020 unmodified nuScenes photograph.,False
+61,10 / ACTUAL CAMERA EVIDENCE | Better cohort | scene-1010 frame 39 | RAW_better_scene-1010_039 | Actual camera evidence: better_scene-1010_039 unmodified nuScenes photograph.,False
+62,10 / ACTUAL CAMERA EVIDENCE | Measured video evidence and provenance | Video,False
+63,11 / CONCLUSIONS AND HANDOFF | Final selected research architecture | F29 | Conceptual illustration: Final pipeline.,False
+64,11 / CONCLUSIONS AND HANDOFF | Research disposition and remaining work | T13 | Reviewed table: Research disposition.,False
+65,11 / CONCLUSIONS AND HANDOFF | Saved-output audit and verification | X08 | Measured result: Audit verification cards. Source: plot_sources/X08.csv.,False
+66,11 / CONCLUSIONS AND HANDOFF | Phase 6 interface: motion estimation | E26 | Mathematical reference: Future motion interface.,False
+67,"11 / CONCLUSIONS AND HANDOFF | Technical defense: study checklist | 1. Explain the difference between detection, tracking, actor persistence, metric motion and",False
+68,11 / CONCLUSIONS AND HANDOFF | Data and code reproduction map | Folder under results/v2,False
+69,11 / CONCLUSIONS AND HANDOFF | Source scripts and frozen configuration | Script,False
+70,12 / SUPPLEMENTAL PLOTS | Original plot | dev gap coverage | SUP_01_dev_gap_coverage | Original measured plot: 01_dev_gap_coverage. Original archived measured plot;,False
+71,12 / SUPPLEMENTAL PLOTS | Original plot | test gap coverage | SUP_02_test_gap_coverage | Original measured plot: 02_test_gap_coverage. Original archived measured plot;,False
+72,12 / SUPPLEMENTAL PLOTS | Original plot | learning gate tradeoff | SUP_03_learning_gate_tradeoff | Original measured plot: 03_learning_gate_tradeoff. Original archived measured,False
+73,12 / SUPPLEMENTAL PLOTS | Original plot | learning curves | SUP_04_learning_curves | Original measured plot: 04_learning_curves. Original archived measured plot; retained,False
+74,12 / SUPPLEMENTAL PLOTS | Original plot | test gates and uncertainty | SUP_05_test_gates_and_uncertainty | Original measured plot: 05_test_gates_and_uncertainty. Original archived,False
+75,12 / SUPPLEMENTAL PLOTS | Original plot | test hypothesis composition | SUP_06_test_hypothesis_composition | Original measured plot: 06_test_hypothesis_composition. Original archived,False
+76,12 / SUPPLEMENTAL PLOTS | Original plot | dev delayed recovery | SUP_07_dev_delayed_recovery | Original measured plot: 07_dev_delayed_recovery. Original archived measured,False
+77,12 / SUPPLEMENTAL PLOTS | Original plot | test delayed recovery | SUP_08_test_delayed_recovery | Original measured plot: 08_test_delayed_recovery. Original archived measured,False
+78,12 / SUPPLEMENTAL PLOTS | Original plot | extent proxy | SUP_09_extent_proxy | Original measured plot: 09_extent_proxy. Original archived measured plot; retained even,False
+79,12 / SUPPLEMENTAL PLOTS | Original plot | bev layer support | SUP_10_bev_layer_support | Original measured plot: 10_bev_layer_support. Original archived measured plot;,False
+80,12 / SUPPLEMENTAL PLOTS | Original plot | scene variation | SUP_11_scene_variation | Original measured plot: 11_scene_variation. Original archived measured plot; retained,False
+81,13 / ASSET INDEX | Visual inclusion index 1 | Asset ID,False
+82,13 / ASSET INDEX | Visual inclusion index 2 | Asset ID,False
+83,13 / ASSET INDEX | Visual inclusion index 3 | Asset ID,False
+84,13 / ASSET INDEX | Visual inclusion index 4 | Asset ID,False
+85,13 / ASSET INDEX | Visual inclusion index 5 | Asset ID,False
+86,13 / ASSET INDEX | Visual inclusion index 6 | Asset ID,False
+87,13 / ASSET INDEX | Visual inclusion index 7 | Asset ID,False

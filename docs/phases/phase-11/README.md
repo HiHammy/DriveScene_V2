@@ -1,0 +1,24 @@
+# Phase 11 — Cross-phase evidence synthesis
+
+**Research question:** Reconcile evidence across Phases 1–10 and make defensible architecture decisions.
+
+**What we tried:** Hash audit, matched ablations, failure evidence, exact squared trajectory decomposition and robustness diagnostics.
+
+**Decision:** Research campaign closed at its evidence scope; no new promotion.
+
+**Headline result:** 901 provenance entries / 872 unique selected paths, 10 controlled comparison registers, 18,002 method-window decomposition rows and 127 verified figures.
+
+**What this does not prove:** No independent new cohort/model training, causal proof for all failure mechanisms or full pipeline reproducibility.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 142 original page positions. Public edition with protected/private visuals withheld; full unredacted original is local.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+- [Portable arithmetic replay](../../../REPRODUCIBILITY.md)
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.
+
+**Public-edition disclosure:** original 142 page positions preserved; images withheld on 11 pages. Local filesystem path text redacted. The local full original remains the authoritative visual record.
+
+- [Figure index](Figure_Index.csv) — figure identifiers, physical page numbers, and whether visual evidence was withheld in this public edition.

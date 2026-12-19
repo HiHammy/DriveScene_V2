@@ -1,1 +1,0 @@
-Visual QA corrected independent-category diagram X05 (removed arrows), restored actor-history timeline F03, detection-outage legend F09, feature-vector segments F12, measured BEV legend F23, and T13 title/table spacing. No measured values or raw data changed. Static redraws, not exact chat screenshots.

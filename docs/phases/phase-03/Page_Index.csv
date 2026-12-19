@@ -1,0 +1,30 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,"01 / OVERVIEW | Occupancy and free-space reasoning | front camera image, predicts road semantics, object detections and metric depth, then projects",False
+2,"01 / OVERVIEW | The complete V2 roadmap | Phase 0 is a preparatory baseline freeze, outside the twelve numbered development phases.",False
+3,02 / FOUNDATIONS | What is an occupancy grid? | A camera image is organized by pixels and perspective. A BEV grid is organized by physical,False
+4,02 / FOUNDATIONS | From pixels to metric 3D points | The intrinsic matrix K describes the camera focal lengths and principal point. The depth network,False
+5,"02 / FOUNDATIONS | Coordinate frames and discretization | Camera axes: right, down, forward. Ego axes: forward,",False
+6,02 / FOUNDATIONS | The upstream models and datasets | Conceptual comparison: BDD100K supplies road/lane semantics; nuScenes supplies calibrated geometry and 3D,False
+7,03 / BUILDING THE PIPELINE | Experiment 1: depth-only free space | Hypothesis: reconstructed points near the ego ground plane may provide free-space evidence.,False
+8,03 / BUILDING THE PIPELINE | Experiment 2: semantic and geometric fusion | Conceptual intersection of near-ground points and road/lane semantics.,False
+9,03 / BUILDING THE PIPELINE | Experiment 3: occupied-space evidence | YOLO detections identify regions likely to contain objects. A representative central-depth sample,False
+10,03 / BUILDING THE PIPELINE | Observed surfaces are not full footprints | A front-facing camera may see only the rear of a vehicle. Ground-truth 3D annotations describe,False
+11,03 / BUILDING THE PIPELINE | Resolving conflicting observations | The free-space and occupied-surface masks may overlap. Instead of assuming either source is,False
+12,04 / TEMPORAL EXPERIMENTS | Temporal evidence and ego-motion | A stationary car 30 m ahead becomes 25 m ahead if our vehicle moves 5 m toward it. Naively,False
+13,04 / TEMPORAL EXPERIMENTS | Experiment 4: temporal fusion trade-offs | Four conceptual temporal policies.,False
+14,"05 / EVALUATION | How the reference labels are constructed | nuScenes provides calibrated RGB cameras, LiDAR returns, ego poses and metric 3D",False
+15,05 / EVALUATION | Metrics: what exactly is being measured? | Conceptual cell-level examples of correct free evidence and errors.,False
+16,"05 / EVALUATION | Experimental scale and independent protocol | Development, expanded diagnostic and independent evaluation stages.",False
+17,"06 / RESULTS | Final results and generalization | Frozen candidate on 5,857 independent keyframes, frame-macro values.",False
+18,06 / RESULTS | Range-dependent performance | Independent FREE recall by forward distance.,False
+19,06 / RESULTS | Reference coverage and uncertainty | Original report figure: independent frame-macro range breakdown.,False
+20,07 / FAILURE ANALYSIS | Root-cause diagnostic: what limits occupancy? | Original 81 development frames; frame-macro recall against full annotation footprints. Oracle and LiDAR arms are,False
+21,07 / FAILURE ANALYSIS | Detection coverage is a bottleneck | Class-compatible Hungarian matching at IoU >= 0.5; 81 development frames.,False
+22,07 / FAILURE ANALYSIS | Where do missed occupied cells arise? | Audit of every stored independent grid: no surface evidence versus conflict arbitration.,False
+23,"08 / VISUAL EVIDENCE | Real measured example: better-performing scene | Scene 0104, Boston. Actual frozen-model outputs on the independent benchmark; midpoint keyframe.",False
+24,"08 / VISUAL EVIDENCE | Real measured example: typical night scene | Scene 1073, nighttime dense traffic, Singapore. Original measured closeout still.",False
+25,"08 / VISUAL EVIDENCE | Real measured example: poor occupied recall | Scene 0927, parked cars and pedestrians, Singapore. Original measured closeout still.",False
+26,"08 / VISUAL EVIDENCE | Real measured example: near-field false-free | Scene 0274, construction zone: measured closeout failure still.",False
+27,09 / HANDOFF | What happens in the next phases? | Conceptual persistent tracking across a temporary detection miss; not a Phase 4 result.,False
+28,09 / HANDOFF | Engineering conclusion and study checklist | Area,False
+29,09 / HANDOFF | Evidence archive and reproducibility | The visual archive is saved in results/v2/phase3_review_graphics/ and mirrored to Windows,False

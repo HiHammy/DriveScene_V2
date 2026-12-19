@@ -1,7 +1,0 @@
-Configuration,Supported retention,Unsupported reduction
-logistic 0.4,92.64%,23.80%
-mlp 0.2,97.07%,20.57%
-mlp 0.3,95.79%,25.20%
-mlp 0.4,93.19%,28.40%
-gru 0.3,96.07%,24.03%
-gru 0.4,93.80%,27.16%

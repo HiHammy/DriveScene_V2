@@ -1,0 +1,46 @@
+# DriveScene V2 expanded Phase 10G-N - technical closeout (2026-12-18)
+Michael Arrant | phase10-work | preserved baseline bc29d0d | NO_PROMOTION
+
+## Scope and integrity
+All eight expanded stages are technically closed on the authorized local PC. No evaluation footage used for training or tuning; the 24-window primary and independent freeze of six-window supplement are kept distinct, but previously accessed clips and provisional chronology groups are not an unseen holdout or independent drives. Scientific blockers remain and are not treated as passes. No PDF, Phase 11, public upload, autonomous-driving or road-readiness validation.
+
+Original 10A-F evidence: 1003/1003 files rehashed exactly against the original 366,581,599-byte snapshot, including prior scripts and overlays, no modifications. All 30 selected source SHA-256 values checked again. Expanded source-aligned synthesis verified 1775 clip artifact files (source, markers, original and corrected raw arrays, CSV, PNG/MP4, propagation evidence); 68,296 paired component anchor/horizon rows; new clean detector substitution replay exactly matched corrected K classical D2/M0 on 17,074 keys with zero eligibility or residual mismatches above 1e-5 px. All 27,990 jointly eligible perturbation rows independently recomputed from saved prediction/target NPZ endpoints (max float32 rounding delta 0.000154 px). Original failed I and N analytical attempts preserved separately; N v1 failed three times because a provenance hash referred to the decoder completion marker, not CSV. Verified the marker and referenced CSV separately, fixed pathname only in v1_iofix, passed first attempt; no scientific definitions changed. Some earlier frozen Markdown titles contain transport-encoding glyph artifacts; keep frozen bytes/hashes intact. Non-frozen disposition formatting/numeric ranges repaired against recorded evidence.
+
+## Stage disposition
+| Stage | Technical work completed | Scientific boundary |
+|---|---|---|
+| 10G | 30 source hashes, 5,910 sequential timestamps, hypothetical camera sensitivity grid | no validated intrinsics/extrinsics, metric scale or synchronized reference |
+| 10H | relative-depth maps, 10,290 sparse temporal pairs; corrected 8Hz background equal-clip medians raw/aligned .00764/.00604 primary, .00871/.00692 supplement | relative signal agreement, not metric accuracy |
+| 10I | full masked affine gate and hypothetical essential diagnostics, matched cadence | motion direction/scale and pose truth absent |
+| 10J | 18 tracker variants/cadence factorial across all 30 windows, raw tracks/states and overlays | raw detector support/local IDs only, no verified IDF1/MOTA/switches |
+| 10K | causal CP/CV/KF .5/1/2s horizons; exact media dt, clean overlap-chain reference and eligibility | future detector agreement, no real identities or trajectories |
+| 10L | controlled dim and blur detector responses, condition strata; exact-source correction | no validated weather/condition labels, synthetic response not safety or accuracy |
+| 10M | 270 full-resolution blind box/identity PNGs, 60 mask frames; six sequences second-review subset (54 box frames, 12 masks), private key/rubric | zero verified independent human annotations; actual QC and benchmark evaluation pending |
+| 10N | detector->classical tracker->causal forecast controlled substitution; paired I/J/K component pathways, H relative alignment and cross-domain internal gate audit | observable proxy propagation only, not metric end-to-end error or road readiness |
+
+## Alignment correction
+A clean replay discrepancy exposed backend seek decoding at incorrect source indices in four clips: P10_007/P10_023/P10_S002 one frame earlier, P10_019 87 frames earlier. All 788 affected samples (200 common endpoints) uniquely matched earlier sequential content; remaining 26 clips byte-identical. Original artifacts untouched. Separate exact sequential cache and downstream reanalysis reprocessed affected clips with identical frozen scientific definitions, now aligned cache-clean parity on all 11,630 detector rows; corrected all-30 H/I/J/K/L summaries in 10L_aligned_downstream_v1 are authoritative for exact-source linkage. Original 10A-F archive parity is still internal parity only; no retroactive modification or inference about exact earlier decode. Original P10_019 timebase also varies materially; new analyses use actual media time.
+
+## End-to-end observable component propagation
+Same masked source-aligned motion gates evaluated across all 49 common intervals per clip. Primary accepted direct M2 706/1176, M4 chain 795/1176, M8 chain 869/1176; supplement 82/294, 137/294, 188/294. M8 rescues 228 primary/118 supplement direct rejects but loses 65/12 direct passes. Increased internal acceptance is not proof of accurate pose. On fixed appearance D2, M2->M8 median matched high-confidence endpoint emission coverage change is zero in both cohorts. In 2s jointly eligible forecast anchors (primary 2,562 across 21 clips, supplement 230 across 3 clips), KF absolute future-detector residual median paired change +0.09/+16.05 px (not truth); no general improvement from finer motion alone. CP/CV paired median deltas zero. D2->D8 with fixed M8 raises equal-clip endpoint high coverage +6.31pp primary/+16.54pp supplement; timing of tracker warp application also differs, not pure detector cadence; 2s KF residual deltas +0.42/+0.02px, CV -0.18/-0.40px on joint pairs. Appearance association vs classical D8/M8 +0.66/+0.85pp coverage; 2s paired median residual changes zero for all three methods. Different outputs/selection can obscure actual accuracy. Corrected 10K D8/M8 2s absolute agreement CP/CV/KF 20.49/21.68/41.32px primary, 17.19/25.54/48.06px supplement; not true forecast errors.
+
+### Controlled synthetic detector substitution all the way downstream
+Same sequential clean/dim/blur detector outputs from L, all 30 clips, fixed classical D2/M0, no appearance/GMC or metric geometry; same raw clean anchor/horizon universe and clean future detection candidates. 17,074 unique clean anchor/horizon keys, 51,222 variant rows. At 2s:
+| Cohort / arm | High-match / emitted / history / joint fractions (equal-clip medians) | Joint count / all clean anchors | Both-clean-and-arm joint |
+|---|---|---|---|
+| Primary clean | 100 / 84.67 / 76.01 / 43.82% | 2538/4913 | 2538 |
+| Primary dim | 95.21 / 83.46 / 75.63 / 43.56% | 2502/4913 | 2489 |
+| Primary blur | 80.36 / 72.59 / 67.23 / 40.01% | 2326/4913 | 2309 |
+| Supplement clean | 100 / 71.77 / 49.43 / 12.07% | 229/585 | 229 |
+| Supplement dim | 89.44 / 57.40 / 39.49 / 12.07% | 224/585 | 223 |
+| Supplement blur | 64.22 / 36.64 / 26.87 / 12.07% | 221/585 | 220 |
+
+Blur creates larger candidate/emission/history attrition than dim, but equal-clip joint medians hide some attrition, especially supplement; conditional paired residual change may be tiny or negative because the surviving subset differs and targets are model candidates, not truth. At 2s blur minus clean CP/CV/KF paired residual median changes +.012/+.076/+.054 px primary and +.026/-.272/-.184 px supplement (21 and 3 eligible clips; 2,309 and 220 paired anchors). Do not interpret this as robustness to blur, improvement, true precision or safety. Only detector substitutions propagated; image corruption effects on depth/masks/ego motion not tested. No calibrated cross-component metric error. The stronger observable finding is loss of downstream candidate support, not increased residual among survivors.
+
+## Cross-domain scope
+Original CARLA Phase9 archived frozen GMC gate accepted 631/1560 development, 1036/3120 original holdout, 882/3120 fresh original. Original Tesla 10F archive internal replay 707/1176 primary and 81/294 supplement. Corrected expanded I direct 2Hz 706/1176 and 82/294. Shared internal gate construct only; differing resolution, detector/background policy, scene mix, chronology and reference availability. Phase9 labeled metric tracking/depth/occupancy failures not rescued by Tesla proxies. No cross-domain accuracy comparison, no claim of road readiness.
+
+## Private artifacts and further research boundary
+Windows local root: [LOCAL_ARCHIVE]/Downloads/DriveScene_Phase10_Footage/Phase10_Expanded_Evidence. Approx 2.2 GiB expanded evidence; original intake/archives held separately. Refer to 10L_aligned_downstream_v1 corrected CSV/PNG summaries and raw corrected stage directories, 10M_blind_benchmark_v1/annotator_package (copy frozen templates to separate local annotation workspace; private_key not shared), 10N_detector_propagation_v1 raw CSV/NPZ/PNG, 10N_aligned_synthesis_v1_iofix paired ledgers, scientific_claim_boundaries.csv, verified_artifact_manifest.csv, preserved_10A_F_snapshot_audit.csv, summary_manifest.json and receipts. Keep originals and corrections, no upload.
+
+Remaining evidence needed for independent scientific evaluation: verified camera calibration plus synchronized metric reference/ego pose/depth, independently human-reviewed boxes/classes/identities/masks and completed double-review QC on the package, separately frozen unseen whole-drive evaluation split. A full model/road-readiness validation is unsupported. All feasible 10G-N experiments complete with these explicit blockers; stop only this research continuation and completed watchdog. No PDF or Phase 11.

@@ -1,0 +1,8 @@
+{
+  "status": "PASS_EXECUTION",
+  "scope": "Automated visual exports and media decode QA; human visual review pending, no PDF. Clips selected by depth-error extremes only for illustration; raw originals retained in 9B. No performance promotion.",
+  "videos": 20,
+  "clips": 10,
+  "figures": 4,
+  "files_hashed": 40
+}

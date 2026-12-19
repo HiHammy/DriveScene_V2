@@ -1,0 +1,52 @@
+{
+  "status": "RUNNING",
+  "completed": 1,
+  "planned": 40,
+  "current": "development_lead_braking_00_challenge",
+  "total_9B_bytes": 1291316539,
+  "rgb_frames": 200,
+  "keyframes": 40,
+  "elapsed_wall_seconds": 50.26500000001397,
+  "results": [
+    {
+      "spec": {
+        "id": "development_lead_braking_00_challenge",
+        "pair_id": "development_lead_braking_00",
+        "split": "development",
+        "family": "lead_braking",
+        "challenge": true,
+        "seed": 9161000,
+        "map": "Town01_Opt",
+        "duration_s": 20.0,
+        "route": [
+          4,
+          0,
+          -1
+        ],
+        "start_index": 96,
+        "ego_speed_mps": 3.972,
+        "lead_gap_m": 18.96,
+        "brake_start_s": 3.277,
+        "crossing_x_m": 28.464,
+        "occluder_gap_m": 11.673,
+        "target_gap_m": 22.783,
+        "incursion_onset_s": 2.729,
+        "adjacent_lane_offset_m": null,
+        "adjacent_lane_id": null
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 400,
+      "rgb_frames": 200,
+      "primary_rgb_depth_pairs": 40,
+      "reference_actor_rows": 800,
+      "footprint_overlap_ticks": 48,
+      "positive_future_overlap_windows": 107,
+      "occlusion_proxy_rgb_frames": 0,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.0012309523812118208,
+      "bytes": 149855455
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Phase 07 — Future trajectories
+
+**Research question:** Compare causal kinematic and learned 1–3 second forecasts.
+
+**What we tried:** CV-HGB, stationary, KF and recurrent learned models; holdouts and expanded training.
+
+**Decision:** Retain CV-HGB as the provisional kinematic default; learned methods did not pass their displacement gates.
+
+**Headline result:** On the sealed 25-scene diagnostic test, 3 s displacement FDE was 4.999 m for CV-HGB and 4.977 m for LSTM; point differences did not justify promotion.
+
+**What this does not prove:** Not a calibrated multimodal trajectory planner; absolute error also inherits the initial localization error.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 81 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.

@@ -1,0 +1,82 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,"01 / OVERVIEW | Trajectory prediction and future actor-state estimation | question: given a current observed actor and causal measurement history, how",False
+2,01 / OVERVIEW | Reading map and decision | 01 Overview; 02 mathematics and causality; 03 model design; 04 original,False
+3,"01 / OVERVIEW | Twelve-phase roadmap | Phase 0 is the preparatory V1 freeze. Phase 7 consumes the earlier frozen perception interfaces,",False
+4,"01 / OVERVIEW | Research scope by phase | Phases 1–6 supply semantic perception, geometry, occupancy, tracking, persistent state and",False
+5,"01 / OVERVIEW | From present state to future motion | Previous phases answer what exists, where it is and how it moves. Phase 7 predicts future",False
+6,"02 / FOUNDATIONS | Position, velocity and acceleration | A ground-plane position is a two-vector in meters. Its first derivative is velocity (m/s), its second",False
+7,02 / FOUNDATIONS | Sequence of future positions | A trajectory is an ordered sequence of future points. Six future queries produce a 6 by 2 matrix;,False
+8,"02 / FOUNDATIONS | Forecast horizon and query grid | One, two and three nominal seconds correspond to two, four and six future steps. Actual elapsed",False
+9,02 / FOUNDATIONS | Hold and constant-velocity models | Hold assumes no motion. Integrating a constant world-coordinate velocity over elapsed time gives,False
+10,02 / FOUNDATIONS | Constant acceleration and model mismatch | Uniform acceleration introduces a quadratic displacement term. With exact initial position and,False
+11,"02 / FOUNDATIONS | Quadratic forecast error | An acceleration magnitude of 2 m/s² produces 1 m error at 1 s, 4 m at 2 s, and 9 m at 3 s.",False
+12,02 / FOUNDATIONS | Interactive example: deceleration | Static rendering of the chat slider with initial velocity 5 m/s and acceleration -1 m/s². The,False
+13,02 / FOUNDATIONS | Interactive example: no acceleration and acceleration | Constant velocity is exact when acceleration is zero and the anchor/velocity are exact. Positive,False
+14,02 / FOUNDATIONS | Initial anchor versus future motion | Predicted position is the measured anchor plus predicted displacement. Reference position is the,False
+15,02 / FOUNDATIONS | Correct motion with an incorrect anchor | Perfect predicted displacement can retain a spatial offset from the true center. Incorrect motion,False
+16,02 / FOUNDATIONS | Absolute position metrics | ADE averages Euclidean position error over T query steps; FDE measures the last step. Pooled,False
+17,02 / FOUNDATIONS | Motion-only metrics | Subtract the respective measured and reference anchors before evaluating displacement. Motion,False
+18,"02 / FOUNDATIONS | Causal forecasting pipeline | Frozen perception, metric geometry and tracking supply current observed points and genuine",False
+19,02 / FOUNDATIONS | Time alignment and reference support | Query time is the actual future annotation sample timestamp minus current camera timestamp. A,False
+20,"03 / MODEL DESIGN | The 46 static features | Geometry-aware features summarize ego motion, actor position/range, uncertainty proxy,",False
+21,"03 / MODEL DESIGN | Historical observations and validity mask | Up to five genuine observations within 2.05 s, each with five features: local position offsets,",False
+22,03 / MODEL DESIGN | Coordinate transform and supervised target | Q0 maps local ego-aligned vectors into world coordinates; its transpose maps world,False
+23,"03 / MODEL DESIGN | Time-conditioned decoder | The shared decoder predicts two average local velocity components, conditioned on an encoded",False
+24,03 / MODEL DESIGN | Actual parallel recurrent architecture | Static encoder 46 to 48 to 32; recurrent history encoder 5 to 32. Concatenate with query time (65,False
+25,03 / MODEL DESIGN | MLP and GRU | Two linear/ReLU layers encode static features. GRU update gate interpolates between previous,False
+26,"03 / MODEL DESIGN | LSTM information flow | The LSTM maintains separate cell and hidden states. Forget, input, candidate and output terms",False
+27,"03 / MODEL DESIGN | Compact network sizes | MLP 5,554 parameters; GRU 10,834; LSTM 12,082. Small models make grouped validation",False
+28,03 / MODEL DESIGN | Supervised Smooth L1 objective | Unit-transition Smooth L1 is quadratic near zero and linear for large residuals. The endpoint term,False
+29,"03 / MODEL DESIGN | Training protocol and fit loss | Fit-only normalization, clipping ±10, 30 epochs, AdamW, 0.002 learning rate, 0.001 weight decay,",False
+30,"03 / MODEL DESIGN | Direct, residual and blended forecasts | Direct HGB estimates query-conditioned average velocity. Residual HGB learns corrections to",False
+31,"04 / ORIGINAL EXPERIMENT | Original and expanded partitions | Original 32 train, 19 development, 25 sealed diagnostic test scenes. Expanded 194 train, same 19",False
+32,"04 / ORIGINAL EXPERIMENT | Original observation eligibility | 1,281 frames, 6,378 metric rows, 5,620 with history, 4,587 complete query windows, 2,733",False
+33,"04 / ORIGINAL EXPERIMENT | Eight recording-log folds | Hold one of eight recording logs out at a time. Fit and normalize on other logs only, score held-out",False
+34,04 / ORIGINAL EXPERIMENT | Frozen promotion gates | Motion ADE/FDE each at least 5% lower than best hold/CV-HGB; absolute ADE/FDE no more than,False
+35,"04 / ORIGINAL EXPERIMENT | Six kinematic baselines | Hold, finite difference, EMA, weighted least squares, CV Kalman and CV-HGB share the same",False
+36,04 / ORIGINAL EXPERIMENT | Original kinematic comparison table | CV-HGB is the strongest pooled original classical baseline. All errors are meters. No model is,False
+37,"04 / ORIGINAL EXPERIMENT | Original neural out-of-fold results | LSTM motion ADE 3.187905 m versus CV-HGB 3.273385 m, a 2.61% improvement. Below 5%; no",False
+38,"04 / ORIGINAL EXPERIMENT | Original neural comparison table | Compare MLP, GRU and LSTM on the same 2,733 complete original windows. Both absolute and",False
+39,"04 / ORIGINAL EXPERIMENT | Development and history stress | On 1,398 windows, LSTM motion ADE rises from 3.386 to 3.512 m while absolute ADE falls from",False
+40,"04 / ORIGINAL EXPERIMENT | Original sealed diagnostic test | 25 scenes, 997 frames, five recording logs, 1,642 supported windows. CV-HGB motion ADE 2.877",False
+41,"04 / ORIGINAL EXPERIMENT | Original sealed test: absolute accuracy | Absolute ADE: CV-HGB 5.857 m, LSTM 5.835 m, blend 5.791 m. Small absolute gains are not",False
+42,04 / ORIGINAL EXPERIMENT | Original sealed test: all methods | All models share complete reference windows. Blend has lowest pooled motion error on this,False
+43,04 / ORIGINAL EXPERIMENT | Original paired uncertainty | Paired bootstrap resamples five recording logs with replacement. LSTM/blend versus CV-HGB,False
+44,"05 / SCALING | Training data expansion | 32 to 194 scenes; 2,733 to 15,238 trajectory labels (5.58×). Keyframes 1,281 to 7,818; logs 8 to",False
+45,"05 / SCALING | Expanded reference support | Train 33,866 metric rows, 29,764 history-valid, 24,812 complete queries, 15,238 supported.",False
+46,05 / SCALING | Twelve grouped validation folds | Expanded model uses 12 recording-log folds. Nested 32/64/128/194-scene subsets share,False
+47,"05 / SCALING | Common development scaling curves | LSTM motion ADE improves from 3.311 to 2.345 m. CV-HGB improves from 3.386 to 2.749 m, with",False
+48,05 / SCALING | Pre-confirmation selection | Full 194-scene GRU and LSTM pass grouped training and development gates. MLP,False
+49,05 / SCALING | Fresh confirmation: motion error | Old CV-HGB motion ADE 2.069533 m versus expanded 1.629256 m (21.27% reduction). LSTM,False
+50,05 / SCALING | Fresh confirmation: absolute position | Expanded CV-HGB absolute ADE/FDE 5.687291/6.533549 m; LSTM 5.656683/6.473036 m. The,False
+51,"05 / SCALING | Full confirmation comparison | All ten displayed methods share 3,370 supported windows. Direct/residual HGB do not beat",False
+52,05 / SCALING | LSTM misses both motion gates | Required ADE 1.547793 m; actual 1.548777 m (0.984 mm threshold miss). Required FDE,False
+53,"05 / SCALING | Paired resampling method | Sample recording logs with replacement, retain all associated windows, compare pooled error",False
+54,"05 / SCALING | Confirmation confidence intervals | Expanded vs old CV-HGB motion ADE gain 21.27%, 95% interval [12.73%,27.30%]. LSTM vs",False
+55,"06 / FAILURE ANALYSIS | Horizon-dependent error | At 3 s, hold FDE 3.779 m, old CV-HGB 3.591, expanded 2.850, LSTM 2.711. Longer extrapolation",False
+56,"06 / FAILURE ANALYSIS | Stationary, slow and moving | 2,349 stationary, 465 slow, 556 moving supported windows. Motion categories are based on",False
+57,"06 / FAILURE ANALYSIS | Anchor-error distribution | Mean current surface-to-reference-center anchor distance 4.883 m on 3,370 windows. Includes",False
+58,06 / FAILURE ANALYSIS | Measured range | At 60+ m CV-HGB/LSTM motion ADE 2.952/2.809 m. At 10–20 m LSTM slightly regresses (1.310 vs,False
+59,"06 / FAILURE ANALYSIS | History and reference continuity | Two observations: n=400, CV-HGB/LSTM ADE 2.815/2.531 m. Three or more: n=2,970,",False
+60,06 / FAILURE ANALYSIS | Actor class and support | Class slices are descriptive and small classes can be dominated by a few tracks. Detector class,False
+61,"06 / FAILURE ANALYSIS | Recording-log heterogeneity | LSTM improves five of seven log-level motion ADE means, regresses two. Largest-error log has 74",False
+62,06 / FAILURE ANALYSIS | Upper-tail errors | P95 window motion ADE CV-HGB/LSTM 7.856/7.511 m; P99 14.241/14.419 m. Lower mean does,False
+63,"06 / FAILURE ANALYSIS | Individual improvement and regression | Of 3,370 windows, 1,566 improve by more than 1 cm, 1,609 regress by more than 1 cm and 195",False
+64,"07 / REAL CAMERA EVIDENCE | Three measured cases | Distinct moving supported windows at 5–50 m, post-freeze extreme improvement, near parity and",False
+65,"07 / REAL CAMERA EVIDENCE | Improved: scene-1108 camera | Frame 28, track 22, range 24.10 m, two observations. Old CV-HGB motion ADE 24.707 m,",False
+66,07 / REAL CAMERA EVIDENCE | Improved: measured trajectory | Local displacement aligned to common origin. Reference annotation future is evaluation only.,False
+67,"07 / REAL CAMERA EVIDENCE | Near parity: scene-0369 camera | Frame 18, track 1, range 9.98 m, four observations. CV-HGB motion ADE 5.455 m, LSTM 5.451 m.",False
+68,07 / REAL CAMERA EVIDENCE | Near parity: measured trajectory | Reference curves laterally; both forecasts stay nearly straight. Deterministic short-history,False
+69,"07 / REAL CAMERA EVIDENCE | Regressed: scene-0371 camera | Frame 17, track 19, range 18.73 m, four observations. CV-HGB motion ADE 1.655 m; LSTM 16.755",False
+70,07 / REAL CAMERA EVIDENCE | Regressed: measured trajectory | Expanded kinematic forecast is much closer to reference motion. Retain this severe regression,False
+71,"07 / REAL CAMERA EVIDENCE | Multi-actor actual camera and BEV | Scene-0360 selected by eligible window count, not model error. 272 actor windows, 40 frames, 33",False
+72,07 / REAL CAMERA EVIDENCE | Timestamp-aware improved scene | Original keyframes held at timestamp-aware 10 FPS for playback; not native capture rate or,False
+73,"07 / REAL CAMERA EVIDENCE | Timestamp-aware near-parity scene | Actual track boxes and forecasts with evaluation reference when supported. Gaps are displayed,",False
+74,07 / REAL CAMERA EVIDENCE | Real-world video contact sheet | Selected stills are useful for future publication. No video is embedded in this PDF; full-resolution,False
+75,07 / REAL CAMERA EVIDENCE | Timestamp-aware regression scene | Preserve the failure in the demonstration. Showing only successful predictions would conceal the,False
+76,07 / REAL CAMERA EVIDENCE | Scene-wide CV-HGB: scene-0369 | Current observed eligible actors and frozen velocity-based futures. Not every visible actor has a,False
+77,07 / REAL CAMERA EVIDENCE | Scene-wide CV-HGB: scene-0371 | Ego-aligned view links observed objects to metric actor anchors and predicted paths. Fixed,False
+78,07 / REAL CAMERA EVIDENCE | Scene-wide CV-HGB: scene-1108 | Actor-wise forecasting supports future scene interfaces but does not model interactions jointly.,False
+79,"08 / CLOSEOUT | Numerical provenance and reproducibility | Original archive 377 files / 209,542,665 bytes; scaling archive 1,520 / 225,063,759",False
+80,08 / CLOSEOUT | Media and equation retention | Windows Downloads/DriveScene_Phase7_Review_Graphics mirrors WSL,False
+81,"08 / CLOSEOUT | Research disposition and Phase 8 boundary | Expanded CV-HGB preferred research candidate, not runtime promotion. LSTM and",False

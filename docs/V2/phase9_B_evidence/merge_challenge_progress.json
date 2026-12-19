@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "spec": {
+        "id": "merge_00",
+        "split": "pilot_only",
+        "family": "merge_cut_in",
+        "challenge": true,
+        "seed": 916101,
+        "duration_s": 10.0,
+        "route": [
+          40,
+          0,
+          -3
+        ],
+        "start_index": 20,
+        "adjacent_lane_offset_m": -3.5000002617122936,
+        "adjacent_lane_id": -2
+      },
+      "map": "Carla/Maps/Town04_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 400,
+      "footprint_overlap_ticks": 46,
+      "positive_future_overlap_windows": 46,
+      "occlusion_proxy_rgb_frames": 0,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.001777272726493803,
+      "bytes": 107646458
+    }
+  ]
+}

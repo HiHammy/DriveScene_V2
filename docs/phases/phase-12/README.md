@@ -1,0 +1,14 @@
+# Phase 12 — Integration and reproducibility
+
+**Research question:** Consolidate frozen pipeline reproduction, benchmark timing and final documentation.
+
+**What we tried:** Future scoped integration and replay work; preliminary worktree material exists locally but not treated as a finished phase.
+
+**Decision:** Not declared complete by this publication.
+
+**Headline result:** No final Phase 12 PDF or new qualification claimed.
+
+**What this does not prove:** No end-to-end deployment readiness or safety certification.
+
+## Evidence and navigation
+No final deliverables are claimed; do not interpret prior-phase closure as full Phase 12 completion.

@@ -49,26 +49,10 @@ results/tracking/**/ground_truth_tracks.csv
 results/tracking/**/tracking_eval_matches.csv
 
 # Local project inspection files
-git_status_current.txt
-project_tree_current.txt
-tracked_results.txt
 
 # Generated benchmark internals
-results/benchmark/detection_survival/
-results/benchmark/detection_survival_recall015/
-results/benchmark/evaluations/
-results/benchmark/ground_truth/
-results/benchmark/raw_evaluations/
-results/benchmark/raw_runs/
-results/benchmark/runs/
-results/benchmark/tracker_tuning/
-results/benchmark/tracker_tuning_evaluations/
 
 # Large/generated tracking artifacts
-results/tracking/**/*.mp4
-results/tracking/**/bytetrack_predictions.csv
-results/tracking/**/ground_truth_tracks.csv
-results/tracking/**/tracking_eval_matches.csv
 
 # Additional local V1 diagnostics
 results/benchmark/detector_only_class_predictions.csv
@@ -94,3 +78,20 @@ results/v2/*
 
 # Phase 4 isolated dependency target
 .deps-phase4/
+
+# Public-release safety: bulk local media and credentials
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.npz
+*.npy
+*.ckpt
+*.onnx
+*.safetensors
+.env
+*.pem
+*.key
+private/
+local_archive/
+!docs/phases/**/Technical_Report.pdf

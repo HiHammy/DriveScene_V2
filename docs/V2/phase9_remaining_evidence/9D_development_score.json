@@ -1,0 +1,88 @@
+{
+  "status": "PASS_EXECUTION",
+  "scope": "CARLA box and rendered depth support proxies, not official MOT benchmark; raw identical cached 9C detections, Phase4 detector settings may differ. Holdout previously accessed by 9C, no tuning. Memory hypotheses not current observations, unsupported not false.",
+  "episodes": 40,
+  "frames": 1600,
+  "variants": {
+    "classical_raw": {
+      "gt": 1399,
+      "pred": 2430,
+      "tp": 1196,
+      "fp": 1234,
+      "fn": 203,
+      "ignored_predictions": 0,
+      "id_switches": 2,
+      "fragments": 37,
+      "idtp": 1187,
+      "idfp": 1243,
+      "idfn": 212,
+      "idf1": 0.6200052232958997,
+      "mota": -0.028591851322373074,
+      "persistence": {
+        "eligible_miss": 90,
+        "projected_noneligible": 13,
+        "unsupported": 141
+      }
+    },
+    "ds_track_a": {
+      "gt": 1399,
+      "pred": 2439,
+      "tp": 1204,
+      "fp": 1235,
+      "fn": 195,
+      "ignored_predictions": 0,
+      "id_switches": 2,
+      "fragments": 37,
+      "idtp": 1195,
+      "idfp": 1244,
+      "idfn": 204,
+      "idf1": 0.6227201667535175,
+      "mota": -0.02358827734095792,
+      "persistence": {
+        "eligible_miss": 83,
+        "projected_noneligible": 15,
+        "unsupported": 143
+      }
+    },
+    "appearance_no_gmc": {
+      "gt": 1399,
+      "pred": 2439,
+      "tp": 1204,
+      "fp": 1235,
+      "fn": 195,
+      "ignored_predictions": 0,
+      "id_switches": 2,
+      "fragments": 37,
+      "idtp": 1195,
+      "idfp": 1244,
+      "idfn": 204,
+      "idf1": 0.6227201667535175,
+      "mota": -0.02358827734095792,
+      "persistence": {
+        "eligible_miss": 83,
+        "projected_noneligible": 15,
+        "unsupported": 143
+      }
+    },
+    "hybrid_raw": {
+      "gt": 1399,
+      "pred": 2443,
+      "tp": 1204,
+      "fp": 1239,
+      "fn": 195,
+      "ignored_predictions": 0,
+      "id_switches": 2,
+      "fragments": 37,
+      "idtp": 1195,
+      "idfp": 1248,
+      "idfn": 204,
+      "idf1": 0.6220718375845914,
+      "mota": -0.026447462473195182,
+      "persistence": {
+        "eligible_miss": 82,
+        "projected_noneligible": 15,
+        "unsupported": 147
+      }
+    }
+  }
+}

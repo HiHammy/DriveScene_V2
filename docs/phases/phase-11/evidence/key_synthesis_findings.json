@@ -1,0 +1,18 @@
+{
+  "D2_proxy_minus_reference_loo_min_pp": 35.67171744136795,
+  "D2_proxy_minus_reference_loo_max_pp": 39.02106996420659,
+  "D2_gap_exploratory_7_log_bootstrap_interval_pp": [
+    32.23694296414205,
+    41.19041287390832
+  ],
+  "metric_robust_gate_minus_lstm_loo_min_m": 1.0335437802908374,
+  "metric_robust_gate_minus_lstm_loo_max_m": 1.5336579943355322,
+  "Tesla_coordinate_minus_raw_loo_min_px": 2.7873821226870152,
+  "Tesla_coordinate_minus_raw_loo_max_px": 3.1734438990326868,
+  "Tesla_candidate_worse_clip_count": 54,
+  "adaptive_pooled_loss_pp": 2.273527897460911,
+  "adaptive_equal_eligible_clip_loss_pp": 2.073407480372785,
+  "cadence_zero_reference_clips": 1,
+  "adaptive_clip_loss_over_2pp": 31,
+  "scope": "Retrospective leave-one-log/clip diagnostics, not independent generalization or promotion. One zero-reference clip processed, excluded from equal-clip rates."
+}

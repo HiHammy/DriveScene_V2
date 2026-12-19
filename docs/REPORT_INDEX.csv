@@ -1,0 +1,12 @@
+﻿phase,pages,public_pdf,public_sha256,public_bytes,masked_image_pages,source_path_lines_redacted,public_pdf_opened
+1,31,docs/phases/phase-01/Technical_Report.pdf,5f2e571c1e2f523748d883527cbf8a3c67e25da5df20680a21682f4229974b01,5702902,0,0,True
+2,45,docs/phases/phase-02/Technical_Report.pdf,a1235c61e7ef4ce0ab1228ad49208c37f277b30dd79f63592103b33bf86d9740,12557546,0,0,True
+3,29,docs/phases/phase-03/Technical_Report.pdf,affbdf059c36b8bd64026ced51e160acda77f35a3d3ce74960d089e8209cbbcb,5689641,0,0,True
+4,96,docs/phases/phase-04/Technical_Report.pdf,ae2ffb92594eaf94b32e9223c42413df4ab64b70c51fb448cae86339fe3c9277,30068531,0,0,True
+5,87,docs/phases/phase-05/Technical_Report.pdf,a40194479888246ed467720c272a4787155dc5e519065ca4425e5af7897b02a2,24147907,0,0,True
+6,116,docs/phases/phase-06/Technical_Report.pdf,67b97954c5e75e551b933a0575e9490880471196365db11ea0ef1c67b27944a1,31537762,0,0,True
+7,81,docs/phases/phase-07/Technical_Report.pdf,6cb9a67a0ab03dacb8af51920fa3a94a71f5f78edaa0ade833f2f6ecd706e475,28872972,0,0,True
+8,68,docs/phases/phase-08/Technical_Report.pdf,36a2ba5e950a2cbac26d28d37525adc74ffbb67805fb4c09ffbc20082f0f5dc7,30913125,0,0,True
+9,140,docs/phases/phase-09/Technical_Report.pdf,71840edd698464cf01c976b4cb0ea74767b490eb82ff030646b03d6959014272,57752560,0,1,True
+10,228,docs/phases/phase-10/Technical_Report.pdf,db5a8d4c16f466827b4f0c5f51165b5d05422ea1797a6528419d4c9399364d5d,8473703,123,3,True
+11,142,docs/phases/phase-11/Technical_Report.pdf,dca3d6a0449f27b014a98853e0a3944a005b6072be71ce79453844cc6ca9bb64,42824513,11,0,True

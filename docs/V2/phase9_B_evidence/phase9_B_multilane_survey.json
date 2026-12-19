@@ -1,0 +1,150 @@
+{
+  "Town04_Opt": {
+    "straight_routes": 8,
+    "adjacent_routes": 12,
+    "candidates": [
+      {
+        "route": [
+          40,
+          0,
+          -4
+        ],
+        "length": 237,
+        "side": "left",
+        "neighbor_offset_m": -3.5000002712945038,
+        "neighbor_id": -3
+      },
+      {
+        "route": [
+          40,
+          0,
+          -3
+        ],
+        "length": 237,
+        "side": "left",
+        "neighbor_offset_m": -3.5000002617122936,
+        "neighbor_id": -2
+      },
+      {
+        "route": [
+          40,
+          0,
+          -3
+        ],
+        "length": 237,
+        "side": "right",
+        "neighbor_offset_m": 3.5000002712945038,
+        "neighbor_id": -4
+      },
+      {
+        "route": [
+          40,
+          0,
+          -2
+        ],
+        "length": 237,
+        "side": "left",
+        "neighbor_offset_m": -3.5000002672705626,
+        "neighbor_id": -1
+      },
+      {
+        "route": [
+          40,
+          0,
+          -2
+        ],
+        "length": 237,
+        "side": "right",
+        "neighbor_offset_m": 3.5000002617122936,
+        "neighbor_id": -3
+      },
+      {
+        "route": [
+          40,
+          0,
+          -1
+        ],
+        "length": 237,
+        "side": "right",
+        "neighbor_offset_m": 3.5000002672705626,
+        "neighbor_id": -2
+      },
+      {
+        "route": [
+          40,
+          0,
+          3
+        ],
+        "length": 237,
+        "side": "right",
+        "neighbor_offset_m": 3.5000002632466645,
+        "neighbor_id": 4
+      },
+      {
+        "route": [
+          40,
+          0,
+          4
+        ],
+        "length": 237,
+        "side": "left",
+        "neighbor_offset_m": -3.5000002632466645,
+        "neighbor_id": 3
+      },
+      {
+        "route": [
+          40,
+          0,
+          4
+        ],
+        "length": 237,
+        "side": "right",
+        "neighbor_offset_m": 3.4999993603877577,
+        "neighbor_id": 5
+      },
+      {
+        "route": [
+          40,
+          0,
+          5
+        ],
+        "length": 237,
+        "side": "left",
+        "neighbor_offset_m": -3.4999993603877577,
+        "neighbor_id": 4
+      },
+      {
+        "route": [
+          40,
+          0,
+          5
+        ],
+        "length": 237,
+        "side": "right",
+        "neighbor_offset_m": 3.500000279266504,
+        "neighbor_id": 6
+      },
+      {
+        "route": [
+          40,
+          0,
+          6
+        ],
+        "length": 237,
+        "side": "left",
+        "neighbor_offset_m": -3.500000279266504,
+        "neighbor_id": 5
+      }
+    ]
+  },
+  "Town05_Opt": {
+    "straight_routes": 0,
+    "adjacent_routes": 0,
+    "candidates": []
+  },
+  "Town03_Opt": {
+    "straight_routes": 0,
+    "adjacent_routes": 0,
+    "candidates": []
+  }
+}

@@ -1,0 +1,69 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,01 / OVERVIEW | Uncertainty propagation and predicted path | conflicts,False
+2,01 / OVERVIEW | Twelve-phase research roadmap | Phase 0 was the V1 freeze. The twelve V2 research phases build from semantic perception to metric,False
+3,01 / OVERVIEW | Why this architecture was chosen | The expanded Phase 6 HGB velocity and Phase 7 constant-velocity forecast were the,False
+4,"01 / OVERVIEW | Reading map and research disposition | The guide proceeds from provenance (8A), current-state calibration (8B), horizon-dependent",False
+5,"02 / 8A — DATA AND CAUSALITY | Frozen source interface and eligibility | 19 source hashes were verified at the initial checkpoint. Metric actor observations, valid",False
+6,02 / 8A — DATA AND CAUSALITY | Recording-log allocation and exposure | The 194-scene training archive is divided into eight fit logs and four calibration logs. Four previously,False
+7,02 / 8A — DATA AND CAUSALITY | Supported windows versus raw observations | One actor can contribute multiple overlapping windows. A complete six-query window still requires,False
+8,"02 / 8A — DATA AND CAUSALITY | Input contract and reference limitations | No perception, trajectory, or velocity model was re-fit. Earlier Phase 7 confirmation and test",False
+9,03 / 8B — CURRENT STATE | Current actor state and signed errors | The measured estimate is a two-dimensional metric ground-plane position. Define signed residuals,False
+10,"03 / 8B — CURRENT STATE | Ego-aligned residual coordinates | The rotation Q maps local ego-aligned vectors into world coordinates, and its transpose maps",False
+11,03 / 8B — CURRENT STATE | Fixed empirical uncertainty radius | A pooled residual distribution supplies an empirical radial quantile. A nominal 90% region is,False
+12,03 / 8B — CURRENT STATE | Feature-conditioned scale and shrinkage | Group scale is the median residual magnitude shrunk toward the global scale using 100,False
+13,03 / 8B — CURRENT STATE | Measured current-position reliability | The reliability curve compares observed coverage with nominal probability. It concerns,False
+14,03 / 8B — CURRENT STATE | Position radius and efficiency | Conditioning reduces mean region radius at the cost of some pooled coverage. The raw upstream,False
+15,"03 / 8B — CURRENT STATE | Measured velocity reliability | On development, 90% fixed velocity coverage is 89.92% at 4.635 m/s; conditional coverage is",False
+16,"03 / 8B — CURRENT STATE | Uncertainty proxy during missing observations | Trace is the sum of the two position covariance diagonal terms, in square meters. A growing proxy",False
+17,"03 / 8B — CURRENT STATE | Paired observed-to-memory covariance proxy | Same-track comparisons yield median trace increases of 4, 8, 12 and 16 square meters over",False
+18,04 / 8C — FUTURE UNCERTAINTY | Constant-velocity forecasting and state error | The preferred frozen CV-HGB forecast extrapolates the measured anchor with world-coordinate,False
+19,04 / 8C — FUTURE UNCERTAINTY | Uncentered second moment versus covariance | The 4 by 4 second moment regularized with a small diagonal term incorporates systematic mean,False
+20,"04 / 8C — FUTURE UNCERTAINTY | Constant-motion error propagation | In an ideal constant-relative-state-error model, initial position error and accumulated velocity error",False
+21,04 / 8C — FUTURE UNCERTAINTY | Covariance cross terms and block structure | The 4 by 4 moment contains two position dimensions and two velocity dimensions. The off-diagonal,False
+22,"04 / 8C — FUTURE UNCERTAINTY | Elliptical normalized error and joint calibration | At each future query, use the square root of the quadratic form with inverse propagated second",False
+23,"04 / 8C — FUTURE UNCERTAINTY | Shape matrix, ellipse and area | The positive definite shape matrix scales the propagated moment using the fitted horizon scale and",False
+24,04 / 8C — FUTURE UNCERTAINTY | Pointwise versus simultaneous coverage | Pointwise calibration targets each query separately. A window is jointly covered only when every,False
+25,"04 / 8C — FUTURE UNCERTAINTY | Measured coverage as horizon increases | At nominal 3 s, 90% pointwise circles/ellipses cover 91.20%/90.99%, but all-six coverage of those",False
+26,"05 / 8D — RELATIVE GEOMETRY AND TTC | Relative position, relative velocity and motion | Relative position is actor minus ego, and relative velocity is actor velocity minus ego velocity in a",False
+27,05 / 8D — RELATIVE GEOMETRY AND TTC | Radial closing speed and radial TTC | Project relative velocity onto the line joining ego and actor. Radial closing is positive only when,False
+28,"05 / 8D — RELATIVE GEOMETRY AND TTC | Illustrative radial closing calculation | For a 20 m separation, 2 m assumed combined radius and 5 m/s radial closing, the radial estimate is",False
+29,"05 / 8D — RELATIVE GEOMETRY AND TTC | Exact constant-relative-velocity disk entry | To enter an assumed disk, the squared Euclidean distance of the relative trajectory equals the",False
+30,05 / 8D — RELATIVE GEOMETRY AND TTC | Quadratic solution and numerical stability | Solve the quadratic using the first entry root. The alternative root expression avoids subtractive,False
+31,"05 / 8D — RELATIVE GEOMETRY AND TTC | Radial and exact disk geometry | The radial estimate treats local approach as if the direction stayed aligned, while disk entry",False
+32,"05 / 8D — RELATIVE GEOMETRY AND TTC | Development TTC proxy counts | 1,727 development rows have reference velocity support. There are only three reference disk-entry",False
+33,"06 / 8E — EGO CORRIDOR | Causal ego projection and synchronized proximity | Past ego pose differences estimate ego velocity, then constant-velocity projection supplies ego",False
+34,"06 / 8E — EGO CORRIDOR | Potential intersection: circular and outer bounds | For a circular region, potential intersection occurs when center distance is no larger than combined",False
+35,06 / 8E — EGO CORRIDOR | Exact distance to an ellipse | The relevant geometry is minimum distance from the projected ego center (relative to ellipse,False
+36,"06 / 8E — EGO CORRIDOR | Closest point and scalar root solve | Transform the relative ego center into the ellipse's eigenvector coordinates, with semi-axes a_j. For",False
+37,"06 / 8E — EGO CORRIDOR | Sufficient containment and decision status | If center separation plus maximum semi-axis lies inside the assumed radius, every point in the",False
+38,"06 / 8E — EGO CORRIDOR | Development corridor proxy results | There is only one positive supported development window out of 1,398. Nominal predicts three",False
+39,"06 / 8E — EGO CORRIDOR | Measured bird's-eye-view example windows | Measured selected frozen development cases compare actor and projected ego futures, with",False
+40,"07 / 8F — DEVELOPMENT ABLATIONS | Conditioned propagated second moment | Instead of one fixed residual moment, group-specific sums shrink toward the global moment with",False
+41,"07 / 8F — DEVELOPMENT ABLATIONS | Development selection and frozen gates | Five methods were compared at 90% nominal joint coverage on the same 1,398 supported",False
+42,07 / 8F — DEVELOPMENT ABLATIONS | Relative area and measured reduction | The gain is one minus the ratio of mean conditioned area to fixed propagated ellipse area. On,False
+43,"07 / 8F — DEVELOPMENT ABLATIONS | Development exact versus outer geometry | Exact region geometry reduces outer-disk false flags for the selected ellipse from 1,033 to 839",False
+44,"07 / 8F — DEVELOPMENT ABLATIONS | Assumed footprint sensitivity | A disk radius of 1, 2, 3 or 4 m changes the positive proxy set and resulting false/missed conflict",False
+45,07 / 8F — DEVELOPMENT ABLATIONS | Recording-log heterogeneity | Selected conditional ellipse development worst supported subgroup coverage is 88.89%; minimum,False
+46,"07 / 8F — DEVELOPMENT ABLATIONS | Independent confirmation blocker | The 8F protocol was committed before 8G, with the frozen uncertainty candidate and",False
+47,"08 / 8G — FROZEN TRANSFER | All 113 transfer scenes processed | 14 logs, 4,538 CAM_FRONT keyframes, 15,307 velocity histories and 12,937 complete six-query",False
+48,08 / 8G — FROZEN TRANSFER | Transfer current-state uncertainty | The frozen current-position and velocity radius models are evaluated without re-fit. Position,False
+49,08 / 8G — FROZEN TRANSFER | Transfer joint trajectory coverage and area | The selected propagated conditional ellipse attains 93.03% joint coverage and mean region area,False
+50,"08 / 8G — FROZEN TRANSFER | Transfer area reduction and numerical gates | The mean area ratio is 0.8170 (18.30% reduction from fixed propagated ellipse). Aggregate,",False
+51,"08 / 8G — FROZEN TRANSFER | Transfer log-cluster coverage | The worst supported subgroup joint coverage is 87.38%, above the frozen 80% gate. Recording-log",False
+52,"08 / 8G — FROZEN TRANSFER | Transfer relative TTC results | For 9,605 velocity-supported rows, 22 reference disk-entry proxy positives come from 12 unique",False
+53,"08 / 8G — FROZEN TRANSFER | Precision, recall and decision metrics | True and false positives are defined only with respect to the frozen proxy reference, not physical",False
+54,"08 / 8G — FROZEN TRANSFER | Transfer time-matched conflict confusion | There are 20 positive proxy windows, representing 11 distinct scene/actor pairs across eight logs.",False
+55,"08 / 8G — FROZEN TRANSFER | Exact regions reduce false flags, not enough | Exact selected overlap reduces outer false positives by 24.49%. Still, 4,413 of 7,872",False
+56,"09 / 8H — REAL CAMERA EVIDENCE | Four real-world camera cases | Four selected transfer windows provide interpretable examples, not a random or",False
+57,"09 / 8H — REAL CAMERA EVIDENCE | Case 1: bus — actual camera and overlay | Scene-0221, frame 23, track 3. Cyan marks the selected currently observed target; gray boxes",False
+58,"09 / 8H — REAL CAMERA EVIDENCE | Case 1: nominal proxy true positive | The nominal minimum synchronized center separation is 0.86 m, below the 2 m assumed disk",False
+59,"09 / 8H — REAL CAMERA EVIDENCE | Case 2: motorcyclist — actual camera and overlay | Scene-0928, frame 28, track 33. The selected motorcyclist is highlighted in cyan on the camera",False
+60,"09 / 8H — REAL CAMERA EVIDENCE | Case 2: nominal miss, potential region positive | Nominal minimum separation is 4.11 m, so the nominal disk proxy is negative. Exact region distance",False
+61,"09 / 8H — REAL CAMERA EVIDENCE | Case 3: nighttime — actual camera and overlay | Scene-1073, frame 17, track 1. Actual nighttime imagery contains substantial noise and bright",False
+62,"09 / 8H — REAL CAMERA EVIDENCE | Case 3: potential-only false flag | Nominal minimum separation is 9.53 m, yet region distance is zero. Mean area is 225.63 m² and the",False
+63,"09 / 8H — REAL CAMERA EVIDENCE | Case 4: clear scenario — actual camera and overlay | Scene-0969, frame 10, track 14. Original image and observed-object overlay display the selected",False
+64,09 / 8H — REAL CAMERA EVIDENCE | Case 4: clear within the tested envelope | Nominal minimum separation 35.57 m and minimum region distance 11.65 m exceed the assumed,False
+65,09 / 8H — REAL CAMERA EVIDENCE | Video provenance and reproducible media | Four raw and four corresponding annotated MP4 files reproduce 159 actual original camera,False
+66,"10 / CLOSEOUT | Numerical provenance and retained evidence | The 8A–8G outputs preserve raw CSV/NPZ, parameters, feature/history contracts, source",False
+67,10 / CLOSEOUT | Research disposition and limitations | The conditional propagated ellipse is the selected research uncertainty method. It passes,False
+68,"10 / CLOSEOUT | Phase 9 handoff and future study | Phase 9 should test actual, synchronized actor and ego footprint motion in CARLA using",False

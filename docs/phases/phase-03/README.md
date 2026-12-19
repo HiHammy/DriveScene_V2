@@ -1,0 +1,19 @@
+# Phase 03 — Occupancy evidence
+
+**Research question:** Represent observed FREE, OCCUPIED and UNKNOWN space without declaring unsupported cells free.
+
+**What we tried:** Point versus surface evidence, ego-aligned temporal carry, sparse reference checks.
+
+**Decision:** Retain the surface representation as provisional research; track false FREE and false OCC.
+
+**Headline result:** Phase 11 AB02 records an increased supported occupied recall for the surface representation, with a false-occupied trade-off.
+
+**What this does not prove:** Sparse reference support cannot certify dense traversability or collision risk.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 29 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.

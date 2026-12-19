@@ -1,0 +1,117 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,"01 / OVERVIEW | Metric motion and velocity estimation | recognize road surfaces, estimate metric depth, form bird’s-eye-view (BEV) spatial evidence,",False
+2,01 / OVERVIEW | The DriveScene research roadmap | F01 | Conceptual illustration: DriveScene progression.,False
+3,01 / OVERVIEW | Complete twelve-phase roadmap | T01 | Reviewed table: DriveScene V2 roadmap.,False
+4,01 / OVERVIEW | Upstream interfaces and limitations | Stage,False
+5,02 / MOTION FOUNDATIONS | Apparent motion versus world motion | F02 | Conceptual illustration: Ego motion and stationary actor.,False
+6,"02 / MOTION FOUNDATIONS | Interactive illustration: closing | F03 | Conceptual illustration: Interactive motion illustration. ego=10, actor=4",False
+7,"02 / MOTION FOUNDATIONS | Interactive illustration: receding and stopped | X03_away | Conceptual illustration: Interactive motion illustration. ego=4, actor=10",False
+8,02 / MOTION FOUNDATIONS | Backprojecting the camera observation | F04 | Conceptual illustration: Backprojection.,False
+9,"02 / MOTION FOUNDATIONS | Camera, ego and world coordinates | F05 | Conceptual illustration: Coordinate frames.",False
+10,02 / MOTION FOUNDATIONS | Finite differences amplify position noise | E04 | Equation: Finite difference.,False
+11,02 / MOTION FOUNDATIONS | Illustrative position and velocity noise | F06A | Conceptual illustration: Illustrative noisy position.,False
+12,02 / MOTION FOUNDATIONS | Relative motion and closing rate | F07 | Conceptual illustration: Relative vector geometry.,False
+13,03 / EXPERIMENT DESIGN | Frozen dataset allocation | F08 | Measured result: Data allocation. Numerical source: plot_sources/F08.csv.,False
+14,03 / EXPERIMENT DESIGN | Annotation-derived velocity reference | F09 | Conceptual illustration: Reference construction.,False
+15,"03 / EXPERIMENT DESIGN | Causality, eligibility and error definitions | A current observed row with a valid raw surface point is eligible to update the estimator. Missing",False
+16,"04 / CLASSICAL ESTIMATION | Stationary, finite difference and EMA | E11 | Equation: Stationary baseline.",False
+17,04 / CLASSICAL ESTIMATION | Weighted least-squares regression | F10 | Conceptual illustration: Weighted regression concept.,False
+18,04 / CLASSICAL ESTIMATION | Constant-velocity Kalman state | E15 | Equation: Kalman state.,False
+19,04 / CLASSICAL ESTIMATION | Kalman prediction and process uncertainty | E18 | Equation: State prediction.,False
+20,04 / CLASSICAL ESTIMATION | Kalman correction and covariance | E21 | Equation: Kalman gain.,False
+21,04 / CLASSICAL ESTIMATION | Complete Kalman estimation pipeline | F11 | Conceptual illustration: Constant-velocity Kalman pipeline.,False
+22,04 / CLASSICAL ESTIMATION | Train-only pilot results | F12 | Measured result: 80-frame pilot. Numerical source: plot_sources/F12.csv.,False
+23,04 / CLASSICAL ESTIMATION | Full training baseline results | F13 | Measured result: Full training classical comparison. Numerical source: plot_sources/F13.csv.,False
+24,04 / CLASSICAL ESTIMATION | Stationary versus moving failure | F14 | Measured result: Training speed subgroups. Numerical source: plot_sources/F14.csv.,False
+25,05 / ADAPTIVE ESTIMATION | Adaptive motion-gating architecture | F15 | Conceptual illustration: Adaptive motion gating.,False
+26,05 / ADAPTIVE ESTIMATION | Adaptive scaling policies | F16 | Conceptual illustration: Adaptive scaling.,False
+27,05 / ADAPTIVE ESTIMATION | Logistic motion score and hard/soft gates | E25 | Equation: Logistic score.,False
+28,05 / ADAPTIVE ESTIMATION | All adaptive training results | T04 | Reviewed table: All adaptive training configurations.,False
+29,05 / ADAPTIVE ESTIMATION | Adaptive operating points | F17 | Measured result: Representative adaptive training points. Numerical source: plot_sources/F17.csv.,False
+30,05 / ADAPTIVE ESTIMATION | Adaptive development failure | F18 | Measured result: Adaptive development results. Numerical source: plot_sources/F18.csv.,False
+31,06 / MISSING OBSERVATIONS | Motion through temporary observation loss | F19 | Conceptual illustration: Missing actor propagation.,False
+32,06 / MISSING OBSERVATIONS | Three candidate propagation policies | E28 | Equation: Stationary gap.,False
+33,06 / MISSING OBSERVATIONS | Development and held-out propagation | F20 | Measured result: Gap propagation error. Numerical source: plot_sources/F20.csv.,False
+34,06 / MISSING OBSERVATIONS | Natural versus induced observation gaps | F21 | Measured result: Natural vs artificial gaps. Numerical source: plot_sources/F21.csv.,False
+35,07 / LEARNED GEOMETRY | Direct velocity regression | F22 | Conceptual illustration: Image geometry evidence.,False
+36,07 / LEARNED GEOMETRY | Pinhole scaling as a motion cue | E31 | Equation: Pinhole height.,False
+37,07 / LEARNED GEOMETRY | Ego-compensated bearing residual | E34 | Equation: Bearing residual.,False
+38,07 / LEARNED GEOMETRY | The 46-dimensional feature vector | F23 | Conceptual illustration: Feature allocation.,False
+39,07 / LEARNED GEOMETRY | Local versus global velocity targets | E35 | Equation: Local velocity.,False
+40,07 / LEARNED GEOMETRY | Exact feature schema and inference contract | Family,False
+41,08 / MODEL ARCHITECTURES | Linear and tree ensemble baselines | F24A | Conceptual illustration: Ridge.,False
+42,08 / MODEL ARCHITECTURES | Boosting and neural network baselines | F24C | Conceptual illustration: Gradient boosting.,False
+43,08 / MODEL ARCHITECTURES | Selected histogram gradient boosting | E39 | Equation: Boosting additive model.,False
+44,08 / MODEL ARCHITECTURES | Model configuration and limitations | T07 | Reviewed table: Evaluated models.,False
+45,09 / TRAINING AND SELECTION | Recording-log cross-validation | F26 | Conceptual illustration: Grouped cross-validation.,False
+46,09 / TRAINING AND SELECTION | Training out-of-fold comparison | F27 | Measured result: Direct regression training OOF. Numerical source: plot_sources/F27.csv.,False
+47,09 / TRAINING AND SELECTION | Training subgroup trade-offs | F28 | Measured result: Training motion subgroup trade-offs. Numerical source: plot_sources/F28.csv.,False
+48,09 / TRAINING AND SELECTION | Exploratory development comparison | F29 | Measured result: Direct regression development. Numerical source: plot_sources/F29.csv.,False
+49,10 / HELD-OUT RESULTS | Sealed test cache and provenance | F30 | Summary visual: Held-out cache inventory.,False
+50,10 / HELD-OUT RESULTS | Which observations enter the comparison? | F31 | Measured result: Evaluation population. Numerical source: plot_sources/F31.csv.,False
+51,10 / HELD-OUT RESULTS | Final held-out estimator comparison | F32 | Measured result: Final held-out comparison. Numerical source: plot_sources/F32.csv.,False
+52,10 / HELD-OUT RESULTS | Vector error versus speed error | E41 | Equation: Velocity vector MAE.,False
+53,10 / HELD-OUT RESULTS | Motion composition and subgroup results | F33 | Measured result: Motion composition. Numerical source: plot_sources/F33.csv.,False
+54,10 / HELD-OUT RESULTS | Predeclared acceptance criteria | T09 | Reviewed table: Frozen promotion gates.,False
+55,10 / HELD-OUT RESULTS | Paired log-cluster uncertainty | F35 | Measured result: Paired cluster bootstrap. Numerical source: plot_sources/F35.csv.,False
+56,10 / HELD-OUT RESULTS | Recording-log variability | F36 | Measured result: Per-log improvement. Numerical source: plot_sources/F36.csv.,False
+57,11 / FAILURE ANALYSIS | Range-dependent motion reliability | F37 | Measured result: Range subgroups. Numerical source: plot_sources/F37.csv.,False
+58,11 / FAILURE ANALYSIS | Actor class limitations | F38 | Measured result: Class subgroups. Numerical source: plot_sources/F38.csv.,False
+59,11 / FAILURE ANALYSIS | Reference continuity and association errors | F39 | Measured result: Prior reference continuity. Numerical source: plot_sources/F39.csv.,False
+60,12 / ACTUAL CAMERA EVIDENCE | Measured scene selection | F40 | Measured result: Representative scene error. Numerical source: plot_sources/F40.csv.,False
+61,12 / ACTUAL CAMERA EVIDENCE | Lower error scene: scene-0376 | X13_1 | Summary visual: Representative lower error scene.,False
+62,12 / ACTUAL CAMERA EVIDENCE | Lower error | scene-0376 frame 06 | CAM_scene-0376_6_A | Original nuScenes photo: scene-0376 frame 6 raw. Byte-identical original dataset,False
+63,12 / ACTUAL CAMERA EVIDENCE | Lower error | scene-0376 frame 21 | F41A | Original nuScenes photo: scene-0376 frame 21 raw. Byte-identical original dataset photograph; source hash,False
+64,12 / ACTUAL CAMERA EVIDENCE | Lower error | scene-0376 frame 40 | CAM_scene-0376_40_A | Original nuScenes photo: scene-0376 frame 40 raw. Byte-identical original dataset,False
+65,12 / ACTUAL CAMERA EVIDENCE | Middle error scene: scene-1045 | X13_2 | Summary visual: Representative middle error scene.,False
+66,12 / ACTUAL CAMERA EVIDENCE | Middle error | scene-1045 frame 01 | CAM_scene-1045_1_A | Original nuScenes photo: scene-1045 frame 1 raw. Byte-identical original dataset,False
+67,12 / ACTUAL CAMERA EVIDENCE | Middle error | scene-1045 frame 21 | F42A | Original nuScenes photo: scene-1045 frame 21 raw. Byte-identical original dataset photograph; source hash,False
+68,12 / ACTUAL CAMERA EVIDENCE | Middle error | scene-1045 frame 40 | CAM_scene-1045_40_A | Original nuScenes photo: scene-1045 frame 40 raw. Byte-identical original dataset,False
+69,12 / ACTUAL CAMERA EVIDENCE | Higher error scene: scene-0377 | X13_3 | Summary visual: Representative higher error scene.,False
+70,12 / ACTUAL CAMERA EVIDENCE | Higher error | scene-0377 frame 10 | CAM_scene-0377_10_A | Original nuScenes photo: scene-0377 frame 10 raw. Byte-identical original dataset,False
+71,12 / ACTUAL CAMERA EVIDENCE | Higher error | scene-0377 frame 23 | F43A | Original nuScenes photo: scene-0377 frame 23 raw. Byte-identical original dataset photograph; source hash,False
+72,12 / ACTUAL CAMERA EVIDENCE | Higher error | scene-0377 frame 36 | CAM_scene-0377_36_A | Original nuScenes photo: scene-0377 frame 36 raw. Byte-identical original dataset,False
+73,12 / ACTUAL CAMERA EVIDENCE | Measured distant-actor vector failure | F44 | Measured result: Measured vector failure. Numerical source: plot_sources/F44.csv.,False
+74,"12 / ACTUAL CAMERA EVIDENCE | Real photographs, overlays and videos | X14 | Summary visual: Actual camera evidence.",False
+75,13 / CONCLUSIONS | Final research architecture | F45 | Conceptual illustration: Final selected Phase 6 architecture.,False
+76,13 / CONCLUSIONS | Research disposition and limits | T13 | Reviewed table: Final engineering disposition.,False
+77,13 / CONCLUSIONS | Independent saved-output audit | F46 | Summary visual: Saved-output audit.,False
+78,13 / CONCLUSIONS | Technical defense and self-test | 1. Derive the camera backprojection and camera-to-global transforms. Explain optical-axis,False
+79,13 / CONCLUSIONS | Evidence archive and reproduction | Folder under results/v2,False
+80,"13 / CONCLUSIONS | Code, frozen configuration and handoff | Primary scripts: phase6_motion_pilot.py, phase6_motion_development.py,",False
+81,13 / CONCLUSIONS | Review and preservation checkpoint | X15 | Summary visual: Review checkpoint.,False
+82,14 / ASSET INDEX | Visual inclusion index 1 | Asset ID,False
+83,14 / ASSET INDEX | Visual inclusion index 2 | Asset ID,False
+84,14 / ASSET INDEX | Visual inclusion index 3 | Asset ID,False
+85,14 / ASSET INDEX | Visual inclusion index 4 | Asset ID,False
+86,14 / ASSET INDEX | Visual inclusion index 5 | Asset ID,False
+87,14 / ASSET INDEX | Visual inclusion index 6 | Asset ID,False
+88,14 / ASSET INDEX | Visual inclusion index 7 | Asset ID,False
+89,14 / ASSET INDEX | Visual inclusion index 8 | Asset ID,False
+90,A6  /  EXPERIMENT DESIGN | Why Phase 6 was reopened | The original 89-page guide is preserved as the historical small-data experiment. A6 tests,False
+91,"A6  /  EXPERIMENT DESIGN | Expanded dataset and partitions | Training: 194 scenes, 7,818 keyframes, 12 logs. Development: 19 scenes, 768 keyframes, 4 logs.",False
+92,"A6  /  EXPERIMENT DESIGN | Observation eligibility and causality | Only genuine, current metric observations with sufficient causal history qualify as velocity",False
+93,"A6  /  MODEL AND VALIDATION | Controlled scaling protocol | Same original causal feature representation, target definition and HGB architecture. Fixed",False
+94,A6  /  MODEL AND VALIDATION | Velocity representation and training loss | The feature vector phi contains 46 causal values per eligible row. Two,False
+95,"A6  /  MODEL AND VALIDATION | Training subsets and development curve | Nested subsets contain 32, 64, 128 and 194 scenes. Development vector MAE improves from 1.940",False
+96,"A6  /  MODEL AND VALIDATION | Development learning curve | Both metrics decline as training data grow, under an unchanged development split and fixed",False
+97,"A6  /  MODEL AND VALIDATION | Grouped cross-validation | Full training uses 12 log-grouped out-of-fold fits: hold one recording log out, fit on the",False
+98,A6  /  MODEL AND VALIDATION | Grouped validation: conceptual folds 1 and 2 | Conceptual illustrations of the held-out recording log in a 12-fold procedure. The same,False
+99,A6  /  MODEL AND VALIDATION | Grouped validation: conceptual folds 3 and 4 | Conceptual illustrations of the held-out recording log in a 12-fold procedure. The same,False
+100,A6  /  MODEL AND VALIDATION | Grouped validation: conceptual folds 5 and 6 | Conceptual illustrations of the held-out recording log in a 12-fold procedure. The same,False
+101,A6  /  MODEL AND VALIDATION | Grouped validation: conceptual folds 7 and 8 | Conceptual illustrations of the held-out recording log in a 12-fold procedure. The same,False
+102,A6  /  MODEL AND VALIDATION | Grouped validation: conceptual folds 9 and 10 | Conceptual illustrations of the held-out recording log in a 12-fold procedure. The same,False
+103,A6  /  MODEL AND VALIDATION | Grouped validation: conceptual folds 11 and 12 | Conceptual illustrations of the held-out recording log in a 12-fold procedure. The same,False
+104,"A6  /  CONFIRMATION | Fresh confirmation: primary metrics | On the same 4,089 labeled confirmation rows, expanded HGB vector MAE is 1.075823 m/s versus",False
+105,"A6  /  CONFIRMATION | Stationary, slow and moving actors | The common cohort contains 2,768 stationary, 581 slow and 740 moving rows. Expanded HGB",False
+106,A6  /  FAILURE ANALYSIS | Range-dependent performance | Vector MAE improves over original HGB in all five measured ego-range bins. The 60+ m bin still,False
+107,"A6  /  FAILURE ANALYSIS | The tail remains important | The median vector error decreases from 0.445 to 0.220 m/s, but the 95th percentile remains",False
+108,"A6  /  CONFIRMATION | Results across recording logs | All seven confirmation recording logs improve in vector MAE, from about 12% to 34% relative",False
+109,"A6  /  CONFIRMATION | Paired uncertainty and acceptance | Paired bootstrap: sample the seven logs with replacement, retaining their rows and comparing",False
+110,A6  /  CONFIRMATION | Frozen acceptance criteria | All six predeclared point criteria pass on the fresh confirmation cohort. The moving-actor,False
+111,"A6  /  ACTUAL CAMERA EVIDENCE | Representative camera cases | Actual held-out images and local motion vectors illustrate improvement, near-parity and",False
+112,"A6  /  ACTUAL CAMERA EVIDENCE | Improved: scene-0366 / frame 20 | Track 1, measured range 29.56 m, five history observations. Vector error falls from 9.03 to",False
+113,"A6  /  ACTUAL CAMERA EVIDENCE | Nearly unchanged: scene-0454 / frame 24 | Track 33, measured range 15.98 m, four history observations. Error is 0.573 versus 0.572 m/s.",False
+114,"A6  /  ACTUAL CAMERA EVIDENCE | Regressed: scene-1108 / frame 39 | Track 24, measured range 17.21 m, three history observations. Error rises from 18.17 to 22.71",False
+115,A6  /  CONCLUSIONS | Research disposition and Phase 7 handoff | A6 supports the expanded HGB as a research candidate for continued integration. Original Phase,False
+116,"A6  /  EVIDENCE | Numerical provenance and reproduction | Independent saved-output audit: 1,090 source files verified, 1,723,056 forecast points",False

@@ -1,5 +1,0 @@
-Requirement,Required,Achieved,Result
-Pooled velocity improvement,>=5%,17.34%,Pass
-Closing improvement,>=5%,16.28%,Pass
-Moving actor vector MAE,<= 5.323 m/s,4.421 m/s,Pass
-Stationary actor vector MAE,<=1.25 m/s,0.542 m/s,Pass

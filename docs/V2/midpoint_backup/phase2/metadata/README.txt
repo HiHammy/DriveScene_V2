@@ -1,3 +1,0 @@
-All 52 numbered Phase 2 chat review figures as PNG and SVG, 19 separate equation cards, and original measured imagery copied byte-for-byte. Conceptual graphics are faithful static redraws, not pixel-identical chat exports. All three modes of figure 17 included. Figure 25 uses real calibration knots instead of a schematic. Plot source data and surviving raw numerical files copied, with verification report and derived formulas. No new training, inference or PDF. Full historical per-pixel holdout data remain an open gap.
-
-Phase 2 PDF complete: 45 pages, 86 visual assets, saved in 06_technical_study_guide. All pages independently rendered; mirrored PDF hashes match. Raw CSV/JSON/NPY/log files retained, historic holdout residual gap still open.

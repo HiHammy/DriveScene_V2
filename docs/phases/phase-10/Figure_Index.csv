@@ -1,0 +1,278 @@
+﻿figure_id,page,title,visual_withheld_on_public_page
+F001,10,Phase 10 roadmap — original to final closure,False
+F002,5,Perception to forecasting pipeline,False
+F003,85,Independent reference vs detector proxy,False
+F004,72,Causal coordinate restoration,False
+F005,64,Frozen model selection protocol,False
+F006,8,Validation and promotion gate,False
+F007,56,Detection cadence is not prediction cadence,False
+F008,87,Bounding-box intersection over union,False
+F009,32,ADE versus FDE,False
+F010,28,Kalman association and uncertainty gate,False
+F011,87,Projection ambiguity and calibration,False
+F012,26,Feature correspondence and RANSAC outliers,False
+F013,65,Robust motion estimation versus least squares,False
+F014,88,"Lucas–Kanade, ORB and SIFT comparison",True
+F015,88,World space versus image space prediction,True
+F016,12,Archive inventory by camera,False
+F017,89,Archived bytes by camera,False
+F018,43,Chronology groups and candidate clips,False
+F019,90,Pilot clips by illumination,False
+F020,14,Pilot sample frames by context,False
+F021,91,Pilot detector counts,False
+F022,91,Pilot GMC accepted fraction,False
+F023,92,Pilot predicted lane occupancy,False
+F024,92,Pilot lane warp agreement,False
+F025,93,Pilot motion step versus complete-chain acceptance,False
+F026,94,Figure 01 intake and sample,True
+F027,13,Figure 02 condition coverage,True
+F028,95,Figure 03 scene gallery,True
+F029,96,Figure 04 original gmc by clip,True
+F030,18,Figure 05 roadway gmc cadence,True
+F031,97,Figure 06 gmc high consensus accepted,True
+F032,98,Figure 07 gmc low consensus rejected,True
+F033,99,Figure 08 gmc all cadences rejected,True
+F034,100,Figure 09 gmc shorter cadence chain recovery,True
+F035,20,Figure 10 calibration sensitivity,True
+F036,22,Figure 11 relative depth examples,True
+F037,101,Figure 12 corrected depth correspondences,True
+F038,102,Figure 13 relative depth cadence,True
+F039,103,Figure 14 motion correspondence examples,True
+F040,104,Figure 15 matched motion gates,True
+F041,105,Figure 16 local track history,True
+F042,30,Figure 17 tracker common endpoint proxies,True
+F043,33,Figure 18 forecast actual frame examples,True
+F044,106,Figure 19 causal forecast agreement,True
+F045,35,Figure 20 controlled robustness,True
+F046,36,Figure 21 decoder alignment audit,True
+F047,41,Figure 22 component propagation,True
+F048,34,Figure 23 forecast eligibility,True
+F049,82,Figure 24 scientific boundary,True
+F050,15,Demo 01 lanes P10 006,True
+F051,107,Demo 02 lanes P10 014,True
+F052,107,Demo 03 lanes P10 018,True
+F053,108,Demo 04 lanes P10 S005,True
+F054,16,Demo 05 depth P10 007,True
+F055,108,Demo 06 depth P10 015,True
+F056,109,Demo 07 depth P10 018,True
+F057,109,Demo 08 depth P10 S005,True
+F058,110,Demo 09 forecast P10 007,True
+F059,110,Demo 10 forecast P10 014,True
+F060,111,Demo 11 forecast P10 018,True
+F061,111,Demo 12 forecast P10 S005,True
+F062,112,10G camera timebase deviation,False
+F063,113,10G ground-plane sensitivity to hypothetical geometry,False
+F064,113,10H background relative-depth raw temporal error,False
+F065,23,10H background relative-depth aligned temporal error,False
+F066,114,10H actor relative-depth raw temporal error,False
+F067,24,10H actor relative-depth aligned temporal error,False
+F068,114,10I essential motion sensitivity to hypothetical FOV,False
+F069,115,10J common endpoint track consistency,False
+F070,115,10J common endpoint coverage,False
+F071,116,10K causal forecasting eligibility,True
+F072,37,10L frame-index pixel mismatch audit,False
+F073,40,10N perturbation propagation to forecast eligibility,False
+F074,116,hypothetical ground sensitivity,True
+F075,117,relative temporal cadence,True
+F076,117,matched motion gates,True
+F077,118,common endpoint proxies,True
+F078,118,forecast agreement,True
+F079,119,detector retention,True
+F080,120,matched component propagation,True
+F081,120,detector to forecast propagation,True
+F082,121,Motion matching acceptance — 1 px RANSAC threshold,False
+F083,121,All-rate common-support residual — 1 px threshold,False
+F084,53,Motion matching acceptance — 2 px RANSAC threshold,False
+F085,54,All-rate common-support residual — 2 px threshold,False
+F086,122,Motion matching acceptance — 4 px RANSAC threshold,False
+F087,122,All-rate common-support residual — 4 px threshold,False
+F088,123,Low-rate usable holdout coverage,False
+F089,123,Low-rate common surviving support,False
+F090,124,Tracking proxy agreement — all 8hz frames,False
+F091,124,Matched center residual — all 8hz frames,False
+F092,125,Tracking proxy agreement — all arms measured,False
+F093,125,Matched center residual — all arms measured,False
+F094,57,Tracking proxy agreement — common sparse unobserved,False
+F095,126,Matched center residual — common sparse unobserved,True
+F096,50,Figure P10 motion parameter sweep,True
+F097,51,Figure P10 SIFT comparison,True
+F098,126,cadence acceptance residual,True
+F099,127,mixed cadence,True
+F100,128,Forecast FDE by horizon — D8_M0,False
+F101,128,Forecast ADE by horizon — D8_M0,False
+F102,129,Forecast FDE by horizon — D8_M8,False
+F103,129,Forecast ADE by horizon — D8_M8,False
+F104,130,Kalman sensitivity — identical 2-second anchors,False
+F105,58,Causal restoration — 1-second transform history,False
+F106,46,Expanded nuScenes metric forecast comparison,False
+F107,44,CARLA paired challenge effects — mae,False
+F108,130,CARLA paired challenge effects — free,False
+F109,131,CARLA paired challenge effects — occupied,False
+F110,45,CARLA paired challenge effects — false_free,False
+F111,131,Expanded Tesla forecast horizon — D8_M0,False
+F112,132,Expanded Tesla forecast horizon — D8_M8,True
+F113,48,Figure P10 matched forecast ablation,True
+F114,59,Figure P10 KF baseline regression audit,True
+F115,132,Figure P10 KF final diagnostic,True
+F116,60,Detector proxy versus annotation-backed recall,False
+F117,133,Detector proxy versus annotation precision,False
+F118,61,Shared misses against independent projected reference,False
+F119,134,Ground truth hit categories,False
+F120,135,Prediction agreement categories,False
+F121,62,Scene-level proxy optimism,False
+F122,136,Projected-reference identity consistency,False
+F123,137,Identity switches and fragments,False
+F124,38,Tesla independent label readiness,False
+F125,138,Reference diagnostic archived comparison,True
+F126,67,Metric forecasting ranking — 3-second displacement,False
+F127,139,Metric forecasting — 3-second average error,False
+F128,139,Displacement versus absolute position error,False
+F129,69,Motion-regime forecast error — stationary,False
+F130,140,Motion-regime forecast error — slow,False
+F131,70,Motion-regime forecast error — moving,False
+F132,140,Metric displacement FDE versus horizon,False
+F133,71,Metric forecasting tail errors,False
+F134,141,Paired robust gate versus old gate,False
+F135,68,Paired historical cluster-log bootstrap,False
+F136,74,Tesla causal coordinate forecast — final error,False
+F137,141,Tesla coordinate forecast — equal clip weight,False
+F138,142,Tesla coordinate forecast — tail error,False
+F139,143,Tesla coordinate forecast error distribution,True
+F140,75,Coordinate restoration versus simple robust control,False
+F141,73,Tesla causal forecast eligibility funnel,False
+F142,143,forecast reference comparison,True
+F143,144,coordinate robust comparison,True
+F144,145,Adaptive cadence detector measurement reduction,False
+F145,76,Adaptive cadence dense agreement,False
+F146,146,Adaptive cadence quality loss versus D8,False
+F147,147,Adaptive cadence matched center error,False
+F148,148,Adaptive cadence unmatched predictions,False
+F149,149,Measured mean perception latency,False
+F150,150,Measured tail latency,False
+F151,151,Measured scoped compute savings,False
+F152,152,Measured scoped sample throughput,False
+F153,79,Measured stage-by-stage latency profile,False
+F154,78,Quality versus measured savings — no candidate passes,False
+F155,80,Measured latency distribution,False
+F156,153,Clip-level agreement-loss distribution,True
+F157,153,Archived adaptive cadence comparison,True
+F158,154,P10_001 Perception + tracks representative frame,True
+F159,154,P10_001 Segmentation mask representative frame,True
+F160,155,P10_002 Perception + tracks representative frame,True
+F161,155,P10_002 Segmentation mask representative frame,True
+F162,156,P10_003 Perception + tracks representative frame,True
+F163,156,P10_003 Segmentation mask representative frame,True
+F164,157,P10_004 Perception + tracks representative frame,True
+F165,157,P10_004 Segmentation mask representative frame,True
+F166,158,P10_005 Perception + tracks representative frame,True
+F167,158,P10_005 Segmentation mask representative frame,True
+F168,159,P10_006 Perception + tracks representative frame,True
+F169,159,P10_006 Segmentation mask representative frame,True
+F170,160,P10_007 Perception + tracks representative frame,True
+F171,160,P10_007 Segmentation mask representative frame,True
+F172,161,P10_008 Perception + tracks representative frame,True
+F173,161,P10_008 Segmentation mask representative frame,True
+F174,162,P10_009 Perception + tracks representative frame,True
+F175,162,P10_009 Segmentation mask representative frame,True
+F176,163,P10_010 Perception + tracks representative frame,True
+F177,163,P10_010 Segmentation mask representative frame,True
+F178,164,P10_011 Perception + tracks representative frame,True
+F179,164,P10_011 Segmentation mask representative frame,True
+F180,165,P10_012 Perception + tracks representative frame,True
+F181,165,P10_012 Segmentation mask representative frame,True
+F182,166,P10_013 Perception + tracks representative frame,True
+F183,166,P10_013 Segmentation mask representative frame,True
+F184,167,P10_014 Perception + tracks representative frame,True
+F185,167,P10_014 Segmentation mask representative frame,True
+F186,168,P10_015 Perception + tracks representative frame,True
+F187,168,P10_015 Segmentation mask representative frame,True
+F188,169,P10_016 Perception + tracks representative frame,True
+F189,169,P10_016 Segmentation mask representative frame,True
+F190,170,P10_017 Perception + tracks representative frame,True
+F191,170,P10_017 Segmentation mask representative frame,True
+F192,171,P10_018 Perception + tracks representative frame,True
+F193,171,P10_018 Segmentation mask representative frame,True
+F194,172,P10_019 Perception + tracks representative frame,True
+F195,172,P10_019 Segmentation mask representative frame,True
+F196,173,P10_020 Perception + tracks representative frame,True
+F197,173,P10_020 Segmentation mask representative frame,True
+F198,174,P10_021 Perception + tracks representative frame,True
+F199,174,P10_021 Segmentation mask representative frame,True
+F200,175,P10_022 Perception + tracks representative frame,True
+F201,175,P10_022 Segmentation mask representative frame,True
+F202,176,P10_023 Perception + tracks representative frame,True
+F203,176,P10_023 Segmentation mask representative frame,True
+F204,177,P10_024 Perception + tracks representative frame,True
+F205,177,P10_024 Segmentation mask representative frame,True
+F206,178,P10_S001 Perception + tracks representative frame,True
+F207,178,P10_S001 Segmentation mask representative frame,True
+F208,179,P10_S002 Perception + tracks representative frame,True
+F209,179,P10_S002 Segmentation mask representative frame,True
+F210,180,P10_S003 Perception + tracks representative frame,True
+F211,180,P10_S003 Segmentation mask representative frame,True
+F212,181,P10_S004 Perception + tracks representative frame,True
+F213,181,P10_S004 Segmentation mask representative frame,True
+F214,182,P10_S005 Perception + tracks representative frame,True
+F215,182,P10_S005 Segmentation mask representative frame,True
+F216,183,P10_S006 Perception + tracks representative frame,True
+F217,183,P10_S006 Segmentation mask representative frame,True
+F218,184,P10_001 relative depth representative frame,True
+F219,184,P10_002 relative depth representative frame,True
+F220,185,P10_003 relative depth representative frame,True
+F221,185,P10_004 relative depth representative frame,True
+F222,186,P10_005 relative depth representative frame,True
+F223,186,P10_006 relative depth representative frame,True
+F224,187,P10_007 relative depth representative frame,True
+F225,187,P10_008 relative depth representative frame,True
+F226,188,P10_009 relative depth representative frame,True
+F227,188,P10_010 relative depth representative frame,True
+F228,189,P10_011 relative depth representative frame,True
+F229,189,P10_012 relative depth representative frame,True
+F230,190,P10_013 relative depth representative frame,True
+F231,190,P10_014 relative depth representative frame,True
+F232,191,P10_015 relative depth representative frame,True
+F233,191,P10_016 relative depth representative frame,True
+F234,192,P10_017 relative depth representative frame,True
+F235,192,P10_018 relative depth representative frame,True
+F236,193,P10_019 relative depth representative frame,True
+F237,193,P10_020 relative depth representative frame,True
+F238,194,P10_021 relative depth representative frame,True
+F239,194,P10_022 relative depth representative frame,True
+F240,195,P10_023 relative depth representative frame,True
+F241,195,P10_024 relative depth representative frame,True
+F242,196,P10_S001 relative depth representative frame,True
+F243,196,P10_S002 relative depth representative frame,True
+F244,197,P10_S003 relative depth representative frame,True
+F245,197,P10_S004 relative depth representative frame,True
+F246,198,P10_S005 relative depth representative frame,True
+F247,198,P10_S006 relative depth representative frame,True
+F248,199,Figure 25 clip P10 001,True
+F249,200,Figure 26 clip P10 002,True
+F250,201,Figure 27 clip P10 003,True
+F251,202,Figure 28 clip P10 004,True
+F252,203,Figure 29 clip P10 005,True
+F253,204,Figure 30 clip P10 006,True
+F254,205,Figure 31 clip P10 007,True
+F255,206,Figure 32 clip P10 008,True
+F256,207,Figure 33 clip P10 009,True
+F257,208,Figure 34 clip P10 010,True
+F258,209,Figure 35 clip P10 011,True
+F259,210,Figure 36 clip P10 012,True
+F260,211,Figure 37 clip P10 013,True
+F261,212,Figure 38 clip P10 014,True
+F262,213,Figure 39 clip P10 015,True
+F263,214,Figure 40 clip P10 016,True
+F264,215,Figure 41 clip P10 017,True
+F265,216,Figure 42 clip P10 018,True
+F266,217,Figure 43 clip P10 019,True
+F267,218,Figure 44 clip P10 020,True
+F268,219,Figure 45 clip P10 021,True
+F269,220,Figure 46 clip P10 022,True
+F270,221,Figure 47 clip P10 023,True
+F271,222,Figure 48 clip P10 024,True
+F272,223,Figure 49 clip P10 S001,True
+F273,224,Figure 50 clip P10 S002,True
+F274,225,Figure 51 clip P10 S003,True
+F275,226,Figure 52 clip P10 S004,True
+F276,227,Figure 53 clip P10 S005,True
+F277,228,Figure 54 clip P10 S006,True

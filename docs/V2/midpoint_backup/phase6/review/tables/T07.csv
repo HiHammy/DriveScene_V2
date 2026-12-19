@@ -1,5 +1,0 @@
-Architecture,Configuration
-Ridge,L2 regularization 30
-Extra Trees,80 trees; minimum leaf 12; max_features .8
-Histogram gradient boosting,Absolute loss; max 100 iterations; 15 leaves; min leaf 30; L2 3
-MLP,"32,16 hidden; learning rate .002; batch 128; max 100 iterations; alpha .1"

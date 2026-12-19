@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "episodes": 80,
+  "primary_frames": 3200,
+  "hashes": 19680,
+  "plan_sha256": "e898fc7125c6a8a42daf76f35e17b3ba57480b33f406dd7be356573cbe67fa46",
+  "unsupported_episodes": [
+    "fresh_occlusion_reappearance_02_challenge",
+    "fresh_occlusion_reappearance_02_control",
+    "fresh_occlusion_reappearance_04_challenge",
+    "fresh_occlusion_reappearance_04_control",
+    "fresh_occlusion_reappearance_05_challenge",
+    "fresh_occlusion_reappearance_05_control",
+    "fresh_occlusion_reappearance_06_challenge",
+    "fresh_occlusion_reappearance_06_control",
+    "fresh_occlusion_reappearance_07_challenge",
+    "fresh_occlusion_reappearance_07_control"
+  ],
+  "unsupported_pairs": [
+    "fresh_occlusion_reappearance_02",
+    "fresh_occlusion_reappearance_04",
+    "fresh_occlusion_reappearance_05",
+    "fresh_occlusion_reappearance_06",
+    "fresh_occlusion_reappearance_07"
+  ],
+  "supported_episodes": 70,
+  "scope": "Sensor integrity only; scenario support separately reported. No learned predictions or model selection"
+}

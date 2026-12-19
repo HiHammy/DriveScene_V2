@@ -1,0 +1,69 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_HISTORICAL_MUTABLE_EXCEPTIONS",
+  "historical_manifest": "\\\\wsl.localhost\\Ubuntu-22.04\\home\\michael\\DriveScene-phase9\\docs\\V2\\phase9_X_evidence\\manifest.csv",
+  "historical_manifest_sha256": "baaac6e8d1f35c60f25f28b371490482c267a5dcc267f417251a4a3767d0f14f",
+  "historical_rows": 42147,
+  "current_files": 61562,
+  "total_bytes": 17610296160,
+  "counts": {
+    "exact_hash_match": 42140,
+    "added_after_historical_snapshot": 19418,
+    "expected_mutable_change": 4,
+    "expected_transient_missing": 3
+  },
+  "differences": [
+    {
+      "path": "stress/status.json",
+      "status": "expected_mutable_change",
+      "expected_size": "92",
+      "actual_size": 130,
+      "expected_sha256": "35e4526b0d3598693b023940247c7512101e2daf2cc2ffab230d52d96b28f2a8",
+      "actual_sha256": "94276acec10d6ea0ca7995e8d6971c754ec126da00132a7fd501ff47b2101e90"
+    },
+    {
+      "path": "visibility_guard/status.json",
+      "status": "expected_mutable_change",
+      "expected_size": "120",
+      "actual_size": 173,
+      "expected_sha256": "c307c5a99e0cafc1571090d97bb423af385d3b09d9e5df99b782255f6bc3a31a",
+      "actual_sha256": "87faec36f3365e4e91300499df952de08f208aa2aad37a06bd7fd9408515c17c"
+    },
+    {
+      "path": "watchdog/events.jsonl",
+      "status": "expected_mutable_change",
+      "expected_size": "4982",
+      "actual_size": 15692,
+      "expected_sha256": "378e2455d4a85f0eff85cb4f6084214cb8c4bce217421fa59ae2b630a7f4d2c2",
+      "actual_sha256": "ec74dbb270c5e6426a03de475cd531397391d277e22dc16846b49053952604b1"
+    },
+    {
+      "path": "watchdog/status.json",
+      "status": "expected_mutable_change",
+      "expected_size": "1192",
+      "actual_size": 1310,
+      "expected_sha256": "70dcae74c29a9bf844e2d08f0590ea0c871745fe2efbd179e02454fda7f763c5",
+      "actual_sha256": "54217734a195928a76382b5fb69361c481b67c0ca32d66536bc5dd85a07bb92c"
+    },
+    {
+      "path": "stress/lock",
+      "status": "expected_transient_missing",
+      "expected_size": "5",
+      "expected_sha256": "3407238cbdc1295ea2baf013f47be6264522386b2088b9b119774e0e08bc8504"
+    },
+    {
+      "path": "visibility_guard/lock",
+      "status": "expected_transient_missing",
+      "expected_size": "5",
+      "expected_sha256": "423cdad113b414714bf67500012e18ed788eed11056c7aadb69f3403cc0d14e9"
+    },
+    {
+      "path": "watchdog/watchdog.lock",
+      "status": "expected_transient_missing",
+      "expected_size": "5",
+      "expected_sha256": "cb1780a06e3ed62d02d3e81511760e7350cdf2f6a0ffb293bffffcfb97d56b97"
+    }
+  ],
+  "elapsed_s": 100.5,
+  "snapshot_sha256": "8b3b84c317f048ab8dac86604306d998afa20f1b1607e5a07debca9611149201",
+  "scope": "Full SHA-256 of every currently present 9X file; absent historical transient locks and changed mutable status/events retained as explicit exceptions. No historical manifest or source data modified."
+}

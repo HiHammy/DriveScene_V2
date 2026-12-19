@@ -1,0 +1,8 @@
+{
+  "status": "MEASURED_AND_QA_PASS_REVIEW_PENDING",
+  "stage": "review",
+  "utc": "2026-12-17T10:12:00.890420+00:00",
+  "protocol_sha": "db4e56157f27975a0201140a27fe589fe6109ab0d39b3e06161e0784fcfa410a",
+  "qa_sha": "0cd8f7f262af020e3c3704b4c5b2980d26e130a2cae99a2d35547c0c01e9ae38",
+  "summary_sha": "499eb6d56dfc3c809c0f30109d7ac466cd6df7dcf652d3fd90d80bbb89423107"
+}

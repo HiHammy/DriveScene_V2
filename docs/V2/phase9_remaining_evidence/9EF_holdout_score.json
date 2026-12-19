@@ -1,0 +1,95 @@
+{
+  "status": "PASS_EXECUTION",
+  "scope": "Matched current actors; exact pose finite differences and future center labels separate from prediction. Missing histories/labels unknown. Oracle diagnostics not deployable results. Absolute anchors are surface proxies.",
+  "methods": {
+    "cv_kf": {
+      "n": 2531,
+      "future_n": 2195,
+      "velocity_error": 0.8592156985972689,
+      "closing_error": 0.816365850534054,
+      "anchor_error": 13.482136897823858,
+      "ade": 12.730848261271078,
+      "fde": 12.88374838746839,
+      "displacement_ade": 1.6052727638120734,
+      "displacement_fde": 2.7470341735657153,
+      "oracle_anchor_ade": 1.6052727638120736,
+      "oracle_velocity_ade": 13.029469522641957,
+      "oracle_both_ade": 0.11476666386648274
+    },
+    "ema": {
+      "n": 2531,
+      "future_n": 2195,
+      "velocity_error": 1.0580158771033004,
+      "closing_error": 1.0192286359790093,
+      "anchor_error": 13.482136897823858,
+      "ade": 12.894533782356163,
+      "fde": 13.205436303577164,
+      "displacement_ade": 1.9277753668885662,
+      "displacement_fde": 3.3060677153028584,
+      "oracle_anchor_ade": 1.9277753668885662,
+      "oracle_velocity_ade": 13.029469522641957,
+      "oracle_both_ade": 0.11476666386648274
+    },
+    "fd": {
+      "n": 2531,
+      "future_n": 2195,
+      "velocity_error": 2.0186631080018818,
+      "closing_error": 1.988870199851789,
+      "anchor_error": 13.482136897823858,
+      "ade": 13.158654164992596,
+      "fde": 13.884802139507286,
+      "displacement_ade": 3.548656086174859,
+      "displacement_fde": 6.086995049778027,
+      "oracle_anchor_ade": 3.548656086174859,
+      "oracle_velocity_ade": 13.029469522641957,
+      "oracle_both_ade": 0.11476666386648274
+    },
+    "hgb": {
+      "n": 2531,
+      "future_n": 2195,
+      "velocity_error": 1.7026544544417022,
+      "closing_error": 1.6589148990884328,
+      "anchor_error": 13.482136897823858,
+      "ade": 10.972897634989776,
+      "fde": 9.876721672636243,
+      "displacement_ade": 2.970717042476558,
+      "displacement_fde": 5.084205347767901,
+      "oracle_anchor_ade": 2.970717042476558,
+      "oracle_velocity_ade": 13.029469522641957,
+      "oracle_both_ade": 0.11476666386648274
+    },
+    "wls": {
+      "n": 2531,
+      "future_n": 2195,
+      "velocity_error": 1.0855922860971063,
+      "closing_error": 1.0449385498945403,
+      "anchor_error": 13.482136897823858,
+      "ade": 12.952735000756096,
+      "fde": 13.316119240857404,
+      "displacement_ade": 1.9815232852961635,
+      "displacement_fde": 3.3950352718956944,
+      "oracle_anchor_ade": 1.9815232852961635,
+      "oracle_velocity_ade": 13.029469522641957,
+      "oracle_both_ade": 0.11476666386648274
+    },
+    "zero": {
+      "n": 2531,
+      "future_n": 2195,
+      "velocity_error": 3.7243636217137053,
+      "closing_error": 3.671294060550413,
+      "anchor_error": 13.482136897823858,
+      "ade": 8.694145974055035,
+      "fde": 7.317173625085533,
+      "displacement_ade": 6.3785671263734445,
+      "displacement_fde": 10.916447779328012,
+      "oracle_anchor_ade": 6.3785671263734445,
+      "oracle_velocity_ade": 13.029469522641957,
+      "oracle_both_ade": 0.11476666386648274
+    }
+  },
+  "counts": {
+    "pred_windows": 31008,
+    "unmatched": 15822,
+    "end_of_episode": 2016
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "scope": "Integrity QA, not performance promotion; all grid counts independently recomputed; sampled ray test; overlays decoded; stored evidence hashes",
+  "frames": 1600,
+  "review_images": 200,
+  "files_hashed": 5205,
+  "bytes": 687017568
+}

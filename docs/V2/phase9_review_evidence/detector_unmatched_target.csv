@@ -1,0 +1,2 @@
+episode,frame,actor_id,role,actor_class,visible_support_pixels,eligible,matched,iou,visible_surface_xy_distance_m,center_xy_offset_m
+fresh_merge_cut_in_02_challenge,717,125,target,vehicle.tesla.model3,21551,1,0,,,

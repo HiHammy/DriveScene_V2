@@ -1,0 +1,97 @@
+﻿page,heading_or_text_hint,privacy_visual_withheld
+1,01 / OVERVIEW | Temporal tracking and identity association | preserve actor identities across time and adjacent cameras. A detector reports visible objects; a,False
+2,01 / OVERVIEW | The complete V2 roadmap | All twelve phases.,False
+3,01 / OVERVIEW | Upstream perception and limitations | Phase,False
+4,02 / FOUNDATIONS | Literature and architecture choices | Method,False
+5,02 / FOUNDATIONS | Cameras and reference projection | Front and front-right are tested views.,False
+6,"02 / FOUNDATIONS | Detection and identity metrics | 100 x 65 boxes, shift 30 px.",False
+7,02 / FOUNDATIONS | HOTA: detection and association | Identity swap in frame three.,False
+8,03 / TRACKER DESIGN | ByteTrack and the custom loop | Simplified ByteTrack principle.,False
+9,"03 / TRACKER DESIGN | State representation | Box center, dimensions and rates.",False
+10,03 / TRACKER DESIGN | Prediction and process uncertainty | Constant velocity transition,False
+11,"03 / TRACKER DESIGN | Measurement correction | Prior mean 4 variance 4, measurement 7 variance 4.",False
+12,03 / TRACKER DESIGN | Inside and outside the gate | Low/high uncertainty with outside/inside gate.,False
+13,03 / TRACKER DESIGN | Assignment and lifecycle | Synthetic association example.,False
+14,04 / GEOMETRY | Metric measurements are not centroids | Point is not necessarily object centroid.,False
+15,04 / GEOMETRY | Hybrid hypothesis and initial smoke test | Initial hybrid hypothesis,False
+16,04 / GEOMETRY | Classical development and first holdout | 806-frame development: 13 configurations Source: comparison.csv.,False
+17,"05 / LEARNING | Where the original tracker failed | Observed matching statuses, not causal ground truth. Source: range_failure_source.csv.",False
+18,05 / LEARNING | Range-dependent reliability | Metric error by predicted range Source: metric_reliability_coverage.csv.,False
+19,05 / LEARNING | Supervised association dataset | User-favored pair illustration.,False
+20,05 / LEARNING | Appearance embedding and MLP | Pretrained backbone remained frozen.,False
+21,05 / LEARNING | Neural scoring equations | First hidden layer,False
+22,05 / LEARNING | What the network receives | Family,False
+23,05 / LEARNING | First learned candidate: failed confirmation | Fresh development: learned candidate failed confirmation Source: comparison.csv.,False
+24,05 / LEARNING | Ranking loss | Synthetic ranking scores.,False
+25,06 / CAMERA MOTION | Temporal cadence and missing observations | Same annotated keyframes plus intermediate images.,False
+26,06 / CAMERA MOTION | Global camera-motion compensation | Conceptual optical-flow feature motion.,False
+27,06 / CAMERA MOTION | Selected DS-Track-A architecture | Selected single-camera architecture.,False
+28,07 / ORIGINAL RESULTS | Independent confirmation and final benchmark | Independent eight-scene confirmation Source: comparison.csv.,False
+29,07 / ORIGINAL RESULTS | Original benchmark: full comparison | Model,False
+30,07 / ORIGINAL RESULTS | Paired statistics and class limitations | 13 recording logs; 95% percentile interval. Source: summary.json.,False
+31,07 / ORIGINAL RESULTS | Measured runtime | 366 synchronized measurements. Source: summary.json.,False
+32,"08 / CROSS-CAMERA | Two cameras, one actor | User-favored shared actor illustration.",False
+33,08 / CROSS-CAMERA | Cross-camera learned features | Illustrative nodes; actual widths labeled.,False
+34,08 / CROSS-CAMERA | Original overlap confirmation | Conditional on actor matched in both views. Source: summary.json.,False
+35,08 / CROSS-CAMERA | Temporal handoff remains exploratory | Dormant identity across a gap.,False
+36,"09 / DATASET SCALING | Phase 4P: frozen scale protocol | Scene allocation, not exported video counts. Source: phase4_iteration2_expanded_split.json.",False
+37,09 / DATASET SCALING | Compact cache and storage policy | Cache field,False
+38,09 / DATASET SCALING | Expanded supervised pairs | Task,False
+39,09 / DATASET SCALING | Learning curves: single and cross-camera | Measured Phase 4P: single learning curve. Exact tables in plot_sources.,False
+40,09 / DATASET SCALING | Learning curves: handoff | Measured Phase 4P: handoff learning curve. Exact tables in plot_sources.,False
+41,09 / DATASET SCALING | Predeclared online promotion gates | Module,False
+42,10 / SCALE RESULTS | Online single-camera comparison | Measured Phase 4P: development single online. Exact tables in plot_sources.,False
+43,10 / SCALE RESULTS | Independent single-camera test | Model,False
+44,10 / SCALE RESULTS | Cross-camera scale test | Measured Phase 4P: development overlap. Exact tables in plot_sources.,False
+45,10 / SCALE RESULTS | Temporal handoff scale test | Measured Phase 4P: development handoff. Exact tables in plot_sources.,False
+46,"10 / SCALE RESULTS | Failure: duplicate identities after merging | Actual CAM_FRONT_RIGHT scene-0180, frame 33: local IDs 5 and 68 share global ID 9 (red). Stored outputs, not",False
+47,10 / SCALE RESULTS | Independent verification and discrepancies | Audit item,False
+48,"11 / INTEGRATION | What Phase 4 delivered | Separate modules, not integrated surround system.",False
+49,"11 / INTEGRATION | Technical defense checklist | Explain IoU vs IDF1, derive F and Q for variable-dt constant velocity, interpret covariance gates,",False
+50,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 1 | Original measured overlay: representative_videos / better_scene-0241_0.jpg.,False
+51,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 2 | Original measured overlay: representative_videos / poor_scene-0381_0.jpg.,False
+52,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 3 | Original measured overlay: representative_videos / typical_scene-0698_0.jpg.,False
+53,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 4 | Original measured overlay: representative_videos / unverified_scene-0021_0.jpg.,False
+54,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 5 | Original measured overlay: representative_videos / better_scene-0806_0.jpg.,False
+55,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 6 | Original measured overlay: representative_videos / poor_scene-1054_0.jpg.,False
+56,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 7 | Original measured overlay: representative_videos / typical_scene-0008_0.jpg.,False
+57,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 8 | Original measured overlay: reviews / scene-0655_000.jpg.,False
+58,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 9 | Original measured overlay: reviews / scene-0796_000.jpg.,False
+59,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 10 | Original measured overlay: cadence_aware_4_frames / scene-0655_000.jpg.,False
+60,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 11 | Original measured overlay: cadence_aware_4_frames / scene-0796_000.jpg.,False
+61,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 12 | Original measured overlay: library_default_30_frames / scene-0655_020.jpg.,False
+62,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 13 | Original measured overlay: visualizations / scene-0655_0.jpg.,False
+63,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 14 | Original measured overlay: visualizations / scene-0796_0.jpg.,False
+64,12 / ORIGINAL CAMERA EVIDENCE | Measured camera examples 15 | Original measured overlay: visualizations / different_scene-0655_6.jpg.,False
+65,"12 / SCALE CAMERA EVIDENCE | Measured camera examples 1 | 4P measured overlay, DS-A / small full / large full; blue reference, green tracks: better_scene-0978_00.jpg.",False
+66,"12 / SCALE CAMERA EVIDENCE | Measured camera examples 2 | 4P measured overlay, DS-A / small full / large full; blue reference, green tracks: poor_scene-0179_00.jpg.",False
+67,"12 / SCALE CAMERA EVIDENCE | Measured camera examples 3 | 4P measured overlay, DS-A / small full / large full; blue reference, green tracks: typical_scene-0071_00.jpg.",False
+68,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 1 | Original preserved graphic: DriveScene_Phase4_Planning_Graphics / 01_v1_vs_v2_tracking.png.,False
+69,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 2 | Original preserved graphic: DriveScene_Phase4_Planning_Graphics / 03_2d_vs_metric_association.png.,False
+70,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 3 | Original preserved graphic: DriveScene_Phase4_Planning_Graphics / 05_six_camera_surround.png.,False
+71,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 4 | Original preserved graphic: DriveScene_Phase4_Planning_Graphics /,False
+72,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 5 | Original preserved graphic: DriveScene_Phase4_Planning_Graphics / 10_supervised_association_pairs.png.,False
+73,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 6 | Original preserved graphic: phase4_development_archive / development_identity_comparison.png.,False
+74,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 7 | Original preserved graphic: phase4_development_archive / paired_development_hota.png.,False
+75,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 8 | Original preserved graphic: phase4_final_holdout / paired_holdout_hota.png.,False
+76,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 9 | Original preserved graphic: phase4_iteration2_cross_view_review / cross_view_training_loss.png.,False
+77,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 10 | Original preserved graphic: phase4_iteration2_review / all_mini_cadence.png.,False
+78,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 11 | Original preserved graphic: phase4_iteration2_review / expanded_training_curves.png.,False
+79,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 12 | Original preserved graphic: phase4_iteration2_review / metric_reliability.png.,False
+80,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 13 | Original preserved graphic: phase4_iteration2_review / pilot_training_curves.png.,False
+81,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 14 | Original preserved graphic: phase4_iteration2_review / stronger_baselines.png.,False
+82,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 15 | Original preserved graphic: phase4_iteration3_review / 01_final_tracking_comparison.png.,False
+83,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 16 | Original preserved graphic: phase4_iteration3_review / 03_paired_hota.png.,False
+84,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 17 | Original preserved graphic: phase4_iteration3_review / 05_handoff.png.,False
+85,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 18 | Original preserved graphic: phase4cdef_smoke / identity_comparison.png.,False
+86,13 / ORIGINAL GRAPHICS | Archived original preserved graphics 19 | Original preserved graphic: phase4g_front_right_pilot / camera_overlap.png.,False
+87,14 / FILE REFERENCE | Evidence and reproduction map | Folder / record,False
+88,14 / FILE REFERENCE | Phase 4P raw file reference | Path under results/v2,False
+89,14 / FILE REFERENCE | Reproduction scripts and configuration | Code under src/v2,False
+90,14 / FILE REFERENCE | Original source catalog 1 | File,False
+91,14 / FILE REFERENCE | Original source catalog 2 | File,False
+92,14 / FILE REFERENCE | Original source catalog 3 | File,False
+93,14 / FILE REFERENCE | Original source catalog 4 | File,False
+94,14 / FILE REFERENCE | Original source catalog 5 | File,False
+95,14 / FILE REFERENCE | Original source catalog 6 | File,False
+96,14 / FILE REFERENCE | Original source catalog 7 | File,False

@@ -1,0 +1,19 @@
+# Phase 02 — Metric geometry and depth
+
+**Research question:** Recover supported metric depth and project camera observations.
+
+**What we tried:** Relative depth, calibration using projected LiDAR, and range-sensitive aggregation.
+
+**Decision:** Retain the calibrated interface for research; report range regressions rather than hiding them.
+
+**Headline result:** Phase 11 AB01: matched point-weighted depth MAE 4.714 m raw to 2.856 m adapted, on two frozen holdout scenes.
+
+**What this does not prove:** Not general calibrated physical range on Tesla; point and equal-bin weighting differ.
+
+## Evidence and navigation
+- [Technical report (PDF)](Technical_Report.pdf) — 45 original page positions. Research report.
+- [Historical project log](Project_Log.md)
+- [Source code](../../../src/v2/) and [configuration](../../../configs/v2/)
+- [Cross-phase comparison register](../phase-11/evidence/selected_controlled_ablation_register.csv) — aggregate evidence, not independent raw trials.
+
+- [Page navigator](Page_Index.csv) — exact physical PDF pages and textual headings.

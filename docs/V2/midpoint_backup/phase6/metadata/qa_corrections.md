@@ -1,1 +1,0 @@
-All 11 contact sheets inspected. Corrected F01 phase highlight, F26 legend overlap, E20/E36 matrix spacing, F37–F39 human-readable subgroup labels, X15 text wrapping. No experimental value modified. Static redraws are not byte-identical chat screenshots. All equations also preserved in LaTeX.

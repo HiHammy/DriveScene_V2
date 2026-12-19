@@ -1,0 +1,9 @@
+# Changelog
+
+## 2026-12-19 — Organized V2 research documentation release
+
+- Established a canonical report-first repository homepage and 12 phase guides; all 11 completed phase reports discoverable from the root.
+- Preserved existing public branch ancestry, V1 archive and older experiment branches; separate V1 repository linked. Standalone V1 duplication and historical midpoint backup removed only from the current release tree.
+- Added a curated snapshot of Phase 9–11 research code/configuration, public protocols and selected evidence. Original experimental worktrees were not modified. Intermediate private local commit history was not pushed wholesale.
+- Published public editions of reports where necessary; full originals and private Tesla evidence remain local. No new research, training, promotion or safety claim.
+- Verified PDF count and hashes, navigation links, source syntax, and portable AB08 summary arithmetic.

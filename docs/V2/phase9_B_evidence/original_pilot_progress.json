@@ -1,0 +1,94 @@
+{
+  "completed": 3,
+  "planned": 5,
+  "bytes": 349733311,
+  "results": [
+    {
+      "spec": {
+        "id": "pilot_00_lead_braking",
+        "split": "pilot_only",
+        "family": "lead_braking",
+        "challenge": true,
+        "seed": 916000,
+        "duration_s": 10.0,
+        "route": [
+          8,
+          0,
+          -1
+        ],
+        "start_index": 15
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 400,
+      "footprint_overlap_ticks": 45,
+      "positive_future_overlap_windows": 67,
+      "occlusion_proxy_rgb_frames": 0,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.001354545456441966,
+      "bytes": 114538353
+    },
+    {
+      "spec": {
+        "id": "pilot_01_pedestrian_crossing",
+        "split": "pilot_only",
+        "family": "pedestrian_crossing",
+        "challenge": true,
+        "seed": 916001,
+        "duration_s": 10.0,
+        "route": [
+          8,
+          0,
+          1
+        ],
+        "start_index": 18
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 400,
+      "footprint_overlap_ticks": 13,
+      "positive_future_overlap_windows": 72,
+      "occlusion_proxy_rgb_frames": 0,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.0014272727273319933,
+      "bytes": 136534903
+    },
+    {
+      "spec": {
+        "id": "pilot_02_occlusion_reappearance",
+        "split": "pilot_only",
+        "family": "occlusion_reappearance",
+        "challenge": true,
+        "seed": 916002,
+        "duration_s": 10.0,
+        "route": [
+          15,
+          0,
+          -1
+        ],
+        "start_index": 21
+      },
+      "map": "Carla/Maps/Town01_Opt",
+      "status": "PASS",
+      "ticks": 200,
+      "rgb_frames": 100,
+      "primary_rgb_depth_pairs": 20,
+      "reference_actor_rows": 600,
+      "footprint_overlap_ticks": 0,
+      "positive_future_overlap_windows": 0,
+      "occlusion_proxy_rgb_frames": 100,
+      "max_timestamp_error_s": 0.0,
+      "max_pose_error": 0.0,
+      "mean_tick_wall_s": 0.0017863636354873466,
+      "bytes": 98660055
+    }
+  ]
+}

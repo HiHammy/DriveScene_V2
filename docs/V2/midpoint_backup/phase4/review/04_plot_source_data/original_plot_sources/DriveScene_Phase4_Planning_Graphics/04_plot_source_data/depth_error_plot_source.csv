@@ -1,6 +1,0 @@
-range,mae_m,source_key
-1-10 m,0.7685903159911327,frozen_drivescene_model.depth_bins[0].mae_m
-10-20 m,2.7917116734352114,frozen_drivescene_model.depth_bins[1].mae_m
-20-40 m,4.632779198009211,frozen_drivescene_model.depth_bins[2].mae_m
-40-60 m,10.950462160696839,frozen_drivescene_model.depth_bins[3].mae_m
-60-80 m,15.554199282758756,frozen_drivescene_model.depth_bins[4].mae_m
