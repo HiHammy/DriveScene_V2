@@ -28,20 +28,20 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 
 ## Research phases and reports
 
-| Phase | Research area | Visuals | Quick guide | Study guide | PDF | Code / data |
-|---:|---|---|---|---|---|---|
-| 1 | Semantic perception | [Gallery](docs/phases/phase-01/Visuals.md) | [Guide](docs/phases/phase-01/README.md) | [Study · 15 min](docs/phases/phase-01/Study_Guide.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) | [Code](docs/phases/phase-01/Source_Code.md) · [Data](docs/phases/phase-01/Data_and_Results.md) |
-| 2 | Metric geometry and depth | [Gallery](docs/phases/phase-02/Visuals.md) | [Guide](docs/phases/phase-02/README.md) | [Study · 18 min](docs/phases/phase-02/Study_Guide.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) | [Code](docs/phases/phase-02/Source_Code.md) · [Data](docs/phases/phase-02/Data_and_Results.md) |
-| 3 | Occupancy evidence | [Gallery](docs/phases/phase-03/Visuals.md) | [Guide](docs/phases/phase-03/README.md) | [Study · 18 min](docs/phases/phase-03/Study_Guide.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) | [Code](docs/phases/phase-03/Source_Code.md) · [Data](docs/phases/phase-03/Data_and_Results.md) |
-| 4 | Temporal object tracking | [Gallery](docs/phases/phase-04/Visuals.md) | [Guide](docs/phases/phase-04/README.md) | [Study · 25 min](docs/phases/phase-04/Study_Guide.md) | [PDF · 96 pages](docs/phases/phase-04/Technical_Report.pdf) | [Code](docs/phases/phase-04/Source_Code.md) · [Data](docs/phases/phase-04/Data_and_Results.md) |
-| 5 | Persistent state | [Gallery](docs/phases/phase-05/Visuals.md) | [Guide](docs/phases/phase-05/README.md) | [Study · 15 min](docs/phases/phase-05/Study_Guide.md) | [PDF · 87 pages](docs/phases/phase-05/Technical_Report.pdf) | [Code](docs/phases/phase-05/Source_Code.md) · [Data](docs/phases/phase-05/Data_and_Results.md) |
-| 6 | Causal velocity | [Gallery](docs/phases/phase-06/Visuals.md) | [Guide](docs/phases/phase-06/README.md) | [Study · 20 min](docs/phases/phase-06/Study_Guide.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) | [Code](docs/phases/phase-06/Source_Code.md) · [Data](docs/phases/phase-06/Data_and_Results.md) |
-| 7 | Future trajectories | [Gallery](docs/phases/phase-07/Visuals.md) | [Guide](docs/phases/phase-07/README.md) | [Study · 25 min](docs/phases/phase-07/Study_Guide.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) | [Code](docs/phases/phase-07/Source_Code.md) · [Data](docs/phases/phase-07/Data_and_Results.md) |
-| 8 | Uncertainty regions | [Gallery](docs/phases/phase-08/Visuals.md) | [Guide](docs/phases/phase-08/README.md) | [Study · 25 min](docs/phases/phase-08/Study_Guide.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) | [Code](docs/phases/phase-08/Source_Code.md) · [Data](docs/phases/phase-08/Data_and_Results.md) |
-| 9 | Simulation transfer | [Gallery](docs/phases/phase-09/Visuals.md) | [Guide](docs/phases/phase-09/README.md) | [Study · 25 min](docs/phases/phase-09/Study_Guide.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) | [Code](docs/phases/phase-09/Source_Code.md) · [Data](docs/phases/phase-09/Data_and_Results.md) |
-| 10 | Real-world transfer | [Gallery](docs/phases/phase-10/Visuals.md) | [Guide](docs/phases/phase-10/README.md) | [Study · 30 min](docs/phases/phase-10/Study_Guide.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) | [Code](docs/phases/phase-10/Source_Code.md) · [Data](docs/phases/phase-10/Data_and_Results.md) |
-| 11 | Cross-phase evidence synthesis | [Gallery](docs/phases/phase-11/Visuals.md) | [Guide](docs/phases/phase-11/README.md) | [Study · 20 min](docs/phases/phase-11/Study_Guide.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) | [Code](docs/phases/phase-11/Source_Code.md) · [Data](docs/phases/phase-11/Data_and_Results.md) |
-| 12 | Integration and reproducibility | [Gallery](docs/phases/phase-12/Visuals.md) | [Guide](docs/phases/phase-12/README.md) | [Study · 15 min](docs/phases/phase-12/Study_Guide.md) | Not final | [Code](docs/phases/phase-12/Source_Code.md) · [Data](docs/phases/phase-12/Data_and_Results.md) |
+| Phase | Research area | Visuals | Quick guide | PDF |
+| ---: | --- | --- | --- | --- |
+| 1 | Semantic perception | [Gallery](docs/phases/phase-01/Visuals.md) | [Guide](docs/phases/phase-01/README.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) |
+| 2 | Metric geometry and depth | [Gallery](docs/phases/phase-02/Visuals.md) | [Guide](docs/phases/phase-02/README.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) |
+| 3 | Occupancy evidence | [Gallery](docs/phases/phase-03/Visuals.md) | [Guide](docs/phases/phase-03/README.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) |
+| 4 | Temporal object tracking | [Gallery](docs/phases/phase-04/Visuals.md) | [Guide](docs/phases/phase-04/README.md) | [PDF · 96 pages](docs/phases/phase-04/Technical_Report.pdf) |
+| 5 | Persistent state | [Gallery](docs/phases/phase-05/Visuals.md) | [Guide](docs/phases/phase-05/README.md) | [PDF · 87 pages](docs/phases/phase-05/Technical_Report.pdf) |
+| 6 | Causal velocity | [Gallery](docs/phases/phase-06/Visuals.md) | [Guide](docs/phases/phase-06/README.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) |
+| 7 | Future trajectories | [Gallery](docs/phases/phase-07/Visuals.md) | [Guide](docs/phases/phase-07/README.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) |
+| 8 | Uncertainty regions | [Gallery](docs/phases/phase-08/Visuals.md) | [Guide](docs/phases/phase-08/README.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) |
+| 9 | Simulation transfer | [Gallery](docs/phases/phase-09/Visuals.md) | [Guide](docs/phases/phase-09/README.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
+| 10 | Real-world transfer | [Gallery](docs/phases/phase-10/Visuals.md) | [Guide](docs/phases/phase-10/README.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
+| 11 | Cross-phase evidence synthesis | [Gallery](docs/phases/phase-11/Visuals.md) | [Guide](docs/phases/phase-11/README.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
+| 12 | Integration and reproducibility | [Gallery](docs/phases/phase-12/Visuals.md) | [Guide](docs/phases/phase-12/README.md) | Not final |
 
 ## Repository map
 
