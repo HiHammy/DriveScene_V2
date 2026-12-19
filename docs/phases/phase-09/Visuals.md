@@ -4,23 +4,47 @@
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
 
-## 1. CARLA lead-braking maps
+## How to read this gallery
+
+Phase 9 moves the pipeline into CARLA simulation, where reference geometry and motion can be measured directly within the simulator. The examples trace upstream geometry, map classification and downstream forecasting. The purpose is to compare variants and expose failures under controlled scenarios, not claim real-world driving readiness.
+
+The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+
+## 1. Lead-vehicle braking: inspect the four occupancy maps
+
+CARLA frame 794 compares the original pipeline, adapted geometry, guarded variant and simulator-derived reference. Read the maps in the same top-down coordinate frame, emphasizing occupied evidence and FREE-versus-UNKNOWN mistakes. This is a controlled frame-level comparison, not a claim that the best-looking map always wins.
+
+[Technical report, p. 7](Technical_Report.pdf).
 
 ![CARLA lead-braking maps](visuals/01-carla-lead-braking-maps.jpg)
 
-## 2. Cut-in recovery
+## 2. Cut-in: a case where the adaptation recovers evidence
+
+CARLA frame 722 is an archived large-recovery case. Inspect the recovered occupied support relative to the reference and compare it against the other variants. The improvement explains why geometry adaptation was investigated, but this selected frame alone does not establish general cut-in robustness.
+
+[Technical report, p. 95](Technical_Report.pdf).
 
 ![Cut-in recovery](visuals/02-cut-in-recovery.jpg)
 
-## 3. Cut-in false-free failure
+## 3. Cut-in: recovery does not eliminate false-free errors
+
+CARLA frame 578 is the archived false-free failure. Compare reference-supported occupied cells with the predicted FREE cells. This pairs deliberately with the recovery example: an adaptation can improve one scene and still leave important classification failures in another.
+
+[Technical report, p. 97](Technical_Report.pdf).
 
 ![Cut-in false-free failure](visuals/03-cut-in-false-free-failure.jpg)
 
-## 4. Weather forecast cancellation
+## 4. Weather: separating motion quality from the starting-position error
+
+CARLA frame 698 reconstructs three-second paths on a common true reference anchor. That controlled anchoring removes initial-position differences, making the residual motion error easier to inspect. Absolute forecast error can involve cancellation between anchor and motion errors; using the reference anchor is diagnostic, not a deployable fix.
+
+[Technical report, p. 48](Technical_Report.pdf).
 
 ![Weather forecast cancellation](visuals/04-weather-forecast-cancellation.jpg)
 
 ## Annotated video
+
+Watch the sequence to inspect how results change across frames. Treat this as a demonstration; the corresponding quantitative evaluation establishes the measured performance.
 
 [Open or download the annotated MP4](visuals/annotated-demo.mp4). GitHub may require downloading for playback.
 

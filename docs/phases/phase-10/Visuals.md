@@ -4,23 +4,49 @@
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
 
-## 1. Tesla lane perception P10-006
+## How to read this gallery
+
+Phase 10 tests whether the earlier methods transfer to recorded Tesla camera footage. These are offline outputs produced by DriveScene, not Tesla's internal perception. Read visual plausibility separately from measurement validity: unlabeled, incompletely calibrated footage cannot supply independent metric position, velocity or collision ground truth. Closure A, B and C investigate measurement truth, forecasting and compute cost, respectively.
+
+The featured examples below are the recommended starting point. The expanded collections contain additional archived visual evidence, including diagrams, plots and additional cases.
+
+## 1. Lane perception on real Tesla camera footage
+
+Clip P10-006 shows DriveScene's lane/road segmentation output on recorded footage. Compare the predicted road and lane regions with the original view for obvious visual disagreement. This is not a labeled Tesla segmentation benchmark; visual alignment does not establish a measured IoU.
+
+[Technical report, p. 15](Technical_Report.pdf).
 
 ![Tesla lane perception P10-006](visuals/01-tesla-lane-perception-p10-006.jpg)
 
-## 2. Tesla relative depth P10-007
+## 2. Relative depth on an unlabeled real-world clip
+
+Clip P10-007 shows model-derived relative depth. Compare nearby and distant scene structure; the color or score encodes inferred depth ordering, not verified distance in meters. No independent calibrated distance labels are supplied by the footage demonstration.
+
+[Technical report, p. 16](Technical_Report.pdf).
 
 ![Tesla relative depth P10-007](visuals/02-tesla-relative-depth-p10-007.jpg)
 
-## 3. Tesla perception and tracking
+## 3. What the perception and tracking output looks like
+
+The deterministic middle review frame of P10-007 shows detection and track overlays on the same recorded camera view. Boxes and IDs are DriveScene output; a continuous ID suggests a track hypothesis, not verified association. One frame cannot measure identity switches or recall.
+
+[Technical report, p. 160](Technical_Report.pdf).
 
 ![Tesla perception and tracking](visuals/03-tesla-perception-and-tracking.jpg)
 
-## 4. Tesla image-space forecast
+## 4. An image-space forecast rather than a metric trajectory
+
+Clip P10-014 shows a future path estimate expressed in the image coordinate system. Follow its relation to the current detected actor and the later image evidence. Camera motion and projection affect apparent displacement; do not interpret this as verified real-world motion in meters.
+
+[Technical report, p. 110](Technical_Report.pdf).
 
 ![Tesla image-space forecast](visuals/04-tesla-image-space-forecast.jpg)
 
-## 5. Coordinate restoration comparison
+## 5. Checking coordinate restoration across variants
+
+The closure figure compares archived coordinate-restoration alternatives. A coordinate mismatch can make a recovered track or predicted location appear wrong even when the underlying motion estimate is reasonable. Compare variants on their documented support; this diagnostic is not independent metric ground truth.
+
+[Technical report, p. 144](Technical_Report.pdf).
 
 ![Coordinate restoration comparison](visuals/05-coordinate-restoration-comparison.jpg)
 
