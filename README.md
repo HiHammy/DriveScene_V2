@@ -1,5 +1,9 @@
 # DriveScene V2
 
+[![Illustrated camera-to-scene perception pipeline](docs/assets/drivescene-banner.jpg)](VISUALS.md)
+
+*Conceptual illustration of the research pipeline; not an experimentally measured output.*
+
 Independent camera-centric perception research by **Michael Arrant**. DriveScene explores segmentation, depth, occupancy, tracking, temporal memory, velocity, forecasting and uncertainty using BDD100K, nuScenes, CARLA and private real-world transfer recordings. It is a modular research project, **not a road-ready driving system or safety certification**.
 
 ## Research program
@@ -21,10 +25,6 @@ Start with the [structured study plan](STUDY_PLAN.md) for a guided 15–30 minut
 ## See DriveScene in action
 
 **[Visual galleries — screenshots and annotated videos by phase](VISUALS.md)**
-
-[![Illustrated camera-to-scene perception pipeline](docs/assets/drivescene-banner.jpg)](VISUALS.md)
-
-*Conceptual illustration of the research pipeline; not an experimentally measured output.*
 
 ## Research phases and reports
 
