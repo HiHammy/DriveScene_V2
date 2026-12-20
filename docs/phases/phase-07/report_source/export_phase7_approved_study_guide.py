@@ -83,7 +83,7 @@ for j,(section,title,assets,body) in enumerate(pages,1):
    index.append(dict(id=k,title=r['title'],source=r['source'],archive_path=r['path'],archive_sha256=sha(S/r['path']),pdf_page=j,render=kind))
    y+=slot
  line(pg,744);txt(pg,(40,751,572,765),'Phase 7 of 12  |  Research milestone  |  December 2026',8,False,MUT)
- txt(pg,(40,767,480,782),'Michael Arrant  |  github.com/HiHammy/DriveScene_V2',8,False,MUT);pg.insert_link({'kind':fitz.LINK_URI,'from':fitz.Rect(110,766,350,781),'uri':'https://github.com/HiHammy/DriveScene_V2'});txt(pg,(480,767,580,782),f'{j:02d} / {N:02d}',8,False,MUT)
+ txt(pg,(40,767,480,782),'Michael Arrant  |  github.com/MichaelArrant/DriveScene_V2',8,False,MUT);pg.insert_link({'kind':fitz.LINK_URI,'from':fitz.Rect(110,766,350,781),'uri':'https://github.com/MichaelArrant/DriveScene_V2'});txt(pg,(480,767,580,782),f'{j:02d} / {N:02d}',8,False,MUT)
 out.set_toc(toc);out.set_metadata({'title':'DriveScene V2 - Phase 7 Technical Study Guide','author':'Michael Arrant','subject':'Trajectory prediction and future actor-state estimation'});out.save(P,garbage=4,deflate=True);out.close()
 with fitz.open(P) as pdf:
  assert len(pdf)==N

@@ -149,7 +149,7 @@ cover=r'''\begin{titlepage}
 \vspace{0.18in}
 {\large Michael Arrant}\par
 December 18, 2026\par
-{\small Repository: \url{https://github.com/HiHammy/DriveScene_V2}}\par
+{\small Repository: \url{https://github.com/MichaelArrant/DriveScene_V2}}\par
 \vspace{0.4in}
 \begin{tabular}{@{}ll@{}}
 \textbf{Evidence integrity} & 901 provenance checks; 872 unique paths\\

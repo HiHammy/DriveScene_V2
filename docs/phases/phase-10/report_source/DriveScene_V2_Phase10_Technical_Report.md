@@ -2,7 +2,7 @@
 
 Michael Arrant | 18 December 2026 | Technical closeout: NO_PROMOTION
 
-Project: https://github.com/HiHammy/DriveScene_V2
+Project: https://github.com/MichaelArrant/DriveScene_V2
 
 
 ## 1. What is DriveScene?
@@ -15,7 +15,7 @@ The system is modular so failures can be isolated instead of hidden inside aggre
 
 - F002 [Perception to forecasting pipeline](../DriveScene_Phase10_Final_Figure_Atlas_20261218_v3/01_Concepts_and_Roadmap/002_perception_to_forecasting_pipeline.png) — Conceptual signal-flow diagram; not a measured accuracy result. (PDF p. 5)
 
-Phase 0 is not a new phase; historical V1 is the predecessor. Repo: https://github.com/HiHammy/DriveScene_V2 (origin verified; private footage not published).
+Phase 0 is not a new phase; historical V1 is the predecessor. Repo: https://github.com/MichaelArrant/DriveScene_V2 (origin verified; private footage not published).
 
 Evidence: Project logs 1-9; final_report_context_notes.md; Phase 10 project log.
 
@@ -749,7 +749,7 @@ Evidence: Phase10_FinalClosure_20261218/aggregate_closure_receipt.json; final_in
 
 ## 41. Reproduction map and evidence locations
 
-Private root: C:/Users/Michael/Downloads/DriveScene_Phase10_Footage (WSL /mnt/c/Users/Michael/Downloads/DriveScene_Phase10_Footage). Repo /home/michael/DriveScene-phase10, origin github.com/HiHammy/DriveScene_V2. The original model checkpoints, raw Tesla data, calibration-free assumptions and versioned repairs are retained locally. Do not share private footage, keys or raw manifests publicly.
+Private root: C:/Users/Michael/Downloads/DriveScene_Phase10_Footage (WSL /mnt/c/Users/Michael/Downloads/DriveScene_Phase10_Footage). Repo /home/michael/DriveScene-phase10, origin github.com/MichaelArrant/DriveScene_V2. The original model checkpoints, raw Tesla data, calibration-free assumptions and versioned repairs are retained locally. Do not share private footage, keys or raw manifests publicly.
 
 | Question / run | Evidence files and code (relative to recorded roots) |
 | --- | --- |

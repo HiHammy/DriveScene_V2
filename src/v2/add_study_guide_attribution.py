@@ -7,8 +7,8 @@ R=Path('/home/michael/DriveScene-phase3')
 W=Path('/mnt/c/Users/Michael/Downloads')
 D=R/'docs/V2';A=D/'artifacts/raw_evidence_20261215'
 AUTHOR='Michael Arrant'
-URL='https://github.com/HiHammy/DriveScene_V2'
-DISPLAY='github.com/HiHammy/DriveScene_V2'
+URL='https://github.com/MichaelArrant/DriveScene_V2'
+DISPLAY='github.com/MichaelArrant/DriveScene_V2'
 assert subprocess.check_output(['git','-C',str(R),'remote','get-url','origin'],text=True).strip()=='git@github.com:HiHammy/DriveScene_V2.git'
 B=R/'results/v2/study_guide_attribution_originals';B.mkdir(exist_ok=True)
 QA=R/'results/v2/study_guide_attribution_qa';QA.mkdir(exist_ok=True)

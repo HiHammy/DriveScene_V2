@@ -261,7 +261,7 @@ cover.text(.68,6.35,'Research closeout: NO_PROMOTION',14,RED,'bold')
 y=6.79
 for line in wrap('Technical computation completed. Independent Tesla annotations, metric calibration and a sealed drive-level holdout remain absent. This is a private research report, not a road-readiness or safety certification.',11,7.1):
     cover.text(.68,y,line,11,INK);y+=.215
-cover.text(.68,8.1,'Project repository: github.com/HiHammy/DriveScene_V2',10.0,BLUE)
+cover.text(.68,8.1,'Project repository: github.com/MichaelArrant/DriveScene_V2',10.0,BLUE)
 cover.text(.68,8.43,'Standalone Phase 10 report  |  Detailed narrative, equations and full figure appendix',9.4,MUTED)
 cover.text(.68,8.86,'Private local footage and underlying evidence remain on the workstation.',9.4,MUTED)
 front.append(cover)
@@ -341,7 +341,7 @@ page_count=len(re.findall(rb'/Type\s*/Page\b',data));assert page_count==len(allp
 tmp.replace(PDF)
 # Text-first report derived from same content and manifest. Links target same local original atlas.
 with MD.open('w',encoding='utf-8') as md:
-    md.write('# DriveScene V2 - Phase 10: Real-world transfer & measurement validation\n\nMichael Arrant | 18 December 2026 | Technical closeout: NO_PROMOTION\n\nProject: https://github.com/HiHammy/DriveScene_V2\n\n')
+    md.write('# DriveScene V2 - Phase 10: Real-world transfer & measurement validation\n\nMichael Arrant | 18 December 2026 | Technical closeout: NO_PROMOTION\n\nProject: https://github.com/MichaelArrant/DriveScene_V2\n\n')
     for i,c in enumerate(C,1):
         md.write(f'\n## {i}. {c["title"]}\n\n')
         for b in c['blocks']:

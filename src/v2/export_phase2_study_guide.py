@@ -349,9 +349,9 @@ def render_page(number,title,section,elements,pdf):
  put(x,.43,"Phase 2 of 12  |  Research milestone  |  December 2026",8.6,MUT)
  # Author attribution and repository link, in existing footer whitespace.
  assert width("Michael Arrant  |",8.0)<=5.15-4.15
- assert 5.15+width("github.com/HiHammy/DriveScene_V2",8.0)<7.35
+ assert 5.15+width("github.com/MichaelArrant/DriveScene_V2",8.0)<7.35
  put(4.15,.43,"Michael Arrant  |",8.0,MUT)
- put(5.15,.43,"github.com/HiHammy/DriveScene_V2",8.0,TEAL).set_url("https://github.com/HiHammy/DriveScene_V2")
+ put(5.15,.43,"github.com/MichaelArrant/DriveScene_V2",8.0,TEAL).set_url("https://github.com/MichaelArrant/DriveScene_V2")
  put(W-x,.43,f"{number:02d} / {len(pages):02d}",8.6,MUT,True,ha="right")
  pdf.savefig(fig,dpi=200)
  fig.savefig(QA/f"page_{number:02d}.png",dpi=100)

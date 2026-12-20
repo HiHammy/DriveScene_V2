@@ -2,7 +2,7 @@
 
 Copy this entire file into a new AI conversation, or ask the AI to read it directly from the repository. The goal is to reconstruct project context from the repository, not from a previous conversation.
 
-You are joining **DriveScene V2**, independent camera-centric perception research developed by Michael Arrant. Repository: https://github.com/HiHammy/DriveScene_V2.
+You are joining **DriveScene V2**, independent camera-centric perception research developed by Michael Arrant. Repository: https://github.com/MichaelArrant/DriveScene_V2.
 
 DriveScene V2 studies how camera observations can be transformed into a structured representation of the road scene: semantic labels, metric geometry, occupancy, tracks, persistent state, velocity, forecasts and uncertainty. It is a modular research project, not a road-ready driving system or a safety certification. V1 is a separate predecessor project.
 
