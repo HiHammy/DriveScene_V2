@@ -4,6 +4,8 @@
 
 **Michael Arrant | Independent camera-centric perception research**
 
+**[Explore the visual galleries](docs/VISUALS.md)** — eleven completed phases, concept covers, archived screenshots, and available videos.
+
 DriveScene V2 is an independent engineering research project investigating how camera-based perception components combine into a scene representation, from segmentation and depth to tracking, forecasting and uncertainty. The project began as an exploration of perception algorithms using BDD100K and nuScenes, followed by CARLA simulation and transfer diagnostics on recordings from the author’s own vehicle. Across the investigations, one pattern emerged: improvements in individual components do not necessarily improve downstream representations, and favorable metrics can conceal important failure mechanisms.
 
 ## Key research findings
@@ -48,19 +50,9 @@ Four occupancy maps from CARLA frame 794 (lead-braking scenario); top row: origi
 
 ## Phase 10 — Real-world transfer and validation
 
-The existing perception and temporal components were evaluated offline on recordings from the author's vehicle. Phase 10 investigates three distinct questions: measurement validity, causal forecasting, and computational cadence.
+[![Phase 10 evaluation workflow: an archived real camera and frozen-model prediction example feeds measurement validity, causal forecasting and computational cadence; the separate nuScenes reference diagnostic supplies context for measurement validity](docs/assets/readme/phase10-real-world-transfer.png)](docs/phases/phase-10/Visuals.md)
 
-```mermaid
-flowchart TD
-    T["Recorded personal-vehicle camera footage"] --> P["Existing perception and temporal components"]
-    P --> A["A · Measurement validity<br/>Detector agreement"]
-    P --> B["B · Causal forecasting<br/>Raw vs coordinate-restored image history"]
-    P --> C["C · Computational efficiency<br/>Detector cadence, quality and scoped latency"]
-    N["Separate historical nuScenes scenes<br/>Camera data and projected annotations"] --> R["Reference-supported comparison<br/>Proxy agreement vs annotation-backed matching"]
-    R -. "Companion reference diagnostic" .-> A
-```
-
-*Conceptual Phase 10 evaluation workflow, not a new integrated deployment architecture. The historical nuScenes reference diagnostic is separate from the personal-vehicle clips; those clips lack independent metric ground truth. See the [Phase 10 guide](docs/phases/phase-10/README.md) and [technical report](docs/phases/phase-10/Technical_Report.pdf).*
+*Phase 10 evaluation workflow with archived footage P10-007, frame 1063 (raw image and frozen DriveScene predictions). The nuScenes projected-annotation diagnostic is separate from the personal-vehicle footage, which lacks independent metric ground truth. [Phase 10 guide](docs/phases/phase-10/README.md) · [Technical report](docs/phases/phase-10/Technical_Report.pdf).*
 
 ## Limitations
 
@@ -68,11 +60,15 @@ The four headline findings come from simulation, a development split or nuScenes
 
 ## Start here
 
-Start with a phase guide, then open its technical report. [Visual galleries](docs/VISUALS.md) and the [structured study plan](docs/STUDY_PLAN.md) are available for deeper exploration.
+Explore the [visual galleries](docs/VISUALS.md), open a phase guide, then consult its technical report. The [structured study plan](docs/STUDY_PLAN.md) follows the phases in order.
 
-- **[Phase 7](docs/phases/phase-07/README.md):** How motion predictors are evaluated against trajectory references.
-- **[Phase 9](docs/phases/phase-09/README.md):** What CARLA simulation reveals about downstream trade-offs and measurement validity.
-- **[Phase 11](docs/phases/phase-11/README.md):** How the completed investigations fit together, including limitations and unresolved questions.
+**For the headline research findings above, start with:**
+
+- **[Phase 1](docs/phases/phase-01/README.md):** Lane segmentation and the comparison of DeepLabV3 with SegFormer-B2.
+- **[Phase 9](docs/phases/phase-09/README.md):** Controlled CARLA transfer, the depth/occupancy trade-off, and uncertainty-coverage auditing.
+- **[Phase 10](docs/phases/phase-10/README.md):** Real-world transfer, measurement validity, and detector scheduling.
+
+**For deeper context:** [Phase 7](docs/phases/phase-07/README.md) examines causal trajectory forecasting; [Phase 11](docs/phases/phase-11/README.md) synthesizes the completed investigations and their limitations.
 
 ## Research phases and reports
 
@@ -104,7 +100,8 @@ Use the phase table above for individual reports and explanations. [Browse all d
 - [Raw data (numerical data, plot inputs and results)](docs/DATA_AND_RESULTS.md) — measurements and result tables, not full sensor recordings.
 - [PDF and figure generation code](docs/REPORT_SOURCES.md) — retained Python, plotting scripts and LaTeX.
 - [How to reproduce results](docs/REPRODUCIBILITY.md) — tested numerical checks and full-rerun requirements.
-- [Files and data inventory](docs/ARTIFACT_INVENTORY.md) — tracked and local-only artifacts.
+- [Files and data inventory](docs/ARTIFACT_INVENTORY.md) — tracked and local-only artifacts. Full reports and selected visuals are included; raw camera recordings, bulk datasets and model checkpoints remain local unless explicitly listed. Dataset use is subject to source terms.
+- [Report verification index](docs/REPORT_INDEX.csv) — PDF page counts, hashes, and restoration status.
 - [Research roadmap](docs/ROADMAP.md) — progression, decisions and remaining integration work.
 - [AI handoff](AI_HANDOFF.md) — context for continuing the project with another AI.
 
@@ -114,9 +111,3 @@ Use the phase table above for individual reports and explanations. [Browse all d
 - [Archived Git versions](docs/CHECKPOINTS.md)
 - [Older V2 files](docs/V2/README.md)
 - [DriveScene V1](https://github.com/MichaelArrant/DriveScene_V1)
-
-## Data and privacy
-
-The full original reports, including the original Phase 10–11 visuals, are included. Raw camera recordings, bulk datasets, model checkpoints and full analysis archives remain on the research workstation unless explicitly listed as tracked evidence. Dataset use is subject to source terms; consult original providers. Phase-specific metrics are reference-conditioned and not a road-readiness qualification.
-
-The [report verification index](docs/REPORT_INDEX.csv) records PDF page counts, hashes, and restoration status.
