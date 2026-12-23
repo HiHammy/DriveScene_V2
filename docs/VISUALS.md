@@ -4,7 +4,7 @@ Representative **archived research outputs and verified viewing copies**, not ne
 
 ## Phase concept previews
 
-These illustrated covers explain the purpose of each completed phase at a glance. **They are concept art, not experimental outputs.** Select a cover to open the actual archived figures and available videos, or select Guide for the research summary.
+These illustrated covers explain the purpose of each completed phase at a glance. **They are concept art, not experimental outputs.** Select a cover to open its **visual gallery** (actual archived figures and available videos), or select **Phase Overview** for the research question, methods, key results, limitations, and links to the study guide and technical report.
 
 ### Phases 1–8 — Develop the perception components
 
@@ -12,18 +12,18 @@ The first eight phases build and evaluate components that turn camera images int
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="phases/phase-01/Visuals.md"><img src="phases/phase-01/visuals/concept-cover.jpg" width="280" alt="Phase 1 concept: Semantic perception"></a><br><b><a href="phases/phase-01/Visuals.md">Phase 1 — Semantic perception</a></b><br><a href="phases/phase-01/README.md">Guide</a> · <a href="phases/phase-01/Visuals.md">Real results</a></td>
-<td align="center" width="33%"><a href="phases/phase-02/Visuals.md"><img src="phases/phase-02/visuals/concept-cover.jpg" width="280" alt="Phase 2 concept: Metric geometry and depth"></a><br><b><a href="phases/phase-02/Visuals.md">Phase 2 — Metric geometry and depth</a></b><br><a href="phases/phase-02/README.md">Guide</a> · <a href="phases/phase-02/Visuals.md">Real results</a></td>
-<td align="center" width="33%"><a href="phases/phase-03/Visuals.md"><img src="phases/phase-03/visuals/concept-cover.jpg" width="158" alt="Phase 3 concept: Occupancy evidence"></a><br><b><a href="phases/phase-03/Visuals.md">Phase 3 — Occupancy evidence</a></b><br><a href="phases/phase-03/README.md">Guide</a> · <a href="phases/phase-03/Visuals.md">Real results</a></td>
+<td align="center" width="33%"><a href="phases/phase-01/Visuals.md"><img src="phases/phase-01/visuals/concept-cover.jpg" width="280" alt="Phase 1 concept: Semantic perception"></a><br><b>Phase 1 — Semantic perception</b><br><a href="phases/phase-01/README.md">Phase Overview</a></td>
+<td align="center" width="33%"><a href="phases/phase-02/Visuals.md"><img src="phases/phase-02/visuals/concept-cover.jpg" width="280" alt="Phase 2 concept: Metric geometry and depth"></a><br><b>Phase 2 — Metric geometry and depth</b><br><a href="phases/phase-02/README.md">Phase Overview</a></td>
+<td align="center" width="33%"><a href="phases/phase-03/Visuals.md"><img src="phases/phase-03/visuals/concept-cover.jpg" width="158" alt="Phase 3 concept: Occupancy evidence"></a><br><b>Phase 3 — Occupancy evidence</b><br><a href="phases/phase-03/README.md">Phase Overview</a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="phases/phase-04/Visuals.md"><img src="phases/phase-04/visuals/concept-cover.jpg" width="280" alt="Phase 4 concept: Temporal object tracking"></a><br><b><a href="phases/phase-04/Visuals.md">Phase 4 — Temporal object tracking</a></b><br><a href="phases/phase-04/README.md">Guide</a> · <a href="phases/phase-04/Visuals.md">Real results</a></td>
-<td align="center" width="33%"><a href="phases/phase-05/Visuals.md"><img src="phases/phase-05/visuals/concept-cover.jpg" width="280" alt="Phase 5 concept: Persistent state"></a><br><b><a href="phases/phase-05/Visuals.md">Phase 5 — Persistent state</a></b><br><a href="phases/phase-05/README.md">Guide</a> · <a href="phases/phase-05/Visuals.md">Real results</a></td>
-<td align="center" width="33%"><a href="phases/phase-06/Visuals.md"><img src="phases/phase-06/visuals/concept-cover.jpg" width="280" alt="Phase 6 concept: Causal velocity"></a><br><b><a href="phases/phase-06/Visuals.md">Phase 6 — Causal velocity</a></b><br><a href="phases/phase-06/README.md">Guide</a> · <a href="phases/phase-06/Visuals.md">Real results</a></td>
+<td align="center" width="33%"><a href="phases/phase-04/Visuals.md"><img src="phases/phase-04/visuals/concept-cover.jpg" width="280" alt="Phase 4 concept: Temporal object tracking"></a><br><b>Phase 4 — Temporal object tracking</b><br><a href="phases/phase-04/README.md">Phase Overview</a></td>
+<td align="center" width="33%"><a href="phases/phase-05/Visuals.md"><img src="phases/phase-05/visuals/concept-cover.jpg" width="280" alt="Phase 5 concept: Persistent state"></a><br><b>Phase 5 — Persistent state</b><br><a href="phases/phase-05/README.md">Phase Overview</a></td>
+<td align="center" width="33%"><a href="phases/phase-06/Visuals.md"><img src="phases/phase-06/visuals/concept-cover.jpg" width="280" alt="Phase 6 concept: Causal velocity"></a><br><b>Phase 6 — Causal velocity</b><br><a href="phases/phase-06/README.md">Phase Overview</a></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="phases/phase-07/Visuals.md"><img src="phases/phase-07/visuals/concept-cover.jpg" width="280" alt="Phase 7 concept: Future trajectories"></a><br><b><a href="phases/phase-07/Visuals.md">Phase 7 — Future trajectories</a></b><br><a href="phases/phase-07/README.md">Guide</a> · <a href="phases/phase-07/Visuals.md">Real results</a></td>
-<td align="center" width="33%"><a href="phases/phase-08/Visuals.md"><img src="phases/phase-08/visuals/concept-cover.jpg" width="280" alt="Phase 8 concept: Uncertainty regions"></a><br><b><a href="phases/phase-08/Visuals.md">Phase 8 — Uncertainty regions</a></b><br><a href="phases/phase-08/README.md">Guide</a> · <a href="phases/phase-08/Visuals.md">Real results</a></td>
+<td align="center" width="33%"><a href="phases/phase-07/Visuals.md"><img src="phases/phase-07/visuals/concept-cover.jpg" width="280" alt="Phase 7 concept: Future trajectories"></a><br><b>Phase 7 — Future trajectories</b><br><a href="phases/phase-07/README.md">Phase Overview</a></td>
+<td align="center" width="33%"><a href="phases/phase-08/Visuals.md"><img src="phases/phase-08/visuals/concept-cover.jpg" width="280" alt="Phase 8 concept: Uncertainty regions"></a><br><b>Phase 8 — Uncertainty regions</b><br><a href="phases/phase-08/README.md">Phase Overview</a></td>
 <td></td>
 </tr>
 </table>
@@ -34,8 +34,8 @@ These phases build directly on the methods developed in Phases 1–8, rather tha
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="phases/phase-09/Visuals.md"><img src="phases/phase-09/visuals/concept-cover.jpg" width="280" alt="Phase 9 concept: CARLA simulation transfer"></a><br><b><a href="phases/phase-09/Visuals.md">Phase 9 — Controlled simulation evaluation</a></b><br><a href="phases/phase-09/README.md">Guide</a> · <a href="phases/phase-09/Visuals.md">Real results</a></td>
-<td align="center" width="50%"><a href="phases/phase-10/Visuals.md"><img src="phases/phase-10/visuals/concept-cover.jpg" width="280" alt="Phase 10 concept: Real-world transfer diagnostics"></a><br><b><a href="phases/phase-10/Visuals.md">Phase 10 — Real-world camera evaluation</a></b><br><a href="phases/phase-10/README.md">Guide</a> · <a href="phases/phase-10/Visuals.md">Real results</a></td>
+<td align="center" width="50%"><a href="phases/phase-09/Visuals.md"><img src="phases/phase-09/visuals/concept-cover.jpg" width="280" alt="Phase 9 concept: CARLA simulation transfer"></a><br><b>Phase 9 — Controlled simulation evaluation</b><br><a href="phases/phase-09/README.md">Phase Overview</a></td>
+<td align="center" width="50%"><a href="phases/phase-10/Visuals.md"><img src="phases/phase-10/visuals/concept-cover.jpg" width="280" alt="Phase 10 concept: Real-world transfer diagnostics"></a><br><b>Phase 10 — Real-world camera evaluation</b><br><a href="phases/phase-10/README.md">Phase Overview</a></td>
 </tr>
 </table>
 
@@ -45,7 +45,7 @@ Review the previous experiments, identify and investigate failure cases, verify 
 
 <table>
 <tr>
-<td align="center" width="100%"><a href="phases/phase-11/Visuals.md"><img src="phases/phase-11/visuals/concept-cover.jpg" width="280" alt="Phase 11 concept: Cross-phase evidence synthesis"></a><br><b><a href="phases/phase-11/Visuals.md">Phase 11 — Cross-phase evidence synthesis</a></b><br><a href="phases/phase-11/README.md">Guide</a> · <a href="phases/phase-11/Visuals.md">Real results</a></td>
+<td align="center" width="100%"><a href="phases/phase-11/Visuals.md"><img src="phases/phase-11/visuals/concept-cover.jpg" width="280" alt="Phase 11 concept: Cross-phase evidence synthesis"></a><br><b>Phase 11 — Cross-phase evidence synthesis</b><br><a href="phases/phase-11/README.md">Phase Overview</a></td>
 </tr>
 </table>
 

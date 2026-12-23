@@ -61,7 +61,7 @@ The four headline findings come from simulation, a development split or nuScenes
 
 ## Start here
 
-Explore the [visual galleries](docs/VISUALS.md), open a phase guide, then consult its technical report. The [structured study plan](docs/STUDY_PLAN.md) follows the phases in order.
+Explore the [visual galleries](docs/VISUALS.md), open a phase overview, then consult its study guide or technical report. The [structured study plan](docs/STUDY_PLAN.md) follows the phases in order.
 
 **For the headline research findings above, start with:**
 
@@ -73,24 +73,24 @@ Explore the [visual galleries](docs/VISUALS.md), open a phase guide, then consul
 
 ## Research phases and reports
 
-| Phase | Research area | Visuals | Quick guide | PDF |
+| Phase | Research area | Visuals | Phase overview | PDF |
 |---:|---|---|---|---|
 | | **Develop the perception components (1–8)** | | | |
-| 1 | Semantic perception | [Gallery](docs/phases/phase-01/Visuals.md) | [Guide](docs/phases/phase-01/README.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) |
-| 2 | Metric geometry and depth | [Gallery](docs/phases/phase-02/Visuals.md) | [Guide](docs/phases/phase-02/README.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) |
-| 3 | Occupancy evidence | [Gallery](docs/phases/phase-03/Visuals.md) | [Guide](docs/phases/phase-03/README.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) |
-| 4 | Temporal object tracking | [Gallery](docs/phases/phase-04/Visuals.md) | [Guide](docs/phases/phase-04/README.md) | [PDF · 96 pages](docs/phases/phase-04/Technical_Report.pdf) |
-| 5 | Persistent state | [Gallery](docs/phases/phase-05/Visuals.md) | [Guide](docs/phases/phase-05/README.md) | [PDF · 87 pages](docs/phases/phase-05/Technical_Report.pdf) |
-| 6 | Causal velocity | [Gallery](docs/phases/phase-06/Visuals.md) | [Guide](docs/phases/phase-06/README.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) |
-| 7 | Future trajectories | [Gallery](docs/phases/phase-07/Visuals.md) | [Guide](docs/phases/phase-07/README.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) |
-| 8 | Uncertainty regions | [Gallery](docs/phases/phase-08/Visuals.md) | [Guide](docs/phases/phase-08/README.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) |
+| 1 | Semantic perception | [Gallery](docs/phases/phase-01/Visuals.md) | [Overview](docs/phases/phase-01/README.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) |
+| 2 | Metric geometry and depth | [Gallery](docs/phases/phase-02/Visuals.md) | [Overview](docs/phases/phase-02/README.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) |
+| 3 | Occupancy evidence | [Gallery](docs/phases/phase-03/Visuals.md) | [Overview](docs/phases/phase-03/README.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) |
+| 4 | Temporal object tracking | [Gallery](docs/phases/phase-04/Visuals.md) | [Overview](docs/phases/phase-04/README.md) | [PDF · 96 pages](docs/phases/phase-04/Technical_Report.pdf) |
+| 5 | Persistent state | [Gallery](docs/phases/phase-05/Visuals.md) | [Overview](docs/phases/phase-05/README.md) | [PDF · 87 pages](docs/phases/phase-05/Technical_Report.pdf) |
+| 6 | Causal velocity | [Gallery](docs/phases/phase-06/Visuals.md) | [Overview](docs/phases/phase-06/README.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) |
+| 7 | Future trajectories | [Gallery](docs/phases/phase-07/Visuals.md) | [Overview](docs/phases/phase-07/README.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) |
+| 8 | Uncertainty regions | [Gallery](docs/phases/phase-08/Visuals.md) | [Overview](docs/phases/phase-08/README.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) |
 | | **Evaluate the developed components (9–10)** | | | |
-| 9 | Controlled simulation evaluation (CARLA) | [Gallery](docs/phases/phase-09/Visuals.md) | [Guide](docs/phases/phase-09/README.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
-| 10 | Real-world camera evaluation and measurement diagnostics | [Gallery](docs/phases/phase-10/Visuals.md) | [Guide](docs/phases/phase-10/README.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
+| 9 | Controlled simulation evaluation (CARLA) | [Gallery](docs/phases/phase-09/Visuals.md) | [Overview](docs/phases/phase-09/README.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
+| 10 | Real-world camera evaluation and measurement diagnostics | [Gallery](docs/phases/phase-10/Visuals.md) | [Overview](docs/phases/phase-10/README.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
 | | **Audit and synthesize the evidence (11)** | | | |
-| 11 | Cross-phase evidence synthesis | [Gallery](docs/phases/phase-11/Visuals.md) | [Guide](docs/phases/phase-11/README.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
+| 11 | Cross-phase evidence synthesis | [Gallery](docs/phases/phase-11/Visuals.md) | [Overview](docs/phases/phase-11/README.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
 | | **Final integration** | | | |
-| 12 | Integration and reproducibility | [Gallery](docs/phases/phase-12/Visuals.md) | [Guide](docs/phases/phase-12/README.md) | Not final |
+| 12 | Integration and reproducibility | [Gallery](docs/phases/phase-12/Visuals.md) | [Overview](docs/phases/phase-12/README.md) | Not final |
 
 ## Find code, data and documentation
 
