@@ -11,6 +11,8 @@
 
 **Color key:** green = main drivable area; orange = alternative drivable area; white = lane markings; black = background. In the lane-overlap panel only: yellow = correct lane overlap; red = labeled lane that was missed; cyan = extra predicted lane.
 
+**Dataset notice:** Original BDD100K camera frames and annotation-derived masks shown here remain subject to the [BDD100K data license and copyright notice](visuals/BDD100K_DATA_LICENSE.rst). The notice is reproduced from the official dataset repository.
+
 ## Choose your preferred examples
 
 Fifteen numbered candidates are grouped by archived lane-marking IoU (intersection over union, or overlap with the labeled lane pixels; higher is better). Each pair below shows the **original camera frame** and **model overlay** separately. Open the case title for the individually labeled ground-truth mask, predicted mask and lane-overlap diagnostic as well.
