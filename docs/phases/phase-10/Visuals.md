@@ -1,5 +1,10 @@
 # Phase 10 — Real-world transfer: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 10 concept illustration: Real-world transfer diagnostics">
+
+*Concept illustration — Illustrates transfer of the perception pipeline to separate recorded real-vehicle observations. Not actual Tesla footage or independently ground-truthed results.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.

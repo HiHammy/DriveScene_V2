@@ -1,5 +1,10 @@
 # Phase 5 — Persistent state: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 5 concept illustration: Persistent state">
+
+*Concept illustration — Remembering estimated actor state during missed observations. The translucent cars denote remembered hypotheses, not new detections. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** if a tracked car is not observed for a moment, the world model needs a way to remember where it might be without pretending it is still directly measured. Phase 5 keeps current observations separate from time-limited memory hypotheses.

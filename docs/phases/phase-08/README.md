@@ -1,5 +1,10 @@
 # Phase 08 — Uncertainty regions
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 8 concept illustration: Uncertainty regions"></a>
+
+*Concept illustration — Predicted actor centers and illustrative uncertainty ellipses at future horizons. Not an experimental output.*
+
+
 **Research question:** Represent future trajectory uncertainty with geometric regions and assess sharpness/coverage.
 
 **What we tried:** Compare fixed and conditioned ellipse designs, joint coverage, region area and geometric conflict flags.

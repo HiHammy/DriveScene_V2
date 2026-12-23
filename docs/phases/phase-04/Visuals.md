@@ -1,5 +1,10 @@
 # Phase 4 — Temporal object tracking: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 4 concept illustration: Temporal object tracking">
+
+*Concept illustration — Matching persistent object IDs across past observations. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** detection tells us where a vehicle is in one camera frame. Tracking assigns an ID and preserves that identity as the vehicle moves across multiple frames. A new ID for the same vehicle is a tracking error, even if its box still looks correct.

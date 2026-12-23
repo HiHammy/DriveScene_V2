@@ -1,5 +1,10 @@
 # Phase 6 — Causal velocity: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 6 concept illustration: Causal velocity">
+
+*Concept illustration — Estimating motion from changes in position over elapsed time. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.

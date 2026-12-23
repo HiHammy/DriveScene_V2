@@ -1,5 +1,10 @@
 # Phase 7 — Future trajectories: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 7 concept illustration: Future trajectories">
+
+*Concept illustration — Predicted future actor positions; dotted paths are forecasts, not ego driving commands. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.

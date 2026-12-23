@@ -1,5 +1,10 @@
 # Phase 01 — Semantic perception
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 1 concept illustration: Semantic perception"></a>
+
+*Concept illustration — Semantic segmentation of road, drivable regions and lane markings. Not an experimental output.*
+
+
 **Research question:** Learn road, drivable-area and lane segmentation.
 
 **What we tried:** Compare training scale and segmentation approaches on BDD100K, with lane annotation support and qualitative failure review.

@@ -1,5 +1,10 @@
 # Phase 9 — Simulation transfer: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 9 concept illustration: CARLA simulation transfer">
+
+*Concept illustration — CARLA simulation concept: illustrates a merging actor and spatial occupancy evidence. This is not a simulator screenshot, measured occupancy map, or calibrated motion envelope.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.

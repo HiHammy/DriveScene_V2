@@ -1,5 +1,10 @@
 # Phase 04 — Temporal object tracking
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 4 concept illustration: Temporal object tracking"></a>
+
+*Concept illustration — Matching persistent object IDs across past observations. Not an experimental output.*
+
+
 **Research question:** Keep actor identities through changing observations.
 
 **What we tried:** Custom hybrid motion/association tracker, multi-camera feasibility, and matched GMC on/off contrast.

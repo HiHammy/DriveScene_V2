@@ -1,5 +1,10 @@
 # Phase 03 — Occupancy evidence
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="520" alt="Phase 3 concept illustration: Occupancy evidence"></a>
+
+*Concept illustration — A conceptual map of free space, occupied space and the ego vehicle. Not an experimental output.*
+
+
 **Research question:** Represent observed FREE, OCCUPIED and UNKNOWN space without declaring unsupported cells free.
 
 **What we tried:** Point versus surface evidence, ego-aligned temporal carry, sparse reference checks.

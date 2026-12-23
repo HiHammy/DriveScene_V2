@@ -1,5 +1,10 @@
 # Phase 3 — Occupancy evidence: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="520" alt="Phase 3 concept illustration: Occupancy evidence">
+
+*Concept illustration — A conceptual map of free space, occupied space and the ego vehicle. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** build a map of what the car sees from above. Camera detections, road/lane segmentation and metric depth are three inputs to **one predicted occupancy map**. A sparse reference map is a separate evaluation source, not a fourth model input.

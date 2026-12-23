@@ -1,5 +1,10 @@
 # Phase 06 — Causal velocity
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 6 concept illustration: Causal velocity"></a>
+
+*Concept illustration — Estimating motion from changes in position over elapsed time. Not an experimental output.*
+
+
 **Research question:** Estimate actor velocity and closing motion from historical genuine metric observations.
 
 **What we tried:** Classical KF, zero and learned HGB controls; expanded 194-scene training with frozen confirmation.

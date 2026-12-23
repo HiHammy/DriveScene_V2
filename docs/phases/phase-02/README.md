@@ -1,5 +1,10 @@
 # Phase 02 — Metric geometry and depth
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 2 concept illustration: Metric geometry and depth"></a>
+
+*Concept illustration — From camera observations to metric geometry and estimated depth. Not an experimental output.*
+
+
 **Research question:** Recover supported metric depth and project camera observations.
 
 **What we tried:** Relative depth, calibration using projected LiDAR, and range-sensitive aggregation.

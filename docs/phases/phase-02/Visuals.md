@@ -1,5 +1,10 @@
 # Phase 2 — Metric geometry and depth: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 2 concept illustration: Metric geometry and depth">
+
+*Concept illustration — From camera observations to metric geometry and estimated depth. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.

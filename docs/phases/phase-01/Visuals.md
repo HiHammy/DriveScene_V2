@@ -1,5 +1,10 @@
 # Phase 1 — Semantic perception: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 1 concept illustration: Semantic perception">
+
+*Concept illustration — Semantic segmentation of road, drivable regions and lane markings. Not an experimental output.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 **The goal:** from an ordinary camera photo, identify the drivable road region and thin lane markings. The model predicts a class for each pixel.

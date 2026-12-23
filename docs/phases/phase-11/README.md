@@ -1,5 +1,10 @@
 # Phase 11 — Cross-phase evidence synthesis
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 11 concept illustration: Cross-phase evidence synthesis"></a>
+
+*Concept illustration — Illustrates experimental comparison and evidence review. The stylized plots are not numerical project results.*
+
+
 **Research question:** Reconcile evidence across Phases 1–10 and make defensible architecture decisions.
 
 **What we tried:** Hash audit, matched ablations, failure evidence, exact squared trajectory decomposition and robustness diagnostics.

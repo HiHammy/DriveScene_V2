@@ -1,5 +1,10 @@
 # Phase 05 — Persistent state
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 5 concept illustration: Persistent state"></a>
+
+*Concept illustration — Remembering estimated actor state during missed observations. The translucent cars denote remembered hypotheses, not new detections. Not an experimental output.*
+
+
 **Research question:** Preserve observed versus hypothesized state during missing measurements.
 
 **What we tried:** Time-to-live (TTL) persistence and natural-gap support, separating actual observations from hypotheses.

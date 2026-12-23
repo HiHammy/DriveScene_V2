@@ -1,5 +1,10 @@
 # Phase 10 — Real-world transfer
 
+<a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 10 concept illustration: Real-world transfer diagnostics"></a>
+
+*Concept illustration — Illustrates transfer of the perception pipeline to separate recorded real-vehicle observations. Not actual Tesla footage or independently ground-truthed results.*
+
+
 **Research question:** Test measurement truth, causal forecasts and detector scheduling on Tesla recordings and historical reference-supported diagnostics.
 
 **What we tried:** Original pilot, expanded transfer tests, measurement reference audit, metric and image-space forecasting, adaptive cadence.

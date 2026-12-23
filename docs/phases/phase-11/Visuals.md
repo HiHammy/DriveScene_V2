@@ -1,5 +1,10 @@
 # Phase 11 — Cross-phase evidence synthesis: visual gallery
 
+<img src="visuals/concept-cover.jpg" width="832" alt="Phase 11 concept illustration: Cross-phase evidence synthesis">
+
+*Concept illustration — Illustrates experimental comparison and evidence review. The stylized plots are not numerical project results.*
+
+
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
