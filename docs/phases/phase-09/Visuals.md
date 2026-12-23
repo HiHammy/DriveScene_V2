@@ -2,7 +2,7 @@
 
 <img src="visuals/concept-cover.jpg" width="832" alt="Phase 9 concept illustration: CARLA simulation transfer">
 
-*Concept illustration — CARLA simulation concept: illustrates a merging actor and spatial occupancy evidence. This is not a simulator screenshot, measured occupancy map, or calibrated motion envelope.*
+*Concept illustration — CARLA simulation concept: illustrates a merging actor (a road user, here a vehicle) and spatial occupancy evidence. This is not a simulator screenshot, measured occupancy map, or calibrated motion envelope.*
 
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)

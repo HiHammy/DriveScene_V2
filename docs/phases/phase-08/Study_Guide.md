@@ -2,6 +2,8 @@
 
 **Target study time: 25 minutes**, including worked calculations and retrieval practice. Times are estimates, not a deadline; use the PDF pages to investigate unfamiliar concepts. Worked examples are illustrative unless explicitly labeled actual archived results. Try the questions before looking at the answer key.
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 ## Study objective (3 min)
 
 Understand predictive uncertainty, why an ellipse captures direction-dependent errors, how to check membership and coverage, and why a geometric conflict flag is not a calibrated collision probability.

@@ -2,6 +2,8 @@
 
 **Target study time: 30 minutes**, including worked calculations and retrieval practice. Times are estimates, not a deadline; use the PDF pages to investigate unfamiliar concepts. Worked examples are illustrative unless explicitly labeled actual archived results. Try the questions before looking at the answer key.
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 ## Study objective and phase map (3 min)
 
 Explain why access to abundant real-world video does not automatically provide ground truth, why world/image-space forecasting needs distinct targets, and how to evaluate computational scheduling with a frozen quality gate. Phase 10 was a real-world transfer investigation, not a full Tesla autonomy system.

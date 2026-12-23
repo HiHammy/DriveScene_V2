@@ -2,6 +2,8 @@
 
 **Target study time: 20 minutes**, including worked calculations and retrieval practice. Times are estimates, not a deadline; use the PDF pages to investigate unfamiliar concepts. Worked examples are illustrative unless explicitly labeled actual archived results. Try the questions before looking at the answer key.
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 ## Study objective (2 min)
 
 Know how to estimate velocity from intermittent metric measurements, why differencing amplifies position noise, how ego/world/relative frames affect closing rate, and how a learned velocity estimator differs from a trajectory forecast.

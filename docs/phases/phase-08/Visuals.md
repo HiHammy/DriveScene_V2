@@ -2,7 +2,7 @@
 
 <img src="visuals/concept-cover.jpg" width="832" alt="Phase 8 concept illustration: Uncertainty regions">
 
-*Concept illustration — Predicted actor centers and illustrative uncertainty ellipses at future horizons. Not an experimental output.*
+*Concept illustration — Predicted centers of actors (road users such as vehicles, cyclists or pedestrians) and illustrative uncertainty ellipses at future horizons. Not an experimental output.*
 
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
@@ -13,7 +13,15 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 8 adds uncertainty to future motion. A prediction region indicates candidate future positions; coverage measures how often the reference falls within that region, while region size measures specificity. The collision-related flags in these examples are offline region/label comparisons, not calibrated crash probabilities or safety guarantees.
 
-**How to read each pair:** the cyan outline selects the current actor in the camera view; other detections are gray. The corresponding top-down graph shows its predicted path (dark blue), the reference path used only for evaluation (orange), projected ego positions with a 2 m disk (black), and 90% joint uncertainty ellipses at selected future steps (light blue). Overlap indicates geometric ambiguity, not collision probability.
+### How to read the uncertainty graph
+
+- **Cyan camera box:** selects the current actor; the gray boxes show other detections.
+- **Dark-blue points and line:** predicted future positions of the selected actor, connected in time.
+- **Orange points and line:** the reference future positions used for offline evaluation only.
+- **Black points and circles:** projected future positions of the ego vehicle, with a 2 m radius disk around each position as a simplified geometric proxy, not the actual vehicle outline.
+- **Light-blue ellipses:** uncertainty regions around the predicted actor positions at selected future steps. Each ellipse shows a set of possible positions, not the actor’s physical footprint. The displayed regions target 90% joint trajectory coverage, meaning the reference should be inside the corresponding region at every evaluated future step in roughly 90% of the target cohort if calibrated. It does not mean each ellipse is a 90% collision probability.
+
+Both axes are in meters, with forward up and lateral position left/right. Compare corresponding future times, not just whether shapes overlap somewhere on the graph. The geometric overlap test can raise a potential-conflict flag; it cannot establish whether a collision will actually occur.
 
 ## 1. Nominal region correctly flags a positive case
 

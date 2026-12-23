@@ -2,7 +2,7 @@
 
 <img src="visuals/concept-cover.jpg" width="832" alt="Phase 7 concept illustration: Future trajectories">
 
-*Concept illustration — Predicted future actor positions; dotted paths are forecasts, not ego driving commands. Not an experimental output.*
+*Concept illustration — Predicted future positions of actors (road users such as vehicles, cyclists or pedestrians); dotted paths are forecasts, not ego driving commands. Not an experimental output.*
 
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
@@ -13,7 +13,26 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 7 extends current motion into future positions, comparing simple baselines with learned corrections. Read the trajectories at the same prediction horizon and distinguish absolute position error from displacement error: a bad starting position can make otherwise accurate motion look wrong. Improved examples are not evidence for promoting a model across all scenes.
 
-**Single-actor examples:** the teal box on the left identifies the selected car; gray boxes are other currently observed tracks. The graph on the right starts at the selected actor’s current location (0, 0), not at the ego vehicle. Up is forward displacement, left is lateral displacement. Amber = offline reference future, gray = original CV-HGB, teal = expanded CV-HGB, blue = LSTM. Motion ADE is the average distance between predicted and reference future positions over the supported horizon; smaller is better.
+### How to read the ground-plane graphs
+
+The horizontal and vertical axes are in meters, aligned with the camera vehicle’s heading. Up means forward; left means lateral movement to the left. There are two different coordinate origins in these figures.
+
+**Single-actor comparison (cases 1–3):**
+
+- The teal camera box selects the evaluated car; other currently observed tracks are gray.
+- **Circle at (0, 0):** the selected actor’s current position. This is a displacement plot, not an ego-centered map.
+- **Small dots along each path:** positions at successive future times. Lines connect the sampled positions over the forecast horizon of about three seconds; they do not show additional measured observations.
+- **Path colors:** amber = offline reference future, gray = original CV-HGB (constant velocity using the Phase 6 HGB estimate), teal = expanded CV-HGB, blue = LSTM. Compare each prediction with the reference at the same future time.
+- **Motion ADE:** the average distance between predicted and reference future positions over the supported horizon; smaller is better.
+
+**Multi-actor ground-plane view (case 4 and the additional multi-actor examples):**
+
+- **White triangle labeled EGO:** the camera vehicle at (0, 0), pointing forward. Unlike the single-actor plot, this is an ego-centered map of estimated positions.
+- **Large colored circles:** the current measured surface anchors (estimated points on observed actors), not full vehicle footprints.
+- **Smaller dots connected by colored lines:** predicted positions at successive future query times, up to three seconds. The color and track ID match the box in the camera image.
+- These are independent actor forecasts from the retained constant-velocity baseline; they are not the ego vehicle’s planned route or verified future motion. Empty parts of the graph are not certified free space.
+
+For example, #22 in case 4 starts roughly 47 m ahead and 10 m left of EGO. The orange line extends to a predicted future position farther ahead. The large circle is the current location; the remaining dots are what the model thinks will happen next.
 
 ## 1. A case where the learned correction helps
 

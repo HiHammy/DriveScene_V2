@@ -7,6 +7,8 @@
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 Actual archived figures, selected for quick inspection. They are illustrative cases, not independent performance estimates. Original files remain in the Windows science archive.
 
 ## How to read this gallery
@@ -15,7 +17,17 @@ Actual archived figures, selected for quick inspection. They are illustrative ca
 
 Phase 6 estimates motion in metric coordinates using only information available up to the evaluation time. Velocity is a vector (direction and speed), not a multi-second forecast. The three overlays contrast error-ranked scene selections against annotation-derived motion; an annotation finite difference is a reference estimate, not a direct instantaneous speed measurement.
 
-**How the pictures connect:** left = original camera view with cyan actor-ID boxes; right = the same actors’ locations and current velocity vectors in a top-down coordinate frame. Cyan arrows are the HGB velocity estimate; amber arrows are the annotation-derived reference. The arrow length shows one second of motion at the estimated velocity, not a predicted future trajectory. The car marked EGO is the camera vehicle. The error text beneath the picture compares velocity components in m/s.
+### How to read the dots and arrows
+
+The left image shows the camera detections and their IDs. The right image is a **bird’s-eye view (BEV)**, as if looking straight down from above the road. It plots positions and velocities, not an occupancy map.
+
+- **Blue dot labeled EGO:** the camera vehicle at the origin (0 m forward). Up is farther in front of the camera vehicle; left and right are lateral offsets in meters. The axes are aligned with its current heading.
+- **Small points:** the actors’ current estimated surface locations in metric coordinates. They are point locations, not full vehicle footprints. Match them to the camera IDs and the error table where a reference is available.
+- **Cyan arrow:** the estimated world velocity from the HGB (histogram-based gradient boosting) model, expressed in those heading-aligned axes. The arrow points in the direction of motion.
+- **Amber arrow:** the annotation-derived world-velocity reference used to evaluate the same actor. Similar arrows indicate agreement; the reference is not a direct speed-sensor measurement.
+- **Arrow length:** one second of motion at that velocity. A 2 m/s estimate is drawn as a 2 m arrow. On an 80 m forward axis, slow or nearly stationary actors therefore appear as tiny arrows or dots; short arrows can also overlap. The arrow is not a multi-second forecast or the actor-to-ego closing rate.
+
+For example, a point at 30 m forward does not mean a speed of 30 m/s. Its location tells us **where** the actor is, while its arrow indicates **how fast and in which direction** it is moving. The text beneath the camera lists component errors and vector error in m/s. Blank space on this plot does not establish free space.
 
 ## 1. A lower-error motion estimate
 

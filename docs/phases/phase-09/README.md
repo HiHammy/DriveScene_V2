@@ -2,7 +2,7 @@
 
 <a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 9 concept illustration: CARLA simulation transfer"></a>
 
-*Concept illustration — CARLA simulation concept: illustrates a merging actor and spatial occupancy evidence. This is not a simulator screenshot, measured occupancy map, or calibrated motion envelope.*
+*Concept illustration — CARLA simulation concept: illustrates a merging actor (a road user, here a vehicle) and spatial occupancy evidence. This is not a simulator screenshot, measured occupancy map, or calibrated motion envelope.*
 
 
 **Research question:** Stress frozen perception and motion components under CARLA scenarios.

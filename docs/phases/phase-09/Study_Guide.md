@@ -2,6 +2,8 @@
 
 **Target study time: 25 minutes**, including worked calculations and retrieval practice. Times are estimates, not a deadline; use the PDF pages to investigate unfamiliar concepts. Worked examples are illustrative unless explicitly labeled actual archived results. Try the questions before looking at the answer key.
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 ## Study objective (3 min)
 
 Understand why we used CARLA after nuScenes, what frozen transfer experiments isolate, why detector/depth/occupancy/forecast metrics can disagree, and why the adaptation was rejected despite favorable individual results.

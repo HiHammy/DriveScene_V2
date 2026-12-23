@@ -2,7 +2,7 @@
 
 <a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 7 concept illustration: Future trajectories"></a>
 
-*Concept illustration — Predicted future actor positions; dotted paths are forecasts, not ego driving commands. Not an experimental output.*
+*Concept illustration — Predicted future positions of actors (road users such as vehicles, cyclists or pedestrians); dotted paths are forecasts, not ego driving commands. Not an experimental output.*
 
 
 **Research question:** Compare causal kinematic and learned 1–3 second forecasts.

@@ -2,7 +2,7 @@
 
 <a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 5 concept illustration: Persistent state"></a>
 
-*Concept illustration — Remembering estimated actor state during missed observations. The translucent cars denote remembered hypotheses, not new detections. Not an experimental output.*
+*Concept illustration — Remembering the estimated state of an actor (a road user such as a vehicle, cyclist or pedestrian) during missed observations. The translucent cars denote remembered hypotheses, not new detections. Not an experimental output.*
 
 
 **Research question:** Preserve observed versus hypothesized state during missing measurements.

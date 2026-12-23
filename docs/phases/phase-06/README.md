@@ -5,7 +5,7 @@
 *Concept illustration — Estimating motion from changes in position over elapsed time. Not an experimental output.*
 
 
-**Research question:** Estimate actor velocity and closing motion from historical genuine metric observations.
+**Research question:** Estimate the velocity and closing motion of actors (road users such as vehicles, cyclists or pedestrians) from historical genuine metric observations.
 
 **Causal** means using only the current and past observations available at the moment of estimation, never looking ahead at future frames. Future annotation information is used only for offline evaluation, not as an estimator input.
 

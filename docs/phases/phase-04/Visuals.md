@@ -7,6 +7,8 @@
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 **The goal:** detection tells us where a vehicle is in one camera frame. Tracking assigns an ID and preserves that identity as the vehicle moves across multiple frames. A new ID for the same vehicle is a tracking error, even if its box still looks correct.
 
 **Color key:** green boxes with ID numbers are the tracker output; muted blue boxes are projected dataset annotation references used for evaluation. The blue reference is not a second tracker. The same numeric ID is meaningful within one tracker and sequence, not across different algorithms.

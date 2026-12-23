@@ -7,6 +7,8 @@
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 **The goal:** build a map of what the car sees from above. Camera detections, road/lane segmentation and metric depth are three inputs to **one predicted occupancy map**. A sparse reference map is a separate evaluation source, not a fourth model input.
 
 **Map colors:** green = FREE evidence; amber = OCCUPIED surface; dark gray = UNKNOWN; magenta = conflict/abstain. The error map uses a different key: green = supported occupied cell not marked occupied, where the model abstained; amber = supported occupied cell wrongly called FREE. The vehicle is at the bottom; distance increases upward to 80 m.

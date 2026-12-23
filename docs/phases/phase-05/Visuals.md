@@ -2,7 +2,7 @@
 
 <img src="visuals/concept-cover.jpg" width="832" alt="Phase 5 concept illustration: Persistent state">
 
-*Concept illustration — Remembering estimated actor state during missed observations. The translucent cars denote remembered hypotheses, not new detections. Not an experimental output.*
+*Concept illustration — Remembering the estimated state of an actor (a road user such as a vehicle, cyclist or pedestrian) during missed observations. The translucent cars denote remembered hypotheses, not new detections. Not an experimental output.*
 
 
 [Phase guide](README.md) · [All visual galleries](../../VISUALS.md) · [Technical report](Technical_Report.pdf)
@@ -59,7 +59,9 @@ The three scenes were originally selected by how much supported memory the learn
 
 ### Stronger retention — scene-1010
 
-Retained 15 of 15 supported emissions; no unsupported baseline emissions in this scene (reduction undefined). The displayed natural-observation frame 22 contains 0 current-point cells and 1 remembered-point cells.
+Retained 15 of 15 supported emissions; no unsupported baseline emissions in this scene (reduction undefined). The displayed natural-observation frame 22 contains 0 current-point cells and 1 remembered-point cell.
+
+**What the sparse map means:** the small green patch about 6–12 m ahead is supported FREE evidence, not the outline of a vehicle. The single magenta (pink) dot about 24 m ahead and left of the ego vehicle is a remembered actor location, not a current detection or confirmed occupied cell. The remaining dark-gray grid is UNKNOWN: the system has not established free or occupied evidence there. This is an evidence map, not a complete rendering of the street. The ego vehicle is at the bottom center, at 0 m forward.
 
 **Current camera observations**
 

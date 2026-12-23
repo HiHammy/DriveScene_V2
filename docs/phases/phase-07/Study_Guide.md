@@ -2,6 +2,8 @@
 
 **Target study time: 25 minutes**, including worked calculations and retrieval practice. Times are estimates, not a deadline; use the PDF pages to investigate unfamiliar concepts. Worked examples are illustrative unless explicitly labeled actual archived results. Try the questions before looking at the answer key.
 
+**Actor:** A road user represented by the perception system, such as another vehicle, a cyclist or a pedestrian. This is not the actor (policy) in reinforcement learning.
+
 ## Study objective (3 min)
 
 Learn how a causal history becomes a future trajectory, compare a kinematic forecast with learned recurrent models, calculate ADE/FDE and distinguish absolute position error from displacement error. This lesson depends on Phase 4 tracking, Phase 5 genuine/history flags and Phase 6 velocity.

@@ -5,7 +5,7 @@
 *Concept illustration — Matching persistent object IDs across past observations. Not an experimental output.*
 
 
-**Research question:** Keep actor identities through changing observations.
+**Research question:** Keep the identities of actors (road users such as vehicles, cyclists or pedestrians) through changing observations.
 
 **What we tried:** Custom hybrid motion/association tracker, multi-camera feasibility, and matched GMC on/off contrast.
 

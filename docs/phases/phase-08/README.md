@@ -2,7 +2,7 @@
 
 <a href="Visuals.md"><img src="visuals/concept-cover.jpg" width="832" alt="Phase 8 concept illustration: Uncertainty regions"></a>
 
-*Concept illustration — Predicted actor centers and illustrative uncertainty ellipses at future horizons. Not an experimental output.*
+*Concept illustration — Predicted centers of actors (road users such as vehicles, cyclists or pedestrians) and illustrative uncertainty ellipses at future horizons. Not an experimental output.*
 
 
 **Research question:** Represent future trajectory uncertainty with geometric regions and assess sharpness/coverage.
