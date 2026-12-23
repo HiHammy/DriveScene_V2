@@ -6,7 +6,14 @@
 
 **[Explore the visual galleries](docs/VISUALS.md)** — 11 Completed Phases, concept covers, archived screenshots, and available videos.
 
-DriveScene V2 is an independent engineering research project investigating how camera-based perception components combine into a scene representation, from segmentation and depth to tracking, forecasting and uncertainty. The project began as an exploration of perception algorithms using BDD100K and nuScenes, followed by CARLA simulation and transfer diagnostics on recordings from the author’s own vehicle. Across the investigations, one pattern emerged: improvements in individual components do not necessarily improve downstream representations, and favorable metrics can conceal important failure mechanisms.
+DriveScene V2 is an independent engineering research project investigating how camera-based perception components combine into a scene representation, from segmentation and depth to tracking, forecasting and uncertainty.
+
+**Research progression:**
+- **Phases 1–8 — Develop the perception components.** Build and evaluate the algorithms using BDD100K and nuScenes.
+- **Phases 9–10 — Evaluate the developed components in new environments.** Apply the earlier methods to controlled CARLA simulation (Phase 9) and recorded real-vehicle footage (Phase 10); investigate how performance, measurement validity and computational trade-offs change. Phase 10 also uses separate annotation-backed nuScenes diagnostics. This is what *transfer* means here: testing previously developed methods under different data and conditions.
+- **Phase 11 — Audit and synthesize the evidence.** Review failures, verify metrics and consolidate engineering findings.
+
+Across the investigations, one pattern emerged: improvements in individual components do not necessarily improve downstream representations, and favorable metrics can conceal important failure mechanisms.
 
 ## Key research findings
 
@@ -48,12 +55,6 @@ Four occupancy maps from CARLA frame 794 (lead-braking scenario); top row: origi
 
 </details>
 
-## Phase 10 — Real-world transfer and validation
-
-[![Phase 10 evaluation workflow: an archived real camera and frozen-model prediction example feeds measurement validity, causal forecasting and computational cadence; the separate nuScenes reference diagnostic supplies context for measurement validity](docs/assets/readme/phase10-real-world-transfer.png)](docs/phases/phase-10/Visuals.md)
-
-*Phase 10 evaluation workflow with archived footage P10-007, frame 1063 (raw image and frozen DriveScene predictions). The nuScenes projected-annotation diagnostic is separate from the personal-vehicle footage, which lacks independent metric ground truth. [Phase 10 guide](docs/phases/phase-10/README.md) · [Technical report](docs/phases/phase-10/Technical_Report.pdf).*
-
 ## Limitations
 
 The four headline findings come from simulation, a development split or nuScenes reference data; none establishes real-world accuracy. Phase 10 is a transfer and measurement diagnostic, not an independently ground-truthed real-world accuracy benchmark. Phases 1–11 are documented research investigations; Phase 12 is unfinished. DriveScene V2 is not a road-ready driving system or a safety certification.
@@ -65,8 +66,8 @@ Explore the [visual galleries](docs/VISUALS.md), open a phase guide, then consul
 **For the headline research findings above, start with:**
 
 - **[Phase 1](docs/phases/phase-01/README.md):** Lane segmentation and the comparison of DeepLabV3 with SegFormer-B2.
-- **[Phase 9](docs/phases/phase-09/README.md):** Controlled CARLA transfer, the depth/occupancy trade-off, and uncertainty-coverage auditing.
-- **[Phase 10](docs/phases/phase-10/README.md):** Real-world transfer, measurement validity, and detector scheduling.
+- **[Phase 9](docs/phases/phase-09/README.md):** Controlled evaluation of earlier components in CARLA, the depth/occupancy trade-off, and uncertainty-coverage auditing.
+- **[Phase 10](docs/phases/phase-10/README.md):** Evaluation of earlier components on recorded real-vehicle footage, measurement validity, and detector scheduling.
 
 **For deeper context:** [Phase 7](docs/phases/phase-07/README.md) examines causal trajectory forecasting; [Phase 11](docs/phases/phase-11/README.md) synthesizes the completed investigations and their limitations.
 
@@ -74,7 +75,7 @@ Explore the [visual galleries](docs/VISUALS.md), open a phase guide, then consul
 
 | Phase | Research area | Visuals | Quick guide | PDF |
 |---:|---|---|---|---|
-| | **Algorithm development (1–8)** | | | |
+| | **Develop the perception components (1–8)** | | | |
 | 1 | Semantic perception | [Gallery](docs/phases/phase-01/Visuals.md) | [Guide](docs/phases/phase-01/README.md) | [PDF · 31 pages](docs/phases/phase-01/Technical_Report.pdf) |
 | 2 | Metric geometry and depth | [Gallery](docs/phases/phase-02/Visuals.md) | [Guide](docs/phases/phase-02/README.md) | [PDF · 45 pages](docs/phases/phase-02/Technical_Report.pdf) |
 | 3 | Occupancy evidence | [Gallery](docs/phases/phase-03/Visuals.md) | [Guide](docs/phases/phase-03/README.md) | [PDF · 29 pages](docs/phases/phase-03/Technical_Report.pdf) |
@@ -83,11 +84,10 @@ Explore the [visual galleries](docs/VISUALS.md), open a phase guide, then consul
 | 6 | Causal velocity | [Gallery](docs/phases/phase-06/Visuals.md) | [Guide](docs/phases/phase-06/README.md) | [PDF · 116 pages](docs/phases/phase-06/Technical_Report.pdf) |
 | 7 | Future trajectories | [Gallery](docs/phases/phase-07/Visuals.md) | [Guide](docs/phases/phase-07/README.md) | [PDF · 81 pages](docs/phases/phase-07/Technical_Report.pdf) |
 | 8 | Uncertainty regions | [Gallery](docs/phases/phase-08/Visuals.md) | [Guide](docs/phases/phase-08/README.md) | [PDF · 68 pages](docs/phases/phase-08/Technical_Report.pdf) |
-| | **Simulation transfer** | | | |
-| 9 | CARLA simulation | [Gallery](docs/phases/phase-09/Visuals.md) | [Guide](docs/phases/phase-09/README.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
-| | **Real-world transfer** | | | |
-| 10 | Real-world transfer diagnostics | [Gallery](docs/phases/phase-10/Visuals.md) | [Guide](docs/phases/phase-10/README.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
-| | **Research synthesis** | | | |
+| | **Evaluate the developed components (9–10)** | | | |
+| 9 | Controlled simulation evaluation (CARLA) | [Gallery](docs/phases/phase-09/Visuals.md) | [Guide](docs/phases/phase-09/README.md) | [PDF · 140 pages](docs/phases/phase-09/Technical_Report.pdf) |
+| 10 | Real-world camera evaluation and measurement diagnostics | [Gallery](docs/phases/phase-10/Visuals.md) | [Guide](docs/phases/phase-10/README.md) | [PDF · 228 pages](docs/phases/phase-10/Technical_Report.pdf) |
+| | **Audit and synthesize the evidence (11)** | | | |
 | 11 | Cross-phase evidence synthesis | [Gallery](docs/phases/phase-11/Visuals.md) | [Guide](docs/phases/phase-11/README.md) | [PDF · 142 pages](docs/phases/phase-11/Technical_Report.pdf) |
 | | **Final integration** | | | |
 | 12 | Integration and reproducibility | [Gallery](docs/phases/phase-12/Visuals.md) | [Guide](docs/phases/phase-12/README.md) | Not final |
