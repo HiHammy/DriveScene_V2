@@ -7,6 +7,8 @@
 
 **Research question:** Estimate actor velocity and closing motion from historical genuine metric observations.
 
+**Causal** means using only the current and past observations available at the moment of estimation, never looking ahead at future frames. Future annotation information is used only for offline evaluation, not as an estimator input.
+
 **What we tried:** Classical KF, zero and learned HGB controls; expanded 194-scene training with frozen confirmation.
 
 **Decision:** HGB retained as a provisional research velocity estimator on its supported cohort.

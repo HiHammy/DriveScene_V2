@@ -65,6 +65,10 @@ Retained 15 of 15 supported emissions; no unsupported baseline emissions in this
 
 [![Current camera observations](visuals/walkthroughs/case-1/camera.jpg)](visuals/walkthroughs/case-1/camera.jpg)
 
+**Corresponding top-down map**
+
+[![Saved bird’s-eye-view map — retention case 1](visuals/walkthroughs/case-1/bev.png)](visuals/walkthroughs/case-1/bev.png)
+
 [Open the corresponding saved top-down map and context](gallery/memory-case-1.md)
 
 ### Typical retention — scene-0132
@@ -74,6 +78,10 @@ Retained 247 of 251 supported emissions (98.4%); unsupported emissions fell from
 **Current camera observations**
 
 [![Current camera observations](visuals/walkthroughs/case-2/camera.jpg)](visuals/walkthroughs/case-2/camera.jpg)
+
+**Corresponding top-down map**
+
+[![Saved bird’s-eye-view map — retention case 2](visuals/walkthroughs/case-2/bev.png)](visuals/walkthroughs/case-2/bev.png)
 
 [Open the corresponding saved top-down map and context](gallery/memory-case-2.md)
 
@@ -85,6 +93,10 @@ Retained 25 of 36 supported emissions (69.4%); unsupported emissions fell from 9
 
 [![Current camera observations](visuals/walkthroughs/case-3/camera.jpg)](visuals/walkthroughs/case-3/camera.jpg)
 
+**Corresponding top-down map**
+
+[![Saved bird’s-eye-view map — retention case 3](visuals/walkthroughs/case-3/bev.png)](visuals/walkthroughs/case-3/bev.png)
+
 [Open the corresponding saved top-down map and context](gallery/memory-case-3.md)
 
 ## 3. Why there is a trade-off
@@ -94,6 +106,20 @@ Each dot in this plot is a held-out scene. Moving right means reducing unsupport
 [![Scene-level supported retention versus unsupported reduction](visuals/04-scene-to-scene-variation.jpg)](visuals/04-scene-to-scene-variation.jpg)
 
 [Saved-row and grid provenance](visuals/walkthroughs/manifest.json)
+
+## Additional memory evaluation
+
+### Retention across observation gaps
+
+Compare held-out supported-gap coverage for different memory policies as nominal outage duration increases. This measures retained support, not certainty about an unobserved car.
+
+[![Retention across observation gaps](visuals/expanded/02-measured-temporal-memory-plots/02-test-gap-coverage-38d61614.jpg)](visuals/expanded/02-measured-temporal-memory-plots/02-test-gap-coverage-38d61614.jpg)
+
+### Composition of retained hypotheses
+
+The stacked bars separate supported emissions from outside-projection, absent-annotation and unanchored categories. A policy should preserve useful memory without retaining unsupported hypotheses indefinitely.
+
+[![Composition of retained hypotheses](visuals/expanded/02-measured-temporal-memory-plots/06-test-hypothesis-composition-43a7d780.jpg)](visuals/expanded/02-measured-temporal-memory-plots/06-test-hypothesis-composition-43a7d780.jpg)
 
 ## Original archived figures
 

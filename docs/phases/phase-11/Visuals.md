@@ -39,6 +39,50 @@ The comparison matrix counts kinds of evidence by phase: historical contrasts, e
 
 ![Cross-phase comparison coverage](visuals/04-cross-phase-comparison-coverage.jpg)
 
+## Additional evidence-audit examples
+
+### Historical velocity and closing-rate error
+
+The retained camera keyframe and audit note identify a high-error case for investigation. The note describes possible causes rather than establishing a causal diagnosis.
+
+[![Historical velocity and closing-rate error](visuals/expanded/04-historical-exact-case-review/m036-phase-6-velocity-or-closing-error-r021-p6-scene-0813-2f49a8c3.jpg)](visuals/expanded/04-historical-exact-case-review/m036-phase-6-velocity-or-closing-error-r021-p6-scene-0813-2f49a8c3.jpg)
+
+### Historical trajectory-region miss
+
+A retained Phase 8 case in which the complete reference trajectory was not inside the predicted region. The camera keyframe provides context for the audit.
+
+[![Historical trajectory-region miss](visuals/expanded/04-historical-exact-case-review/m048-phase-8-trajectory-region-miss-r033-p8-scene-0332-e32997c7.jpg)](visuals/expanded/04-historical-exact-case-review/m048-phase-8-trajectory-region-miss-r033-p8-scene-0332-e32997c7.jpg)
+
+### Unmatched eligible CARLA detection target
+
+Compare the reference proxy box and frozen detector output in a case where an eligible target was not matched.
+
+[![Unmatched eligible CARLA detection target](visuals/expanded/06-phase9-downstream-cases/m069-phase-9-unmatched-eligible-detection-target-5cdab315.jpg)](visuals/expanded/06-phase9-downstream-cases/m069-phase-9-unmatched-eligible-detection-target-5cdab315.jpg)
+
+### Global motion compensation — accepted correspondence
+
+Green lines visualize the high-consensus feature correspondences accepted by the geometric gate. Acceptance indicates internal support rather than verified physical ego-motion accuracy.
+
+[![Global motion compensation — accepted correspondence](visuals/expanded/07-phase10-local-demonstrators/m074-phase-10-figure-06-gmc-high-consensus-accepted-b8cbf916.jpg)](visuals/expanded/07-phase10-local-demonstrators/m074-phase-10-figure-06-gmc-high-consensus-accepted-b8cbf916.jpg)
+
+### Global motion compensation — rejected correspondence
+
+Red lines visualize a low-consensus example rejected by the gate. The system does not treat an unreliable fit as a trustworthy correction.
+
+[![Global motion compensation — rejected correspondence](visuals/expanded/07-phase10-local-demonstrators/m075-phase-10-figure-07-gmc-low-consensus-rejected-d1c568b9.jpg)](visuals/expanded/07-phase10-local-demonstrators/m075-phase-10-figure-07-gmc-low-consensus-rejected-d1c568b9.jpg)
+
+### Corrected CARLA coverage across cohorts
+
+The audit consolidates joint region-membership results across retained cohorts after correcting the evaluator. These cohorts overlap; coverage is not collision-risk probability.
+
+[![Corrected CARLA coverage across cohorts](visuals/expanded/08-new-quantitative-research-figures/q027-carla-corrected-membership-cohorts-4d30352c.jpg)](visuals/expanded/08-new-quantitative-research-figures/q027-carla-corrected-membership-cohorts-4d30352c.jpg)
+
+### Cadence versus quality-loss trade-off
+
+The plot compares scoped timing savings with pooled agreement loss and the frozen two-percentage-point quality criterion.
+
+[![Cadence versus quality-loss trade-off](visuals/expanded/08-new-quantitative-research-figures/q038-cadence-quality-latency-tradeoff-f3b91dfe.jpg)](visuals/expanded/08-new-quantitative-research-figures/q038-cadence-quality-latency-tradeoff-f3b91dfe.jpg)
+
 ## Video archive
 
 Phase 11 is an evidence synthesis, not another live perception pipeline. See Phase 1–10 galleries for original run videos.

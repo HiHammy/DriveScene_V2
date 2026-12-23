@@ -65,6 +65,38 @@ Read coverage and area together at each prediction horizon. Expanding a region c
 
 ![Horizon coverage and area tradeoff](visuals/04-horizon-coverage-and-area-tradeoff.jpg)
 
+## Additional uncertainty examples
+
+### Camera context — clear within envelope
+
+The cyan box identifies the selected observed actor. The saved case is a reference-negative example, not a collision prediction.
+
+[![Camera context — clear within envelope](visuals/expanded/01-camera-uncertainty-cases/case-04-camera-overlay-118920fa.jpg)](visuals/expanded/01-camera-uncertainty-cases/case-04-camera-overlay-118920fa.jpg)
+
+### Corresponding ground-plane uncertainty region
+
+The matched case places the actor and its predicted region into a top-down metric coordinate frame. The decision is based on region geometry, not a verified collision label.
+
+[![Corresponding ground-plane uncertainty region](visuals/expanded/02-uncertainty-evidence-and-diagrams/8h-case-04-4c77b0ca.jpg)](visuals/expanded/02-uncertainty-evidence-and-diagrams/8h-case-04-4c77b0ca.jpg)
+
+### Three ground-plane examples
+
+Compare reference-proxy conflict, potential conflict and clear cases using predicted and reference geometry. These are research proxy decisions.
+
+[![Three ground-plane examples](visuals/expanded/02-uncertainty-evidence-and-diagrams/8e-real-data-bev-examples-5c2d3b9c.jpg)](visuals/expanded/02-uncertainty-evidence-and-diagrams/8e-real-data-bev-examples-5c2d3b9c.jpg)
+
+### Ellipse geometry explained
+
+Illustrative diagram: a circumscribed circle may intersect an assumed disk even when the exact ellipse does not. The region’s shape matters.
+
+[![Ellipse geometry explained](visuals/expanded/02-uncertainty-evidence-and-diagrams/8h-ellipse-geometry-354a817e.jpg)](visuals/expanded/02-uncertainty-evidence-and-diagrams/8h-ellipse-geometry-354a817e.jpg)
+
+### Pointwise versus joint coverage explained
+
+Illustrative diagram: covering five of six individual steps still fails simultaneous coverage for the whole trajectory. Joint coverage requires every evaluated step to be inside.
+
+[![Pointwise versus joint coverage explained](visuals/expanded/02-uncertainty-evidence-and-diagrams/8h-pointwise-vs-joint-0e24abea.jpg)](visuals/expanded/02-uncertainty-evidence-and-diagrams/8h-pointwise-vs-joint-0e24abea.jpg)
+
 ## Annotated video
 
 Watch the sequence to inspect how results change across frames. Treat this as a demonstration; the corresponding quantitative evaluation establishes the measured performance.

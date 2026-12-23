@@ -47,6 +47,40 @@ Scene 1108, frame 30: the camera boxes and plotted paths use matching colors and
 
 ![Multiple-actor forecasts](visuals/04-multiple-actor-forecasts.jpg)
 
+## Additional forecast cases
+
+The first two panels present multi-actor constant-velocity forecasts using Phase 6 HGB velocity. The last three show selected actors from the separate learned-forecast comparison.
+
+### Multi-actor forecast — scene 0369
+
+The camera panel identifies observed tracks; the top-down panel displays their current positions and eligible frozen forecasts.
+
+[![Multi-actor forecast — scene 0369](visuals/expanded/03-forecast-stills-and-actor-trajectories/scene-0369-all-actor-cv-hgb-271c8967.jpg)](visuals/expanded/03-forecast-stills-and-actor-trajectories/scene-0369-all-actor-cv-hgb-271c8967.jpg)
+
+### Multi-actor forecast — scene 0371
+
+Compare the spatial layout of actor forecasts in another scene. The plotted paths are actor trajectories, not the ego vehicle’s planned route.
+
+[![Multi-actor forecast — scene 0371](visuals/expanded/03-forecast-stills-and-actor-trajectories/scene-0371-all-actor-cv-hgb-ee808036.jpg)](visuals/expanded/03-forecast-stills-and-actor-trajectories/scene-0371-all-actor-cv-hgb-ee808036.jpg)
+
+### Camera context — near parity
+
+A selected actor for the archived constant-velocity versus LSTM comparison. The highlighted box identifies the evaluated actor; the header reports the forecast errors.
+
+[![Camera context — near parity](visuals/expanded/01-camera-forecast-overlays/scene-0369-frame18-track1-32d14ed6.jpg)](visuals/expanded/01-camera-forecast-overlays/scene-0369-frame18-track1-32d14ed6.jpg)
+
+### Camera context — regression
+
+A case where the LSTM forecast performed worse than the constant-velocity control.
+
+[![Camera context — regression](visuals/expanded/01-camera-forecast-overlays/scene-0371-frame17-track19-a7247bf4.jpg)](visuals/expanded/01-camera-forecast-overlays/scene-0371-frame17-track19-a7247bf4.jpg)
+
+### Camera context — improvement
+
+A contrasting case where the LSTM forecast performed better. These individual cases do not establish aggregate superiority.
+
+[![Camera context — improvement](visuals/expanded/01-camera-forecast-overlays/scene-1108-frame28-track22-984e4f4b.jpg)](visuals/expanded/01-camera-forecast-overlays/scene-1108-frame28-track22-984e4f4b.jpg)
+
 ## Annotated video
 
 Watch the sequence to inspect how results change across frames. Treat this as a demonstration; the corresponding quantitative evaluation establishes the measured performance.

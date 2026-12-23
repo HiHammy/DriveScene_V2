@@ -4,7 +4,7 @@
 
 **Michael Arrant | Independent camera-centric perception research**
 
-**[Explore the visual galleries](docs/VISUALS.md)** — eleven completed phases, concept covers, archived screenshots, and available videos.
+**[Explore the visual galleries](docs/VISUALS.md)** — 11 Completed Phases, concept covers, archived screenshots, and available videos.
 
 DriveScene V2 is an independent engineering research project investigating how camera-based perception components combine into a scene representation, from segmentation and depth to tracking, forecasting and uncertainty. The project began as an exploration of perception algorithms using BDD100K and nuScenes, followed by CARLA simulation and transfer diagnostics on recordings from the author’s own vehicle. Across the investigations, one pattern emerged: improvements in individual components do not necessarily improve downstream representations, and favorable metrics can conceal important failure mechanisms.
 

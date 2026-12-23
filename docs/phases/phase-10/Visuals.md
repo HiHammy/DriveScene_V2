@@ -55,6 +55,52 @@ The closure figure compares archived coordinate-restoration alternatives. A coor
 
 ![Coordinate restoration comparison](visuals/05-coordinate-restoration-comparison.jpg)
 
+## Additional real-camera transfer evidence
+
+Personal-vehicle footage is useful for transfer diagnostics and qualitative review; the separate annotation-backed dataset supports a different kind of evaluation.
+
+### Lane and drivable-area perception
+
+The raw camera frame is paired with frozen model predictions. Green marks predicted main drivable area; the overlay is not verified ground truth.
+
+[![Lane and drivable-area perception](visuals/expanded/05-individual-original-demos/052-demo-03-lanes-p10-018-9e8af4be.jpg)](visuals/expanded/05-individual-original-demos/052-demo-03-lanes-p10-018-9e8af4be.jpg)
+
+### Relative depth perception
+
+The original camera frame is paired with relative depth output. The displayed scale is normalized per frame, not calibrated in meters.
+
+[![Relative depth perception](visuals/expanded/05-individual-original-demos/057-demo-08-depth-p10-s005-9fbf6143.jpg)](visuals/expanded/05-individual-original-demos/057-demo-08-depth-p10-s005-9fbf6143.jpg)
+
+### Two-second image-space position forecast
+
+The selected actor and projected positions illustrate image-space forecasting. Later detector centers are a comparison proxy, not verified metric motion or a lane-change label.
+
+[![Two-second image-space position forecast](visuals/expanded/05-individual-original-demos/060-demo-11-forecast-p10-018-1bcfd8b5.jpg)](visuals/expanded/05-individual-original-demos/060-demo-11-forecast-p10-018-1bcfd8b5.jpg)
+
+### Tracked actors and perception under an overpass
+
+Compare raw footage with the frozen perception outputs across a different lighting and roadway setting.
+
+[![Tracked actors and perception under an overpass](visuals/expanded/11-individual-annotated-frame-examples/214-p10-s005-perception-tracks-representative-frame-5367acc1.jpg)](visuals/expanded/11-individual-annotated-frame-examples/214-p10-s005-perception-tracks-representative-frame-5367acc1.jpg)
+
+### Detector agreement versus annotation-backed recall
+
+The separate nuScenes annotation-backed cohort shows why agreement with a dense detector cannot be interpreted as ground-truth recall on personal-vehicle footage.
+
+[![Detector agreement versus annotation-backed recall](visuals/expanded/08-closure-a-measurement-truth/116-detector-proxy-versus-annotation-backed-recall-2d3ddaa9.jpg)](visuals/expanded/08-closure-a-measurement-truth/116-detector-proxy-versus-annotation-backed-recall-2d3ddaa9.jpg)
+
+### Coordinate restoration versus robust control
+
+The distribution compares image-space endpoint errors against a simple control; positive differences mean worse candidate error. The comparison uses matched detector proxies.
+
+[![Coordinate restoration versus robust control](visuals/expanded/09-closure-b-motion-forecast/140-coordinate-restoration-versus-simple-robust-control-2098e94c.jpg)](visuals/expanded/09-closure-b-motion-forecast/140-coordinate-restoration-versus-simple-robust-control-2098e94c.jpg)
+
+### Quality versus measured compute savings
+
+The candidate schedules are evaluated against a frozen quality-loss criterion and scoped timing measurements. These are not complete end-to-end latency measurements.
+
+[![Quality versus measured compute savings](visuals/expanded/10-closure-c-computational-cost/154-quality-versus-measured-savings-no-candidate-passes-3683fd4a.jpg)](visuals/expanded/10-closure-c-computational-cost/154-quality-versus-measured-savings-no-candidate-passes-3683fd4a.jpg)
+
 ## Video archive
 
 Source Tesla recordings are stored locally. This gallery includes annotated stills; raw recordings are not duplicated in Git.

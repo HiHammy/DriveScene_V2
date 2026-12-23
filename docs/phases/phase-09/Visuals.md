@@ -47,6 +47,50 @@ CARLA frame 698 reconstructs three-second paths on a common true reference ancho
 
 ![Weather forecast cancellation](visuals/04-weather-forecast-cancellation.jpg)
 
+## Additional simulation and transfer evidence
+
+### Controlled pedestrian-crossing scenario
+
+A CARLA pilot reference overlay demonstrates the simulation setup. The marked geometry comes from the reference, not model inference.
+
+[![Controlled pedestrian-crossing scenario](visuals/expanded/01-carla-simulations-and-downstream-results/9-12-pilot-pedestrian-crossing-b42e9950.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-12-pilot-pedestrian-crossing-b42e9950.jpg)
+
+### Original holdout — occlusion
+
+Compare the predicted evidence map and reference proxy in a scene containing an occluding vehicle.
+
+[![Original holdout — occlusion](visuals/expanded/01-carla-simulations-and-downstream-results/9-16-original-holdout-occlusion-frame-567-a8258e48.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-16-original-holdout-occlusion-frame-567-a8258e48.jpg)
+
+### Original holdout — adverse lighting
+
+The night example shows missing predicted evidence relative to the reference proxy; a missing cell is not automatically free space.
+
+[![Original holdout — adverse lighting](visuals/expanded/01-carla-simulations-and-downstream-results/9-18-original-holdout-weather-frame-860-2a1a2371.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-18-original-holdout-weather-frame-860-2a1a2371.jpg)
+
+### Fresh holdout — remaining occlusion error
+
+The multi-panel comparison shows a residual failure despite candidate corrections.
+
+[![Fresh holdout — remaining occlusion error](visuals/expanded/01-carla-simulations-and-downstream-results/9-70-occlusion-frame-906-residual-failure-f1477405.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-70-occlusion-frame-906-residual-failure-f1477405.jpg)
+
+### Fresh holdout — pedestrian case recovery
+
+A contrasting case where the candidate recovers substantially more of the reference-proxy evidence.
+
+[![Fresh holdout — pedestrian case recovery](visuals/expanded/01-carla-simulations-and-downstream-results/9-71-pedestrian-frame-768-large-recovery-1fb57bf2.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-71-pedestrian-frame-768-large-recovery-1fb57bf2.jpg)
+
+### Depth versus occupancy trade-off
+
+Each point is a matched scenario pair. Negative depth-MAE change indicates improvement; positive false-FREE change indicates more obstacle evidence incorrectly called free. Better depth does not guarantee better downstream occupancy.
+
+[![Depth versus occupancy trade-off](visuals/expanded/01-carla-simulations-and-downstream-results/9-59-paired-depth-and-occupancy-tradeoff-9450ff83.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-59-paired-depth-and-occupancy-tradeoff-9450ff83.jpg)
+
+### Corrected uncertainty coverage
+
+Compare the archived and corrected region-membership evaluations. This is an evaluator correction, not a new model training result.
+
+[![Corrected uncertainty coverage](visuals/expanded/01-carla-simulations-and-downstream-results/9-79-uncertainty-coverage-correction-53ea713a.jpg)](visuals/expanded/01-carla-simulations-and-downstream-results/9-79-uncertainty-coverage-correction-53ea713a.jpg)
+
 ## Annotated video
 
 Watch the sequence to inspect how results change across frames. Treat this as a demonstration; the corresponding quantitative evaluation establishes the measured performance.
