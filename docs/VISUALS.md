@@ -45,21 +45,3 @@ These illustrated covers explain the purpose of each completed phase at a glance
 | 10 | Real-world transfer | 277 | [Open gallery](phases/phase-10/Visuals.md) |
 | 11 | Cross-phase evidence synthesis | 127 | [Open gallery](phases/phase-11/Visuals.md) |
 | 12 | Integration and reproducibility | 0 | [Open gallery](phases/phase-12/Visuals.md) |
-
-## Selected archived research examples
-
-### Phase 1 — Semantic perception
-
-[![Semantic perception](phases/phase-01/visuals/selection/case-1-0/04-prediction-overlay.jpg)](phases/phase-01/Visuals.md)
-
-### Phase 4 — Temporal object tracking
-
-[![Temporal object tracking](phases/phase-04/visuals/walkthroughs/timeline/01-frame-6.jpg)](phases/phase-04/Visuals.md)
-
-### Phase 7 — Future trajectories
-
-[![Future trajectories](phases/phase-07/visuals/01-improved-forecast.jpg)](phases/phase-07/Visuals.md)
-
-### Phase 10 — Real-world transfer
-
-[![Real-world transfer](phases/phase-10/visuals/01-tesla-lane-perception-p10-006.jpg)](phases/phase-10/Visuals.md)

@@ -31,7 +31,7 @@ DriveScene V2 is an independent engineering research project investigating how c
 
 *Evidence: [Phase 9 report, pp. 51, 111–113](docs/phases/phase-09/Technical_Report.pdf#page=111) · [Corrected coverage CSV](docs/phases/phase-09/data/DriveScene_Phase9_Report_Review/uncertainty_coverage_all_cohorts_summary.csv).*
 
-## Phase 9 pipeline interfaces
+## Core perception pipeline
 
 ![Conceptual perception architecture: detections feed association and geometry; metric and temporal state inform forecasting and uncertainty](docs/assets/readme/architecture.png)
 
@@ -45,6 +45,22 @@ DriveScene V2 is an independent engineering research project investigating how c
 Four occupancy maps from CARLA frame 794 (lead-braking scenario); top row: original and adapted predictions; bottom row: guarded prediction and simulator-derived reference proxy. Green = free; orange = occupied; magenta = incorrectly free actor surface; dark = unknown. The original misses the supported actor surface rather than marking it free; adaptation incorrectly marks 17 of the 31 actor-surface cells free, and the guard reduces that to seven. Labels enlarged from Figure 9.02; map data are unchanged. This is one illustrative case, not an aggregate benchmark.
 
 </details>
+
+## Phase 10 — Real-world transfer and validation
+
+The existing perception and temporal components were evaluated offline on recordings from the author's vehicle. Phase 10 investigates three distinct questions: measurement validity, causal forecasting, and computational cadence.
+
+```mermaid
+flowchart TD
+    T["Recorded personal-vehicle camera footage"] --> P["Existing perception and temporal components"]
+    P --> A["A · Measurement validity<br/>Detector agreement"]
+    P --> B["B · Causal forecasting<br/>Raw vs coordinate-restored image history"]
+    P --> C["C · Computational efficiency<br/>Detector cadence, quality and scoped latency"]
+    N["Separate historical nuScenes scenes<br/>Camera data and projected annotations"] --> R["Reference-supported comparison<br/>Proxy agreement vs annotation-backed matching"]
+    R -. "Companion reference diagnostic" .-> A
+```
+
+*Conceptual Phase 10 evaluation workflow, not a new integrated deployment architecture. The historical nuScenes reference diagnostic is separate from the personal-vehicle clips; those clips lack independent metric ground truth. See the [Phase 10 guide](docs/phases/phase-10/README.md) and [technical report](docs/phases/phase-10/Technical_Report.pdf).*
 
 ## Limitations
 
