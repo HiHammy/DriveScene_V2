@@ -29,6 +29,10 @@ The left image shows the camera detections and their IDs. The right image is a *
 
 For example, a point at 30 m forward does not mean a speed of 30 m/s. Its location tells us **where** the actor is, while its arrow indicates **how fast and in which direction** it is moving. The text beneath the camera lists component errors and vector error in m/s. Blank space on this plot does not establish free space.
 
+**Illustrated reading guide** — simplified teaching example, not experimental evidence.
+
+[![Illustrative bird’s-eye view showing ego position, actor point, estimated and reference velocity vectors](visuals/phase06-velocity-vector-guide.png)](visuals/phase06-velocity-vector-guide.png)
+
 ## 1. A lower-error motion estimate
 
 Scene 0376, frame 21. Track #19 in the left-camera view corresponds to a point and velocity estimate in the right-hand plot. The saved error table gives a 0.33 m/s vector error for ID 19 and 0.25 m/s for ID 7 in this frame. The lower-error scene average was 0.52 m/s over 60 labeled comparisons.

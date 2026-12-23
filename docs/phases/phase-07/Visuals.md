@@ -34,6 +34,10 @@ The horizontal and vertical axes are in meters, aligned with the camera vehicleâ
 
 For example, #22 in case 4 starts roughly 47 m ahead and 10 m left of EGO. The orange line extends to a predicted future position farther ahead. The large circle is the current location; the remaining dots are what the model thinks will happen next.
 
+**Illustrated reading guide** â€” simplified teaching example, not experimental evidence.
+
+[![Illustrative comparison of actor-relative and ego-centered trajectory plots](visuals/phase07-trajectory-plot-guide.png)](visuals/phase07-trajectory-plot-guide.png)
+
 ## 1. A case where the learned correction helps
 
 Scene 1108, target #22: the teal box identifies the white van. In the right-hand plot the blue LSTM trajectory lies closer to the amber reference than the CV-HGB paths for this selected frame. The displayed motion ADE is 24.71 m (original CV-HGB), 18.22 m (expanded), and 3.64 m (LSTM). This is one favorable example, not the aggregate model decision.

@@ -11,6 +11,10 @@
 
 **Color key:** cyan = currently observed actor box or ground point; magenta = remembered actor point (hypothesis, not current evidence); green = FREE evidence; yellow/amber = OCCUPIED surface evidence; dark gray = UNKNOWN. The top-down map is 80 m forward and 50 m wide. The ego vehicle is at the bottom center. The magenta layer is separate from occupancy and does not turn an area into occupied or free space.
 
+**Illustrated reading guide** — simplified teaching example, not experimental evidence.
+
+[![Illustrative map of free evidence, remembered actor hypotheses and unknown cells](visuals/phase05-sparse-map-guide.png)](visuals/phase05-sparse-map-guide.png)
+
 ## 1. Watch a track disappear and return
 
 The following three camera frames and maps are reconstructed from the saved natural-observation run of scene 0132. The white ring on the map identifies **track ID 20**. The camera shows only current detections for that chosen actor, while the map preserves the actual saved actor layers and occupancy evidence. This is a one-measurement gap; the saved data do not establish why the detection was absent.

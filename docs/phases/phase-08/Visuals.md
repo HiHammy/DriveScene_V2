@@ -23,6 +23,10 @@ Phase 8 adds uncertainty to future motion. A prediction region indicates candida
 
 Both axes are in meters, with forward up and lateral position left/right. Compare corresponding future times, not just whether shapes overlap somewhere on the graph. The geometric overlap test can raise a potential-conflict flag; it cannot establish whether a collision will actually occur.
 
+**Illustrated reading guide** — simplified teaching example, not experimental evidence.
+
+[![Illustrative predicted track, reference track, ego disks and time-matched uncertainty ellipses](visuals/phase08-uncertainty-region-guide.png)](visuals/phase08-uncertainty-region-guide.png)
+
 ## 1. Nominal region correctly flags a positive case
 
 Scene 0221, frame 23, actor 3, is the archived nominal true-positive case. The camera image provides current actor context; use the paired region figures to examine why the nominal region flags the reference-positive event. The label is from the offline evaluation, not an observed crash.
